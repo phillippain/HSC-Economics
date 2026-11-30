@@ -4352,6 +4352,27 @@
     "asAt": "25 November 2026",
     "issue": "trade",
     "source": "SCMP via The Star"
+   },
+   {
+    "label": "Proposed rates reported by Fortune",
+    "value": "China 20% (40% if talks fail); India 25% (17% with a deal); Japan 20% (15% with a deal); Vietnam up to 35% (20% with a deal)",
+    "asAt": "30 November 2026",
+    "issue": "trade",
+    "source": "Fortune"
+   },
+   {
+    "label": "USTR comment deadline",
+    "value": "5 January 2027 (public hearing to follow)",
+    "asAt": "30 November 2026",
+    "issue": "trade",
+    "source": "Fortune"
+   },
+   {
+    "label": "Asian share markets",
+    "value": "Taiwan +4.6%, Korea +6.2%, Japan +2.3% (during trade)",
+    "asAt": "30 November 2026",
+    "issue": "global",
+    "source": "Fortune"
    }
   ],
   "terms": [
@@ -4388,6 +4409,10 @@
    [
     "The Star/SCMP: US proposes new tariffs on China a week after Trump-Xi summit, 29 Nov 2026",
     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/us-proposes-new-tariffs-on-china-a-week-after-trump-xi-summit"
+   ],
+   [
+    "Fortune: Asian markets shrug off Trump's tariff threats, 30 Nov 2026",
+    "https://fortune.com/2026/11/30/asia-markets-trump-tariffs-vietnam-china/"
    ]
   ],
   "file": {
@@ -4414,7 +4439,7 @@
     "marks": 4
    }
   ],
-  "note": "PROPOSED, not in force; China called overcapacity a 'false issue' and the EU rejected the premise. Replaces the 25 November card on the same announcement. NOTE a discrepancy: the 25 November digest reported US shares falling sharply (Nasdaq -3.9%, S&P 500 -2.8%), while this digest says the Nasdaq ended 0.6% lower after an early fall of more than 4%; check the sources. This digest also says Australia 'still faces the separate 12.5% tariff the US imposed in July': that figure has been reported elsewhere as the Philippines' rate (July tariffs of 10-12.5% on 60 economies), so check before quoting. UPDATE DUE: final rates and start date; G20 meetings in mid-December. UPDATE 30 Nov 2026: weekend reports add that the US–China truce was extended to 10 January 2027 and the duties are expected to start early next year; sources disagree on whether they add to or largely replace July's 10–12.5% tariffs, and SCMP gives Malaysia's cap as 18%, not 19%. Year 11 version added.",
+  "note": "PROPOSED, not in force; China called overcapacity a 'false issue' and the EU rejected the premise. Replaces the 25 November card on the same announcement. NOTE a discrepancy: the 25 November digest reported US shares falling sharply (Nasdaq -3.9%, S&P 500 -2.8%), while this digest says the Nasdaq ended 0.6% lower after an early fall of more than 4%; check the sources. This digest also says Australia 'still faces the separate 12.5% tariff the US imposed in July': that figure has been reported elsewhere as the Philippines' rate (July tariffs of 10-12.5% on 60 economies), so check before quoting. UPDATE DUE: final rates and start date; G20 meetings in mid-December. UPDATE 30 Nov 2026: weekend reports add that the US–China truce was extended to 10 January 2027 and the duties are expected to start early next year; sources disagree on whether they add to or largely replace July's 10–12.5% tariffs, and SCMP gives Malaysia's cap as 18%, not 19%. Year 11 version added. UPDATE 1 Dec 2026: Fortune reports Asian markets rallied on 30 November as Vietnam, India and Japan negotiate lower rates; Vietnam says its talks are essentially concluded. Written comments to the USTR close 5 January 2027. Fortune gives Vietnam's rate as up to 35% (20% with a deal), where Al Jazeera gave a proposed 20%; final rates are still unpublished.",
   "added": "2026-11-27",
   "file11": {
    "path": "files/2026-11/2026-11-27-us-excess-capacity-tariffs-14-economies-year11.pdf",
@@ -44055,5 +44080,378 @@
    "pages": 10
   },
   "note": "Publication year and journal are not shown on the copy supplied; the date is an estimate from the latest source it cites. Read the two-page summary first."
+ },
+ {
+  "id": "2026-11-30-commodities-dollar-ahead-of-current-account",
+  "title": "Commodities and the dollar ahead of the current account",
+  "date": "2026-11-30",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "ABC News",
+   "ABS"
+  ],
+  "summary": "Current prices for iron ore, copper and the dollar to support an answer on how commodity prices drive the terms of trade, export income and the current account.",
+  "lede": "Iron ore sat near US$90 a tonne and the Australian dollar near 66 US cents as markets waited for the September quarter Balance of Payments. Forecasters expect net exports to subtract about 0.3 percentage points from GDP growth.",
+  "about": {
+   "h09": [
+    "2B.4",
+    "2C.2",
+    "2A.1"
+   ],
+   "y12": [
+    "Y1a.7",
+    "Y3c.4"
+   ],
+   "y11": [
+    "P6c.2",
+    "P6d.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "2B.1"
+   ],
+   "y12": [
+    "Y3c.6"
+   ],
+   "y11": [
+    "P6c.1"
+   ]
+  },
+  "issues": [
+   "trade",
+   "fx",
+   "growth"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Iron ore spot price",
+    "value": "US$90.70 a tonne (flat on the day)",
+    "asAt": "27 November 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "Australian dollar",
+    "value": "66.34 US cents (down 0.2%)",
+    "asAt": "4:15pm, 30 November 2026",
+    "issue": "fx",
+    "source": "ABC News"
+   },
+   {
+    "label": "Copper",
+    "value": "Down 21% (early-September record to late-November low)",
+    "asAt": "November 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "Forecast net export contribution to GDP",
+    "value": "-0.3 percentage points (forecasts range from +0.2 to -0.8)",
+    "asAt": "September quarter 2026, forecast",
+    "issue": "growth",
+    "source": "ABC News"
+   },
+   {
+    "label": "Mineral exploration spending",
+    "value": "$1,170.4 million (up 2.5% in the quarter, 16.9% over the year)",
+    "asAt": "September quarter 2026",
+    "issue": "investment",
+    "source": "ABS"
+   },
+   {
+    "label": "Mining company gross operating profits",
+    "value": "Up 5.8% in the quarter",
+    "asAt": "September quarter 2026",
+    "issue": "growth",
+    "source": "ABS"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Terms of trade",
+    "def": "Export price index divided by import price index, times 100."
+   },
+   {
+    "term": "Net exports",
+    "def": "Exports minus imports (X - M), a component of aggregate demand."
+   },
+   {
+    "term": "Balance on goods and services",
+    "def": "Export receipts less import payments in the current account."
+   }
+  ],
+  "angle": "Use as current evidence that Australia's external position depends on commodity prices: lower prices cut the terms of trade and export income, weaken the dollar and widen the current account deficit.",
+  "questions": [
+   {
+    "q": "Explain how a fall in commodity prices affects Australia's terms of trade and balance on goods and services.",
+    "marks": 4
+   },
+   {
+    "q": "Outline one reason a fall in export prices can lead to a depreciation of the Australian dollar.",
+    "marks": 2
+   }
+  ],
+  "note": "PREVIEW: written before the September quarter Balance of Payments (released 11:30am, 1 December 2026); the net export figure is a forecast. Add the actual current account result when it is filed. Market prices come from the ABC live blog at different times of day.",
+  "links": [
+   {
+    "label": "ABC News: markets live blog, 30 Nov 2026",
+    "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
+   },
+   {
+    "label": "ABS: Mineral and Petroleum Exploration, September 2026",
+    "url": "https://www.abs.gov.au/statistics/industry/mining/mineral-and-petroleum-exploration-australia/sep-2026"
+   },
+   {
+    "label": "ABS: Business Indicators, September 2026",
+    "url": "https://www.abs.gov.au/statistics/economy/business-indicators/business-indicators-australia/sep-2026"
+   }
+  ],
+  "file": {
+   "path": "files/2026-11/2026-11-30-commodities-dollar-ahead-of-current-account.pdf",
+   "label": "Topic 2 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-11/2026-11-30-commodities-dollar-ahead-of-current-account-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-11-30-credit-growth-slows-before-rba-december",
+  "title": "Credit growth slows as the RBA's December decision nears",
+  "date": "2026-11-30",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "RBA",
+   "ABC News"
+  ],
+  "summary": "Official evidence that five rate rises are slowing borrowing, useful for explaining the transmission of contractionary monetary policy.",
+  "lede": "Total credit grew 0.4% in October, down from 0.6% in September, with business lending slowing most. The RBA Board meets on 8 December with the cash rate at 4.85% and inflation at 4.9%.",
+  "about": {
+   "h09": [
+    "4D.2",
+    "4D.3"
+   ],
+   "y12": [
+    "Y2c.4",
+    "Y2c.5"
+   ],
+   "y11": [
+    "P4c.3",
+    "P4c.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4D.1"
+   ],
+   "y12": [
+    "Y2c.1"
+   ],
+   "y11": [
+    "P4a.2",
+    "P4c.7"
+   ]
+  },
+  "issues": [
+   "rates",
+   "inflation",
+   "housing"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "adas",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Total credit growth, monthly",
+    "value": "0.4% (0.6% in September)",
+    "asAt": "October 2026",
+    "issue": "rates",
+    "source": "RBA Financial Aggregates"
+   },
+   {
+    "label": "Total credit growth, year-ended",
+    "value": "8.1%",
+    "asAt": "October 2026",
+    "issue": "rates",
+    "source": "RBA Financial Aggregates"
+   },
+   {
+    "label": "Housing credit growth",
+    "value": "0.4% in the month (6.7% year-ended)",
+    "asAt": "October 2026",
+    "issue": "housing",
+    "source": "RBA Financial Aggregates"
+   },
+   {
+    "label": "Business credit growth",
+    "value": "0.6% in the month (0.8% in September; 10.9% year-ended)",
+    "asAt": "October 2026",
+    "issue": "rates",
+    "source": "RBA Financial Aggregates"
+   },
+   {
+    "label": "Cash rate target",
+    "value": "4.85% (five rises in 2026)",
+    "asAt": "1 December 2026",
+    "issue": "rates",
+    "source": "RBA"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Cash rate",
+    "def": "Interest rate on overnight loans between banks, targeted by the RBA."
+   },
+   {
+    "term": "Credit",
+    "def": "Lending by financial institutions to households and businesses."
+   },
+   {
+    "term": "Transmission mechanism",
+    "def": "How a cash rate change flows through to spending, output and prices."
+   }
+  ],
+  "angle": "Use slowing credit growth as evidence that contractionary monetary policy is working through the saving and investment and cash-flow channels, and the split November vote as evidence of the trade-off between inflation and unemployment.",
+  "questions": [
+   {
+    "q": "Explain two channels through which a higher cash rate reduces inflation, using current data.",
+    "marks": 5
+   },
+   {
+    "q": "Outline why the RBA Board might hold the cash rate while inflation is above target.",
+    "marks": 3
+   }
+  ],
+  "note": "Credit figures are from the RBA's own release. The 1 December digest said housing credit slowed to 0.3%; the RBA table shows 0.4% in both September and October. The expected hold on 8 December is a forecast by bank economists (ABC News): add the decision when it is made.",
+  "links": [
+   {
+    "label": "RBA: Financial Aggregates, October 2026",
+    "url": "https://www.rba.gov.au/statistics/frequency/fin-agg/2026/fin-agg-1026.html"
+   },
+   {
+    "label": "ABC News: markets live blog, 30 Nov 2026",
+    "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418"
+   },
+   {
+    "label": "ABC News: Australians splurging on sport gambling despite cost-of-living crunch, 30 Nov 2026",
+    "url": "https://www.abc.net.au/news/2026-11-30/abs-household-spending-october-2026/107442638"
+   }
+  ],
+  "file": {
+   "path": "files/2026-11/2026-11-30-credit-growth-slows-before-rba-december.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-11/2026-11-30-credit-growth-slows-before-rba-december-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-01-data-centre-boom-western-sydney-pushback",
+  "title": "Data centre boom meets pushback in Western Sydney",
+  "date": "2026-12-01",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A local, current example of a negative externality and of scarce land and power, with government regulation deciding the outcome.",
+  "lede": "A 1.2-gigawatt data centre is planned for Kemps Creek and hundreds of residents have objected. An analyst says land and power are becoming scarce in Western Sydney as much larger centres are built.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2h.3",
+    "P1a.2"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3F.2"
+   ],
+   "y12": [],
+   "y11": [
+    "P2i.2",
+    "P1a.4"
+   ]
+  },
+  "issues": [
+   "investment",
+   "environment"
+  ],
+  "levers": [
+   "micro"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Planned Kemps Creek data centre",
+    "value": "1.2 gigawatts (1,200 MW)",
+    "asAt": "December 2026",
+    "issue": "investment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Average operating Australian data centre",
+    "value": "About 20 MW (those under construction about seven times larger)",
+    "asAt": "December 2026",
+    "issue": "investment",
+    "source": "RenewMap via ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Negative externality",
+    "def": "A cost of production that falls on people outside the transaction."
+   },
+   {
+    "term": "Scarcity",
+    "def": "Limited resources compared with unlimited wants."
+   },
+   {
+    "term": "Regulation",
+    "def": "Government rules that control what firms can do."
+   }
+  ],
+  "angle": "Year 11: identify who gains and who bears the cost, then explain why the market price of the data centre's services leaves out the neighbours' costs.",
+  "questions": [
+   {
+    "q": "Identify one resource that is becoming scarce in Western Sydney.",
+    "marks": 1
+   },
+   {
+    "q": "Explain why a data centre near homes is an example of a negative externality.",
+    "marks": 3
+   }
+  ],
+  "note": "The project is proposed, not approved. The operator (possibly AirTrunk) is not confirmed in the article.",
+  "links": [
+   {
+    "label": "ABC News: Data centre boom hits Western Sydney as community fights mega plan at Kemps Creek, 1 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-01/western-sydney-caught-up-in-data-centre-boom/107435452"
+   }
+  ],
+  "file": {
+   "path": "files/2026-12/2026-12-01-data-centre-boom-western-sydney-pushback.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  }
  }
 ]
