@@ -228,10 +228,10 @@
   "id": "audchg",
   "panel": "XM",
   "label": "AUD/USD % Δ",
-  "display": "+1.9%",
-  "period": "Year to 27 Nov 2026",
+  "display": "+1.7%",
+  "period": "Year to 30 Nov 2026",
   "source": "RBA",
-  "note": "66.61 US cents on 27 Nov 2026 vs **65.36** a year earlier."
+  "note": "66.43 US cents on 30 Nov 2026 vs **65.33** a year earlier."
  },
  {
   "id": "ca",
@@ -282,8 +282,8 @@
   "id": "twi",
   "panel": "XM",
   "label": "TWI",
-  "display": "62.1",
-  "period": "27 Nov 2026",
+  "display": "61.9",
+  "period": "30 Nov 2026",
   "source": "RBA",
   "note": "**65.2** on 30 Oct 2026. Trade-weighted index, May 1970 = 100."
  }
