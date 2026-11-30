@@ -1,5 +1,1412 @@
 [
  {
+  "id": "2026-11-30-young-people-ai-proof-jobs",
+  "title": "Young people look for 'AI-proof' jobs",
+  "date": "2026-11-30",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "Shows how expected automation changes labour supply decisions as well as the demand for labour.",
+  "lede": "Young Australians say artificial intelligence is changing which careers they choose. Some are moving into trades and health care, where machines are less likely to replace people.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P3d.3",
+    "P3b.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3B.3"
+   ],
+   "y12": [
+    "Y1b.6"
+   ],
+   "y11": []
+  },
+  "issues": [
+   "employment",
+   "productivity"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Trades such as electricians and plumbers",
+    "value": "Lowest risk",
+    "asAt": "November 2026",
+    "issue": "employment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Accountants, administrators, programmers",
+    "value": "Exposed",
+    "asAt": "November 2026",
+    "issue": "employment",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Supply of labour",
+    "def": "The number of people willing and able to work in a job."
+   },
+   {
+    "term": "Demand for labour",
+    "def": "How many workers businesses want to hire."
+   },
+   {
+    "term": "Automation",
+    "def": "Using machines or software to do work people did."
+   }
+  ],
+  "angle": "Workers respond to incentives. If AI lowers demand for some jobs, people have a reason to train for jobs that are harder to automate.",
+  "questions": [
+   {
+    "q": "Name one job rated at low risk from AI.",
+    "marks": 1
+   },
+   {
+    "q": "Explain how automation could change the jobs young people train for.",
+    "marks": 3
+   }
+  ],
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-11-30/picking-a-career-in-the-age-of-ai/107390158"
+   ]
+  ],
+  "note": "Case-study interviews; the risk ratings come from a July 2026 federal government report cited in the article.",
+  "file": {
+   "path": "files/2026-11/2026-11-30-young-people-ai-proof-jobs.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-11-30-how-much-super-to-retire",
+  "title": "How much super do you really need to retire?",
+  "date": "2026-11-30",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "Concrete figures on superannuation as deferred consumption, and on how home ownership and the age pension change what retirees need.",
+  "lede": "A consumer group says a single person who owns their home needs about $349,000 in super to retire at 65. The super industry's 'comfortable' figure is much higher, about $630,000.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P4a.3",
+    "P3a.6"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3E.3"
+   ],
+   "y12": [],
+   "y11": [
+    "P3a.4"
+   ]
+  },
+  "issues": [
+   "inequality"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow",
+   "chart"
+  ],
+  "figures": [
+   {
+    "label": "Super needed by a single homeowner at 65",
+    "value": "$349,000",
+    "asAt": "November 2026",
+    "issue": "inequality",
+    "source": "Super Consumers Australia / ASFA via ABC News"
+   },
+   {
+    "label": "The yearly spending it supports",
+    "value": "$46,000",
+    "asAt": "November 2026",
+    "issue": "inequality",
+    "source": "Super Consumers Australia / ASFA via ABC News"
+   },
+   {
+    "label": "Full age pension a year",
+    "value": "$32,180",
+    "asAt": "November 2026",
+    "issue": "inequality",
+    "source": "Super Consumers Australia / ASFA via ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Superannuation",
+    "def": "Money saved during working life to live on in retirement."
+   },
+   {
+    "term": "Saving",
+    "def": "Income that is not spent now."
+   },
+   {
+    "term": "Age pension",
+    "def": "A government payment to older people with low income and assets."
+   }
+  ],
+  "angle": "Saving is deferred consumption: giving up some spending now to spend later. Super is the main way Australians do this.",
+  "questions": [
+   {
+    "q": "How much super does the consumer group say a single homeowner needs?",
+    "marks": 1
+   },
+   {
+    "q": "Explain why saving in super is an example of deferred consumption.",
+    "marks": 3
+   }
+  ],
+  "links": [
+   [
+    "ABC News – Jessica Irvine",
+    "https://www.abc.net.au/news/2026-11-30/how-much-do-you-really-need-to-retire/107439620"
+   ]
+  ],
+  "note": "Estimates differ by source: Super Consumers Australia ($349,000) and the industry body ASFA (about $630,000, 'comfortable'). Both assume home ownership.",
+  "file": {
+   "path": "files/2026-11/2026-11-30-how-much-super-to-retire.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-11-30-asic-ai-bots-cold-call-super",
+  "title": "AI bots are cold-calling people about their super, regulator warns",
+  "date": "2026-11-30",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "ABC News",
+   "ASIC"
+  ],
+  "summary": "A clear example of asymmetric information in a financial market and of a regulator stepping in.",
+  "lede": "The financial regulator ASIC says some telemarketers are using AI bots to phone people and push them to switch superannuation funds. Its advice is to hang up.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P4a.3",
+    "P2h.7"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P4a.2",
+    "P5a.5"
+   ]
+  },
+  "issues": [
+   "investment"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Super balance one bot asked about",
+    "value": "$70,000",
+    "asAt": "30 November 2026",
+    "issue": "investment",
+    "source": "ASIC via ABC News"
+   },
+   {
+    "label": "ASIC's advice on unexpected super calls",
+    "value": "Hang up",
+    "asAt": "30 November 2026",
+    "issue": "investment",
+    "source": "ASIC via ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Superannuation",
+    "def": "Money saved during working life to live on in retirement."
+   },
+   {
+    "term": "Asymmetric information",
+    "def": "When one side of a deal knows more than the other."
+   },
+   {
+    "term": "Regulator",
+    "def": "A government body that makes sure businesses follow the rules."
+   }
+  ],
+  "angle": "The caller knows far more than the customer and is paid if the customer switches. This is asymmetric information, a type of market failure that regulators try to fix.",
+  "questions": [
+   {
+    "q": "What is superannuation?",
+    "marks": 1
+   },
+   {
+    "q": "Explain why asymmetric information can lead a customer to make a poor decision.",
+    "marks": 3
+   }
+  ],
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-11-30/asic-warns-ai-cold-calls-target-superannuation-funds/107442534"
+   ]
+  ],
+  "file": {
+   "path": "files/2026-11/2026-11-30-asic-ai-bots-cold-call-super.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-11-30-new-1500-onshore-visa-fee",
+  "title": "New $1,500 fee on visa applications made in Australia",
+  "date": "2026-11-30",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A policy with conflicting effects: revenue and lower migration against weaker education exports and labour supply.",
+  "lede": "From 28 November the government added a $1,500 fee to visa applications lodged inside Australia. It aims to reduce net overseas migration and raise revenue, but universities warn it will hurt education exports.",
+  "about": {
+   "h09": [],
+   "y12": [
+    "Y2e.6"
+   ],
+   "y11": [
+    "P1a.6"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4C.2",
+    "2A.1",
+    "1A.7"
+   ],
+   "y12": [
+    "Y1b.4"
+   ],
+   "y11": [
+    "P5b.1",
+    "P6a.2"
+   ]
+  },
+  "issues": [
+   "budget",
+   "employment",
+   "trade"
+  ],
+  "levers": [
+   "labour",
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "New fee on onshore visa applications",
+    "value": "$1,500",
+    "asAt": "28 November 2026",
+    "issue": "budget",
+    "source": "ABC News"
+   },
+   {
+    "label": "Onshore student visa (was $2,500)",
+    "value": "$4,000",
+    "asAt": "28 November 2026",
+    "issue": "budget",
+    "source": "ABC News"
+   },
+   {
+    "label": "International student commencements",
+    "value": "–12%",
+    "asAt": "28 November 2026",
+    "issue": "budget",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Net overseas migration",
+    "def": "Arrivals minus departures of long-term migrants."
+   },
+   {
+    "term": "Services exports",
+    "def": "Services sold to foreigners, such as education."
+   },
+   {
+    "term": "Labour supply",
+    "def": "The number of people willing and able to work."
+   }
+  ],
+  "angle": "Use as a policy with conflicting effects: it raises revenue and slows population growth (easing housing demand), but reduces education exports and skilled labour supply.",
+  "questions": [
+   {
+    "q": "Outline ONE economic effect of lower net overseas migration.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how higher visa fees could affect Australia's exports of services.",
+    "marks": 4
+   }
+  ],
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-11-30/federal-government-new-visa-fee-1500-for-onshore-applicants/107441992"
+   ]
+  ],
+  "note": "The 12% fall in commencements is Universities Australia's figure and pre-dates the new fee.",
+  "file": {
+   "path": "files/2026-11/2026-11-30-new-1500-onshore-visa-fee.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-11/2026-11-30-new-1500-onshore-visa-fee-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-01-aemo-warns-2029-power-shortfalls",
+  "title": "Energy market operator warns of 2029 supply shortfalls",
+  "date": "2026-12-01",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "ABC News",
+   "AEMO"
+  ],
+  "summary": "Shows the conflict between decarbonisation and reliability: coal closures without timely replacement risk shortfalls and higher prices.",
+  "lede": "The Australian Energy Market Operator (AEMO) warns that NSW and Victoria could face electricity shortfalls from 2029 if new renewable and storage projects are delayed while coal plants close.",
+  "about": {
+   "h09": [
+    "4G.3",
+    "3F.4"
+   ],
+   "y12": [
+    "Y2f.6",
+    "Y2f.8"
+   ],
+   "y11": [
+    "P2d.1",
+    "P2c.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4E.2",
+    "4H.1"
+   ],
+   "y12": [
+    "Y1e.8",
+    "Y2d.4"
+   ],
+   "y11": [
+    "P2h.3"
+   ]
+  },
+  "issues": [
+   "environment",
+   "inflation",
+   "investment"
+  ],
+  "levers": [
+   "environmental",
+   "micro"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Possible shortfalls in NSW and Victoria from",
+    "value": "2029",
+    "asAt": "December 2026",
+    "issue": "environment",
+    "source": "AEMO via ABC News"
+   },
+   {
+    "label": "Of grid supply now from renewables",
+    "value": "Nearly half",
+    "asAt": "December 2026",
+    "issue": "environment",
+    "source": "AEMO via ABC News"
+   },
+   {
+    "label": "Emissions over the past year",
+    "value": "–1.3%",
+    "asAt": "December 2026",
+    "issue": "environment",
+    "source": "AEMO via ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Ecologically sustainable development",
+    "def": "Growth that meets present needs without harming future generations."
+   },
+   {
+    "term": "Market failure",
+    "def": "When markets do not allocate resources efficiently, as with pollution."
+   },
+   {
+    "term": "Infrastructure investment",
+    "def": "Spending on long-lived assets such as transmission and storage."
+   }
+  ],
+  "angle": "Use for environmental management and its conflicts: decarbonisation lowers emissions and has cut wholesale prices, but poor timing risks reliability and price spikes. Shows time lags in infrastructure policy.",
+  "questions": [
+   {
+    "q": "Outline ONE conflict between environmental sustainability and another economic objective.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how delays in energy investment could affect electricity prices.",
+    "marks": 4
+   }
+  ],
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-01/grid-boss-warns-of-reliability-as-coal-closures-escalate/107443724"
+   ]
+  ],
+  "note": "The 2029 shortfalls are conditional projections (if only currently committed projects proceed), not forecasts of blackouts. The SMH covered the same reports.",
+  "file": {
+   "path": "files/2026-12/2026-12-01-aemo-warns-2029-power-shortfalls.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-01-aemo-warns-2029-power-shortfalls-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-01-house-prices-steepest-fall-40-years",
+  "title": "House prices fall 1.7% in November, the steepest slide in 40 years",
+  "date": "2026-12-01",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "ABC News",
+   "Cotality"
+  ],
+  "summary": "The strongest current evidence of monetary policy transmission through housing: values down 8.5% from peak and sales down 28%.",
+  "lede": "National home values fell 1.7% in November and are 8.5% below their April peak, Cotality data show. It is the largest downturn in at least 40 years and a clear sign of tight monetary policy at work.",
+  "about": {
+   "h09": [
+    "4D.3"
+   ],
+   "y12": [
+    "Y2c.5"
+   ],
+   "y11": [
+    "P4c.7",
+    "P4c.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4H.1",
+    "3E.4"
+   ],
+   "y12": [
+    "Y2c.8",
+    "Y1d.1"
+   ],
+   "y11": [
+    "P2b.4"
+   ]
+  },
+  "issues": [
+   "housing",
+   "rates"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "National home values, November 2026",
+    "value": "–1.7%",
+    "asAt": "November 2026",
+    "issue": "housing",
+    "source": "Cotality via ABC News"
+   },
+   {
+    "label": "Since the April peak",
+    "value": "–8.5%",
+    "asAt": "November 2026",
+    "issue": "housing",
+    "source": "Cotality via ABC News"
+   },
+   {
+    "label": "Median dwelling value, end November",
+    "value": "$867,835",
+    "asAt": "November 2026",
+    "issue": "housing",
+    "source": "Cotality via ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Transmission mechanism",
+    "def": "How cash rate changes affect spending, output and prices."
+   },
+   {
+    "term": "Wealth effect",
+    "def": "Households spend less when their asset values fall."
+   },
+   {
+    "term": "Borrowing capacity",
+    "def": "The largest loan a lender will approve."
+   }
+  ],
+  "angle": "Use as strong current evidence of the transmission mechanism: cash rate, borrowing capacity, housing demand, prices, then a negative wealth effect on consumption. Also relevant to the distribution of wealth.",
+  "questions": [
+   {
+    "q": "Define the wealth effect.",
+    "marks": 2
+   },
+   {
+    "q": "Analyse how a rise in interest rates affects the housing market and consumer spending.",
+    "marks": 6
+   }
+  ],
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194"
+   ]
+  ],
+  "note": "Cotality (private index), not ABS data. The further 5–9% fall and a possible February rate rise are Cotality's expectations.",
+  "file": {
+   "path": "files/2026-12/2026-12-01-house-prices-steepest-fall-40-years.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-01-house-prices-steepest-fall-40-years-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-01-productivity-investment-living-standards-verrender",
+  "title": "Analysis: productivity, investment and falling living standards",
+  "date": "2026-12-01",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "An argued explanation for stalled living standards that ties productivity to investment rather than deregulation alone.",
+  "lede": "ABC business correspondent Ian Verrender argues Australia's productivity problem is about far more than red tape. He links weak productivity to years of low investment and to falling real wages.",
+  "about": {
+   "h09": [
+    "3A.6",
+    "3A.5"
+   ],
+   "y12": [
+    "Y1a.10",
+    "Y2d.1"
+   ],
+   "y11": [
+    "P3c.4",
+    "P3c.5"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4E.1",
+    "3E.5"
+   ],
+   "y12": [
+    "Y2d.2",
+    "Y1d.10"
+   ],
+   "y11": [
+    "P3d.1"
+   ]
+  },
+  "issues": [
+   "productivity",
+   "investment",
+   "inequality"
+  ],
+  "levers": [
+   "micro"
+  ],
+  "diagrams": [
+   "adas",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Real wages falling sharply since",
+    "value": "2019",
+    "asAt": "December 2026",
+    "issue": "productivity",
+    "source": "ABC News (Ian Verrender)"
+   },
+   {
+    "label": "Investment in late 2020 hit lowest level since",
+    "value": "2007",
+    "asAt": "December 2026",
+    "issue": "productivity",
+    "source": "ABC News (Ian Verrender)"
+   },
+   {
+    "label": "Top executive pay v average full-time wage",
+    "value": "500x",
+    "asAt": "December 2026",
+    "issue": "productivity",
+    "source": "ABC News (Ian Verrender)"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Productivity",
+    "def": "Output per unit of input, such as per hour worked."
+   },
+   {
+    "term": "Real wages",
+    "def": "Wages adjusted for inflation; their purchasing power."
+   },
+   {
+    "term": "Capital deepening",
+    "def": "More capital per worker, which raises labour productivity."
+   }
+  ],
+  "angle": "Use as informed opinion on why living standards have stalled: productivity depends on investment, not only deregulation. Link to aggregate supply, real wages and the limits of demand-side policy.",
+  "questions": [
+   {
+    "q": "Define productivity.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how business investment can raise living standards in the long run.",
+    "marks": 4
+   }
+  ],
+  "links": [
+   [
+    "ABC News – Ian Verrender",
+    "https://www.abc.net.au/news/2026-12-01/productivity-problem-about-much-more-than-red-tape/107443524"
+   ]
+  ],
+  "note": "Analysis/opinion by Ian Verrender; the dates and comparisons are his reading of Melbourne Institute and investment charts, with no exact values given.",
+  "file": {
+   "path": "files/2026-12/2026-12-01-productivity-investment-living-standards-verrender.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-01-productivity-investment-living-standards-verrender-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-11-30-company-profits-wages-september-quarter",
+  "title": "Company profits up 1.5% and wages up 5.5% ahead of GDP",
+  "date": "2026-11-30",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "ABS"
+  ],
+  "summary": "The income-side 'partials' for September-quarter GDP: profits, wages and inventories, useful for explaining how growth is measured.",
+  "lede": "Company profits rose 1.5% in the September quarter and the total wages bill rose 5.5% over the year, ABS data show. These 'partial' indicators feed into the GDP figure released on 2 December.",
+  "about": {
+   "h09": [
+    "3A.4"
+   ],
+   "y12": [
+    "Y1a.3"
+   ],
+   "y11": [
+    "P1b.2",
+    "P1e.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3E.2"
+   ],
+   "y12": [
+    "Y1a.15"
+   ],
+   "y11": [
+    "P3d.1"
+   ]
+  },
+  "issues": [
+   "growth"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Company profits, September quarter",
+    "value": "+1.5%",
+    "asAt": "September quarter 2026",
+    "issue": "growth",
+    "source": "ABS"
+   },
+   {
+    "label": "Wages and salaries, year to September",
+    "value": "+5.5%",
+    "asAt": "September quarter 2026",
+    "issue": "growth",
+    "source": "ABS"
+   },
+   {
+    "label": "Inventories, September quarter",
+    "value": "+0.4%",
+    "asAt": "September quarter 2026",
+    "issue": "growth",
+    "source": "ABS"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Gross operating profit",
+    "def": "Company earnings before interest, tax and depreciation."
+   },
+   {
+    "term": "Inventories",
+    "def": "Stocks of goods held by firms; changes count towards GDP."
+   },
+   {
+    "term": "Income method",
+    "def": "Measuring GDP by adding wages, profits and other incomes."
+   }
+  ],
+  "angle": "Use to show how GDP is measured from the income side: wages and profits are the main factor incomes. A rise in inventories adds to measured growth, but may signal weak sales.",
+  "questions": [
+   {
+    "q": "Outline how a change in inventories affects measured GDP.",
+    "marks": 2
+   },
+   {
+    "q": "Explain why wages and profits are used to measure economic activity.",
+    "marks": 4
+   }
+  ],
+  "links": [
+   [
+    "ABS Business Indicators, Sept 2026",
+    "https://www.abs.gov.au/statistics/economy/business-indicators/business-indicators-australia/sep-2026"
+   ]
+  ],
+  "note": "Partial indicators released before the National Accounts on 2 December 2026; add the GDP result when it is out.",
+  "file": {
+   "path": "files/2026-11/2026-11-30-company-profits-wages-september-quarter.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-11/2026-11-30-company-profits-wages-september-quarter-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-11-30-household-spending-stalls-october",
+  "title": "Household spending stalls: up just 0.1% in October",
+  "date": "2026-11-30",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "ABS",
+   "ABC News"
+  ],
+  "summary": "Official evidence that consumption is stalling after five rate rises, with fuel showing price-inelastic demand.",
+  "lede": "Household spending rose only 0.1% in October after 0.5% in September, as five interest rate rises and dearer fuel squeezed budgets. Consumption is the largest part of aggregate demand, so the slowdown matters for growth.",
+  "about": {
+   "h09": [
+    "3A.1"
+   ],
+   "y12": [
+    "Y1a.6"
+   ],
+   "y11": [
+    "P3a.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4D.3"
+   ],
+   "y12": [
+    "Y2c.5"
+   ],
+   "y11": [
+    "P2e.4",
+    "P3a.8"
+   ]
+  },
+  "issues": [
+   "growth",
+   "rates"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Household spending, October 2026",
+    "value": "+0.1%",
+    "asAt": "October 2026",
+    "issue": "growth",
+    "source": "ABS"
+   },
+   {
+    "label": "September's rise",
+    "value": "+0.5%",
+    "asAt": "October 2026",
+    "issue": "growth",
+    "source": "ABS"
+   },
+   {
+    "label": "Petrol and diesel prices in October",
+    "value": "+5%",
+    "asAt": "October 2026",
+    "issue": "growth",
+    "source": "ABS"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Consumption",
+    "def": "Household spending; the C in aggregate demand."
+   },
+   {
+    "term": "Discretionary spending",
+    "def": "Spending on non-essential goods and services."
+   },
+   {
+    "term": "Current prices",
+    "def": "Values not adjusted for inflation."
+   }
+  ],
+  "angle": "Use as evidence that tighter monetary policy is slowing consumption. Because the figure is in current prices and inflation is 4.9% a year, real spending is probably falling.",
+  "questions": [
+   {
+    "q": "Outline TWO factors that influence the level of household consumption.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how higher interest rates reduce consumption.",
+    "marks": 4
+   }
+  ],
+  "links": [
+   [
+    "ABS media release",
+    "https://www.abs.gov.au/media-centre/media-releases/recreation-and-culture-drive-growth-household-spending"
+   ],
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-11-30/abs-household-spending-october-2026/107442638"
+   ]
+  ],
+  "note": "Current prices, seasonally adjusted; covers nine of 13 spending divisions (housing, utilities, communications and education are excluded).",
+  "file": {
+   "path": "files/2026-11/2026-11-30-household-spending-stalls-october.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-11/2026-11-30-household-spending-stalls-october-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-11-30-nyrstar-trafigura-seeks-billions-smelters",
+  "title": "Smelter owner asks taxpayers for billions",
+  "date": "2026-11-30",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A live case of protection by subsidy: jobs, regional communities and critical minerals security against the cost to taxpayers and efficient resource use.",
+  "lede": "Trafigura, owner of the Nyrstar smelters at Port Pirie and Hobart, has asked governments for billions of dollars in support. The request tests how far Australia will go in protecting metal processing with subsidies.",
+  "about": {
+   "h09": [
+    "2D.1",
+    "2D.3"
+   ],
+   "y12": [
+    "Y3a.5",
+    "Y3a.6"
+   ],
+   "y11": [
+    "P2i.2",
+    "P2i.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "1C.1",
+    "4E.2"
+   ],
+   "y12": [
+    "Y3a.16",
+    "Y2d.4"
+   ],
+   "y11": [
+    "P2i.5"
+   ]
+  },
+  "issues": [
+   "trade",
+   "employment",
+   "budget"
+  ],
+  "levers": [
+   "trade",
+   "micro"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Paid by governments over 18 months",
+    "value": "$240m",
+    "asAt": "30 November 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "Direct jobs at Port Pirie and Hobart",
+    "value": "1,350",
+    "asAt": "30 November 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "Trafigura's half-year profit",
+    "value": "$6b+",
+    "asAt": "30 November 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Subsidy",
+    "def": "A government payment to producers that lowers their costs."
+   },
+   {
+    "term": "Structural change",
+    "def": "A lasting shift in the industries that make up an economy."
+   },
+   {
+    "term": "Opportunity cost",
+    "def": "The next best use of the resources given up."
+   }
+  ],
+  "angle": "Use as a current case of protection by subsidy: arguments about jobs, regional communities and critical minerals security against cost to taxpayers and inefficient resource allocation.",
+  "questions": [
+   {
+    "q": "Outline ONE argument for protecting a domestic industry.",
+    "marks": 2
+   },
+   {
+    "q": "Discuss the costs and benefits of subsidising the Nyrstar smelters.",
+    "marks": 6
+   }
+  ],
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-11-30/smelter-owner-nyrstar-asks-for-billions-in-funding/107436926"
+   ]
+  ],
+  "note": "The request was disclosed by SA Treasurer Tom Koutsantonis; no exact amount was given and no decision has been made.",
+  "file": {
+   "path": "files/2026-11/2026-11-30-nyrstar-trafigura-seeks-billions-smelters.pdf",
+   "label": "Topic 2 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-11/2026-11-30-nyrstar-trafigura-seeks-billions-smelters-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-01-greens-back-australia-eu-fta",
+  "title": "Greens back the Australia–EU free trade agreement",
+  "date": "2026-12-01",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "Australia's newest bilateral trade agreement now has the numbers to pass: use for the benefits of free trade, diversification and who loses from limited farm access.",
+  "lede": "The Greens will vote for Australia's free trade agreement with the European Union, giving the government the Senate numbers to pass it without the Coalition. Ratification is expected in the new year.",
+  "about": {
+   "h09": [
+    "2D.2",
+    "2D.1"
+   ],
+   "y12": [
+    "Y3a.13",
+    "Y3a.16"
+   ],
+   "y11": [
+    "P6a.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "1B.4",
+    "2D.3"
+   ],
+   "y12": [
+    "Y3a.3"
+   ],
+   "y11": [
+    "P6a.2"
+   ]
+  },
+  "issues": [
+   "trade"
+  ],
+  "levers": [
+   "trade"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Expected yearly boost to the economy",
+    "value": "$10b",
+    "asAt": "1 December 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "Of 164 surveyed firms want the deal in force",
+    "value": "83%",
+    "asAt": "1 December 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "Are exploring new trade markets",
+    "value": "71%",
+    "asAt": "1 December 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Free trade agreement",
+    "def": "A deal to reduce trade barriers between member economies."
+   },
+   {
+    "term": "Tariff quota",
+    "def": "A limit on how much can enter at a low or zero tariff."
+   },
+   {
+    "term": "Trade diversification",
+    "def": "Spreading exports across more markets to reduce risk."
+   }
+  ],
+  "angle": "Use as Australia's newest bilateral agreement: gains from tariff removal and diversification away from China and the US, weighed against limited agricultural access (beef and lamb quotas).",
+  "questions": [
+   {
+    "q": "Outline TWO benefits of a free trade agreement for Australian exporters.",
+    "marks": 2
+   },
+   {
+    "q": "Explain why some industries oppose the Australia–EU free trade agreement.",
+    "marks": 4
+   }
+  ],
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-01/greens-back-eu-fta-sidelining-coalition/107444236"
+   ]
+  ],
+  "note": "Not yet ratified (expected in the new year). The $10 billion a year is an expected benefit quoted in the article; the ACCI survey covered 164 businesses.",
+  "file": {
+   "path": "files/2026-12/2026-12-01-greens-back-australia-eu-fta.pdf",
+   "label": "Topic 2 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-01-greens-back-australia-eu-fta-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-11-30-opec-plus-delays-2027-oil-surplus",
+  "title": "OPEC+ delays its 2027 decisions as an oil surplus looms",
+  "date": "2026-11-30",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "Rigzone",
+   "Rystad Energy"
+  ],
+  "summary": "Shows a global supply influence on Australian inflation: a forecast oil surplus would ease the cost-push pressure behind recent CPI rises.",
+  "lede": "OPEC+ rolled over its production quotas for three months on 29 November and put off harder decisions until June 2027. Analysts expect the group to pump far more oil than the market needs, pointing to lower prices.",
+  "about": {
+   "h09": [
+    "3C.3"
+   ],
+   "y12": [
+    "Y1c.4"
+   ],
+   "y11": [
+    "P2d.1",
+    "P2c.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4H.2"
+   ],
+   "y12": [
+    "Y3e.1"
+   ],
+   "y11": [
+    "P2h.6"
+   ]
+  },
+  "issues": [
+   "inflation",
+   "global"
+  ],
+  "levers": [
+   "global"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Expected OPEC+ oversupply, early 2027",
+    "value": "3.8 mb/d",
+    "asAt": "30 November 2026",
+    "issue": "inflation",
+    "source": "Rystad Energy / IEA via Rigzone"
+   },
+   {
+    "label": "Capacity decisions postponed to",
+    "value": "6 June 2027",
+    "asAt": "30 November 2026",
+    "issue": "inflation",
+    "source": "Rystad Energy / IEA via Rigzone"
+   },
+   {
+    "label": "IEA forecast of 2026 world oil demand",
+    "value": "102.3 mb/d",
+    "asAt": "30 November 2026",
+    "issue": "inflation",
+    "source": "Rystad Energy / IEA via Rigzone"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Cartel",
+    "def": "A group of producers that coordinates output to influence price."
+   },
+   {
+    "term": "Cost-push inflation",
+    "def": "Inflation caused by higher production costs, such as energy."
+   },
+   {
+    "term": "Imported inflation",
+    "def": "Domestic price rises caused by dearer imports."
+   }
+  ],
+  "angle": "Use as a global influence on Australian inflation: oil drove recent CPI rises, so a surplus would ease cost-push pressure. The surplus is a forecast, and conflict could still disrupt supply.",
+  "questions": [
+   {
+    "q": "Define a cartel.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how a fall in world oil prices would affect inflation in Australia.",
+    "marks": 4
+   }
+  ],
+  "links": [
+   [
+    "Rigzone",
+    "https://www.rigzone.com/news/opec_buys_time_but_market_wont_wait-30-nov-2026-185196-article"
+   ]
+  ],
+  "note": "The 3.8 mb/d surplus is a Rystad Energy forecast for early 2027, not an outcome; conflict affecting Gulf shipping could still disrupt supply.",
+  "file": {
+   "path": "files/2026-11/2026-11-30-opec-plus-delays-2027-oil-surplus.pdf",
+   "label": "Topic 1 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-11/2026-11-30-opec-plus-delays-2027-oil-surplus-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-11-30-china-manufacturing-pmi-49-4-november",
+  "title": "China's factories shrink again: PMI at 49.4 in November",
+  "date": "2026-11-30",
+  "added": "2026-12-01",
+  "type": "news",
+  "outlets": [
+   "Xinhua"
+  ],
+  "summary": "A current indicator for the China case study: factory activity is still contracting, which weighs on demand for Australian commodities.",
+  "lede": "China's official manufacturing PMI was 49.4 in November, still below the 50 mark that separates expansion from contraction. Weak Chinese factory activity matters for Australia because China is its largest export market.",
+  "about": {
+   "h09": [
+    "1A.8",
+    "1E.1"
+   ],
+   "y12": [
+    "Y3e.3"
+   ],
+   "y11": [
+    "P1a.7"
+   ]
+  },
+  "also": {
+   "h09": [
+    "2A.1"
+   ],
+   "y12": [
+    "Y3e.1"
+   ],
+   "y11": [
+    "P1e.6"
+   ]
+  },
+  "issues": [
+   "global",
+   "growth"
+  ],
+  "levers": [
+   "global"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "China manufacturing PMI, November 2026",
+    "value": "49.4",
+    "asAt": "November 2026",
+    "issue": "global",
+    "source": "NBS via Xinhua"
+   },
+   {
+    "label": "October reading",
+    "value": "49.3",
+    "asAt": "November 2026",
+    "issue": "global",
+    "source": "NBS via Xinhua"
+   },
+   {
+    "label": "Line between growth and contraction",
+    "value": "50",
+    "asAt": "November 2026",
+    "issue": "global",
+    "source": "NBS via Xinhua"
+   }
+  ],
+  "terms": [
+   {
+    "term": "PMI",
+    "def": "Purchasing Managers' Index: a survey measure of business activity; 50 is the dividing line."
+   },
+   {
+    "term": "International business cycle",
+    "def": "Fluctuations in world economic activity shared across economies."
+   },
+   {
+    "term": "Leading indicator",
+    "def": "Data that signals where activity is heading."
+   }
+  ],
+  "angle": "Use as a current indicator for the China case study and the regional business cycle. Link weak Chinese manufacturing to demand for iron ore, Australia's terms of trade and export income.",
+  "questions": [
+   {
+    "q": "Outline what a manufacturing PMI below 50 indicates.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how a slowdown in China's manufacturing sector could affect the Australian economy.",
+    "marks": 4
+   }
+  ],
+  "links": [
+   [
+    "Xinhua",
+    "https://english.news.cn/20261130/1e10788f7b2c41d5b7074293f7ad66a1/c.html"
+   ]
+  ],
+  "note": "Short wire report; no sub-indices or export orders were given.",
+  "file": {
+   "path": "files/2026-11/2026-11-30-china-manufacturing-pmi-49-4-november.pdf",
+   "label": "Topic 1 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-11/2026-11-30-china-manufacturing-pmi-49-4-november-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
   "id": "2026-11-27-zero-human-company-ai-agents",
   "title": "A Sydney founder plans a 'zero-human company' run by AI",
   "date": "2026-11-27",
