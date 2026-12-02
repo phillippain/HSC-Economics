@@ -4161,6 +4161,20 @@
   ],
   "figures": [
    {
+    "label": "Brent crude oil price",
+    "value": "US$96.06 a barrel",
+    "asAt": "2 Dec 2026 (10:30 GMT)",
+    "issue": "inflation",
+    "source": "Reuters via Business Recorder"
+   },
+   {
+    "label": "Tankers reported striking sea mines in the Strait of Hormuz",
+    "value": "5 in two days",
+    "asAt": "30 Nov – 1 Dec 2026",
+    "issue": "global",
+    "source": "Reuters via Business Recorder"
+   },
+   {
     "label": "Brent crude on Thursday 26 November",
     "value": "US$94.76 a barrel (+3.7%), after slipping 1.4% to US$90.10 the day before",
     "asAt": "26 November 2026",
@@ -4214,6 +4228,10 @@
    }
   ],
   "links": [
+   {
+    "label": "Reuters via Business Recorder, Oil prices rise about 1% on shipping attacks in Strait of Hormuz, 2 Dec 2026",
+    "url": "https://www.brecorder.com/news/40451697/oil-prices-rise-about-1-on-shipping-attacks-in-strait-of-hormuz"
+   },
    [
     "ABC News: markets blog, 26 Nov 2026",
     "https://www.abc.net.au/news/"
@@ -4255,8 +4273,13 @@
     "marks": 6
    }
   ],
-  "note": "Replaces the 19 November oil card, whose figures and dot points are carried over (Brent about US$91-93; Goldman Sachs 2027 surplus forecast of about 2 million barrels a day with Brent averaging US$88 is a forecast). Brent moves daily: US$88.97 on 24 November (lowest close since 31 August), US$90.10 on 25 November and US$94.76 on 26 November. The 24 November Russian oil flows card is kept. CommBank economists list Middle East-linked fuel and commodity prices among the RBA's main inflation concerns.",
-  "added": "2026-11-27"
+  "note": "Replaces the 19 November oil card, whose figures and dot points are carried over (Brent about US$91-93; Goldman Sachs 2027 surplus forecast of about 2 million barrels a day with Brent averaging US$88 is a forecast). Brent moves daily: US$88.97 on 24 November (lowest close since 31 August), US$90.10 on 25 November and US$94.76 on 26 November. The 24 November Russian oil flows card is kept. CommBank economists list Middle East-linked fuel and commodity prices among the RBA's main inflation concerns. UPDATE (3 December digest): Brent rose to US$96.06 on 2 December after Iran's Revolutionary Guards reported two more tankers striking sea mines on 1 December, following three the day before; it had jumped more than US$4 in the previous session. ING expects a lasting risk premium but no large further rise. A Year 11 page on this update is attached.",
+  "added": "2026-11-27",
+  "file11": {
+   "path": "files/2026-11/2026-11-27-oil-climbs-again-hormuz-disruption-drags-on-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
  },
  {
   "id": "2026-11-27-us-excess-capacity-tariffs-14-economies",
@@ -45368,6 +45391,696 @@
    {
     "label": "ABC News, Anthropic-backed data centre development paused by Queensland government, 1 Dec 2026",
     "url": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-china-tech-chip-budgets-us-curbs",
+  "title": "China's tech giants shift chip spending home after US curbs",
+  "date": "2026-12-02",
+  "added": "2026-12-03",
+  "type": "news",
+  "outlets": [
+   "Reuters"
+  ],
+  "summary": "A current example of protection through export controls rather than tariffs, and of how it redirects trade and splits supply chains.",
+  "lede": "After the US tightened its limits on Chinese access to advanced chips in November, Tencent, Alibaba and ByteDance are moving part of their 2027 chip budgets to Chinese suppliers. Export controls are reshaping trade flows and global supply chains.",
+  "about": {
+   "h09": [
+    "1C.2",
+    "1C.1"
+   ],
+   "y12": [
+    "Y3a.7",
+    "Y3a.15",
+    "Y3a.4"
+   ],
+   "y11": [
+    "P6a.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "1A.6",
+    "1A.5"
+   ],
+   "y12": [
+    "Y3a.5"
+   ],
+   "y11": [
+    "P1a.6"
+   ]
+  },
+  "issues": [
+   "global",
+   "trade"
+  ],
+  "levers": [
+   "trade",
+   "global"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Tencent's planned 2027 spending on Nvidia chips",
+    "value": "30bn yuan (about US$4.2bn)",
+    "asAt": "Plan for 2027, reported 2 Dec 2026",
+    "issue": "trade",
+    "source": "Reuters via Yahoo Finance"
+   },
+   {
+    "label": "Share of that budget Tencent may move to Chinese suppliers",
+    "value": "Up to half",
+    "asAt": "Under consideration, Dec 2026",
+    "issue": "trade",
+    "source": "Reuters via Yahoo Finance"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Export control",
+    "def": "A government limit on selling a product or technology abroad."
+   },
+   {
+    "term": "Non-tariff barrier",
+    "def": "A trade restriction other than a tax on imports."
+   },
+   {
+    "term": "Import substitution",
+    "def": "Replacing imports with locally made goods."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Distinguish between a tariff and an export control.",
+    "marks": 2
+   },
+   {
+    "q": "Explain one intended and one unintended effect of the US chip restrictions.",
+    "marks": 4
+   }
+  ],
+  "note": "Based on a Reuters report citing unnamed sources; the companies have not decided how much to reallocate and Nvidia declined to comment. Alibaba and ByteDance amounts were not given.",
+  "angle": "A current example of protection that is not a tariff. Use it to show the effects of protectionist policies on trade flows, on the exporting country's own firms, and on global supply chains.",
+  "file": {
+   "path": "files/2026-12/2026-12-02-china-tech-chip-budgets-us-curbs.pdf",
+   "label": "Topic 1 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-02-china-tech-chip-budgets-us-curbs-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "Reuters via Yahoo Finance, Tencent, Alibaba and ByteDance shift Nvidia budgets to domestic chips after US curbs, 2 Dec 2026",
+    "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-midocean-santos-stake",
+  "title": "US-backed MidOcean becomes Santos's largest shareholder",
+  "date": "2026-12-02",
+  "added": "2026-12-03",
+  "type": "news",
+  "outlets": [
+   "Reuters",
+   "ABC News"
+  ],
+  "summary": "A large, current example of foreign equity investment: a financial account inflow now, dividends on the net primary income account later, and the FIRB threshold in action.",
+  "lede": "MidOcean Energy, a US private-equity LNG investor part-owned by Saudi Aramco, now has a 13.05% interest in gas producer Santos after spending about A$4.4 billion. It is a large equity inflow on the financial account, structured to sit under the foreign investment review threshold.",
+  "about": {
+   "h09": [
+    "2A.2",
+    "1A.5",
+    "2B.2"
+   ],
+   "y12": [
+    "Y3b.1",
+    "Y3b.3"
+   ],
+   "y11": [
+    "P6b.1",
+    "P6b.2"
+   ]
+  },
+  "also": {
+   "h09": [
+    "2B.3",
+    "1A.4"
+   ],
+   "y12": [
+    "Y3b.2",
+    "Y3c.4"
+   ],
+   "y11": [
+    "P4b.2"
+   ]
+  },
+  "issues": [
+   "investment"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "MidOcean Energy's interest in Santos",
+    "value": "13.05% (8.06% held directly)",
+    "asAt": "After offer closed 1 Dec 2026",
+    "issue": "investment",
+    "source": "Reuters via Investing.com"
+   },
+   {
+    "label": "Amount MidOcean paid for the stake",
+    "value": "A$4.4bn (US$2.93bn; A$10.50 a share)",
+    "asAt": "Dec 2026",
+    "issue": "investment",
+    "source": "Reuters via Investing.com"
+   },
+   {
+    "label": "Direct holding at which FIRB approval is required",
+    "value": "10%",
+    "asAt": "Dec 2026",
+    "issue": "investment",
+    "source": "Reuters via Investing.com"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Portfolio investment",
+    "def": "Buying under 10% of a firm's shares, without control."
+   },
+   {
+    "term": "Direct investment",
+    "def": "Holding 10% or more, giving influence over the firm."
+   },
+   {
+    "term": "FIRB",
+    "def": "Foreign Investment Review Board, which advises the Treasurer."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Distinguish between portfolio and direct foreign investment.",
+    "marks": 2
+   },
+   {
+    "q": "Explain one benefit and one cost to Australia of greater foreign ownership of an LNG producer.",
+    "marks": 4
+   }
+  ],
+  "note": "MidOcean says it will not lift its stake for 180 days and has no intention of a takeover; this may change. The ABC live blog gave slightly different dollar figures for the offer; the Reuters figures are used.",
+  "angle": "Use to show the two sides of foreign equity investment: a financial account inflow and funding for resource projects now, but dividends that widen the net primary income deficit later.",
+  "file": {
+   "path": "files/2026-12/2026-12-02-midocean-santos-stake.pdf",
+   "label": "Topic 2 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-02-midocean-santos-stake-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "Reuters via Investing.com, US LNG investor MidOcean spends almost $3 billion in Santos share buying, 2 Dec 2026",
+    "url": "https://www.investing.com/news/stock-market-news/us-lng-investor-midocean-spends-almost-3-billion-in-santos-share-buying-5060590"
+   },
+   {
+    "label": "ABC News, markets live blog, 2 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-data-centre-imports-offset-investment",
+  "title": "Why the data centre boom adds less to growth than it looks",
+  "date": "2026-12-02",
+  "added": "2026-12-03",
+  "type": "news",
+  "outlets": [
+   "The Conversation",
+   "ABS"
+  ],
+  "summary": "Shows why aggregate demand must be read as a whole: a 6.6% rise in business investment was largely offset by the imports it required.",
+  "lede": "GDP grew only 0.3% in the September quarter even though business investment jumped 6.6%. Economist Isaac Gross argues the boom is overstated because most data centre equipment is imported, and imports are a leakage subtracted from GDP.",
+  "about": {
+   "h09": [
+    "3A.1",
+    "3A.2",
+    "3A.5"
+   ],
+   "y12": [
+    "Y1a.6",
+    "Y1a.11",
+    "Y1a.15"
+   ],
+   "y11": [
+    "P1d.2",
+    "P1d.5",
+    "P1e.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3A.4"
+   ],
+   "y12": [
+    "Y2c.4"
+   ],
+   "y11": [
+    "P3a.4",
+    "P3a.6"
+   ]
+  },
+  "issues": [
+   "growth",
+   "investment",
+   "trade"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Private business investment growth",
+    "value": "6.6% (14.2% over the year)",
+    "asAt": "Sept qtr 2026",
+    "issue": "investment",
+    "source": "ABS National Accounts"
+   },
+   {
+    "label": "Contribution of net exports to GDP growth",
+    "value": "−0.9 percentage points",
+    "asAt": "Sept qtr 2026",
+    "issue": "trade",
+    "source": "ABS National Accounts"
+   },
+   {
+    "label": "Imports of goods and services, volume growth",
+    "value": "3.6%",
+    "asAt": "Sept qtr 2026",
+    "issue": "trade",
+    "source": "ABS National Accounts"
+   },
+   {
+    "label": "Domestic final demand growth",
+    "value": "1.2% (0.5% in June qtr)",
+    "asAt": "Sept qtr 2026",
+    "issue": "growth",
+    "source": "The Conversation (Isaac Gross)"
+   },
+   {
+    "label": "Household saving ratio",
+    "value": "5.1% (5.3% in June qtr)",
+    "asAt": "Sept qtr 2026",
+    "issue": "growth",
+    "source": "ABS National Accounts"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Net exports",
+    "def": "Exports minus imports (X − M) in aggregate demand."
+   },
+   {
+    "term": "Domestic final demand",
+    "def": "Total spending by households, firms and governments in Australia."
+   },
+   {
+    "term": "Leakage",
+    "def": "Income that leaves the circular flow: saving, tax, imports."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Explain why GDP grew only 0.3% although business investment rose 6.6%.",
+    "marks": 4
+   },
+   {
+    "q": "Outline what a falling household saving ratio suggests about household budgets.",
+    "marks": 2
+   }
+  ],
+  "note": "Analysis of the 2 December National Accounts; the headline figures are on the card 2026-12-02-gdp-grows-0-3-september-quarter. Read through The National Tribune's republication of The Conversation article. The view that 4.85% may be the cash rate peak is the author's opinion.",
+  "angle": "Use to show that AD = C + I + G + (X − M) must be read as a whole: a rise in I can be offset by M. Also evidence of weak household demand despite inflation above target.",
+  "file": {
+   "path": "files/2026-12/2026-12-02-data-centre-imports-offset-investment.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-02-data-centre-imports-offset-investment-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "The Conversation (Isaac Gross), Australia's economic growth has slowed, making another RBA rate hike less likely, republished by The National Tribune, 2 Dec 2026",
+    "url": "https://www.nationaltribune.com.au/australia-s-economic-growth-has-slowed-making-another-rba-rate-hike-less-likely"
+   },
+   {
+    "label": "ABS, Australian economy grew 0.3% in the September quarter, 2 Dec 2026",
+    "url": "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-building-rules-cost-2-2-billion",
+  "title": "Clashing state building rules cost $2.2 billion a year",
+  "date": "2026-12-03",
+  "added": "2026-12-03",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "Current evidence for microeconomic reform: inconsistent regulation as a supply-side constraint on construction productivity and housing supply.",
+  "lede": "A Policy Institute Australia report estimates that inconsistent state, territory and council building rules cost the construction industry more than $2.2 billion a year. Harmonising regulation is microeconomic reform aimed at lifting productivity and housing supply.",
+  "about": {
+   "h09": [
+    "4E.1",
+    "4E.2",
+    "4E.3"
+   ],
+   "y12": [
+    "Y2d.2",
+    "Y2d.3",
+    "Y2d.4"
+   ],
+   "y11": [
+    "P5a.5",
+    "P2i.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3A.6"
+   ],
+   "y12": [
+    "Y1a.10",
+    "Y2d.6"
+   ],
+   "y11": [
+    "P1a.6",
+    "P2d.1"
+   ]
+  },
+  "issues": [
+   "productivity",
+   "housing"
+  ],
+  "levers": [
+   "micro"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Yearly cost of inconsistent building rules to the construction industry",
+    "value": "$2.2bn (estimate)",
+    "asAt": "Report released Dec 2026",
+    "issue": "productivity",
+    "source": "Policy Institute Australia via ABC News"
+   },
+   {
+    "label": "Average yearly spend per firm on outside advice about differing rules",
+    "value": "$500,000",
+    "asAt": "Survey of about 400 firms, 2026",
+    "issue": "productivity",
+    "source": "Policy Institute Australia via ABC News"
+   },
+   {
+    "label": "Extra homes a year if construction matched economy-wide productivity",
+    "value": "100,000 (estimate)",
+    "asAt": "Dec 2026",
+    "issue": "housing",
+    "source": "ABC News"
+   },
+   {
+    "label": "Construction businesses with fewer than 20 employees",
+    "value": "98.5% (of 410,602)",
+    "asAt": "2024",
+    "issue": "productivity",
+    "source": "ABS via ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Microeconomic reform",
+    "def": "Policy to raise efficiency and productivity in individual industries."
+   },
+   {
+    "term": "Productivity",
+    "def": "Output produced per unit of input, such as per hour worked."
+   },
+   {
+    "term": "Mutual recognition",
+    "def": "One state accepting another state's licence or standard."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Define microeconomic reform.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how a single national electrical licence could increase the supply of housing.",
+    "marks": 4
+   }
+  ],
+  "note": "The $2.2 billion figure is a think-tank estimate from a survey of about 400 firms. The national electrical licence is planned to start in 2028 and is not yet in force.",
+  "angle": "Use as current evidence for microeconomic reform: regulation as a supply-side constraint, the productivity problem in construction, and why structural reform is slow (a licence sought since 1921).",
+  "file": {
+   "path": "files/2026-12/2026-12-03-building-rules-cost-2-2-billion.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-03-building-rules-cost-2-2-billion-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, Industry frustration at 'utterly insane' regulations making housing more expensive, 3 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-03/industry-blasts-utterly-insane-rules-adding-to-housing-cost/107449146"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-labor-elders-urge-tax-rethink",
+  "title": "Labor elders urge a rethink of the Budget's tax changes",
+  "date": "2026-12-03",
+  "added": "2026-12-03",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "An example of political constraints on fiscal policy: pressure to reverse tax reform builds as growth slows, a week before the mid-year update.",
+  "lede": "Former Queensland premier Peter Beattie and former ACTU secretary Bill Kelty have urged the Albanese government to revisit its Budget tax changes a week before the mid-year update. Political pressure is a constraint on fiscal policy and tax reform.",
+  "about": {
+   "h09": [
+    "4H.3",
+    "4C.2"
+   ],
+   "y12": [
+    "Y2b.14",
+    "Y2b.10"
+   ],
+   "y11": [
+    "P5b.7",
+    "P5a.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4C.1"
+   ],
+   "y12": [
+    "Y2b.13"
+   ],
+   "y11": [
+    "P1a.6",
+    "P5c.3"
+   ]
+  },
+  "issues": [
+   "budget",
+   "housing"
+  ],
+  "levers": [
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "PBS medicine co-payment cap, to be extended to 2030",
+    "value": "$25",
+    "asAt": "Announced ahead of Dec 2026 mid-year update",
+    "issue": "budget",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Fiscal policy",
+    "def": "Government use of spending and taxation to influence the economy."
+   },
+   {
+    "term": "MYEFO",
+    "def": "The mid-year update of the Budget's forecasts and decisions."
+   },
+   {
+    "term": "Political constraint",
+    "def": "Pressure from voters or parties that limits policy choices."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Outline one political constraint on fiscal policy.",
+    "marks": 2
+   },
+   {
+    "q": "Explain why a government might cut spending while growth is slowing.",
+    "marks": 4
+   }
+  ],
+  "note": "Drawn from ABC live blogs; Bill Kelty's interview with the AFR was not read. UPDATE DUE: the mid-year budget update next week. See also 2026-11-25-trust-tax-passes-greens-private-jet-levy.",
+  "angle": "Use as an example of the limitations of fiscal policy: political constraints and time lags. Reform with long-run benefits imposes short-run costs that fall just as the economy slows.",
+  "file": {
+   "path": "files/2026-12/2026-12-03-labor-elders-urge-tax-rethink.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-03-labor-elders-urge-tax-rethink-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, federal politics live blog, 3 Dec 2026",
+    "url": "https://abc.net.au/news/2026-12-03/federal-politics-live-blog-december-3/107452106"
+   },
+   {
+    "label": "ABC News, markets live blog, 2 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-data-centres-power-bills-2030",
+  "title": "Data centres could add hundreds to power bills by 2030",
+  "date": "2026-12-03",
+  "added": "2026-12-03",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A current demand and supply example: rising electricity demand from data centres pushing up prices for all users, and the case for regulation.",
+  "lede": "New modelling says power bills could rise by hundreds of dollars a year by 2030 if data centres use much more electricity before new power stations are built. More demand with the same supply means a higher price.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2d.1",
+    "P2d.2",
+    "P2i.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3F.2",
+    "4G.1"
+   ],
+   "y12": [
+    "Y2f.2"
+   ],
+   "y11": [
+    "P5a.5",
+    "P2h.1"
+   ]
+  },
+  "issues": [
+   "environment",
+   "investment"
+  ],
+  "levers": [
+   "environmental",
+   "micro"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Extra yearly power cost for a Queensland family of four by 2030",
+    "value": "$800 (modelled)",
+    "asAt": "Scenario for 2030, published Dec 2026",
+    "issue": "environment",
+    "source": "Oxford Economics Australia via ABC News"
+   },
+   {
+    "label": "Extra yearly power cost for a NSW family of four by 2030",
+    "value": "$210 (modelled)",
+    "asAt": "Scenario for 2030, published Dec 2026",
+    "issue": "environment",
+    "source": "Oxford Economics Australia via ABC News"
+   },
+   {
+    "label": "Wholesale electricity price in the high-demand scenario",
+    "value": "$168/MWh ($98 in lower-demand scenario)",
+    "asAt": "Scenario for 2030",
+    "issue": "environment",
+    "source": "Oxford Economics Australia via ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Demand",
+    "def": "The amount buyers want at each price."
+   },
+   {
+    "term": "Externality",
+    "def": "A cost or benefit that falls on someone outside a deal."
+   },
+   {
+    "term": "Regulation",
+    "def": "Rules set by government that businesses must follow."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Identify how much more a Queensland family of four could pay each year.",
+    "marks": 2
+   },
+   {
+    "q": "Explain why household power bills could rise when data centres use more electricity.",
+    "marks": 2
+   }
+  ],
+  "note": "Modelling, not a forecast of what will happen: commissioned by the Carbon Zero Initiative (a clean energy advocacy group) and based on a higher-end scenario of 5 GW of extra data centre demand by 2030. Year 11 page only.",
+  "file": {
+   "path": "files/2026-12/2026-12-03-data-centres-power-bills-2030.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, Power bills could spike if data centre surge outstrips new energy supply, report says, 3 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680"
    }
   ]
  }
