@@ -573,6 +573,20 @@
     "asAt": "November 2026",
     "issue": "housing",
     "source": "Cotality via ABC News"
+   },
+   {
+    "label": "National home values, annual change",
+    "value": "–5.8% (quarter –4.5%)",
+    "asAt": "November 2026",
+    "issue": "housing",
+    "source": "Cotality via ABC News"
+   },
+   {
+    "label": "Forecast peak-to-trough fall",
+    "value": "20% (Capital Economics forecast)",
+    "asAt": "1 Dec 2026",
+    "issue": "housing",
+    "source": "ABC News"
    }
   ],
   "terms": [
@@ -604,9 +618,13 @@
    [
     "ABC News",
     "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194"
+   ],
+   [
+    "ABC News live markets blog, 1 Dec 2026",
+    "https://www.abc.net.au/news/2026-12-01/asx-markets-business-live-news-december-1-2026/107445458"
    ]
   ],
-  "note": "Cotality (private index), not ABS data. The further 5–9% fall and a possible February rate rise are Cotality's expectations.",
+  "note": "Cotality (private index), not ABS data. The further 5–9% fall and a possible February rate rise are Cotality's expectations. UPDATE 3 Dec 2026: the ABC's coverage adds a 4.5% quarterly and 5.8% annual fall, Sydney down 13.4% this year, Capital Economics' forecast of a 20% peak-to-trough fall, and about 5,800 distressed listings (SQM). The RBA Governor said on 1 December the fall is larger than the RBA expected and a downside risk. The ABC quotes Capital Economics dating the peak to March, where this card says April. New one-page summaries (3 Dec) are in the topic folders; the card keeps its earlier PDFs.",
   "file": {
    "path": "files/2026-12/2026-12-01-house-prices-steepest-fall-40-years.pdf",
    "label": "Topic 4 news summary",
@@ -1361,6 +1379,20 @@
     "asAt": "November 2026",
     "issue": "global",
     "source": "NBS via Xinhua"
+   },
+   {
+    "label": "China PMI production sub-index",
+    "value": "50.5 (up 0.7 points)",
+    "asAt": "November 2026",
+    "issue": "global",
+    "source": "CGTN / NBS"
+   },
+   {
+    "label": "China non-manufacturing index",
+    "value": "49.7 (unchanged)",
+    "asAt": "November 2026",
+    "issue": "global",
+    "source": "CGTN / NBS"
    }
   ],
   "terms": [
@@ -1392,9 +1424,13 @@
    [
     "Xinhua",
     "https://english.news.cn/20261130/1e10788f7b2c41d5b7074293f7ad66a1/c.html"
+   ],
+   [
+    "CGTN, China's manufacturing PMI edges up to 49.4 in November, 30 Nov 2026",
+    "https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html"
    ]
   ],
-  "note": "Short wire report; no sub-indices or export orders were given.",
+  "note": "Short wire report; no sub-indices or export orders were given. UPDATE 3 Dec 2026: CGTN's report adds the sub-indices: production 50.5 (up 0.7 points, back in expansion), non-manufacturing 49.7 (unchanged), and high-tech manufacturing above 50 for a 22nd month. New one-page summaries (3 Dec) are in the topic folders; the card keeps its earlier PDFs.",
   "file": {
    "path": "files/2026-11/2026-11-30-china-manufacturing-pmi-49-4-november.pdf",
    "label": "Topic 1 news summary",
@@ -2397,7 +2433,7 @@
     "https://www.rba.gov.au/media-releases/2026/mr-26-30.html"
    ]
   ],
-  "note": "PREVIEW: the September-quarter National Accounts are released on 2 December 2026; add the GDP result when it is out. No GDP forecast is given because the preview article could not be opened.",
+  "note": "PREVIEW: the September-quarter National Accounts are released on 2 December 2026; add the GDP result when it is out. No GDP forecast is given because the preview article could not be opened. RESULT 2 Dec 2026: GDP grew 0.3% in the September quarter and 1.9% over the year; see card 2026-12-02-gdp-grows-0-3-september-quarter.",
   "file": {
    "path": "files/2026-11/2026-11-30-gdp-due-inflation-4-9-week-ahead.pdf",
    "label": "Topic 3 news summary",
@@ -4373,6 +4409,13 @@
     "asAt": "30 November 2026",
     "issue": "global",
     "source": "Fortune"
+   },
+   {
+    "label": "Cost of trade uncertainty to the global economy",
+    "value": "About US$300b a year (ICC–Oxford Economics estimate)",
+    "asAt": "2025 and 2026",
+    "issue": "trade",
+    "source": "Reuters, 1 Dec 2026"
    }
   ],
   "terms": [
@@ -4413,6 +4456,10 @@
    [
     "Fortune: Asian markets shrug off Trump's tariff threats, 30 Nov 2026",
     "https://fortune.com/2026/11/30/asia-markets-trump-tariffs-vietnam-china/"
+   ],
+   [
+    "Reuters, Commerce group head downplays threat of trade war, 1 Dec 2026",
+    "https://whtc.com/2026/12/01/commerce-group-head-downplays-threat-of-trade-war-from-latest-trump-tariffs/"
    ]
   ],
   "file": {
@@ -4439,7 +4486,7 @@
     "marks": 4
    }
   ],
-  "note": "PROPOSED, not in force; China called overcapacity a 'false issue' and the EU rejected the premise. Replaces the 25 November card on the same announcement. NOTE a discrepancy: the 25 November digest reported US shares falling sharply (Nasdaq -3.9%, S&P 500 -2.8%), while this digest says the Nasdaq ended 0.6% lower after an early fall of more than 4%; check the sources. This digest also says Australia 'still faces the separate 12.5% tariff the US imposed in July': that figure has been reported elsewhere as the Philippines' rate (July tariffs of 10-12.5% on 60 economies), so check before quoting. UPDATE DUE: final rates and start date; G20 meetings in mid-December. UPDATE 30 Nov 2026: weekend reports add that the US–China truce was extended to 10 January 2027 and the duties are expected to start early next year; sources disagree on whether they add to or largely replace July's 10–12.5% tariffs, and SCMP gives Malaysia's cap as 18%, not 19%. Year 11 version added. UPDATE 1 Dec 2026: Fortune reports Asian markets rallied on 30 November as Vietnam, India and Japan negotiate lower rates; Vietnam says its talks are essentially concluded. Written comments to the USTR close 5 January 2027. Fortune gives Vietnam's rate as up to 35% (20% with a deal), where Al Jazeera gave a proposed 20%; final rates are still unpublished.",
+  "note": "PROPOSED, not in force; China called overcapacity a 'false issue' and the EU rejected the premise. Replaces the 25 November card on the same announcement. NOTE a discrepancy: the 25 November digest reported US shares falling sharply (Nasdaq -3.9%, S&P 500 -2.8%), while this digest says the Nasdaq ended 0.6% lower after an early fall of more than 4%; check the sources. This digest also says Australia 'still faces the separate 12.5% tariff the US imposed in July': that figure has been reported elsewhere as the Philippines' rate (July tariffs of 10-12.5% on 60 economies), so check before quoting. UPDATE DUE: final rates and start date; G20 meetings in mid-December. UPDATE 30 Nov 2026: weekend reports add that the US–China truce was extended to 10 January 2027 and the duties are expected to start early next year; sources disagree on whether they add to or largely replace July's 10–12.5% tariffs, and SCMP gives Malaysia's cap as 18%, not 19%. Year 11 version added. UPDATE 1 Dec 2026: Fortune reports Asian markets rallied on 30 November as Vietnam, India and Japan negotiate lower rates; Vietnam says its talks are essentially concluded. Written comments to the USTR close 5 January 2027. Fortune gives Vietnam's rate as up to 35% (20% with a deal), where Al Jazeera gave a proposed 20%; final rates are still unpublished. UPDATE 3 Dec 2026: on 1 December ICC secretary-general John Denton told Reuters the proposals were unlikely to spark a trade war and that China had not retaliated so far; an ICC–Oxford Economics analysis puts the cost of trade uncertainty at about US$300b a year. SmartCompany reports the tariffs are unlikely to start before 25 January 2027. New one-page summaries (3 Dec) are in the topic folders; the card keeps its earlier PDFs.",
   "added": "2026-11-27",
   "file11": {
    "path": "files/2026-11/2026-11-27-us-excess-capacity-tariffs-14-economies-year11.pdf",
@@ -44453,5 +44500,875 @@
    "label": "Year 11 news summary",
    "pages": 1
   }
+ },
+ {
+  "id": "2026-12-01-current-account-deficit-37-7b",
+  "title": "Current account deficit widens to $37.7b, the largest since 2011",
+  "date": "2026-12-01",
+  "added": "2026-12-03",
+  "type": "news",
+  "outlets": [
+   "ABS",
+   "The Nightly"
+  ],
+  "summary": "Shows a CAD driven by both a trade deficit (capital goods imports for data centres) and a larger net primary income deficit, with the terms of trade rising at the same time.",
+  "lede": "Australia's current account deficit widened from $32.8b to $37.7b in the September quarter 2026 as data-processing equipment imports hit a record and overseas travel rose. Net exports will subtract 0.9 percentage points from GDP growth.",
+  "about": {
+   "h09": [
+    "2B.1",
+    "2B.4",
+    "3D.1",
+    "3D.2"
+   ],
+   "y12": [
+    "Y1a.6",
+    "Y3e.3"
+   ],
+   "y11": [
+    "P6d.1",
+    "P6a.2"
+   ]
+  },
+  "also": {
+   "h09": [
+    "2A.1",
+    "2B.3",
+    "3D.3"
+   ],
+   "y12": [
+    "Y1a.7",
+    "Y3b.1"
+   ],
+   "y11": [
+    "P6a.4",
+    "P6b.1",
+    "P1d.2"
+   ]
+  },
+  "issues": [
+   "trade",
+   "investment",
+   "growth"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Current account balance",
+    "value": "–$37.7b (June qtr –$32.8b)",
+    "asAt": "Sept qtr 2026, seasonally adjusted",
+    "issue": "trade",
+    "source": "ABS Balance of Payments, Sept 2026"
+   },
+   {
+    "label": "Balance on goods and services",
+    "value": "–$12.9b (June qtr –$10.5b)",
+    "asAt": "Sept qtr 2026",
+    "issue": "trade",
+    "source": "ABS Balance of Payments, Sept 2026"
+   },
+   {
+    "label": "Net primary income",
+    "value": "–$24.7b (June qtr –$21.8b)",
+    "asAt": "Sept qtr 2026",
+    "issue": "trade",
+    "source": "ABS Balance of Payments, Sept 2026"
+   },
+   {
+    "label": "Imports of data-processing equipment",
+    "value": "+84.2% (record high)",
+    "asAt": "Sept qtr 2026",
+    "issue": "investment",
+    "source": "ABS media release, 1 Dec 2026"
+   },
+   {
+    "label": "Terms of trade",
+    "value": "+2.3%",
+    "asAt": "Sept qtr 2026",
+    "issue": "trade",
+    "source": "ABS media release, 1 Dec 2026"
+   },
+   {
+    "label": "Net foreign debt",
+    "value": "$1,537.1b (June qtr $1,492.9b)",
+    "asAt": "End Sept qtr 2026",
+    "issue": "investment",
+    "source": "ABS Balance of Payments, Sept 2026"
+   },
+   {
+    "label": "Net international investment position",
+    "value": "$640.0b liability (down $22.7b)",
+    "asAt": "End Sept qtr 2026",
+    "issue": "investment",
+    "source": "ABS Balance of Payments, Sept 2026"
+   },
+   {
+    "label": "Net exports' contribution to GDP growth",
+    "value": "–0.9 percentage points",
+    "asAt": "Sept qtr 2026",
+    "issue": "growth",
+    "source": "ABS media release, 1 Dec 2026"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Current account",
+    "def": "Record of trade in goods and services plus primary and secondary income flows."
+   },
+   {
+    "term": "Net primary income",
+    "def": "Income earned from overseas minus income paid overseas, such as interest and dividends."
+   },
+   {
+    "term": "Terms of trade",
+    "def": "Export prices relative to import prices, as an index."
+   }
+  ],
+  "angle": "Shows both sources of a CAD at once. Argue that a CAD funding productive investment is less of an external stability concern than one funding consumption.",
+  "questions": [
+   {
+    "q": "Explain two reasons the current account deficit widened in the September quarter 2026.",
+    "marks": 4
+   },
+   {
+    "q": "Discuss whether a CAD caused by capital goods imports is a problem for external stability.",
+    "marks": 5
+   }
+  ],
+  "note": "'Largest since 2011' is from The Nightly/AAP, not the ABS release. The CAD as a percentage of GDP was not given in the sources read.",
+  "file": {
+   "path": "files/2026-12/2026-12-01-current-account-deficit-37-7b.pdf",
+   "label": "Topic 2 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-01-current-account-deficit-37-7b-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABS media release, Overseas travel and data centre imports widen trade deficit, 1 Dec 2026",
+    "url": "https://www.abs.gov.au/media-centre/media-releases/overseas-travel-and-data-centre-imports-widen-trade-deficit"
+   },
+   {
+    "label": "ABS, Balance of Payments and International Investment Position, Sept 2026",
+    "url": "https://www.abs.gov.au/statistics/economy/international-trade/balance-payments-and-international-investment-position-australia/sep-2026"
+   },
+   {
+    "label": "The Nightly/AAP, 1 Dec 2026",
+    "url": "https://thenightly.com.au/business/governor-michele-bullock-adamant-rba-has-guts-to-bring-inflation-down-c-23239774"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-gdp-grows-0-3-september-quarter",
+  "title": "GDP grows just 0.3% as trade drags and households pull back",
+  "date": "2026-12-02",
+  "added": "2026-12-03",
+  "type": "news",
+  "outlets": [
+   "ABS",
+   "The Nightly"
+  ],
+  "summary": "Breaks September-quarter growth into the components of aggregate demand: a surge in business investment offset by net exports and soft discretionary consumption.",
+  "lede": "The economy grew 0.3% in the September quarter 2026 and 1.9% over the year, below the 0.6% CBA expected. Business investment rose 6.6% on data centres, but net exports subtracted 0.9 percentage points and discretionary spending fell.",
+  "about": {
+   "h09": [
+    "3A.1",
+    "3A.4",
+    "3A.5",
+    "3A.7"
+   ],
+   "y12": [
+    "Y1a.6",
+    "Y1a.15",
+    "Y1a.16"
+   ],
+   "y11": [
+    "P1e.1",
+    "P1d.2",
+    "P1d.5"
+   ]
+  },
+  "also": {
+   "h09": [
+    "2B.4"
+   ],
+   "y12": [
+    "Y1a.3"
+   ],
+   "y11": [
+    "P1e.6",
+    "P3a.4"
+   ]
+  },
+  "issues": [
+   "growth",
+   "investment",
+   "trade"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Real GDP growth, quarter",
+    "value": "0.3% (CBA forecast 0.6%)",
+    "asAt": "Sept qtr 2026",
+    "issue": "growth",
+    "source": "ABS National Accounts media release, 2 Dec 2026"
+   },
+   {
+    "label": "Real GDP growth, through the year",
+    "value": "1.9%",
+    "asAt": "Year to Sept qtr 2026",
+    "issue": "growth",
+    "source": "ABS National Accounts media release, 2 Dec 2026"
+   },
+   {
+    "label": "Private business investment",
+    "value": "+6.6% (14.2% over the year)",
+    "asAt": "Sept qtr 2026",
+    "issue": "investment",
+    "source": "ABS National Accounts media release, 2 Dec 2026"
+   },
+   {
+    "label": "Household consumption",
+    "value": "+0.5% (discretionary –0.1%)",
+    "asAt": "Sept qtr 2026",
+    "issue": "growth",
+    "source": "ABS National Accounts media release, 2 Dec 2026"
+   },
+   {
+    "label": "Household saving ratio",
+    "value": "5.1% (third fall in a row)",
+    "asAt": "Sept qtr 2026",
+    "issue": "growth",
+    "source": "ABS National Accounts media release, 2 Dec 2026"
+   },
+   {
+    "label": "Net trade contribution to growth",
+    "value": "–0.9 percentage points",
+    "asAt": "Sept qtr 2026",
+    "issue": "trade",
+    "source": "ABS National Accounts media release, 2 Dec 2026"
+   },
+   {
+    "label": "Public demand contribution to growth",
+    "value": "+0.2 percentage points (expected)",
+    "asAt": "Sept qtr 2026",
+    "issue": "budget",
+    "source": "ABS Government Finance Statistics, 1 Dec 2026"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Aggregate demand",
+    "def": "Total spending on output: C + I + G + (X – M)."
+   },
+   {
+    "term": "Net exports",
+    "def": "Exports minus imports."
+   },
+   {
+    "term": "Potential growth",
+    "def": "The rate output can grow without adding to inflation."
+   }
+  ],
+  "angle": "Use to break growth into AD components: strong I offset by a negative (X – M) and soft C. Annual growth of 1.9% is near the RBA's estimate of potential (about 2%).",
+  "questions": [
+   {
+    "q": "Explain how a rise in imports affects measured GDP growth.",
+    "marks": 3
+   },
+   {
+    "q": "Analyse the contributions of the components of aggregate demand to growth in the September quarter 2026.",
+    "marks": 5
+   }
+  ],
+  "note": "The digest of 2 December listed this as a preview; the page and card use the ABS result released at 11:30am that day. The public demand figure is the ABS's pre-release expectation from Government Finance Statistics; GDP per capita was not in the media release read.",
+  "file": {
+   "path": "files/2026-12/2026-12-02-gdp-grows-0-3-september-quarter.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-02-gdp-grows-0-3-september-quarter-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABS media release, Australian economy grew 0.3% in the September quarter, 2 Dec 2026",
+    "url": "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter"
+   },
+   {
+    "label": "ABS, Government Finance Statistics, Sept 2026",
+    "url": "https://www.abs.gov.au/statistics/economy/government/government-finance-statistics-australia/sep-2026"
+   },
+   {
+    "label": "The Nightly/AAP, 1 Dec 2026 (forecasts)",
+    "url": "https://thenightly.com.au/business/governor-michele-bullock-adamant-rba-has-guts-to-bring-inflation-down-c-23239774"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-retail-david-jones-general-pants-cue",
+  "title": "Retail under strain: David Jones redundancies, General Pants in administration, Cue rescued",
+  "date": "2026-12-01",
+  "added": "2026-12-03",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "Concrete examples of cyclical and structural unemployment in retail as discretionary spending weakens.",
+  "lede": "About 1,700 David Jones staff have received redundancy notices, General Pants has entered voluntary administration with about $126m in claimed debts, and a consortium has bought Cue with plans for far fewer stores.",
+  "about": {
+   "h09": [
+    "3B.2",
+    "3B.3"
+   ],
+   "y12": [
+    "Y1b.5",
+    "Y1b.6",
+    "Y1b.11"
+   ],
+   "y11": [
+    "P3d.3",
+    "P1e.7"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3A.7"
+   ],
+   "y12": [
+    "Y1a.6"
+   ],
+   "y11": [
+    "P3c.2"
+   ]
+  },
+  "issues": [
+   "employment",
+   "growth"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "David Jones staff given redundancy notices",
+    "value": "About 1,700",
+    "asAt": "1 Dec 2026",
+    "issue": "employment",
+    "source": "ABC News"
+   },
+   {
+    "label": "General Pants claimed debts",
+    "value": "About $126m ($106.6m to its lender and shareholder)",
+    "asAt": "1 Dec 2026",
+    "issue": "growth",
+    "source": "ABC News"
+   },
+   {
+    "label": "General Pants stores and staff",
+    "value": "35 stores, 500 staff",
+    "asAt": "1 Dec 2026",
+    "issue": "employment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Unemployment forecast (Bank of America)",
+    "value": "5.3–5.4% (forecast)",
+    "asAt": "Late 2027",
+    "issue": "employment",
+    "source": "Bank of America via ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Cyclical unemployment",
+    "def": "Job losses caused by a downturn in aggregate demand."
+   },
+   {
+    "term": "Structural unemployment",
+    "def": "Job losses from lasting changes in industries, such as the shift to online retail."
+   }
+  ],
+  "angle": "Weak demand is cyclical; the shift to online and concession selling is structural, so lower interest rates alone would not restore these jobs.",
+  "questions": [
+   {
+    "q": "Distinguish between cyclical and structural unemployment, using retail as an example.",
+    "marks": 4
+   },
+   {
+    "q": "Explain two economic costs of rising unemployment.",
+    "marks": 4
+   }
+  ],
+  "note": "Drawn from an ABC live blog. The Cue sale price (reported at about $6.4m) was not confirmed by the buyer. The unemployment figure is a bank forecast.",
+  "file": {
+   "path": "files/2026-12/2026-12-01-retail-david-jones-general-pants-cue.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-01-retail-david-jones-general-pants-cue-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News live markets blog, 1 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-01/asx-markets-business-live-news-december-1-2026/107445458"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-bullock-inflation-uncomfortably-high",
+  "title": "RBA Governor: inflation 'uncomfortably high', housing slump a downside risk",
+  "date": "2026-12-01",
+  "added": "2026-12-03",
+  "type": "news",
+  "outlets": [
+   "ABC News",
+   "The Nightly"
+  ],
+  "summary": "A statement of the RBA's stance and the trade-off between inflation and unemployment a week before the December decision, with the housing slump as a new risk.",
+  "lede": "Governor Michele Bullock told the Australian Business Economists dinner that policy must stay restrictive enough to bring inflation down and that unemployment may need to rise further. She said home prices are falling by more than the RBA expected.",
+  "about": {
+   "h09": [
+    "4D.2",
+    "4D.3",
+    "4A.7"
+   ],
+   "y12": [
+    "Y2c.2",
+    "Y2c.4",
+    "Y2c.5",
+    "Y2c.8"
+   ],
+   "y11": [
+    "P4a.2",
+    "P4c.3",
+    "P4c.7"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4H.1",
+    "3C.2"
+   ],
+   "y12": [
+    "Y1c.6",
+    "Y2a.2"
+   ],
+   "y11": []
+  },
+  "issues": [
+   "rates",
+   "inflation",
+   "housing",
+   "employment"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "adas",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Cash rate",
+    "value": "4.85% (five rises in 2026)",
+    "asAt": "1 Dec 2026",
+    "issue": "rates",
+    "source": "ABC News; The Nightly/AAP"
+   },
+   {
+    "label": "Annual CPI inflation",
+    "value": "4.9%",
+    "asAt": "October 2026",
+    "issue": "inflation",
+    "source": "ABS, as reported"
+   },
+   {
+    "label": "Next RBA decision",
+    "value": "7–8 December 2026 (markets expect a hold)",
+    "asAt": "1 Dec 2026",
+    "issue": "rates",
+    "source": "The Nightly/AAP"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Restrictive stance",
+    "def": "A cash rate set high enough to slow demand and reduce inflation."
+   },
+   {
+    "term": "Time lag",
+    "def": "The delay before a rate change has its full effect on the economy."
+   }
+  ],
+  "angle": "Quote for conflicting objectives and limitations: with inflation at 4.9% and unemployment rising, the RBA faces a trade-off, and time lags mean the 2026 rises are still flowing through.",
+  "questions": [
+   {
+    "q": "Explain how a higher cash rate is intended to reduce inflation.",
+    "marks": 3
+   },
+   {
+    "q": "Discuss the limitations the RBA faces in using monetary policy to reduce inflation in the current economy.",
+    "marks": 6
+   }
+  ],
+  "note": "Based on news reports of the speech and Q&A; the RBA transcript was not read. UPDATE DUE: the Board's decision on 8 December.",
+  "file": {
+   "path": "files/2026-12/2026-12-01-bullock-inflation-uncomfortably-high.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-01-bullock-inflation-uncomfortably-high-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, RBA governor warns inflation remains too high and flags risks from housing downturn, 1 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-01/interest-rate-hike-or-hold-decision-next-week/107446244"
+   },
+   {
+    "label": "The Nightly/AAP, 1 Dec 2026",
+    "url": "https://thenightly.com.au/business/governor-michele-bullock-adamant-rba-has-guts-to-bring-inflation-down-c-23239774"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-junior-pay-rates-phase-out",
+  "title": "Junior pay rates start phasing out for 18 to 20-year-olds",
+  "date": "2026-12-01",
+  "added": "2026-12-03",
+  "type": "news",
+  "outlets": [
+   "ABC News",
+   "Shiftly"
+  ],
+  "summary": "A current example of the Fair Work Commission changing award wages, with an equity gain for young workers set against higher labour costs.",
+  "lede": "From the first full pay period on or after 1 December 2026, 18 to 20-year-olds under the Retail, Fast Food and Pharmacy awards begin stepping up to the full adult rate. About 500,000 workers are affected.",
+  "about": {
+   "h09": [
+    "4F.2",
+    "4F.4"
+   ],
+   "y12": [
+    "Y2e.1",
+    "Y2e.4",
+    "Y2e.7"
+   ],
+   "y11": [
+    "P3d.1",
+    "P3d.2"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4I.5"
+   ],
+   "y12": [
+    "Y2e.2"
+   ],
+   "y11": [
+    "P3d.3",
+    "P2i.2"
+   ]
+  },
+  "issues": [
+   "employment",
+   "inequality"
+  ],
+  "levers": [
+   "labour"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "18-year-olds' share of the adult award rate",
+    "value": "75% (was 70%)",
+    "asAt": "From 1 Dec 2026",
+    "issue": "employment",
+    "source": "Shiftly award summary"
+   },
+   {
+    "label": "19-year-olds' share of the adult award rate",
+    "value": "85% (was 80%)",
+    "asAt": "From 1 Dec 2026",
+    "issue": "employment",
+    "source": "Shiftly award summary"
+   },
+   {
+    "label": "Full adult rate for 18-year-olds",
+    "value": "1 July 2029",
+    "asAt": "Phase-in end date",
+    "issue": "employment",
+    "source": "Shiftly award summary"
+   },
+   {
+    "label": "Workers affected",
+    "value": "About 500,000",
+    "asAt": "Dec 2026",
+    "issue": "employment",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Award",
+    "def": "A legal document setting minimum pay and conditions for an industry or occupation."
+   },
+   {
+    "term": "Junior rate",
+    "def": "A percentage of the adult award wage paid to younger workers."
+   }
+  ],
+  "angle": "Weigh equity (equal pay for equal work, higher incomes) against efficiency (higher labour costs and possible youth unemployment in a weak retail sector).",
+  "questions": [
+   {
+    "q": "Outline the role of the Fair Work Commission in setting award wages.",
+    "marks": 2
+   },
+   {
+    "q": "Analyse the likely effects of abolishing junior rates on young workers and their employers.",
+    "marks": 6
+   }
+  ],
+  "note": "Percentages come from an industry summary of the Fair Work Commission's variation, not the determination itself; the Fair Work Ombudsman page could not be opened. Applies to workers with more than six months' service; hospitality and restaurant awards are unchanged.",
+  "file": {
+   "path": "files/2026-12/2026-12-01-junior-pay-rates-phase-out.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-01-junior-pay-rates-phase-out-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News live markets blog, 1 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-01/asx-markets-business-live-news-december-1-2026/107445458"
+   },
+   {
+    "label": "Shiftly, Junior pay rates: who gets the 1 December change",
+    "url": "https://www.shiftly.au/blog/junior-pay-rates-are-changing-from-december-2026-but-not-in-hospitality"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-super-exposure-ai-shares",
+  "title": "How much of your super is riding on AI shares?",
+  "date": "2026-12-02",
+  "added": "2026-12-03",
+  "type": "news",
+  "outlets": [
+   "The Conversation",
+   "SBS News"
+  ],
+  "summary": "Shows super funds as financial intermediaries investing in share markets, and how diversification limits the effect of a fall in one group of shares.",
+  "lede": "About $37 billion, or 5.9%, of the default options of Australia's five largest super funds is held in seven large US technology companies. A 30% fall in those shares would cut the default options by about 0.5–2.4%.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P4a.3",
+    "P4a.2",
+    "P4b.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "1A.4"
+   ],
+   "y12": [
+    "Y3b.1"
+   ],
+   "y11": [
+    "P4a.1",
+    "P4b.2"
+   ]
+  },
+  "issues": [
+   "investment",
+   "global"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Five largest funds' default options held in the 'Magnificent Seven'",
+    "value": "5.9% (about $37b of $624b)",
+    "asAt": "30 June 2026",
+    "issue": "investment",
+    "source": "Rand Low, The Conversation via SBS News"
+   },
+   {
+    "label": "AI-related shares as a share of household financial wealth",
+    "value": "5.3% (2% at end 2022)",
+    "asAt": "June 2026",
+    "issue": "investment",
+    "source": "RBA estimate, as reported"
+   },
+   {
+    "label": "Loss to default options if the seven shares fell 30%",
+    "value": "0.5–2.4%",
+    "asAt": "Author's estimate, Dec 2026",
+    "issue": "investment",
+    "source": "Rand Low, The Conversation via SBS News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Superannuation",
+    "def": "Money saved during working life, invested by a fund, to live on in retirement."
+   },
+   {
+    "term": "Diversification",
+    "def": "Spreading savings across many investments to reduce risk."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What share of the five big funds' default options is held in the seven US tech companies?",
+    "marks": 1
+   },
+   {
+    "q": "Explain why spreading super across many companies reduces the damage if one group of shares falls.",
+    "marks": 3
+   }
+  ],
+  "note": "Analysis by an academic, republished by SBS from The Conversation; general information, not financial advice. Year 11 page only.",
+  "file": {
+   "path": "files/2026-12/2026-12-02-super-exposure-ai-shares.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "SBS News / The Conversation, The growing risk in Australians' super, 2 Dec 2026",
+    "url": "https://www.sbs.com.au/news/article/superannuation-invested-in-ai-companies/fbvwtqso7"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-queensland-pauses-anthropic-data-centre",
+  "title": "Queensland pauses a $32 billion AI data centre near Dalby",
+  "date": "2026-12-01",
+  "added": "2026-12-03",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "An example of negative externalities (power and water demand) and government intervention through planning regulation.",
+  "lede": "The Queensland government ordered a 60-day freeze on the council's decision about the Western Downs Digital Park, citing its large power and water demands. Only two of 627 formal submissions supported the project.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2h.3",
+    "P2i.1",
+    "P2i.2"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3F.2",
+    "4G.1"
+   ],
+   "y12": [
+    "Y1e.5",
+    "Y2f.2"
+   ],
+   "y11": [
+    "P1a.5",
+    "P5a.5"
+   ]
+  },
+  "issues": [
+   "environment",
+   "investment"
+  ],
+  "levers": [
+   "environmental",
+   "micro"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Proposed cost of the Western Downs Digital Park",
+    "value": "$32 billion",
+    "asAt": "Dec 2026",
+    "issue": "investment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Freeze on the council's decision",
+    "value": "60 days",
+    "asAt": "Ordered late Nov 2026",
+    "issue": "environment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Formal submissions supporting the project",
+    "value": "2 of 627",
+    "asAt": "Dec 2026",
+    "issue": "environment",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Externality",
+    "def": "A cost or benefit that falls on people outside a transaction."
+   },
+   {
+    "term": "Regulation",
+    "def": "A government rule about what businesses can and cannot do."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How long is the freeze on the council's decision?",
+    "marks": 1
+   },
+   {
+    "q": "Describe one cost of the data centre that could fall on people who are not part of the deal, and explain why the government might step in.",
+    "marks": 3
+   }
+  ],
+  "note": "A pause, not a refusal: the application is undecided. The article gives no power, water or jobs figures. Year 11 page only.",
+  "file": {
+   "path": "files/2026-12/2026-12-01-queensland-pauses-anthropic-data-centre.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, Anthropic-backed data centre development paused by Queensland government, 1 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382"
+   }
+  ]
  }
 ]
