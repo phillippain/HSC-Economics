@@ -1,6 +1,6 @@
 {
  "title": "Economy at a glance",
- "updated": "2026-12-02T04:44:08+00:00",
+ "updated": "2026-12-03T09:13:30+00:00",
  "weeklyCheck": "2026-11-11",
  "auto": {
   "unemp": {
@@ -24,24 +24,24 @@
    "by": "manual update from ABS release"
   },
   "saving": {
-   "asOf": "2026-06-30",
-   "by": "initial snapshot"
+   "asOf": "2026-09-30",
+   "by": "RBA statistical tables"
   },
   "gdp": {
-   "asOf": "2026-06-30",
-   "by": "initial snapshot"
+   "asOf": "2026-09-30",
+   "by": "RBA statistical tables"
   },
   "tot": {
-   "asOf": "2026-06-30",
-   "by": "initial snapshot"
+   "asOf": "2026-09-30",
+   "by": "RBA statistical tables"
   },
   "totsc": {
-   "asOf": "2026-06-30",
-   "by": "initial snapshot"
+   "asOf": "2026-09-30",
+   "by": "RBA statistical tables"
   },
   "capct": {
-   "asOf": "2026-06-30",
-   "by": "initial snapshot"
+   "asOf": "2026-09-30",
+   "by": "RBA statistical tables"
   },
   "cash": {
    "asOf": "2026-11-04",
@@ -60,19 +60,19 @@
    "by": "RBA statistical tables"
   },
   "audchg": {
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-03",
    "by": "RBA statistical tables"
   },
   "audsc": {
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-03",
    "by": "RBA statistical tables"
   },
   "twi": {
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-03",
    "by": "RBA statistical tables"
   },
   "twisc": {
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-03",
    "by": "RBA statistical tables"
   },
   "debtinc": {
