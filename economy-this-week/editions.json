@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28",
+ "built": "2026-12-03",
  "topics": {
   "1": "The Global Economy",
   "2": "Australia's Place in the Global Economy",
@@ -7,6 +7,121 @@
   "4": "Economic Policies and Management"
  },
  "editions": [
+  {
+   "date": "Friday 4 December 2026",
+   "pages": 4,
+   "summary": "The US wants tariffs of about 45% on most Chinese goods, oil topped US$96 after tankers hit mines in Hormuz, and China's factories shrank again. At home, GDP grew just 0.3% and the RBA meets on 7–8 December.",
+   "big": "shocks abroad (US tariffs, an oil supply shock, weak Chinese factories) reach Australia through trade, commodity prices and the current account (Topics 1–2). With GDP at 0.3% and inflation at 4.9%, the RBA and the budget face a trade-off between objectives (Topics 3–4).",
+   "focus": "Topic 1",
+   "stories": [
+    {
+     "n": "01",
+     "topic": 1,
+     "title": "US proposes tariffs on 14 economies and may lift China's to about 45%",
+     "lead": "The US proposed Section 301 tariffs on 14 trading partners on 25 November. On 2 December it said the average tariff on Chinese goods could rise from about 25% to about 45%. Both are only proposals.",
+     "page": 1,
+     "terms": [
+      "tariff",
+      "Section 301",
+      "protectionism",
+      "retaliation",
+      "deadweight loss"
+     ],
+     "q": "Explain how higher US tariffs on China could affect the Australian economy. (4 marks)"
+    },
+    {
+     "n": "02",
+     "topic": 1,
+     "title": "Oil tops US$96 as tankers strike mines in the Strait of Hormuz",
+     "lead": "Brent crude rose to US$96.06 a barrel after more tankers hit sea mines in the Strait of Hormuz. A supply shock in one shipping lane reaches every oil-importing economy, including Australia.",
+     "page": 2,
+     "terms": [
+      "supply shock",
+      "risk premium",
+      "cost-push inflation",
+      "inelastic demand"
+     ],
+     "q": "Explain how a disruption to oil shipping in one region can raise inflation in Australia. (4 marks)"
+    },
+    {
+     "n": "03",
+     "topic": 1,
+     "title": "China's factories shrink for a second month: PMI at 49.4",
+     "lead": "China's official manufacturing PMI edged up to 49.4 in November but stayed below 50, so factory activity contracted again in Australia's largest export market.",
+     "page": 2,
+     "terms": [
+      "PMI",
+      "leading indicator",
+      "international business cycle"
+     ],
+     "q": "Explain how a slowdown in China's manufacturing sector can affect Australia's economic growth. (4 marks)"
+    },
+    {
+     "n": "04",
+     "topic": 1,
+     "title": "November is the first month on record about 2°C above pre-industrial levels",
+     "lead": "Preliminary Copernicus data show November 2026 averaged about 2.05°C above the 1850–1900 baseline. It does not breach the Paris goals, but it sharpens the case for global action.",
+     "page": 3,
+     "terms": [
+      "negative externality",
+      "global public good",
+      "free rider marks)"
+     ],
+     "q": "Explain why climate change needs international cooperation, not action by one economy alone. (4 marks)"
+    },
+    {
+     "n": "05",
+     "topic": 2,
+     "title": "Current account deficit widens to $37.7b, the largest since 2011",
+     "lead": "The September-quarter deficit grew from $32.8b as record data centre imports and travel lifted imports, and more income flowed to foreign lenders and owners. October trade data show fuel costs adding to the pressure.",
+     "page": 3,
+     "terms": [
+      "current account",
+      "net primary income",
+      "goods and services balance"
+     ],
+     "q": "Explain two reasons for the widening of Australia's current account deficit. (4 marks)"
+    },
+    {
+     "n": "06",
+     "topic": 3,
+     "title": "GDP grows just 0.3% as imports and cautious households hold it back",
+     "lead": "The economy grew 0.3% in the September quarter and 1.9% over the year, below CBA's 0.6% forecast. A data centre investment boom was largely offset by the imports it required.",
+     "page": 4,
+     "terms": [
+      "aggregate demand",
+      "leakage",
+      "net exports",
+      "saving ratio"
+     ],
+     "q": "Explain why a surge in business investment may not lift GDP growth by as much. (4 marks)"
+    },
+    {
+     "n": "07",
+     "topic": 4,
+     "title": "RBA Governor says inflation is \"uncomfortably high\" as housing falls and jobs weaken",
+     "lead": "Michele Bullock said on 1 December that policy must stay restrictive but unemployment may need to rise further. The RBA Board meets on 7–8 December with the cash rate at 4.85%.",
+     "page": 4,
+     "terms": [
+      "contractionary monetary policy",
+      "NAIRU",
+      "time lag",
+      "wealth effect marks)"
+     ],
+     "q": "Assess the effectiveness of monetary policy in reducing inflation while unemployment is rising. (6 marks)"
+    }
+   ],
+   "id": "2026-12-04",
+   "file": "12Eco_The_Economy_This_Week_4Dec2026.pdf",
+   "pdf": "editions/12Eco_The_Economy_This_Week_4Dec2026.pdf",
+   "drive": null,
+   "images": [
+    "pages/2026-12-04-1.jpg",
+    "pages/2026-12-04-2.jpg",
+    "pages/2026-12-04-3.jpg",
+    "pages/2026-12-04-4.jpg"
+   ]
+  },
   {
    "date": "Friday 27 November 2026",
    "pages": 4,
