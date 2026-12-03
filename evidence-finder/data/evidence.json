@@ -4439,6 +4439,13 @@
     "asAt": "2025 and 2026",
     "issue": "trade",
     "source": "Reuters, 1 Dec 2026"
+   },
+   {
+    "label": "Possible total US tariff on most Chinese goods",
+    "value": "About 45% (about 25% now plus a proposed 20 points)",
+    "asAt": "USTR Greer, 2 Dec 2026",
+    "issue": "trade",
+    "source": "Bernama–Sputnik via Malay Mail"
    }
   ],
   "terms": [
@@ -4483,7 +4490,11 @@
    [
     "Reuters, Commerce group head downplays threat of trade war, 1 Dec 2026",
     "https://whtc.com/2026/12/01/commerce-group-head-downplays-threat-of-trade-war-from-latest-trump-tariffs/"
-   ]
+   ],
+   {
+    "label": "Malay Mail, US tariffs on China could hit 45pc, 3 Dec 2026",
+    "url": "https://malaymail.com/news/money/2026/12/03/us-tariffs-on-china-could-hit-45pc-trade-chief-says-and-beijing-is-not-happy/245779"
+   }
   ],
   "file": {
    "path": "files/2026-11/2026-11-27-us-excess-capacity-tariffs-14-economies.pdf",
@@ -4509,7 +4520,7 @@
     "marks": 4
    }
   ],
-  "note": "PROPOSED, not in force; China called overcapacity a 'false issue' and the EU rejected the premise. Replaces the 25 November card on the same announcement. NOTE a discrepancy: the 25 November digest reported US shares falling sharply (Nasdaq -3.9%, S&P 500 -2.8%), while this digest says the Nasdaq ended 0.6% lower after an early fall of more than 4%; check the sources. This digest also says Australia 'still faces the separate 12.5% tariff the US imposed in July': that figure has been reported elsewhere as the Philippines' rate (July tariffs of 10-12.5% on 60 economies), so check before quoting. UPDATE DUE: final rates and start date; G20 meetings in mid-December. UPDATE 30 Nov 2026: weekend reports add that the US–China truce was extended to 10 January 2027 and the duties are expected to start early next year; sources disagree on whether they add to or largely replace July's 10–12.5% tariffs, and SCMP gives Malaysia's cap as 18%, not 19%. Year 11 version added. UPDATE 1 Dec 2026: Fortune reports Asian markets rallied on 30 November as Vietnam, India and Japan negotiate lower rates; Vietnam says its talks are essentially concluded. Written comments to the USTR close 5 January 2027. Fortune gives Vietnam's rate as up to 35% (20% with a deal), where Al Jazeera gave a proposed 20%; final rates are still unpublished. UPDATE 3 Dec 2026: on 1 December ICC secretary-general John Denton told Reuters the proposals were unlikely to spark a trade war and that China had not retaliated so far; an ICC–Oxford Economics analysis puts the cost of trade uncertainty at about US$300b a year. SmartCompany reports the tariffs are unlikely to start before 25 January 2027. New one-page summaries (3 Dec) are in the topic folders; the card keeps its earlier PDFs.",
+  "note": "PROPOSED, not in force; China called overcapacity a 'false issue' and the EU rejected the premise. Replaces the 25 November card on the same announcement. NOTE a discrepancy: the 25 November digest reported US shares falling sharply (Nasdaq -3.9%, S&P 500 -2.8%), while this digest says the Nasdaq ended 0.6% lower after an early fall of more than 4%; check the sources. This digest also says Australia 'still faces the separate 12.5% tariff the US imposed in July': that figure has been reported elsewhere as the Philippines' rate (July tariffs of 10-12.5% on 60 economies), so check before quoting. UPDATE DUE: final rates and start date; G20 meetings in mid-December. UPDATE 30 Nov 2026: weekend reports add that the US–China truce was extended to 10 January 2027 and the duties are expected to start early next year; sources disagree on whether they add to or largely replace July's 10–12.5% tariffs, and SCMP gives Malaysia's cap as 18%, not 19%. Year 11 version added. UPDATE 1 Dec 2026: Fortune reports Asian markets rallied on 30 November as Vietnam, India and Japan negotiate lower rates; Vietnam says its talks are essentially concluded. Written comments to the USTR close 5 January 2027. Fortune gives Vietnam's rate as up to 35% (20% with a deal), where Al Jazeera gave a proposed 20%; final rates are still unpublished. UPDATE 3 Dec 2026: on 1 December ICC secretary-general John Denton told Reuters the proposals were unlikely to spark a trade war and that China had not retaliated so far; an ICC–Oxford Economics analysis puts the cost of trade uncertainty at about US$300b a year. SmartCompany reports the tariffs are unlikely to start before 25 January 2027. New one-page summaries (3 Dec) are in the topic folders; the card keeps its earlier PDFs. UPDATE 4 Dec 2026: on 2 December USTR Jamieson Greer said the average tariff on China is about 25% and the proposed 20 points would make it 'maybe' 45% all in; China's commerce ministry said it opposes the move and reserves the right to respond. Second-hand wire report, still a proposal. New one-page summaries (4 Dec) are in the topic folders; the card keeps its earlier PDFs.",
   "added": "2026-11-27",
   "file11": {
    "path": "files/2026-11/2026-11-27-us-excess-capacity-tariffs-14-economies-year11.pdf",
@@ -44912,6 +44923,13 @@
     "asAt": "Late 2027",
     "issue": "employment",
     "source": "Bank of America via ABC News"
+   },
+   {
+    "label": "David Jones stores closing",
+    "value": "19 of 38 (about 1,600 roles; first five close 19–28 Dec)",
+    "asAt": "3 Dec 2026",
+    "issue": "employment",
+    "source": "ABC News"
    }
   ],
   "terms": [
@@ -44935,7 +44953,7 @@
     "marks": 4
    }
   ],
-  "note": "Drawn from an ABC live blog. The Cue sale price (reported at about $6.4m) was not confirmed by the buyer. The unemployment figure is a bank forecast.",
+  "note": "Drawn from an ABC live blog. The Cue sale price (reported at about $6.4m) was not confirmed by the buyer. The unemployment figure is a bank forecast. UPDATE 4 Dec 2026: receivers FTI dated the first five closures (Woden and Garden City 19 Dec, Carousel 22 Dec, West Lakes and Maitland 28 Dec); the ABC now puts the roles affected by the 19 closures at about 1,600, against about 1,700 redundancy notices reported on 1 December. A new Year 11 summary (4 Dec) is in the Year 11 folder; the card keeps its earlier PDFs.",
   "file": {
    "path": "files/2026-12/2026-12-01-retail-david-jones-general-pants-cue.pdf",
    "label": "Topic 3 news summary",
@@ -44950,6 +44968,10 @@
    {
     "label": "ABC News live markets blog, 1 Dec 2026",
     "url": "https://www.abc.net.au/news/2026-12-01/asx-markets-business-live-news-december-1-2026/107445458"
+   },
+   {
+    "label": "ABC News, business live blog, 3 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-03/asx-markets-business-news-live-updates-thursday-3-december/107454768"
    }
   ]
  },
@@ -46081,6 +46103,755 @@
    {
     "label": "ABC News, Power bills could spike if data centre surge outstrips new energy supply, report says, 3 Dec 2026",
     "url": "https://www.abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-november-first-month-above-2c",
+  "title": "November is the first month on record 2°C above pre-industrial levels",
+  "date": "2026-12-03",
+  "added": "2026-12-04",
+  "type": "news",
+  "outlets": [
+   "Nature World News",
+   "Copernicus"
+  ],
+  "summary": "Current evidence that climate change is a global market failure, a negative externality and public-good problem that needs international agreement.",
+  "lede": "Preliminary Copernicus data show November 2026 averaged about 2.05°C above the 1850–1900 baseline, the first calendar month above 2°C. The heat came during the strongest El Niño since 1950; one month does not breach the Paris goal.",
+  "about": {
+   "h09": [
+    "3F.4",
+    "3F.2",
+    "1D.8"
+   ],
+   "y12": [
+    "Y1e.5",
+    "Y1e.2"
+   ],
+   "y11": [
+    "P2h.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4G.4"
+   ],
+   "y12": [
+    "Y3d.6",
+    "Y2f.6",
+    "Y1e.7"
+   ],
+   "y11": [
+    "P2h.1"
+   ]
+  },
+  "issues": [
+   "environment",
+   "global"
+  ],
+  "levers": [
+   "environmental",
+   "global"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Global temperature above pre-industrial (1850–1900)",
+    "value": "2.05°C (preliminary)",
+    "asAt": "November 2026",
+    "issue": "environment",
+    "source": "Copernicus ERA5 via Nature World News"
+   },
+   {
+    "label": "Margin over the previous monthly record",
+    "value": "More than 0.25°C",
+    "asAt": "November 2026",
+    "issue": "environment",
+    "source": "Copernicus ERA5 via Nature World News"
+   },
+   {
+    "label": "Period over which Paris goals are assessed",
+    "value": "About 20 years",
+    "asAt": "Dec 2026",
+    "issue": "environment",
+    "source": "Nature World News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Negative externality",
+    "def": "A cost of production or consumption borne by third parties."
+   },
+   {
+    "term": "Free rider",
+    "def": "One who benefits from others' action without paying for it."
+   }
+  ],
+  "angle": "Use as evidence that emissions are a negative externality and a stable climate a global public good, so no single economy has the incentive to act alone.",
+  "questions": [
+   {
+    "q": "Define the term 'negative externality'.",
+    "marks": 2
+   },
+   {
+    "q": "Explain why climate change requires international cooperation rather than action by one economy alone.",
+    "marks": 4
+   }
+  ],
+  "note": "Preliminary daily data reported by a secondary site; the official Copernicus monthly bulletin was still to come. UPDATE DUE: confirm the figure against the bulletin. One month above 2°C is not a breach of the Paris Agreement.",
+  "file": {
+   "path": "files/2026-12/2026-12-03-november-first-month-above-2c.pdf",
+   "label": "Topic 1 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-03-november-first-month-above-2c-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "Nature World News, November 2026 ran about 2°C above pre-industrial levels, 3 Dec 2026",
+    "url": "https://www.natureworldnews.com/articles/74215/20261203/november-2026-ran-about-2c-above-pre-industrial-levels-preliminary-copernicus-data-show.htm"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-goods-surplus-narrows-october",
+  "title": "Goods trade surplus almost halves as the fuel bill jumps",
+  "date": "2026-12-03",
+  "added": "2026-12-04",
+  "type": "news",
+  "outlets": [
+   "ABS",
+   "The Bush Letter"
+  ],
+  "summary": "Shows how commodity prices drive the balance on goods: dearer oil lifts import debits while softer iron ore cuts export credits, widening the current account deficit.",
+  "lede": "Australia's seasonally adjusted goods surplus fell $1,237m to $1,538m in October. Exports fell 0.9% on weaker metal ores, and imports rose 1.8% as fuel imports jumped 30.8%.",
+  "about": {
+   "h09": [
+    "2A.1",
+    "2B.1",
+    "2B.4"
+   ],
+   "y12": [
+    "Y3e.3"
+   ],
+   "y11": [
+    "P6a.2",
+    "P6a.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "2B.3"
+   ],
+   "y12": [
+    "Y1a.6",
+    "Y1a.7"
+   ],
+   "y11": [
+    "P6a.1"
+   ]
+  },
+  "issues": [
+   "trade",
+   "global"
+  ],
+  "levers": [
+   "trade"
+  ],
+  "diagrams": [
+   "flow",
+   "chart"
+  ],
+  "figures": [
+   {
+    "label": "Balance on goods",
+    "value": "$1,538m surplus (Sept $2,775m)",
+    "asAt": "October 2026, seasonally adjusted",
+    "issue": "trade",
+    "source": "ABS, International Trade in Goods, October 2026"
+   },
+   {
+    "label": "Goods exports",
+    "value": "$48,037m (down 0.9%)",
+    "asAt": "October 2026",
+    "issue": "trade",
+    "source": "ABS, International Trade in Goods, October 2026"
+   },
+   {
+    "label": "Goods imports",
+    "value": "$46,499m (up 1.8%)",
+    "asAt": "October 2026",
+    "issue": "trade",
+    "source": "ABS, International Trade in Goods, October 2026"
+   },
+   {
+    "label": "Fuels and lubricants imports",
+    "value": "$7,994m (up 30.8%)",
+    "asAt": "October 2026",
+    "issue": "trade",
+    "source": "ABS, International Trade in Goods, October 2026"
+   },
+   {
+    "label": "Metal ores and minerals exports",
+    "value": "Down $504m (3.7%)",
+    "asAt": "October 2026",
+    "issue": "trade",
+    "source": "ABS, International Trade in Goods, October 2026"
+   },
+   {
+    "label": "Iron ore fines exports to China",
+    "value": "Down $236m (4.5%)",
+    "asAt": "October 2026",
+    "issue": "trade",
+    "source": "ABS, International Trade in Goods, October 2026"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Balance on goods",
+    "def": "Goods exports (credits) minus goods imports (debits)."
+   },
+   {
+    "term": "Current account",
+    "def": "Records trade in goods and services plus income flows."
+   }
+  ],
+  "angle": "Quote the October figures to show a cyclical, commodity-price cause of a weaker balance on goods and services and a wider CAD.",
+  "questions": [
+   {
+    "q": "Calculate the change in Australia's balance on goods between September and October 2026.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how a rise in world oil prices affects Australia's current account.",
+    "marks": 4
+   }
+  ],
+  "note": "Monthly goods data only (services excluded); figures are seasonally adjusted and can be revised.",
+  "file": {
+   "path": "files/2026-12/2026-12-03-goods-surplus-narrows-october.pdf",
+   "label": "Topic 2 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-03-goods-surplus-narrows-october-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABS, International Trade in Goods, October 2026",
+    "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/latest-release"
+   },
+   {
+    "label": "The Bush Letter, Bigger fuel bill eats into goods trade surplus, 3 Dec 2026",
+    "url": "https://www.bushletter.com/bigger-fuel-bill-eats-into-goods-trade-surplus/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-flirting-with-recession",
+  "title": "Australia 'flirting with a potential recession' as jobs go",
+  "date": "2026-12-04",
+  "added": "2026-12-04",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A human-scale case of conflict between objectives: contractionary monetary policy aimed at inflation is raising cyclical unemployment and recession risk.",
+  "lede": "With the cash rate at 4.85% after five rises this year and unemployment at 4.9%, economists warn Australia is closer to recession than at any time since the 1990s. The Treasurer says strong business investment will prevent one.",
+  "about": {
+   "h09": [
+    "3A.7",
+    "3B.2",
+    "3B.3",
+    "3B.6"
+   ],
+   "y12": [
+    "Y1a.5",
+    "Y1b.5",
+    "Y1b.6",
+    "Y1b.10",
+    "Y1b.11"
+   ],
+   "y11": [
+    "P1e.4",
+    "P1e.5",
+    "P1e.7"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4D.3",
+    "4A.7"
+   ],
+   "y12": [
+    "Y2c.5",
+    "Y1a.14"
+   ],
+   "y11": [
+    "P3d.3"
+   ]
+  },
+  "issues": [
+   "growth",
+   "employment",
+   "rates"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "adas",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Unemployment rate",
+    "value": "4.9% (five-year high)",
+    "asAt": "October 2026",
+    "issue": "employment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Cash rate",
+    "value": "4.85% (18-year high, five rises in 2026)",
+    "asAt": "December 2026",
+    "issue": "rates",
+    "source": "ABC News"
+   },
+   {
+    "label": "New private capital investment",
+    "value": "$59.5b",
+    "asAt": "September quarter 2026",
+    "issue": "investment",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Recession",
+    "def": "Two consecutive quarters of negative real GDP growth."
+   },
+   {
+    "term": "Cyclical unemployment",
+    "def": "Job losses caused by a downturn in aggregate demand."
+   }
+  ],
+  "angle": "Use the café and retrenched engineer as cases of the costs of unemployment; quote 4.85% and 4.9%, and note investment is the one strong component of AD.",
+  "questions": [
+   {
+    "q": "Distinguish between cyclical and structural unemployment.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how contractionary monetary policy can increase the unemployment rate.",
+    "marks": 4
+   }
+  ],
+  "note": "The recession warning is one economist's opinion (David Bassanese, Betashares), not a forecast from Treasury or the RBA; GDP grew 0.3% in the September quarter.",
+  "file": {
+   "path": "files/2026-12/2026-12-04-flirting-with-recession.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-04-flirting-with-recession-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, Australia 'flirting with a potential recession' amid pressures of slowing economy, 4 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-04/australian-workers-businesses-economic-slowdown-recession/107452834"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-hunter-valley-coal-extension-2045",
+  "title": "Hunter Valley coal mine approved to keep operating until 2045",
+  "date": "2026-12-03",
+  "added": "2026-12-04",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A clear case of the trade-off between growth, jobs and exports and environmental sustainability, and of the limits of regulation when emissions occur overseas.",
+  "lede": "The federal environment regulator approved an extension of Glencore and Yancoal's Hunter Valley Operations to 2045, allowing 429 million tonnes of mostly thermal export coal. It keeps 1,500 jobs, but burning the coal would release more than 800 million tonnes of emissions.",
+  "about": {
+   "h09": [
+    "3F.1",
+    "3F.2",
+    "3F.4",
+    "4G.1"
+   ],
+   "y12": [
+    "Y1e.5",
+    "Y1e.2",
+    "Y2f.2"
+   ],
+   "y11": [
+    "P1a.5",
+    "P1a.4",
+    "P2h.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4A.7"
+   ],
+   "y12": [
+    "Y2f.8",
+    "Y1e.8"
+   ],
+   "y11": [
+    "P5a.5"
+   ]
+  },
+  "issues": [
+   "environment",
+   "employment",
+   "trade"
+  ],
+  "levers": [
+   "environmental"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Coal approved for extraction",
+    "value": "429 million tonnes",
+    "asAt": "To 2045",
+    "issue": "environment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Emissions when the coal is burned",
+    "value": "More than 800 million tonnes",
+    "asAt": "Life of the extension",
+    "issue": "environment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Jobs",
+    "value": "1,500 existing (plus 600 construction over five years)",
+    "asAt": "Dec 2026",
+    "issue": "employment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Stated net economic benefit to NSW",
+    "value": "Almost $5.7b (net present value)",
+    "asAt": "Dec 2026",
+    "issue": "growth",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Ecologically sustainable development",
+    "def": "Growth that meets present needs without reducing future generations' options."
+   },
+   {
+    "term": "Scope 3 emissions",
+    "def": "Emissions released when a firm's product is used by customers."
+   }
+  ],
+  "angle": "Weigh private benefits (jobs, export income) against social costs (emissions), then evaluate regulation: the approval conditions do little about coal burned overseas.",
+  "questions": [
+   {
+    "q": "Outline ONE private benefit and ONE social cost of the mine extension.",
+    "marks": 2
+   },
+   {
+    "q": "Explain why economic growth and environmental sustainability can conflict.",
+    "marks": 4
+   }
+  ],
+  "note": "The $5.7b benefit is the figure cited for the project, in net present value terms. Approval conditions include greenhouse gas and Scope 3 management plans.",
+  "file": {
+   "path": "files/2026-12/2026-12-03-hunter-valley-coal-extension-2045.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-03-hunter-valley-coal-extension-2045-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, Massive Hunter mine extension will allow coal extraction until 2045, 3 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-03/federal-government-approves-massive-hunter-coal-mine-extension/107456822"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-budget-update-14b-revenue-downgrade",
+  "title": "Budget update: $14b revenue downgrade and 'substantial' cuts",
+  "date": "2026-12-03",
+  "added": "2026-12-04",
+  "type": "news",
+  "outlets": [
+   "ABC News",
+   "AAP",
+   "The Sydney Morning Herald"
+  ],
+  "summary": "Separates the cyclical and structural parts of the budget: revenue falls automatically as unemployment rises while discretionary cuts aim to support the RBA against inflation.",
+  "lede": "The Treasurer says tax receipts will be $14b lower over four years than forecast in May: up $8b this year on super tax, down $22b over the following three as unemployment rises. Savings are flagged in about six areas, but deficits will still be larger.",
+  "about": {
+   "h09": [
+    "4C.1",
+    "4C.2",
+    "4B.1"
+   ],
+   "y12": [
+    "Y2b.2",
+    "Y2b.3",
+    "Y2b.5",
+    "Y2b.9",
+    "Y2b.12"
+   ],
+   "y11": [
+    "P5a.4",
+    "P5b.2",
+    "P5c.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4H.3",
+    "4A.7"
+   ],
+   "y12": [
+    "Y2b.14",
+    "Y2b.13"
+   ],
+   "y11": [
+    "P5b.4"
+   ]
+  },
+  "issues": [
+   "budget",
+   "employment",
+   "inflation"
+  ],
+  "levers": [
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Revenue over four years v May Budget",
+    "value": "Down $14b (up $8b in 2026–27, down $22b over 2027–28 to 2029–30)",
+    "asAt": "Treasurer's briefing, 2 Dec 2026",
+    "issue": "budget",
+    "source": "ABC News / AAP"
+   },
+   {
+    "label": "Personal income tax v May Budget",
+    "value": "Down $26b",
+    "asAt": "2027–28 to 2029–30",
+    "issue": "budget",
+    "source": "SMH"
+   },
+   {
+    "label": "Excise revenue v May Budget",
+    "value": "Down $3b",
+    "asAt": "Forward estimates",
+    "issue": "budget",
+    "source": "SMH"
+   },
+   {
+    "label": "Deloitte forecast deficit",
+    "value": "$26.4b (Budget: $31.5b)",
+    "asAt": "2026–27",
+    "issue": "budget",
+    "source": "Deloitte Access Economics via SMH"
+   },
+   {
+    "label": "Deloitte forecast cumulative deficits",
+    "value": "$162.1b (Budget: $122.2b)",
+    "asAt": "2026–27 to 2029–30",
+    "issue": "budget",
+    "source": "Deloitte Access Economics via SMH"
+   },
+   {
+    "label": "Deloitte forecast net debt",
+    "value": "$806.5b",
+    "asAt": "2029–30",
+    "issue": "budget",
+    "source": "Deloitte Access Economics via SMH"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Automatic stabilisers",
+    "def": "Tax and welfare changes that occur without new decisions as the cycle moves."
+   },
+   {
+    "term": "Fiscal stance",
+    "def": "Whether the budget is adding to or subtracting from demand."
+   }
+  ],
+  "angle": "Use the $26b income tax writedown as automatic stabilisers at work, then contrast with discretionary cuts intended to make the stance less expansionary.",
+  "questions": [
+   {
+    "q": "Distinguish between the cyclical and structural components of the budget outcome.",
+    "marks": 2
+   },
+   {
+    "q": "Explain why the government is cutting spending even though economic growth is slowing.",
+    "marks": 4
+   }
+  ],
+  "note": "PREVIEW: figures are from the Treasurer's briefing and Deloitte's forecasts, not the update itself. UPDATE DUE: the mid-year update, expected within about two weeks. Follows the 27 November card on promised savings. Includes a subscriber article (SMH). The SMH describes the overall writedown as $22b; ABC and AAP report $22b lower over 2027–28 to 2029–30, offset by $8b this year, for a net $14b.",
+  "file": {
+   "path": "files/2026-12/2026-12-03-budget-update-14b-revenue-downgrade.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-03-budget-update-14b-revenue-downgrade-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, Jim Chalmers to tackle 'difficult period' with big cuts in mid-year budget, 3 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-03/lower-tax-collection-sweeping-cuts-in-mid-year-budget/107456538"
+   },
+   {
+    "label": "AAP via Yahoo News, Treasurer warns of big hit to revenue in budget update, 3 Dec 2026",
+    "url": "https://au.news.yahoo.com/treasurer-warns-big-hit-revenue-163000841.html"
+   },
+   {
+    "label": "The Sydney Morning Herald (subscriber article), Short-term gain, long-term pain as budget bottom line deteriorates, 3 Dec 2026",
+    "url": "https://www.smh.com.au/politics/federal/short-term-gain-long-term-pain-as-budget-bottom-line-deteriorates-20261203-p61jb3.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-apra-eases-bank-capital-rules",
+  "title": "APRA eases bank capital rules for business and housing development loans",
+  "date": "2026-12-02",
+  "added": "2026-12-04",
+  "type": "news",
+  "outlets": [
+   "APRA"
+  ],
+  "summary": "A current financial-sector microeconomic reform: lower capital requirements cut banks' cost of lending to lift investment and housing supply, traded off against stability.",
+  "lede": "APRA will let banks hold less capital against some lower-risk corporate, infrastructure and residential development loans from 1 April 2027, expecting moderately lower capital requirements overall while keeping banks 'unquestionably strong'.",
+  "about": {
+   "h09": [
+    "4E.1",
+    "4E.2",
+    "4E.3"
+   ],
+   "y12": [
+    "Y2d.1",
+    "Y2d.4"
+   ],
+   "y11": [
+    "P4a.1",
+    "P4a.2",
+    "P5a.5"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [
+    "Y2d.2"
+   ],
+   "y11": [
+    "P4c.5"
+   ]
+  },
+  "issues": [
+   "housing",
+   "investment"
+  ],
+  "levers": [
+   "micro"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Start date of revised capital rules",
+    "value": "1 April 2027",
+    "asAt": "Announced 2 Dec 2026",
+    "issue": "investment",
+    "source": "APRA"
+   },
+   {
+    "label": "Pre-sales needed for the lower risk weight on residential development loans above $5m",
+    "value": "50% of debt (was 100%)",
+    "asAt": "From 1 April 2027",
+    "issue": "housing",
+    "source": "APRA"
+   },
+   {
+    "label": "Maximum debt-to-development-cost ratio",
+    "value": "80% (was 75%)",
+    "asAt": "From 1 April 2027",
+    "issue": "housing",
+    "source": "APRA"
+   },
+   {
+    "label": "Risk weight for high-quality unrated corporates",
+    "value": "65%",
+    "asAt": "From 1 April 2027",
+    "issue": "investment",
+    "source": "APRA"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Bank capital",
+    "def": "Shareholders' funds a bank must hold to absorb losses on its loans."
+   },
+   {
+    "term": "Risk weight",
+    "def": "The share of a loan's value counted when setting required capital."
+   }
+  ],
+  "angle": "Use as a supply-side reform: cheaper lending should raise investment and housing supply; evaluate with the time lag and the trade-off with financial stability.",
+  "questions": [
+   {
+    "q": "Outline the role of APRA in the Australian financial system.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how lower bank capital requirements could increase aggregate supply over time.",
+    "marks": 4
+   }
+  ],
+  "note": "Not yet in force: the revised standards start 1 April 2027. The effect on lending is APRA's expectation, not a measured result.",
+  "file": {
+   "path": "files/2026-12/2026-12-02-apra-eases-bank-capital-rules.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-02-apra-eases-bank-capital-rules-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "APRA, Getting the balance right on financial resilience: credit risk capital, 2 Dec 2026",
+    "url": "https://www.apra.gov.au/news-and-publications/getting-balance-right-financial-resilience-credit-risk-capital"
    }
   ]
  }
