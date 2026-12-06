@@ -4494,7 +4494,11 @@
    {
     "label": "Malay Mail, US tariffs on China could hit 45pc, 3 Dec 2026",
     "url": "https://malaymail.com/news/money/2026/12/03/us-tariffs-on-china-could-hit-45pc-trade-chief-says-and-beijing-is-not-happy/245779"
-   }
+   },
+   [
+    "AP via North State Journal, China and US trading partners hit back, 5 Dec 2026",
+    "https://nsjonline.com/article/2026/12/china-us-trading-partners-tariff-plans/"
+   ]
   ],
   "file": {
    "path": "files/2026-11/2026-11-27-us-excess-capacity-tariffs-14-economies.pdf",
@@ -4520,7 +4524,7 @@
     "marks": 4
    }
   ],
-  "note": "PROPOSED, not in force; China called overcapacity a 'false issue' and the EU rejected the premise. Replaces the 25 November card on the same announcement. NOTE a discrepancy: the 25 November digest reported US shares falling sharply (Nasdaq -3.9%, S&P 500 -2.8%), while this digest says the Nasdaq ended 0.6% lower after an early fall of more than 4%; check the sources. This digest also says Australia 'still faces the separate 12.5% tariff the US imposed in July': that figure has been reported elsewhere as the Philippines' rate (July tariffs of 10-12.5% on 60 economies), so check before quoting. UPDATE DUE: final rates and start date; G20 meetings in mid-December. UPDATE 30 Nov 2026: weekend reports add that the US–China truce was extended to 10 January 2027 and the duties are expected to start early next year; sources disagree on whether they add to or largely replace July's 10–12.5% tariffs, and SCMP gives Malaysia's cap as 18%, not 19%. Year 11 version added. UPDATE 1 Dec 2026: Fortune reports Asian markets rallied on 30 November as Vietnam, India and Japan negotiate lower rates; Vietnam says its talks are essentially concluded. Written comments to the USTR close 5 January 2027. Fortune gives Vietnam's rate as up to 35% (20% with a deal), where Al Jazeera gave a proposed 20%; final rates are still unpublished. UPDATE 3 Dec 2026: on 1 December ICC secretary-general John Denton told Reuters the proposals were unlikely to spark a trade war and that China had not retaliated so far; an ICC–Oxford Economics analysis puts the cost of trade uncertainty at about US$300b a year. SmartCompany reports the tariffs are unlikely to start before 25 January 2027. New one-page summaries (3 Dec) are in the topic folders; the card keeps its earlier PDFs. UPDATE 4 Dec 2026: on 2 December USTR Jamieson Greer said the average tariff on China is about 25% and the proposed 20 points would make it 'maybe' 45% all in; China's commerce ministry said it opposes the move and reserves the right to respond. Second-hand wire report, still a proposal. New one-page summaries (4 Dec) are in the topic folders; the card keeps its earlier PDFs.",
+  "note": "PROPOSED, not in force; China called overcapacity a 'false issue' and the EU rejected the premise. Replaces the 25 November card on the same announcement. NOTE a discrepancy: the 25 November digest reported US shares falling sharply (Nasdaq -3.9%, S&P 500 -2.8%), while this digest says the Nasdaq ended 0.6% lower after an early fall of more than 4%; check the sources. This digest also says Australia 'still faces the separate 12.5% tariff the US imposed in July': that figure has been reported elsewhere as the Philippines' rate (July tariffs of 10-12.5% on 60 economies), so check before quoting. UPDATE DUE: final rates and start date; G20 meetings in mid-December. UPDATE 30 Nov 2026: weekend reports add that the US–China truce was extended to 10 January 2027 and the duties are expected to start early next year; sources disagree on whether they add to or largely replace July's 10–12.5% tariffs, and SCMP gives Malaysia's cap as 18%, not 19%. Year 11 version added. UPDATE 1 Dec 2026: Fortune reports Asian markets rallied on 30 November as Vietnam, India and Japan negotiate lower rates; Vietnam says its talks are essentially concluded. Written comments to the USTR close 5 January 2027. Fortune gives Vietnam's rate as up to 35% (20% with a deal), where Al Jazeera gave a proposed 20%; final rates are still unpublished. UPDATE 3 Dec 2026: on 1 December ICC secretary-general John Denton told Reuters the proposals were unlikely to spark a trade war and that China had not retaliated so far; an ICC–Oxford Economics analysis puts the cost of trade uncertainty at about US$300b a year. SmartCompany reports the tariffs are unlikely to start before 25 January 2027. New one-page summaries (3 Dec) are in the topic folders; the card keeps its earlier PDFs. UPDATE 4 Dec 2026: on 2 December USTR Jamieson Greer said the average tariff on China is about 25% and the proposed 20 points would make it 'maybe' 45% all in; China's commerce ministry said it opposes the move and reserves the right to respond. Second-hand wire report, still a proposal. New one-page summaries (4 Dec) are in the topic folders; the card keeps its earlier PDFs. UPDATE 7 Dec 2026: AP (5 December) reports China, Japan, Singapore, Malaysia and the EU rejecting the overcapacity claim; Japan protested to Washington and Thailand said its proposed cap of 18% was better than expected. AP gives China 20% (possibly 40%), Vietnam up to 35%, Singapore up to 20%, Japan up to 15% and the EU potentially 15%. Capital Economics says the tariffs mostly replace forced-labour tariffs announced in July and may keep US goods inflation firm. New one-page summaries (7 Dec) are in the topic folders; the card keeps its earlier PDFs.",
   "added": "2026-11-27",
   "file11": {
    "path": "files/2026-11/2026-11-27-us-excess-capacity-tariffs-14-economies-year11.pdf",
@@ -45725,6 +45729,20 @@
     "asAt": "Sept qtr 2026",
     "issue": "growth",
     "source": "ABS National Accounts"
+   },
+   {
+    "label": "Household saving ratio",
+    "value": "5.1%",
+    "asAt": "Sept qtr 2026",
+    "issue": "growth",
+    "source": "ABS National Accounts via SMH"
+   },
+   {
+    "label": "Imports of automated data-processing equipment, quarterly change",
+    "value": "+84%",
+    "asAt": "Sept qtr 2026",
+    "issue": "trade",
+    "source": "ABS National Accounts via SMH"
    }
   ],
   "terms": [
@@ -45751,7 +45769,7 @@
     "marks": 2
    }
   ],
-  "note": "Analysis of the 2 December National Accounts; the headline figures are on the card 2026-12-02-gdp-grows-0-3-september-quarter. Read through The National Tribune's republication of The Conversation article. The view that 4.85% may be the cash rate peak is the author's opinion.",
+  "note": "Analysis of the 2 December National Accounts; the headline figures are on the card 2026-12-02-gdp-grows-0-3-september-quarter. Read through The National Tribune's republication of The Conversation article. The view that 4.85% may be the cash rate peak is the author's opinion. UPDATE 7 Dec 2026: an SMH explainer (Millie Muroi, 4 December, subscriber article) covers the same point and adds that business investment is about 13% of GDP, discretionary spending fell 0.1%, the saving ratio is 5.1% and GDP per person was flat. New one-page summaries (7 Dec) are in the topic folders; the card keeps its earlier PDFs.",
   "angle": "Use to show that AD = C + I + G + (X − M) must be read as a whole: a rise in I can be offset by M. Also evidence of weak household demand despite inflation above target.",
   "file": {
    "path": "files/2026-12/2026-12-02-data-centre-imports-offset-investment.pdf",
@@ -45771,6 +45789,10 @@
    {
     "label": "ABS, Australian economy grew 0.3% in the September quarter, 2 Dec 2026",
     "url": "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter"
+   },
+   {
+    "label": "SMH (subscriber article), We're being kept afloat by AI, 4 Dec 2026",
+    "url": "https://www.smh.com.au/business/the-economy/we-re-being-kept-afloat-by-ai-and-it-s-a-gamble-20261204-p61jf2.html"
    }
   ]
  },
@@ -46691,6 +46713,13 @@
     "asAt": "2029–30",
     "issue": "budget",
     "source": "Deloitte Access Economics via SMH"
+   },
+   {
+    "label": "Savings measures flagged for MYEFO",
+    "value": "100+ (about six over $1b each)",
+    "asAt": "6 Dec 2026, before release",
+    "issue": "budget",
+    "source": "Treasurer via The Indian Sun"
    }
   ],
   "terms": [
@@ -46714,7 +46743,7 @@
     "marks": 4
    }
   ],
-  "note": "PREVIEW: figures are from the Treasurer's briefing and Deloitte's forecasts, not the update itself. UPDATE DUE: the mid-year update, expected within about two weeks. Follows the 27 November card on promised savings. Includes a subscriber article (SMH). The SMH describes the overall writedown as $22b; ABC and AAP report $22b lower over 2027–28 to 2029–30, offset by $8b this year, for a net $14b.",
+  "note": "PREVIEW: figures are from the Treasurer's briefing and Deloitte's forecasts, not the update itself. UPDATE DUE: the mid-year update, expected within about two weeks. Follows the 27 November card on promised savings. Includes a subscriber article (SMH). The SMH describes the overall writedown as $22b; ABC and AAP report $22b lower over 2027–28 to 2029–30, offset by $8b this year, for a net $14b. UPDATE 7 Dec 2026: the update is now set for Friday 11 December. On 6 December the Treasurer said it holds more than 100 savings measures, about half a dozen worth over $1b each (no total given), and would be the third straight update with net savings (Sky News interview, reported by The Indian Sun). Still a PREVIEW: add the MYEFO figures on 11 December. New one-page summaries (7 Dec) are in the topic folders; the card keeps its earlier PDFs.",
   "file": {
    "path": "files/2026-12/2026-12-03-budget-update-14b-revenue-downgrade.pdf",
    "label": "Topic 4 news summary",
@@ -46737,6 +46766,10 @@
    {
     "label": "The Sydney Morning Herald (subscriber article), Short-term gain, long-term pain as budget bottom line deteriorates, 3 Dec 2026",
     "url": "https://www.smh.com.au/politics/federal/short-term-gain-long-term-pain-as-budget-bottom-line-deteriorates-20261203-p61jb3.html"
+   },
+   {
+    "label": "The Indian Sun, Chalmers flags billions in budget savings, 6 Dec 2026",
+    "url": "https://www.theindiansun.com.au/2026/12/06/chalmers-flags-billions-in-budget-savings/"
    }
   ]
  },
@@ -46852,6 +46885,1361 @@
    {
     "label": "APRA, Getting the balance right on financial resilience: credit risk capital, 2 Dec 2026",
     "url": "https://www.apra.gov.au/news-and-publications/getting-balance-right-financial-resilience-credit-risk-capital"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-oecd-lifts-2026-growth-forecast",
+  "title": "OECD lifts 2026 global growth forecast to 3.2%",
+  "date": "2026-12-04",
+  "added": "2026-12-07",
+  "type": "news",
+  "outlets": [
+   "OECD",
+   "FinanceInTime"
+  ],
+  "summary": "Current forecasts for the international business cycle (world 3.2%, US 2.5%, China 4.6% in 2026) and the main global risks.",
+  "lede": "The OECD's December Economic Outlook raised its forecast for world growth in 2026 to 3.2%, but warned that energy prices, an AI-driven market correction and stretched government budgets could still derail the global economy.",
+  "about": {
+   "h09": [
+    "1A.8",
+    "1B.2",
+    "1A.2"
+   ],
+   "y12": [
+    "Y3e.3"
+   ],
+   "y11": [
+    "P1a.7",
+    "P1a.8"
+   ]
+  },
+  "also": {
+   "h09": [
+    "1D.9"
+   ],
+   "y12": [
+    "Y3e.1"
+   ],
+   "y11": [
+    "P1e.4"
+   ]
+  },
+  "issues": [
+   "global",
+   "growth",
+   "inflation"
+  ],
+  "levers": [
+   "global"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "World GDP growth forecast",
+    "value": "3.2% (was 2.9% in September)",
+    "asAt": "2026 forecast, Dec 2026",
+    "issue": "global",
+    "source": "OECD via FinanceInTime"
+   },
+   {
+    "label": "World GDP growth forecast",
+    "value": "3.3%",
+    "asAt": "2027 and 2028 forecast",
+    "issue": "global",
+    "source": "OECD via FinanceInTime"
+   },
+   {
+    "label": "China GDP growth forecast",
+    "value": "4.6% (4.3% in 2027)",
+    "asAt": "2026 forecast",
+    "issue": "global",
+    "source": "OECD via FinanceInTime"
+   },
+   {
+    "label": "US GDP growth forecast",
+    "value": "2.5%",
+    "asAt": "2026 forecast",
+    "issue": "global",
+    "source": "OECD via FinanceInTime"
+   },
+   {
+    "label": "G20 inflation forecast",
+    "value": "3.9% (3.7% in 2027)",
+    "asAt": "2026 forecast",
+    "issue": "inflation",
+    "source": "OECD via FinanceInTime"
+   }
+  ],
+  "terms": [
+   {
+    "term": "OECD",
+    "def": "Forum of mostly advanced economies that publishes forecasts and policy advice."
+   },
+   {
+    "term": "International business cycle",
+    "def": "Fluctuations in world output that economies tend to share."
+   },
+   {
+    "term": "Downside risk",
+    "def": "An event that would make outcomes worse than forecast."
+   }
+  ],
+  "angle": "Quote the 3.2% forecast as the current state of the international business cycle, and the gap between the US, China and the euro area. The risks show how shocks transmit between economies through energy, finance and trade.",
+  "questions": [
+   {
+    "q": "Define the term 'international business cycle'.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how slower growth in China could affect the Australian economy.",
+    "marks": 4
+   }
+  ],
+  "note": "FORECAST. Figures are as reported by FinanceInTime; the OECD page opened did not show the numbers, so check the report before quoting. No Australian projection was retrieved. The new US tariff proposals are not in the projections.",
+  "file": {
+   "path": "files/2026-12/2026-12-04-oecd-lifts-2026-growth-forecast.pdf",
+   "label": "Topic 1 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-04-oecd-lifts-2026-growth-forecast-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "OECD Economic Outlook, Volume 2026 Issue 2",
+    "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef.html"
+   },
+   {
+    "label": "FinanceInTime report, 4 Dec 2026",
+    "url": "https://financeintime.com/news/2026/12/04/oecd-lifts-2026-world-growth-forecast-to-3-2-pct-but-warns-its-buffers-are"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-us-payrolls-fall-november",
+  "title": "US loses 6,000 jobs in November, but a rate rise is still expected",
+  "date": "2026-12-04",
+  "added": "2026-12-07",
+  "type": "news",
+  "outlets": [
+   "Axios"
+  ],
+  "summary": "A central bank tightening into a weakening labour market: US jobs fell in November but a Fed rate rise is still expected.",
+  "lede": "US employers cut 6,000 jobs in November when a gain of about 90,000 was expected, yet the Federal Reserve is still expected to raise interest rates this week because inflation remains above target.",
+  "about": {
+   "h09": [
+    "1A.8"
+   ],
+   "y12": [
+    "Y3e.3"
+   ],
+   "y11": [
+    "P3d.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3B.1"
+   ],
+   "y12": [
+    "Y1b.9"
+   ],
+   "y11": [
+    "P3b.1"
+   ]
+  },
+  "issues": [
+   "global",
+   "employment",
+   "rates"
+  ],
+  "levers": [
+   "monetary",
+   "global"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "US non-farm payrolls, monthly change",
+    "value": "–6,000 (about +90,000 expected)",
+    "asAt": "November 2026",
+    "issue": "employment",
+    "source": "Axios"
+   },
+   {
+    "label": "US unemployment rate",
+    "value": "4.0%",
+    "asAt": "November 2026",
+    "issue": "employment",
+    "source": "Axios"
+   },
+   {
+    "label": "US average hourly earnings, annual growth",
+    "value": "3% (slowest since 2021)",
+    "asAt": "November 2026",
+    "issue": "employment",
+    "source": "Axios"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Non-farm payrolls",
+    "def": "Monthly count of US jobs outside agriculture."
+   },
+   {
+    "term": "Participation rate",
+    "def": "Share of the working-age population in the labour force."
+   },
+   {
+    "term": "Federal Reserve",
+    "def": "The central bank of the United States."
+   }
+  ],
+  "angle": "An example of a central bank tightening despite a weakening labour market because inflation is the priority – the same conflict of objectives facing the RBA. Also shows why the unemployment rate can mislead when participation falls.",
+  "questions": [
+   {
+    "q": "Explain why the unemployment rate can stay low even when jobs are being lost.",
+    "marks": 3
+   },
+   {
+    "q": "Explain how higher US interest rates could affect the Australian economy.",
+    "marks": 4
+   }
+  ],
+  "note": "The Fed decision is due this week (US time): add the result. Axios does not give the current federal funds rate. Another report said unemployment 'edged up' to 4.0%; Axios says it ticked down.",
+  "file": {
+   "path": "files/2026-12/2026-12-04-us-payrolls-fall-november.pdf",
+   "label": "Topic 1 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-04-us-payrolls-fall-november-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "Axios, 4 Dec 2026",
+    "url": "https://www.axios.com/2026/12/04/payrolls-fed-rates-inflation-immigration"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-critical-minerals-deal-one-year-on",
+  "title": "Critical minerals: a year after the US deal, little money has flowed",
+  "date": "2026-12-04",
+  "added": "2026-12-07",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "Evidence on the limits of industry policy: Australia has a comparative advantage in mining but processing costs are double China's, so little promised finance has turned into projects.",
+  "lede": "One year after Australia and the US signed a critical minerals deal, governments have offered more than $6 billion in conditional finance, but little has been delivered and high local costs keep most projects on the drawing board.",
+  "about": {
+   "h09": [
+    "2A.1",
+    "2D.1",
+    "2D.3"
+   ],
+   "y12": [
+    "Y3a.6",
+    "Y3a.16",
+    "Y3e.3"
+   ],
+   "y11": [
+    "P6a.2",
+    "P6b.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "1A.5",
+    "2A.2"
+   ],
+   "y12": [
+    "Y3b.1",
+    "Y3a.1"
+   ],
+   "y11": [
+    "P6a.1",
+    "P6b.2"
+   ]
+  },
+  "issues": [
+   "trade",
+   "investment",
+   "global"
+  ],
+  "levers": [
+   "trade",
+   "micro"
+  ],
+  "diagrams": [
+   "flow",
+   "chart"
+  ],
+  "figures": [
+   {
+    "label": "Conditional finance offered for critical minerals (Australia and US)",
+    "value": "$6b+ (under $1b delivered, analyst estimate)",
+    "asAt": "Dec 2026",
+    "issue": "investment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Austrade-promoted mining projects producing or under construction",
+    "value": "6 of 58",
+    "asAt": "Dec 2026",
+    "issue": "investment",
+    "source": "Austrade via ABC News"
+   },
+   {
+    "label": "Critical minerals strategic reserve",
+    "value": "$1.2b",
+    "asAt": "Dec 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "Mining's share of export earnings",
+    "value": "almost 60%",
+    "asAt": "2026",
+    "issue": "trade",
+    "source": "Minerals Council via ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Critical minerals",
+    "def": "Minerals vital to technology and defence with supply at risk."
+   },
+   {
+    "term": "Value adding",
+    "def": "Processing a raw material into a higher-value product."
+   },
+   {
+    "term": "Comparative advantage",
+    "def": "Producing a good at a lower opportunity cost than others."
+   }
+  ],
+  "angle": "Use to evaluate industry policy: Australia has a comparative advantage in mining but not processing, so subsidies and a price-floor-style reserve are being used to change the composition of exports and reduce reliance on China.",
+  "questions": [
+   {
+    "q": "Outline ONE reason Australia exports most minerals unprocessed.",
+    "marks": 2
+   },
+   {
+    "q": "Analyse the costs and benefits of government assistance for critical minerals processing.",
+    "marks": 5
+   }
+  ],
+  "note": "The 'less than $1b delivered' figure is one analyst's estimate (Marina Zhang). Finance offered is conditional, mostly letters of interest.",
+  "file": {
+   "path": "files/2026-12/2026-12-04-critical-minerals-deal-one-year-on.pdf",
+   "label": "Topic 2 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-04-critical-minerals-deal-one-year-on-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, 4 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-04/australia-us-critical-minerals-deal-one-year-high-costs-funding/107349190"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-iron-ore-up-brent-down-week",
+  "title": "Iron ore edges up and Brent falls as the goods surplus narrows",
+  "date": "2026-12-05",
+  "added": "2026-12-07",
+  "type": "news",
+  "outlets": [
+   "Sharetrader",
+   "ABS"
+  ],
+  "summary": "Weekly commodity prices for the terms of trade: iron ore up, oil down, after dearer fuel nearly halved October's goods surplus.",
+  "lede": "Iron ore rose 1.7% last week while Brent crude fell 4%, a small relief for Australia's terms of trade after ABS figures showed a jump in the fuel import bill nearly halved October's goods surplus.",
+  "about": {
+   "h09": [
+    "2A.1",
+    "2B.1",
+    "2B.4"
+   ],
+   "y12": [
+    "Y1a.7",
+    "Y3e.1"
+   ],
+   "y11": [
+    "P6a.2",
+    "P6a.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3D.2"
+   ],
+   "y12": [
+    "Y3e.3"
+   ],
+   "y11": [
+    "P6d.1"
+   ]
+  },
+  "issues": [
+   "trade",
+   "global"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Iron ore price",
+    "value": "US$92.20/t (+1.7% on the week)",
+    "asAt": "week to 5 Dec 2026",
+    "issue": "trade",
+    "source": "Sharetrader"
+   },
+   {
+    "label": "Brent crude price",
+    "value": "US$91.63/bbl (–4.0% on the week)",
+    "asAt": "week to 5 Dec 2026",
+    "issue": "global",
+    "source": "Sharetrader"
+   },
+   {
+    "label": "Gold price",
+    "value": "US$3,783.30/oz (+3.9% on the week)",
+    "asAt": "week to 5 Dec 2026",
+    "issue": "global",
+    "source": "Sharetrader"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Terms of trade",
+    "def": "Export price index divided by import price index, times 100."
+   },
+   {
+    "term": "Balance on goods",
+    "def": "Value of goods exports minus goods imports."
+   },
+   {
+    "term": "Commodity",
+    "def": "A raw material traded in bulk, such as iron ore or oil."
+   }
+  ],
+  "angle": "Pair the two prices: iron ore is Australia's largest export and oil a major import, so a rise in one and a fall in the other both improve the terms of trade. October's data show the reverse effect of dear fuel on the balance on goods.",
+  "questions": [
+   {
+    "q": "Calculate the change in Australia's goods balance between September and October 2026.",
+    "marks": 1
+   },
+   {
+    "q": "Explain how a fall in the oil price affects Australia's terms of trade and balance on goods.",
+    "marks": 4
+   }
+  ],
+  "note": "Prices are from a market wrap, not an official series. The goods balance figures repeat the card 2026-12-03-goods-surplus-narrows-october.",
+  "file": {
+   "path": "files/2026-12/2026-12-05-iron-ore-up-brent-down-week.pdf",
+   "label": "Topic 2 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-05-iron-ore-up-brent-down-week-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "Sharetrader, the week in commodities, 5 Dec 2026",
+    "url": "https://sharetrader.com.au/news/2026-12-05-gold-and-silver-extend-rebound-after-us-payrolls-fall-while-brent-retreats-the-week-in-commodities"
+   },
+   {
+    "label": "ABS, International Trade in Goods, October 2026",
+    "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/latest-release"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-filled-jobs-fall-september-quarter",
+  "title": "Biggest quarterly fall in jobs since the pandemic",
+  "date": "2026-12-04",
+  "added": "2026-12-07",
+  "type": "news",
+  "outlets": [
+   "AFR",
+   "ABS"
+  ],
+  "summary": "Evidence that contractionary monetary policy is reaching the labour market: the largest quarterly fall in filled jobs in five years, led by retail.",
+  "lede": "The number of filled jobs fell 0.4% in the September quarter, the largest drop in five years, as five interest rate rises slowed private-sector hiring. Economists expect the labour market to weaken further.",
+  "about": {
+   "h09": [
+    "3B.2",
+    "3B.3",
+    "4D.3"
+   ],
+   "y12": [
+    "Y1b.6",
+    "Y1b.11",
+    "Y2c.5"
+   ],
+   "y11": [
+    "P3d.3",
+    "P1e.5"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3B.1",
+    "4H.1"
+   ],
+   "y12": [
+    "Y1b.5",
+    "Y1a.13"
+   ],
+   "y11": [
+    "P1e.7"
+   ]
+  },
+  "issues": [
+   "employment",
+   "rates"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "adas",
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Filled jobs, quarterly change",
+    "value": "–0.4% (largest fall in five years)",
+    "asAt": "Sept qtr 2026",
+    "issue": "employment",
+    "source": "ABS Labour Account via AFR"
+   },
+   {
+    "label": "Private sector jobs lost",
+    "value": "64,100 (public sector 12,000)",
+    "asAt": "Sept qtr 2026",
+    "issue": "employment",
+    "source": "ABS Labour Account via AFR"
+   },
+   {
+    "label": "Retail jobs lost",
+    "value": "more than 22,000",
+    "asAt": "Sept qtr 2026",
+    "issue": "employment",
+    "source": "ANZ via AFR"
+   },
+   {
+    "label": "Hours worked, quarterly change",
+    "value": "–0.6% (+1.3% over the year)",
+    "asAt": "Sept qtr 2026",
+    "issue": "employment",
+    "source": "ABS Labour Account via AFR"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Cyclical unemployment",
+    "def": "Unemployment caused by a downturn in aggregate demand."
+   },
+   {
+    "term": "Filled jobs",
+    "def": "Positions occupied by an employee when the data were collected."
+   },
+   {
+    "term": "Derived demand",
+    "def": "Demand for labour depends on demand for what it produces."
+   }
+  ],
+  "angle": "Evidence that contractionary monetary policy is now working through the labour market. Use the retail figure to show discretionary industries are hit first, and the hours figure to show underemployment rises before unemployment.",
+  "questions": [
+   {
+    "q": "Distinguish between cyclical and structural unemployment.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how contractionary monetary policy can lead to a rise in unemployment.",
+    "marks": 4
+   }
+  ],
+  "note": "Subscriber article (AFR). Figures are from the ABS Labour Account as reported by the AFR; the ABS release itself was not opened.",
+  "file": {
+   "path": "files/2026-12/2026-12-04-filled-jobs-fall-september-quarter.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-04-filled-jobs-fall-september-quarter-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "AFR (subscriber article), 4 Dec 2026",
+    "url": "https://www.afr.com/policy/economy/economy-sheds-most-jobs-since-pandemic-as-slowdown-looms-20261204-p61juk"
+   },
+   {
+    "label": "ABS, Labour Account Australia",
+    "url": "https://www.abs.gov.au/statistics/labour/labour-accounts/labour-account-australia/latest-release"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-housing-no-v-shaped-recovery",
+  "title": "Housing: economists expect no 'V-shaped' recovery",
+  "date": "2026-12-07",
+  "added": "2026-12-07",
+  "type": "news",
+  "outlets": [
+   "SMH"
+  ],
+  "summary": "Why falling house prices may not rebound: shallow rate cuts, smaller investor tax breaks and slower migration, with gains for affordability and losses for household wealth.",
+  "lede": "With home values down 8.5% from their peak, economists expect prices to steady in mid-to-late 2027 but not rebound strongly, because rate cuts will be shallow, investor tax breaks have been wound back and migration is slowing.",
+  "about": {
+   "h09": [
+    "3E.4",
+    "4D.3",
+    "4C.2"
+   ],
+   "y12": [
+    "Y2c.5",
+    "Y1d.5"
+   ],
+   "y11": [
+    "P4c.7",
+    "P4c.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3E.5"
+   ],
+   "y12": [
+    "Y1d.6",
+    "Y2b.10"
+   ],
+   "y11": [
+    "P2b.4",
+    "P2d.1"
+   ]
+  },
+  "issues": [
+   "housing",
+   "rates",
+   "inequality"
+  ],
+  "levers": [
+   "monetary",
+   "fiscal"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Home values, fall from peak",
+    "value": "8.5% (largest in 40+ years)",
+    "asAt": "November 2026",
+    "issue": "housing",
+    "source": "Cotality via SMH"
+   },
+   {
+    "label": "CBA forecast peak-to-trough fall in home prices",
+    "value": "about 14%",
+    "asAt": "forecast, Dec 2026",
+    "issue": "housing",
+    "source": "CBA via SMH"
+   },
+   {
+    "label": "Share of pre-tax income to buy a typical dwelling",
+    "value": "about 22.5% if prices fall 14% (now 25%+)",
+    "asAt": "forecast, Dec 2026",
+    "issue": "housing",
+    "source": "CBA via SMH"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Wealth effect",
+    "def": "Households spend less when the value of their assets falls."
+   },
+   {
+    "term": "Housing affordability",
+    "def": "The share of income needed to buy or rent a home."
+   },
+   {
+    "term": "Negative gearing",
+    "def": "Deducting rental losses from other taxable income."
+   }
+  ],
+  "angle": "Use to show monetary and fiscal policy working together on one market, and the trade-off: falling prices improve affordability and wealth distribution for buyers but reduce household wealth and construction activity.",
+  "questions": [
+   {
+    "q": "Outline TWO factors that have reduced demand for housing in 2026.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how falling house prices can affect consumption in the economy.",
+    "marks": 4
+   }
+  ],
+  "note": "Subscriber article and OPINION (Clancy Yeates). Forecasts, not outcomes. CBA's fall is given here as about 14%; the ABC reported 15% on 4 December.",
+  "file": {
+   "path": "files/2026-12/2026-12-07-housing-no-v-shaped-recovery.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-07-housing-no-v-shaped-recovery-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "SMH (subscriber article, opinion), 7 Dec 2026",
+    "url": "https://www.smh.com.au/business/the-economy/housing-won-t-have-a-v-shaped-recovery-and-that-s-ok-20261207-p61jq5.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-rba-december-hold-expected",
+  "title": "RBA expected to hold the cash rate at 4.85% on Tuesday",
+  "date": "2026-12-04",
+  "added": "2026-12-07",
+  "type": "news",
+  "outlets": [
+   "Finder",
+   "Yahoo Finance"
+  ],
+  "summary": "The case for holding the cash rate with inflation above target: time lags and the conflict between price stability and full employment.",
+  "lede": "Almost every economist surveyed expects the RBA to leave the cash rate at 4.85% at its final meeting of 2026 on 8 December, even with inflation at 4.9%, as growth slows and unemployment rises.",
+  "about": {
+   "h09": [
+    "4D.2",
+    "4D.3",
+    "4H.1",
+    "4A.7"
+   ],
+   "y12": [
+    "Y2c.4",
+    "Y2c.5",
+    "Y2c.8",
+    "Y2a.2"
+   ],
+   "y11": [
+    "P4c.3",
+    "P4a.2"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3C.2"
+   ],
+   "y12": [
+    "Y1c.8"
+   ],
+   "y11": [
+    "P4c.7",
+    "P1a.4"
+   ]
+  },
+  "issues": [
+   "rates",
+   "inflation"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Cash rate",
+    "value": "4.85% (five rises in 2026)",
+    "asAt": "before the 8 Dec 2026 decision",
+    "issue": "rates",
+    "source": "Finder"
+   },
+   {
+    "label": "Experts expecting a December hold",
+    "value": "95% (35 of 37)",
+    "asAt": "survey, 4 Dec 2026",
+    "issue": "rates",
+    "source": "Finder RBA Survey"
+   },
+   {
+    "label": "Extra monthly repayment on the average loan since January",
+    "value": "$542 ($735,639 loan)",
+    "asAt": "Dec 2026",
+    "issue": "rates",
+    "source": "Finder"
+   },
+   {
+    "label": "Annual CPI inflation",
+    "value": "4.9%",
+    "asAt": "October 2026",
+    "issue": "inflation",
+    "source": "Finder"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Cash rate",
+    "def": "Interest rate on overnight loans between banks, set by the RBA."
+   },
+   {
+    "term": "Real interest rate",
+    "def": "Nominal interest rate minus the inflation rate."
+   },
+   {
+    "term": "Time lag",
+    "def": "Delay between a policy change and its effect."
+   }
+  ],
+  "angle": "Shows the conflict between price stability and full employment: inflation of 4.9% argues for tightening, rising unemployment for a pause. Use the time lags in the transmission mechanism to justify holding while earlier rises take effect.",
+  "questions": [
+   {
+    "q": "Calculate the real cash rate when the cash rate is 4.85% and inflation is 4.9%.",
+    "marks": 1
+   },
+   {
+    "q": "Explain why the RBA might hold the cash rate even though inflation is above its target.",
+    "marks": 4
+   }
+  ],
+  "note": "PREVIEW of the 8 December decision. UPDATE DUE: add the decision and statement. Survey of 37 panellists; repayment figures are Finder's estimates.",
+  "file": {
+   "path": "files/2026-12/2026-12-04-rba-december-hold-expected.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-04-rba-december-hold-expected-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "Finder RBA Survey, 4 Dec 2026",
+    "url": "https://www.finder.com.au/news/finders-rba-survey-4-dec-2026"
+   },
+   {
+    "label": "Yahoo Finance, 6 Dec 2026",
+    "url": "https://au.finance.yahoo.com/news/aussie-households-warned-of-fundamental-problem-as-borrowers-await-final-rba-decision-of-2026-050000813.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-ceos-urge-spending-cuts",
+  "title": "Top CEOs urge spending cuts and prepare to cut their own costs",
+  "date": "2026-12-05",
+  "added": "2026-12-07",
+  "type": "news",
+  "outlets": [
+   "AFR"
+  ],
+  "summary": "A business view of the policy mix: chief executives argue government spending adds to demand and inflation, while firms respond to cost pressure with automation.",
+  "lede": "More than 60 chief executives told the AFR's annual poll that the federal government must cut spending to ease inflation and lift productivity, while their own firms cut costs and automate to protect profits.",
+  "about": {
+   "h09": [
+    "4C.2",
+    "4E.1",
+    "4H.3"
+   ],
+   "y12": [
+    "Y2b.13",
+    "Y2g.1",
+    "Y2d.1"
+   ],
+   "y11": [
+    "P3c.5",
+    "P3d.3",
+    "P3c.2"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4A.7",
+    "3C.3"
+   ],
+   "y12": [
+    "Y2b.14",
+    "Y1c.4"
+   ],
+   "y11": [
+    "P5c.3"
+   ]
+  },
+  "issues": [
+   "budget",
+   "inflation",
+   "productivity"
+  ],
+  "levers": [
+   "fiscal",
+   "micro"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Net debt forecast",
+    "value": "23.4% of GDP (about 1.5 points above official forecasts)",
+    "asAt": "forecast, Dec 2026",
+    "issue": "budget",
+    "source": "Deloitte Access Economics via AFR"
+   },
+   {
+    "label": "NDIS cost growth",
+    "value": "nearly 10%",
+    "asAt": "year to Sept 2026",
+    "issue": "budget",
+    "source": "CBA chief executive via AFR"
+   },
+   {
+    "label": "Virgin Australia cost savings target",
+    "value": "$350m",
+    "asAt": "2026–27",
+    "issue": "productivity",
+    "source": "AFR"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Policy mix",
+    "def": "The combination of fiscal, monetary and microeconomic policies."
+   },
+   {
+    "term": "Productivity",
+    "def": "Output produced per unit of input."
+   },
+   {
+    "term": "Crowding out",
+    "def": "Government activity displacing private spending or investment."
+   }
+  ],
+  "angle": "A business view of the policy mix: if fiscal policy adds to demand, monetary policy must be tighter. Use Westpac's 'compete for labour and materials' point for crowding out, and the automation examples for supply-side responses to inflation.",
+  "questions": [
+   {
+    "q": "Outline ONE way government spending can add to inflation.",
+    "marks": 2
+   },
+   {
+    "q": "Assess the argument that the government should cut spending when economic growth is slowing.",
+    "marks": 5
+   }
+  ],
+  "note": "Subscriber articles (AFR Chanticleer CEO poll, 5 and 6 December). Opinions of chief executives, not data; the Deloitte debt figure is a forecast.",
+  "file": {
+   "path": "files/2026-12/2026-12-05-ceos-urge-spending-cuts.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-05-ceos-urge-spending-cuts-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "AFR (subscriber article), 5 Dec 2026",
+    "url": "https://www.afr.com/policy/economy/ceos-tell-albanese-to-slash-spending-to-protect-households-business-20261205-p61jp1"
+   },
+   {
+    "label": "AFR (subscriber article), 6 Dec 2026",
+    "url": "https://www.afr.com/policy/economy/top-ceos-prepare-for-more-cost-cutting-as-inflation-bites-20261206-p61k4e"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-comyn-backs-tax-changes",
+  "title": "CBA chief backs the Budget's negative gearing and CGT changes",
+  "date": "2026-12-04",
+  "added": "2026-12-07",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A bank chief's support for taxing capital gains more like wages, and for a GST-for-income-tax swap: use for tax reform and equity.",
+  "lede": "Commonwealth Bank chief Matt Comyn has defended the Budget's changes to negative gearing, capital gains tax and trusts as a step towards a fairer tax system, and urged a higher GST in exchange for income tax cuts.",
+  "about": {
+   "h09": [
+    "4C.2",
+    "3E.3"
+   ],
+   "y12": [
+    "Y2b.10",
+    "Y1d.5"
+   ],
+   "y11": [
+    "P5b.7",
+    "P5b.4",
+    "P1a.6"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3E.4",
+    "4H.3"
+   ],
+   "y12": [
+    "Y2b.14"
+   ],
+   "y11": [
+    "P5b.6",
+    "P4c.7"
+   ]
+  },
+  "issues": [
+   "housing",
+   "budget",
+   "inequality"
+  ],
+  "levers": [
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Home prices, fall since April peak",
+    "value": "8.5%",
+    "asAt": "November 2026",
+    "issue": "housing",
+    "source": "Cotality via ABC News"
+   },
+   {
+    "label": "CBA forecast eventual fall in home prices",
+    "value": "15%",
+    "asAt": "forecast, Dec 2026",
+    "issue": "housing",
+    "source": "CBA via ABC News"
+   },
+   {
+    "label": "Minimum tax on discretionary trusts",
+    "value": "30%",
+    "asAt": "legislated 2026",
+    "issue": "budget",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Capital gains tax",
+    "def": "Tax on the profit from selling an asset."
+   },
+   {
+    "term": "Negative gearing",
+    "def": "Deducting rental losses from other taxable income."
+   },
+   {
+    "term": "Tax mix",
+    "def": "The balance between taxes on income, consumption and wealth."
+   }
+  ],
+  "angle": "Use for tax reform and equity: taxing capital gains more like wages improves horizontal equity and reduces wealth inequality, while a GST-for-income-tax swap is more efficient but regressive unless compensated.",
+  "questions": [
+   {
+    "q": "Distinguish between a progressive and a regressive tax.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how changes to capital gains tax and negative gearing could affect the distribution of wealth.",
+    "marks": 4
+   }
+  ],
+  "note": "Opinion of the CBA chief executive. The ABC gives CBA's forecast fall as 15%; the SMH on 7 December gives about 14%. Related card: 2026-12-03-labor-elders-urge-tax-rethink.",
+  "file": {
+   "path": "files/2026-12/2026-12-04-comyn-backs-tax-changes.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-04-comyn-backs-tax-changes-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, 4 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-04/matt-comyn-defends-tax-changes/107457992"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-woolworths-prices-dropped-misleading",
+  "title": "Court finds Woolworths misled shoppers with 'Prices Dropped' tickets",
+  "date": "2026-12-04",
+  "added": "2026-12-07",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A current case of asymmetric information and market power in a concentrated market, and of ACCC action as government intervention.",
+  "lede": "The Federal Court has found that Woolworths misled shoppers with 'Prices Dropped' tickets. The 'was' prices had not been charged for long enough, so the discounts were not real.",
+  "about": {
+   "h09": [
+    "4E.3"
+   ],
+   "y12": [
+    "Y2d.2"
+   ],
+   "y11": [
+    "P2h.7",
+    "P2h.6",
+    "P2i.2"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2g.3",
+    "P3a.7"
+   ]
+  },
+  "issues": [],
+  "levers": [
+   "micro"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Sample 'Prices Dropped' tickets found misleading",
+    "value": "12 of 12",
+    "asAt": "Federal Court, 4 Dec 2026",
+    "issue": "productivity",
+    "source": "ABC News"
+   },
+   {
+    "label": "Maximum penalty per offence",
+    "value": "$100m (was $50m)",
+    "asAt": "since March 2026",
+    "issue": "productivity",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Asymmetric information",
+    "def": "When the seller knows more than the buyer."
+   },
+   {
+    "term": "Market power",
+    "def": "A firm's ability to set prices because it has few competitors."
+   },
+   {
+    "term": "ACCC",
+    "def": "The government body that enforces competition and consumer law."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does the ACCC do?",
+    "marks": 1
+   },
+   {
+    "q": "Explain why it is hard for shoppers to tell whether a supermarket discount is real.",
+    "marks": 3
+   }
+  ],
+  "note": "Penalties not yet set; Woolworths is reviewing the judgment and a class action continues.",
+  "file": {
+   "path": "files/2026-12/2026-12-04-woolworths-prices-dropped-misleading.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, 4 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-06-groote-eylandt-trepang-exports",
+  "title": "Groote Eylandt looks to sea cucumber exports as mining winds down",
+  "date": "2026-12-06",
+  "added": "2026-12-07",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A current Aboriginal export business with a pre-1788 trading history: trepang from Groote Eylandt for the Chinese market.",
+  "lede": "A business on Groote Eylandt in the Northern Territory is harvesting sea cucumber, or trepang, on Aboriginal sea country. It hopes to export to China by late 2027.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P6a.3",
+    "P6a.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "2A.1"
+   ],
+   "y12": [],
+   "y11": [
+    "P1e.3",
+    "P2h.2"
+   ]
+  },
+  "issues": [
+   "trade"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Estimated value of sea cucumber in one Groote Eylandt salt lake",
+    "value": "$2m",
+    "asAt": "Dec 2026",
+    "issue": "trade",
+    "source": "Groote Aqua via ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Export",
+    "def": "A good or service sold to buyers overseas."
+   },
+   {
+    "term": "Trepang",
+    "def": "Sea cucumber, a seafood valued in China."
+   },
+   {
+    "term": "Quota",
+    "def": "A legal limit on the quantity that can be harvested or sold."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which country is the main market for trepang?",
+    "marks": 1
+   },
+   {
+    "q": "Explain why a Groote Eylandt business would rather sell trepang to China than in Australia. Use demand and price.",
+    "marks": 3
+   }
+  ],
+  "note": "Export licence not yet granted; exports are hoped for by late 2027. The $2m figure is the manager's estimate.",
+  "file": {
+   "path": "files/2026-12/2026-12-06-groote-eylandt-trepang-exports.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, 6 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-06/sea-cucumbers-trepang-hold-key-to-groote-eylandt-economic-future/107379544"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-06-rba-foi-private-credit-risks",
+  "title": "RBA documents show concern about lending outside the banks",
+  "date": "2026-12-06",
+  "added": "2026-12-07",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "Shows what financial intermediaries outside the banks do and why the RBA monitors risk in the financial sector.",
+  "lede": "Documents released by the Reserve Bank show it is worried about 'private credit', which is lending done by funds instead of banks. It says the risks are rising but have not yet caused a crisis.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P4a.1",
+    "P4a.2"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P4c.1"
+   ]
+  },
+  "issues": [
+   "investment"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Collapse of property group Bathla",
+    "value": "$3.4b",
+    "asAt": "2026",
+    "issue": "investment",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Financial intermediary",
+    "def": "A business that connects savers with borrowers."
+   },
+   {
+    "term": "Private credit",
+    "def": "Loans made by funds rather than by banks."
+   },
+   {
+    "term": "Risk",
+    "def": "The chance of losing money on an investment."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is a financial intermediary?",
+    "marks": 1
+   },
+   {
+    "q": "Explain the opportunity cost of putting savings in a private credit fund instead of a bank deposit.",
+    "marks": 3
+   }
+  ],
+  "note": "Based on a heavily redacted RBA paper released under FOI; the concerns date from mid-2026.",
+  "file": {
+   "path": "files/2026-12/2026-12-06-rba-foi-private-credit-risks.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, 6 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292"
    }
   ]
  }
