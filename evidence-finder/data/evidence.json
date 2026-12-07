@@ -46624,7 +46624,8 @@
   "outlets": [
    "ABC News",
    "AAP",
-   "The Sydney Morning Herald"
+   "The Sydney Morning Herald",
+   "CBA Newsroom"
   ],
   "summary": "Separates the cyclical and structural parts of the budget: revenue falls automatically as unemployment rises while discretionary cuts aim to support the RBA against inflation.",
   "lede": "The Treasurer says tax receipts will be $14b lower over four years than forecast in May: up $8b this year on super tax, down $22b over the following three as unemployment rises. Savings are flagged in about six areas, but deficits will still be larger.",
@@ -46720,6 +46721,27 @@
     "asAt": "6 Dec 2026, before release",
     "issue": "budget",
     "source": "Treasurer via The Indian Sun"
+   },
+   {
+    "label": "CBA estimate of the underlying cash deficit",
+    "value": "About $25b (0.8% of GDP; May Budget: $31.5b)",
+    "asAt": "2026-27",
+    "issue": "budget",
+    "source": "CBA Newsroom"
+   },
+   {
+    "label": "CBA estimate of new policy decisions",
+    "value": "About $18.5b savings v about $11b new spending",
+    "asAt": "four years",
+    "issue": "budget",
+    "source": "CBA Newsroom"
+   },
+   {
+    "label": "New cost-of-living relief",
+    "value": "$243m PBS price freeze (the only new measure CBA expects)",
+    "asAt": "MYEFO preview",
+    "issue": "budget",
+    "source": "CBA Newsroom"
    }
   ],
   "terms": [
@@ -46743,7 +46765,7 @@
     "marks": 4
    }
   ],
-  "note": "PREVIEW: figures are from the Treasurer's briefing and Deloitte's forecasts, not the update itself. UPDATE DUE: the mid-year update, expected within about two weeks. Follows the 27 November card on promised savings. Includes a subscriber article (SMH). The SMH describes the overall writedown as $22b; ABC and AAP report $22b lower over 2027–28 to 2029–30, offset by $8b this year, for a net $14b. UPDATE 7 Dec 2026: the update is now set for Friday 11 December. On 6 December the Treasurer said it holds more than 100 savings measures, about half a dozen worth over $1b each (no total given), and would be the third straight update with net savings (Sky News interview, reported by The Indian Sun). Still a PREVIEW: add the MYEFO figures on 11 December. New one-page summaries (7 Dec) are in the topic folders; the card keeps its earlier PDFs.",
+  "note": "PREVIEW: figures are from the Treasurer's briefing and Deloitte's forecasts, not the update itself. UPDATE DUE: the mid-year update, expected within about two weeks. Follows the 27 November card on promised savings. Includes a subscriber article (SMH). The SMH describes the overall writedown as $22b; ABC and AAP report $22b lower over 2027–28 to 2029–30, offset by $8b this year, for a net $14b. UPDATE 7 Dec 2026: the update is now set for Friday 11 December. On 6 December the Treasurer said it holds more than 100 savings measures, about half a dozen worth over $1b each (no total given), and would be the third straight update with net savings (Sky News interview, reported by The Indian Sun). Still a PREVIEW: add the MYEFO figures on 11 December. New one-page summaries (7 Dec) are in the topic folders; the card keeps its earlier PDFs. UPDATE 8 Dec 2026: the ABC reports 100 savings measures, six over $1b each, expected to include infrastructure deferrals, public service cuts and means-testing battery and EV subsidies. CBA's deficit and savings figures are its economists' estimates, not official numbers. Treasury's new economic forecasts are on the 7 December Treasury forecasts card. New one-page summaries (8 Dec) are in the topic folders; the card keeps its earlier PDFs.",
   "file": {
    "path": "files/2026-12/2026-12-03-budget-update-14b-revenue-downgrade.pdf",
    "label": "Topic 4 news summary",
@@ -46770,6 +46792,14 @@
    {
     "label": "The Indian Sun, Chalmers flags billions in budget savings, 6 Dec 2026",
     "url": "https://www.theindiansun.com.au/2026/12/06/chalmers-flags-billions-in-budget-savings/"
+   },
+   {
+    "label": "ABC News, Treasury forecasts job losses and subdued household spending in difficult 2027, 7 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-07/treasury-forecasts-high-unemployment-and-weaker-households/107470994"
+   },
+   {
+    "label": "CBA Newsroom, 'Do no harm': MYEFO to avoid adding to the RBA's challenge, 7 Dec 2026",
+    "url": "https://www.commbank.com.au/articles/newsroom/2026/12/myefo-2026-preview-do-no-harm.html"
    }
   ]
  },
@@ -47027,7 +47057,9 @@
   "added": "2026-12-07",
   "type": "news",
   "outlets": [
-   "Axios"
+   "Axios",
+   "MarketPulse",
+   "ABC News"
   ],
   "summary": "A central bank tightening into a weakening labour market: US jobs fell in November but a Fed rate rise is still expected.",
   "lede": "US employers cut 6,000 jobs in November when a gain of about 90,000 was expected, yet the Federal Reserve is still expected to raise interest rates this week because inflation remains above target.",
@@ -47086,6 +47118,27 @@
     "asAt": "November 2026",
     "issue": "employment",
     "source": "Axios"
+   },
+   {
+    "label": "S&P 500, daily change",
+    "value": "–1.5%",
+    "asAt": "4 Dec 2026",
+    "issue": "investment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Nasdaq, daily change",
+    "value": "–2.4% (Nvidia down almost 8%)",
+    "asAt": "4 Dec 2026",
+    "issue": "investment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Earlier months' payrolls revised down",
+    "value": "78,000 (two months combined)",
+    "asAt": "November 2026 report",
+    "issue": "employment",
+    "source": "MarketPulse"
    }
   ],
   "terms": [
@@ -47113,7 +47166,7 @@
     "marks": 4
    }
   ],
-  "note": "The Fed decision is due this week (US time): add the result. Axios does not give the current federal funds rate. Another report said unemployment 'edged up' to 4.0%; Axios says it ticked down.",
+  "note": "The Fed decision is due this week (US time): add the result. Axios does not give the current federal funds rate. Another report said unemployment 'edged up' to 4.0%; Axios says it ticked down. UPDATE 8 Dec 2026: added Wall Street's fall on 4 December (AI-linked shares led) and the revisions. MarketPulse confirms unemployment fell to 4.0% from 4.1% as participation slipped to 61.8%; futures still price a 0.25 point Fed rise. New one-page summaries (8 Dec) are in the topic folders; the card keeps its earlier PDFs.",
   "file": {
    "path": "files/2026-12/2026-12-04-us-payrolls-fall-november.pdf",
    "label": "Topic 1 news summary",
@@ -47128,6 +47181,14 @@
    {
     "label": "Axios, 4 Dec 2026",
     "url": "https://www.axios.com/2026/12/04/payrolls-fed-rates-inflation-immigration"
+   },
+   {
+    "label": "MarketPulse, US payrolls fall by 6,000 in November, 4 Dec 2026",
+    "url": "https://www.marketpulse.com/markets/us-payrolls-fall-by-6000-in-november-weakening-the-case-for-rapid-fed-hikes/"
+   },
+   {
+    "label": "ABC News, markets live blog, 7 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
    }
   ]
  },
@@ -47630,7 +47691,9 @@
   "type": "news",
   "outlets": [
    "Finder",
-   "Yahoo Finance"
+   "Yahoo Finance",
+   "ABC News",
+   "AAP"
   ],
   "summary": "The case for holding the cash rate with inflation above target: time lags and the conflict between price stability and full employment.",
   "lede": "Almost every economist surveyed expects the RBA to leave the cash rate at 4.85% at its final meeting of 2026 on 8 December, even with inflation at 4.9%, as growth slows and unemployment rises.",
@@ -47702,6 +47765,34 @@
     "asAt": "October 2026",
     "issue": "inflation",
     "source": "Finder"
+   },
+   {
+    "label": "Board vote for the November rise",
+    "value": "6–3",
+    "asAt": "November 2026 meeting",
+    "issue": "rates",
+    "source": "ABC News"
+   },
+   {
+    "label": "Underlying inflation",
+    "value": "About 3.8%",
+    "asAt": "October 2026",
+    "issue": "inflation",
+    "source": "ABC News"
+   },
+   {
+    "label": "Forecast return of inflation to target",
+    "value": "Second half of 2027 at the earliest",
+    "asAt": "as at 7 Dec 2026",
+    "issue": "inflation",
+    "source": "ABC News"
+   },
+   {
+    "label": "Recession probability (HSBC's Paul Bloxham)",
+    "value": "50–50",
+    "asAt": "Dec 2026",
+    "issue": "growth",
+    "source": "AAP"
    }
   ],
   "terms": [
@@ -47729,7 +47820,7 @@
     "marks": 4
    }
   ],
-  "note": "PREVIEW of the 8 December decision. UPDATE DUE: add the decision and statement. Survey of 37 panellists; repayment figures are Finder's estimates.",
+  "note": "PREVIEW of the 8 December decision. UPDATE DUE: add the decision and statement. Survey of 37 panellists; repayment figures are Finder's estimates. UPDATE 8 Dec 2026 (morning, before the 2:30pm decision): added the 6–3 November vote, underlying inflation and the 12–18 month policy lag discussed in the ABC's analysis. Still a PREVIEW: add the decision. New one-page summaries (8 Dec) are in the topic folders; the card keeps its earlier PDFs.",
   "file": {
    "path": "files/2026-12/2026-12-04-rba-december-hold-expected.pdf",
    "label": "Topic 4 news summary",
@@ -47748,6 +47839,14 @@
    {
     "label": "Yahoo Finance, 6 Dec 2026",
     "url": "https://au.finance.yahoo.com/news/aussie-households-warned-of-fundamental-problem-as-borrowers-await-final-rba-decision-of-2026-050000813.html"
+   },
+   {
+    "label": "ABC News, Will the rate of inflation ever again lead with a two?, 7 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-07/will-inflation-rate-ever-again-lead-with-two/107463932"
+   },
+   {
+    "label": "AAP, Rate hike respite on the cards as economic risks remain, 7 Dec 2026",
+    "url": "https://aapnews.aap.com.au/news/rate-hike-respite-on-the-cards-as-economic-risks-remain"
    }
   ]
  },
@@ -48240,6 +48339,929 @@
    {
     "label": "ABC News, 6 Dec 2026",
     "url": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-china-politburo-industrial-upgrading",
+  "title": "China bets on factories and exports as tariff truce nears its end",
+  "date": "2026-12-07",
+  "added": "2026-12-08",
+  "type": "news",
+  "outlets": [
+   "Reuters"
+  ],
+  "summary": "A current case of export-led growth exposed to protectionism, with a flow-on to Australia through commodity demand.",
+  "lede": "China's Politburo put industrial upgrading first for 2027, with no new consumer support spelled out. Exports are carrying growth, but the US–China tariff truce expires on 10 January 2027 and export growth is expected to slow sharply.",
+  "about": {
+   "h09": [
+    "1C.2",
+    "1E.1",
+    "1A.8"
+   ],
+   "y12": [
+    "Y3a.7",
+    "Y3a.15",
+    "Y3e.3"
+   ],
+   "y11": [
+    "P6a.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "2D.4"
+   ],
+   "y12": [
+    "Y3a.6"
+   ],
+   "y11": [
+    "P6a.2"
+   ]
+  },
+  "issues": [
+   "global",
+   "trade",
+   "growth"
+  ],
+  "levers": [
+   "trade",
+   "global"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "China GDP growth target",
+    "value": "4.5–5.0%",
+    "asAt": "2026",
+    "issue": "growth",
+    "source": "Reuters"
+   },
+   {
+    "label": "China annual trade surplus",
+    "value": "Over US$1 trillion",
+    "asAt": "2026",
+    "issue": "trade",
+    "source": "Reuters"
+   },
+   {
+    "label": "Planned new US tariffs on Chinese goods",
+    "value": "20% (on top of 25% from Trump's first term; up to 40% if the truce collapses)",
+    "asAt": "proposed, Dec 2026",
+    "issue": "trade",
+    "source": "Reuters"
+   },
+   {
+    "label": "US–China tariff truce expiry",
+    "value": "10 January 2027",
+    "asAt": "as at 7 Dec 2026",
+    "issue": "trade",
+    "source": "Reuters"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Protectionism",
+    "def": "Government measures that shield domestic producers from import competition."
+   },
+   {
+    "term": "Export-led growth",
+    "def": "Growth driven mainly by rising sales to other countries."
+   }
+  ],
+  "angle": "Use China as a case study of export-led growth and its risks: reliance on external demand leaves growth exposed to protectionism, and weaker Chinese growth reaches Australia through demand for iron ore.",
+  "questions": [
+   {
+    "q": "Explain TWO effects of a tariff on the economy that imposes it.",
+    "marks": 4
+   },
+   {
+    "q": "Analyse how slower export growth in China could affect the Australian economy.",
+    "marks": 6
+   }
+  ],
+  "note": "The 20% and 40% tariffs are US proposals, not duties in force. ANZ's view that 2027 export growth will be about a third of 2026's pace is a forecast. November trade data and the Central Economic Work Conference are due this week: add the results.",
+  "file": {
+   "path": "files/2026-12/2026-12-07-china-politburo-industrial-upgrading.pdf",
+   "label": "Topic 1 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-07-china-politburo-industrial-upgrading-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "Reuters via WHBL, China vows to push industrial upgrading as exports carry its economy, 7 Dec 2026",
+    "url": "https://whbl.com/2026/12/07/china-vows-to-push-industrial-upgrading-as-exports-carry-its-economy/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-aud-iron-ore-before-rba",
+  "title": "Dollar under 66 US cents and iron ore near US$90 before the RBA",
+  "date": "2026-12-07",
+  "added": "2026-12-08",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "Dated levels for the dollar, iron ore and oil that show commodity prices and the terms of trade working on the exchange rate.",
+  "lede": "The Australian dollar traded near 65.8 US cents on Monday 7 December as iron ore slipped towards US$90 a tonne and Brent crude rose above US$92, the day before the RBA's final decision of 2026.",
+  "about": {
+   "h09": [
+    "2C.2",
+    "2C.3"
+   ],
+   "y12": [
+    "Y3c.4",
+    "Y3c.6"
+   ],
+   "y11": [
+    "P6c.2",
+    "P6c.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "2C.1",
+    "2B.4"
+   ],
+   "y12": [
+    "Y1a.7"
+   ],
+   "y11": [
+    "P6a.2"
+   ]
+  },
+  "issues": [
+   "fx",
+   "trade"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "AUD/USD",
+    "value": "65.76 US cents (down 0.1%)",
+    "asAt": "about 12:30pm, 7 Dec 2026",
+    "issue": "fx",
+    "source": "ABC News"
+   },
+   {
+    "label": "Iron ore futures (SGX, January contract)",
+    "value": "US$90.70 a tonne (US$90.90 on Friday)",
+    "asAt": "7 Dec 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "Brent crude oil",
+    "value": "US$92.21 a barrel (up 0.7%)",
+    "asAt": "7 Dec 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "S&P/ASX 200",
+    "value": "9,148 (down 0.2%)",
+    "asAt": "1pm, 7 Dec 2026",
+    "issue": "investment",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Terms of trade",
+    "def": "Export prices relative to import prices."
+   },
+   {
+    "term": "Depreciation",
+    "def": "A fall in a currency's value in a floating system."
+   }
+  ],
+  "angle": "A falling export price (iron ore) with a rising import price (oil) lowers the terms of trade, reduces demand for the dollar and widens the current account deficit. Quote the levels as early December 2026.",
+  "questions": [
+   {
+    "q": "Explain how a fall in iron ore prices affects the value of the Australian dollar.",
+    "marks": 3
+   },
+   {
+    "q": "Analyse the effects of a depreciation on Australia's inflation and trade balance.",
+    "marks": 6
+   }
+  ],
+  "note": "Intraday levels from a live blog, not closing prices; the blog gave no closing figure for the ASX. Follows the 5 December card on the week's commodity prices.",
+  "file": {
+   "path": "files/2026-12/2026-12-07-aud-iron-ore-before-rba.pdf",
+   "label": "Topic 2 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-07-aud-iron-ore-before-rba-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, markets live blog, 7 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-treasury-forecasts-unemployment-5-25",
+  "title": "Treasury cuts growth forecasts and tips unemployment at 5.25%",
+  "date": "2026-12-07",
+  "added": "2026-12-08",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "Official forecasts that show the conflict between price stability and full employment: growth and consumption downgraded, unemployment rising, inflation still above target.",
+  "lede": "Treasury forecasts released ahead of the 11 December mid-year budget update cut real GDP growth to 1.5% in 2026-27 and lift unemployment to 5% in 2026-27 and 5.25% in 2027-28, with inflation above 3% through 2027. Treasury does not forecast a recession.",
+  "about": {
+   "h09": [
+    "3A.7",
+    "3B.2",
+    "3C.2",
+    "4A.7"
+   ],
+   "y12": [
+    "Y1a.15",
+    "Y1b.11",
+    "Y1c.8",
+    "Y2a.2"
+   ],
+   "y11": [
+    "P1e.4",
+    "P1e.5",
+    "P1e.7"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3A.1",
+    "3B.3"
+   ],
+   "y12": [
+    "Y1a.6",
+    "Y1b.6",
+    "Y1c.1"
+   ],
+   "y11": [
+    "P1d.5",
+    "P3d.3"
+   ]
+  },
+  "issues": [
+   "growth",
+   "employment",
+   "inflation"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "adas",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Real GDP growth forecast",
+    "value": "1.5% (May Budget: 1.75%)",
+    "asAt": "2026-27",
+    "issue": "growth",
+    "source": "Treasury via ABC News"
+   },
+   {
+    "label": "Real GDP growth forecast",
+    "value": "1.75% (May Budget: 2.25%)",
+    "asAt": "2027-28",
+    "issue": "growth",
+    "source": "Treasury via ABC News"
+   },
+   {
+    "label": "Unemployment rate forecast",
+    "value": "5% (May Budget: 4.5%)",
+    "asAt": "2026-27",
+    "issue": "employment",
+    "source": "Treasury via ABC News"
+   },
+   {
+    "label": "Unemployment rate forecast",
+    "value": "5.25% (May Budget: 4.5%)",
+    "asAt": "2027-28",
+    "issue": "employment",
+    "source": "Treasury via ABC News"
+   },
+   {
+    "label": "Household consumption growth forecast",
+    "value": "1.25% (May Budget: 1.75%)",
+    "asAt": "2026-27",
+    "issue": "growth",
+    "source": "Treasury via ABC News"
+   },
+   {
+    "label": "Household consumption growth forecast",
+    "value": "1.75% (May Budget: 2.5%)",
+    "asAt": "2027-28",
+    "issue": "growth",
+    "source": "Treasury via ABC News"
+   },
+   {
+    "label": "Inflation forecast",
+    "value": "Above 3% throughout 2027 (back in the 2–3% target at the end of 2027)",
+    "asAt": "calendar 2027",
+    "issue": "inflation",
+    "source": "Treasury via ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Cyclical unemployment",
+    "def": "Unemployment caused by a shortfall in aggregate demand."
+   },
+   {
+    "term": "Stagflation",
+    "def": "Weak growth and rising unemployment alongside high inflation."
+   }
+  ],
+  "angle": "Shows the conflict between price stability and full employment: restrictive policy lowers inflation only by weakening demand and raising cyclical unemployment. Cite these as Treasury forecasts (December 2026).",
+  "questions": [
+   {
+    "q": "Distinguish between cyclical and structural unemployment.",
+    "marks": 2
+   },
+   {
+    "q": "Explain why slower growth in household consumption leads to higher unemployment.",
+    "marks": 4
+   }
+  ],
+  "note": "FORECASTS released before MYEFO. UPDATE DUE: check them against the mid-year update on Friday 11 December. 'More than 100,000 job losses' is the ABC's calculation from the forecasts. The budget side of this story is on the 3 December budget update card.",
+  "file": {
+   "path": "files/2026-12/2026-12-07-treasury-forecasts-unemployment-5-25.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-07-treasury-forecasts-unemployment-5-25-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, Treasury forecasts job losses and subdued household spending in difficult 2027, 7 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-07/treasury-forecasts-high-unemployment-and-weaker-households/107470994"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-how-to-tell-recession-sahm-rule",
+  "title": "Three ways to tell whether Australia is in recession",
+  "date": "2026-12-07",
+  "added": "2026-12-08",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "Evaluates GDP as a measure of recession against GDP per capita and the Sahm rule, with five charts worth using as stimulus.",
+  "lede": "An ABC explainer compares three recession tests: two negative quarters of real GDP, GDP per capita, and the Sahm rule, which tracks how fast unemployment is rising. With unemployment at 4.9%, the Sahm indicator is above the US threshold and near the one suggested for Australia.",
+  "about": {
+   "h09": [
+    "3A.4",
+    "3A.7",
+    "3B.1"
+   ],
+   "y12": [
+    "Y1a.5",
+    "Y1a.4",
+    "Y1b.12"
+   ],
+   "y11": [
+    "P1e.4",
+    "P1a.7",
+    "P1e.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3B.2"
+   ],
+   "y12": [
+    "Y1a.16",
+    "Y1b.8"
+   ],
+   "y11": [
+    "P1a.8",
+    "P1e.6"
+   ]
+  },
+  "issues": [
+   "growth",
+   "employment"
+  ],
+  "levers": [],
+  "diagrams": [
+   "chart",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Unemployment rate",
+    "value": "4.9%",
+    "asAt": "latest, as at 7 Dec 2026",
+    "issue": "employment",
+    "source": "ABC News"
+   },
+   {
+    "label": "GDP per capita growth",
+    "value": "Negative in the March quarter; zero in the September quarter",
+    "asAt": "2026",
+    "issue": "growth",
+    "source": "Guay Lim via ABC News"
+   },
+   {
+    "label": "Sahm rule recession threshold",
+    "value": "0.75 percentage points (US rule: 0.5)",
+    "asAt": "suggested for Australia by RBA researchers",
+    "issue": "employment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Last recession before COVID-19",
+    "value": "1991–92",
+    "asAt": "historical",
+    "issue": "growth",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Technical recession",
+    "def": "Two consecutive quarters of negative real GDP growth."
+   },
+   {
+    "term": "Sahm rule",
+    "def": "A recession signal based on how quickly the unemployment rate rises."
+   }
+  ],
+  "angle": "Use it to evaluate GDP as a measure: it is lagged, revised and ignores population growth. Per capita GDP and labour market indicators can show falling living standards while headline GDP still grows.",
+  "questions": [
+   {
+    "q": "Define 'technical recession'.",
+    "marks": 2
+   },
+   {
+    "q": "Explain TWO limitations of real GDP as an indicator of recession.",
+    "marks": 4
+   }
+  ],
+  "note": "Explainer, not a data release. The article does not give the current value of the Sahm indicator, only that it is above the US threshold. Stimulus: charts of quarterly GDP growth since 1980 and the Sahm indicator. Related: the 4 December card 'flirting with a potential recession'.",
+  "file": {
+   "path": "files/2026-12/2026-12-07-how-to-tell-recession-sahm-rule.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-07-how-to-tell-recession-sahm-rule-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, How will Australia know if it's in recession? The answer is hazy, 7 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-07/is-australia-heading-for-recession-how-to-know/107424732"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-job-ads-fall-retail-outlook",
+  "title": "Job ads fall 3.2% and retailers face a lean 2027",
+  "date": "2026-12-07",
+  "added": "2026-12-08",
+  "type": "news",
+  "outlets": [
+   "ABC News",
+   "AAP"
+  ],
+  "summary": "A leading indicator of unemployment and a forecast of weaker consumption, both pointing to softer aggregate demand in 2027.",
+  "lede": "ANZ-Indeed job advertisements fell 3.2% in November, and Deloitte Access Economics forecasts retail sales growth slowing from 2.5% in 2026 to 1.3% in 2027 and 2028 as high interest rates squeeze households.",
+  "about": {
+   "h09": [
+    "3B.2",
+    "3A.1"
+   ],
+   "y12": [
+    "Y1b.11",
+    "Y1a.6"
+   ],
+   "y11": [
+    "P3d.3",
+    "P3a.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3B.3",
+    "4D.3"
+   ],
+   "y12": [
+    "Y1b.6",
+    "Y2c.5"
+   ],
+   "y11": [
+    "P3a.8",
+    "P1e.7"
+   ]
+  },
+  "issues": [
+   "employment",
+   "growth"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "ANZ-Indeed job ads, monthly change",
+    "value": "–3.2% (flat in trend; more than 12% higher over the year)",
+    "asAt": "November 2026",
+    "issue": "employment",
+    "source": "ANZ-Indeed via ABC News"
+   },
+   {
+    "label": "Retail sales growth forecast",
+    "value": "1.3% (2.5% in 2026)",
+    "asAt": "2027 and 2028",
+    "issue": "growth",
+    "source": "Deloitte Access Economics via AAP"
+   },
+   {
+    "label": "Discretionary spending growth forecast",
+    "value": "0.8% (1.3% in 2026)",
+    "asAt": "2027",
+    "issue": "growth",
+    "source": "Deloitte Access Economics via AAP"
+   },
+   {
+    "label": "Essential spending growth forecast",
+    "value": "1.8% (2% in 2026)",
+    "asAt": "2027",
+    "issue": "growth",
+    "source": "Deloitte Access Economics via AAP"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Leading indicator",
+    "def": "Data that tends to move before the wider economy does."
+   },
+   {
+    "term": "Discretionary spending",
+    "def": "Spending on non-essential goods and services."
+   }
+  ],
+  "angle": "Job ads are a leading indicator of unemployment; retail forecasts show consumption, the largest part of aggregate demand, weakening. The Deloitte numbers are forecasts.",
+  "questions": [
+   {
+    "q": "Explain why job advertisements are described as a leading indicator.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how higher interest rates reduce discretionary spending.",
+    "marks": 4
+   }
+  ],
+  "note": "Deloitte figures are forecasts, reported second-hand by AAP; the Deloitte report itself was not opened. Job ads are still higher than a year earlier despite the monthly fall.",
+  "file": {
+   "path": "files/2026-12/2026-12-07-job-ads-fall-retail-outlook.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-07-job-ads-fall-retail-outlook-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, markets live blog, 7 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+   },
+   {
+    "label": "AAP via Michael West Media, Sharp rise in jobless predicted in grim economic update, 7 Dec 2026",
+    "url": "https://michaelwest.com.au/bad-to-worse-shoppers-to-pare-back-christmas-spend"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-super-lost-australian-fiduciaries",
+  "title": "About 600 people lose $160 million of super in a collapse",
+  "date": "2026-12-07",
+  "added": "2026-12-08",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A case of asymmetric information in the financial sector and of why superannuation and financial advice are regulated.",
+  "lede": "About 600 retail investors lost roughly $160 million after advisers and telemarketers persuaded them to move super from large regulated funds into self-managed funds and then into three schemes run by Australian Fiduciaries, which collapsed.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P4a.3",
+    "P4a.2",
+    "P2h.7"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2i.2",
+    "P5a.5"
+   ]
+  },
+  "issues": [
+   "investment"
+  ],
+  "levers": [
+   "micro"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Investors affected",
+    "value": "About 600",
+    "asAt": "as at 7 Dec 2026",
+    "issue": "investment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Savings lost",
+    "value": "About $160 million",
+    "asAt": "as at 7 Dec 2026",
+    "issue": "investment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Returns promised",
+    "value": "8–10% a year",
+    "asAt": "sales pitches reported by investors",
+    "issue": "investment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Share of Australians meeting the 'wholesale investor' test",
+    "value": "Up to about 20% (about 2% when set in 2002)",
+    "asAt": "2026",
+    "issue": "investment",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Superannuation",
+    "def": "Savings set aside during working life for retirement."
+   },
+   {
+    "term": "Asymmetric information",
+    "def": "One side of a transaction knows more than the other."
+   }
+  ],
+  "angle": "Year 11: use it for the role of superannuation and financial intermediaries, and as an example of asymmetric information leading to regulation (ASIC).",
+  "questions": [
+   {
+    "q": "What is superannuation for?",
+    "marks": 1
+   },
+   {
+    "q": "Explain how asymmetric information led these savers to make a poor choice.",
+    "marks": 3
+   }
+  ],
+  "note": "ASIC's investigation is continuing and some claims are allegations not yet tested in court. The telemarketing ban is under consideration, not law. Related: the 30 November card on AI bots cold-calling about super.",
+  "file": {
+   "path": "files/2026-12/2026-12-07-super-lost-australian-fiduciaries.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, About 600 investors who switched into self-managed super funds may lose it, 7 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-07/600-australians-lost-super-after-australian-fiduciaries-collapse/107457524"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-accc-fake-sale-deadlines",
+  "title": "ACCC tells retailers to stop fake sale deadlines and countdown clocks",
+  "date": "2026-12-07",
+  "added": "2026-12-08",
+  "type": "news",
+  "outlets": [
+   "Inside Retail",
+   "The Point"
+  ],
+  "summary": "Behavioural economics in a real market: urgency tactics and 'was' prices exploit cognitive biases, and the ACCC intervenes.",
+  "lede": "ACCC chair Gina Cass-Gottlieb warned retailers against sales that run past their stated end, exaggerated 'site-wide' discounts and countdown timers, days after the Federal Court found Woolworths' 'Prices Dropped' tickets misleading.",
+  "about": {
+   "h09": [
+    "4E.3"
+   ],
+   "y12": [
+    "Y2d.2"
+   ],
+   "y11": [
+    "P1a.9",
+    "P2h.7",
+    "P2i.2"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2g.3",
+    "P3a.7",
+    "P2h.6"
+   ]
+  },
+  "issues": [],
+  "levers": [
+   "micro"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Oreo family pack price behind a 'Prices Dropped' ticket",
+    "value": "$3.50 for almost two years, $5 for 22 days, then 'was $5, now $4.50'",
+    "asAt": "Federal Court finding, 4 Dec 2026",
+    "issue": "productivity",
+    "source": "Inside Retail / The Point"
+   },
+   {
+    "label": "Coles and Woolworths share of supermarket retail sales",
+    "value": "About 67%",
+    "asAt": "ACCC supermarkets inquiry, 2025",
+    "issue": "productivity",
+    "source": "The Point"
+   },
+   {
+    "label": "Shoppers buying from Shopify merchants in Australia, Black Friday–Cyber Monday",
+    "value": "Up 15%",
+    "asAt": "2026, early results",
+    "issue": "growth",
+    "source": "Inside Retail"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Anchoring",
+    "def": "Judging a price against the first number seen."
+   },
+   {
+    "term": "Market concentration",
+    "def": "A few large sellers make most of the sales."
+   }
+  ],
+  "angle": "Year 11: an example of cognitive biases challenging the rational-consumer model, of asymmetric information, and of ACCC action in a concentrated market.",
+  "questions": [
+   {
+    "q": "Which cognitive bias does a 'was $5' ticket rely on?",
+    "marks": 1
+   },
+   {
+    "q": "Explain why the shopper was worse off even though the ticket showed a discount.",
+    "marks": 3
+   }
+  ],
+  "note": "The ACCC chair's remarks were made to the Australian Financial Review and are reported second-hand by Inside Retail; the AFR article was not opened. The court ruling itself is on the 4 December Woolworths card. Penalties are not yet set.",
+  "file": {
+   "path": "files/2026-12/2026-12-07-accc-fake-sale-deadlines.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "Inside Retail, Stop pressuring customers with fake sale deadlines, ACCC warns, 7 Dec 2026",
+    "url": "https://insideretail.com.au/business/stop-pressuring-customers-with-fake-sale-deadlines-accc-warns-202612"
+   },
+   {
+    "label": "The Point, Woolworths joins Coles in misleading shoppers with fake discounts, 7 Dec 2026",
+    "url": "https://thepoint.com.au/new/261207-woolworths-joins-coles-in-misleading-shoppers-with-fake-discounts"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-nt-prepaid-power-disconnections",
+  "title": "Power cut off in 40-degree heat when prepaid credit runs out",
+  "date": "2026-12-07",
+  "added": "2026-12-08",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A market failure example: an essential service supplied only to those who can pay at that moment, and a costed proposal to regulate.",
+  "lede": "Remote Northern Territory households on prepaid electricity meters are disconnected about once a week on average when credit runs out. Original Power wants disconnections banned above 40°C; the NT government says a trial is not ready this summer.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2h.8",
+    "P2i.2",
+    "P1a.5"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3E.6"
+   ],
+   "y12": [
+    "Y1d.6"
+   ],
+   "y11": [
+    "P2h.1",
+    "P5a.5"
+   ]
+  },
+  "issues": [
+   "inequality"
+  ],
+  "levers": [
+   "micro"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Households on prepaid electricity",
+    "value": "About 15,000",
+    "asAt": "NT, WA, SA and Queensland",
+    "issue": "inequality",
+    "source": "ABC News"
+   },
+   {
+    "label": "Estimated cost of a no-disconnection rule above 40°C",
+    "value": "About $1.6 million a year",
+    "asAt": "NT, WA and SA",
+    "issue": "inequality",
+    "source": "Original Power via ABC News"
+   },
+   {
+    "label": "NT prepay households receiving the concession",
+    "value": "Fewer than one in six (concession up to $1,200 a year)",
+    "asAt": "over a year",
+    "issue": "inequality",
+    "source": "Original Power report via ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Market failure",
+    "def": "When a market leaves society worse off than it could be."
+   },
+   {
+    "term": "Cost–benefit analysis",
+    "def": "Comparing the costs and benefits of a decision."
+   }
+  ],
+  "angle": "Year 11: use it for inequality as a market failure and for weighing the costs and benefits of regulation.",
+  "questions": [
+   {
+    "q": "List one cost and one benefit of a rule that stops power cut-offs above 40°C.",
+    "marks": 2
+   },
+   {
+    "q": "Explain why this is an example of market failure.",
+    "marks": 3
+   }
+  ],
+  "note": "The $1.6 million cost is the advocacy group's estimate. The disconnection ban is a proposal, not policy.",
+  "file": {
+   "path": "files/2026-12/2026-12-07-nt-prepaid-power-disconnections.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, No credit, no power: the families losing electricity in 40-degree heat, 7 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-07/nt-remote-residents-prepaid-power-disconnections-40-degree-ban/107459322"
    }
   ]
  }
