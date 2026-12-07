@@ -228,10 +228,10 @@
   "id": "audchg",
   "panel": "XM",
   "label": "AUD/USD % Δ",
-  "display": "−0.2%",
-  "period": "Year to 4 Dec 2026",
+  "display": "−0.6%",
+  "period": "Year to 7 Dec 2026",
   "source": "RBA",
-  "note": "66.04 US cents on 4 Dec 2026 vs **66.14** a year earlier."
+  "note": "65.78 US cents on 7 Dec 2026 vs **66.20** a year earlier."
  },
  {
   "id": "ca",
@@ -282,8 +282,8 @@
   "id": "twi",
   "panel": "XM",
   "label": "TWI",
-  "display": "61.8",
-  "period": "4 Dec 2026",
+  "display": "61.5",
+  "period": "7 Dec 2026",
   "source": "RBA",
   "note": "**61.9** on 30 Nov 2026. Trade-weighted index, May 1970 = 100."
  }
