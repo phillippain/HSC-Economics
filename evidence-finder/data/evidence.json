@@ -50321,7 +50321,8 @@
   "outlets": [
    "RBA",
    "ABC News",
-   "The Sydney Morning Herald"
+   "The Sydney Morning Herald",
+   "The Conversation"
   ],
   "summary": "The December 2026 decision: a restrictive stance held while the RBA accepts higher unemployment to return inflation to target.",
   "lede": "The RBA's Monetary Policy Board voted unanimously to hold the cash rate at 4.85%, an 18-year high after five rises this year. It expects inflation above 3% for most of 2027 and unemployment to keep rising.",
@@ -50389,6 +50390,27 @@
     "asAt": "as reported 8 Dec 2026",
     "issue": "employment",
     "source": "RBA"
+   },
+   {
+    "label": "Trimmed mean inflation",
+    "value": "3.8%",
+    "asAt": "year to October 2026",
+    "issue": "inflation",
+    "source": "The Conversation"
+   },
+   {
+    "label": "Employment change",
+    "value": "–43,500",
+    "asAt": "October 2026",
+    "issue": "employment",
+    "source": "The Conversation"
+   },
+   {
+    "label": "Trade-weighted index, monthly change",
+    "value": "about –4.8% (worst month since 2013)",
+    "asAt": "November 2026",
+    "issue": "fx",
+    "source": "The Conversation"
    }
   ],
   "terms": [
@@ -50416,7 +50438,7 @@
     "marks": 4
    }
   ],
-  "note": "The result for the preview card 2026-12-04-rba-december-hold-expected. Inflation and unemployment figures are from news reports, not the RBA statement, which gives no numbers for them. Market pricing changes daily.",
+  "note": "The result for the preview card 2026-12-04-rba-december-hold-expected. Inflation and unemployment figures are from news reports, not the RBA statement, which gives no numbers for them. Market pricing changes daily. Updated 9 Dec 2026: added figures and a link from Isaac Gross's analysis in The Conversation, which argues the falling dollar could delay rate cuts.",
   "file": {
    "path": "files/2026-12/2026-12-08-rba-holds-4-85-december.pdf",
    "label": "Topic 4 news summary",
@@ -50439,6 +50461,10 @@
    {
     "label": "The Sydney Morning Herald (subscriber article), 8 Dec 2026",
     "url": "https://www.smh.com.au/politics/federal/rba-holds-rates-steady-as-economy-shows-signs-trouble-20261208-p61knx.html"
+   },
+   {
+    "label": "The Conversation, RBA holds steady as it faces a tricky balancing act between jobs and inflation, 8 Dec 2026",
+    "url": "https://theconversation.com/rba-holds-steady-as-it-faces-a-tricky-balancing-act-between-jobs-and-inflation-298250"
    }
   ]
  },
@@ -50686,7 +50712,8 @@
   "added": "2026-12-09",
   "type": "news",
   "outlets": [
-   "The Sydney Morning Herald"
+   "The Sydney Morning Herald",
+   "The Conversation"
   ],
   "summary": "A tax concession debate that joins fiscal policy and environmental incentives.",
   "lede": "Almost 50 organisations, including the ACTU, want fuel tax credits capped for the largest miners, saying it would save $1.8 billion a year. The Treasurer has said a cap is not on the table.",
@@ -50750,6 +50777,27 @@
     "asAt": "as reported 8 Dec 2026",
     "issue": "budget",
     "source": "The Sydney Morning Herald"
+   },
+   {
+    "label": "Fuel Tax Credit cost, farming and mining",
+    "value": "$10.7b ($8.8b the year before)",
+    "asAt": "2026–27 estimate",
+    "issue": "budget",
+    "source": "The Conversation"
+   },
+   {
+    "label": "Rise in mining diesel use",
+    "value": "374%",
+    "asAt": "1999–2000 to 2024–25",
+    "issue": "environment",
+    "source": "The Conversation"
+   },
+   {
+    "label": "Saving from Fortescue's $50m cap",
+    "value": "$2.45b a year",
+    "asAt": "as reported 4 Dec 2026",
+    "issue": "budget",
+    "source": "The Conversation"
    }
   ],
   "terms": [
@@ -50777,7 +50825,7 @@
     "marks": 4
    }
   ],
-  "note": "Subscriber article. A proposal from an advocacy alliance that the Treasurer has ruled out; the $1.8b saving is the alliance's estimate.",
+  "note": "Subscriber article. A proposal from an advocacy alliance that the Treasurer has ruled out; the $1.8b saving is the alliance's estimate. Updated 9 Dec 2026: added figures and a link from The Conversation's 4 Dec analysis of the rebate's cost; the saving estimates differ between sources ($1.8b from the alliance, $2.45b for Fortescue's cap).",
   "file": {
    "path": "files/2026-12/2026-12-08-diesel-fuel-tax-credit-cap.pdf",
    "label": "Topic 4 news summary",
@@ -50792,6 +50840,10 @@
    {
     "label": "The Sydney Morning Herald (subscriber article), 8 Dec 2026",
     "url": "https://www.smh.com.au/politics/federal/unions-pile-pressure-on-chalmers-over-billion-dollar-mining-tax-break-20261208-p61kda.html"
+   },
+   {
+    "label": "The Conversation, Australia is still giving miners $5 billion a year in diesel rebates, 4 Dec 2026",
+    "url": "https://theconversation.com/australia-is-still-giving-miners-5-billion-a-year-in-diesel-rebates-it-doesnt-add-up-297643"
    }
   ]
  },
@@ -51101,6 +51153,311 @@
    {
     "label": "The Australian Financial Review (subscriber article), 8 Dec 2026",
     "url": "https://www.afr.com/policy/economy/nsw-stamp-duty-revenue-collapses-36pc-20261208-p61kbm"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-ndis-direct-commissioning-plan",
+  "title": "Grattan: government should commission some NDIS services",
+  "date": "2026-12-07",
+  "added": "2026-12-09",
+  "type": "news",
+  "outlets": [
+   "The Conversation",
+   "Grattan Institute"
+  ],
+  "summary": "A proposal to redesign a government-funded market where consumer choice has not delivered quality or value.",
+  "lede": "Grattan Institute researchers propose that government directly contract providers for some NDIS services where individual purchasing has not worked, starting with supported independent living, which serves 37,000 people and takes about a quarter of scheme costs.",
+  "about": {
+   "h09": [
+    "4E.1",
+    "4E.3"
+   ],
+   "y12": [
+    "Y2d.1",
+    "Y2d.3"
+   ],
+   "y11": [
+    "P2h.7",
+    "P2i.2",
+    "P5c.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4C.2"
+   ],
+   "y12": [
+    "Y2d.6"
+   ],
+   "y11": [
+    "P2i.1",
+    "P2i.4"
+   ]
+  },
+  "issues": [
+   "budget",
+   "inequality"
+  ],
+  "levers": [
+   "micro",
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "People in supported independent living",
+    "value": "37,000",
+    "asAt": "as reported 7 Dec 2026",
+    "issue": "budget",
+    "source": "The Conversation"
+   },
+   {
+    "label": "Share of NDIS costs they account for",
+    "value": "about 25%",
+    "asAt": "as reported 7 Dec 2026",
+    "issue": "budget",
+    "source": "The Conversation"
+   },
+   {
+    "label": "Average package per person per year",
+    "value": "$350,000",
+    "asAt": "as reported 7 Dec 2026",
+    "issue": "budget",
+    "source": "The Conversation"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Commissioning",
+    "def": "Government contracts providers to deliver specified services."
+   },
+   {
+    "term": "Asymmetric information",
+    "def": "One side of a market knows more than the other."
+   },
+   {
+    "term": "Microeconomic policy",
+    "def": "Policy aimed at how individual markets and industries work."
+   }
+  ],
+  "angle": "An example of microeconomic policy in a government-funded market: where consumer choice fails because of poor information and high switching costs, the proposal is to redesign the market, not simply spend more. It is a think-tank proposal.",
+  "questions": [
+   {
+    "q": "Define microeconomic policy.",
+    "marks": 1
+   },
+   {
+    "q": "Explain why consumer choice may not deliver efficient outcomes in the market for disability supports.",
+    "marks": 4
+   }
+  ],
+  "note": "A Grattan Institute proposal written by its authors, not government policy. The Grattan report itself was not opened.",
+  "file": {
+   "path": "files/2026-12/2026-12-07-ndis-direct-commissioning-plan.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-07-ndis-direct-commissioning-plan-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "The Conversation, 7 Dec 2026",
+    "url": "https://theconversation.com/the-government-can-buy-better-ndis-supports-for-people-with-disability-our-blueprint-shows-how-297399"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-bank-mortgage-markups-research",
+  "title": "Research: banks mark up the average mortgage by $8,000 a year",
+  "date": "2026-12-07",
+  "added": "2026-12-09",
+  "type": "news",
+  "outlets": [
+   "The Conversation"
+  ],
+  "summary": "Evidence that bank pass-through is asymmetric, which qualifies the monetary policy transmission mechanism and supports competition policy in banking.",
+  "lede": "New research finds standard variable mortgage rates averaged 6.90% from 1998 to 2025 against a funding-cost benchmark of 5.44%. About one percentage point of the gap is unexplained by costs or risk, which the authors attribute to weak competition.",
+  "about": {
+   "h09": [
+    "4D.3",
+    "4E.3"
+   ],
+   "y12": [
+    "Y2c.8",
+    "Y2c.5"
+   ],
+   "y11": [
+    "P4a.2",
+    "P4c.7",
+    "P2g.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4D.2"
+   ],
+   "y12": [
+    "Y2d.1"
+   ],
+   "y11": [
+    "P2h.6",
+    "P4c.3"
+   ]
+  },
+  "issues": [
+   "rates",
+   "housing"
+  ],
+  "levers": [
+   "monetary",
+   "micro"
+  ],
+  "diagrams": [
+   "flow",
+   "chart"
+  ],
+  "figures": [
+   {
+    "label": "Gap between loan rate and funding benchmark",
+    "value": "1.46 pts",
+    "asAt": "as reported 7 Dec 2026",
+    "issue": "rates",
+    "source": "The Conversation"
+   },
+   {
+    "label": "Extra cost a year on a $750,000 loan",
+    "value": "$8,520",
+    "asAt": "as reported 7 Dec 2026",
+    "issue": "housing",
+    "source": "The Conversation"
+   },
+   {
+    "label": "Average variable rate, 1998–2025",
+    "value": "6.90%",
+    "asAt": "as reported 7 Dec 2026",
+    "issue": "rates",
+    "source": "The Conversation"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Pass-through",
+    "def": "How far cash rate changes flow to lending rates."
+   },
+   {
+    "term": "Market concentration",
+    "def": "A few firms holding most of a market."
+   },
+   {
+    "term": "Net interest margin",
+    "def": "The gap between a bank's lending and funding rates."
+   }
+  ],
+  "angle": "Use to qualify the transmission mechanism: the effect of a cash rate change depends on bank pass-through, which is asymmetric. Also a case for competition policy in banking. The benchmark is the authors' own estimate.",
+  "questions": [
+   {
+    "q": "Outline how a change in the cash rate affects variable mortgage rates.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how limited competition between banks can reduce the effectiveness of monetary policy.",
+    "marks": 4
+   }
+  ],
+  "note": "Authors' own research; the funding-cost benchmark is their estimate, and the underlying paper was not opened.",
+  "file": {
+   "path": "files/2026-12/2026-12-07-bank-mortgage-markups-research.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-07-bank-mortgage-markups-research-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "The Conversation, 7 Dec 2026",
+    "url": "https://theconversation.com/australian-banks-are-marking-up-the-average-mortgage-repayment-by-8-000-a-year-new-research-296291"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-tv-news-obligation-proposal",
+  "title": "Should commercial TV networks be required to provide news?",
+  "date": "2026-12-09",
+  "added": "2026-12-09",
+  "type": "news",
+  "outlets": [
+   "The Conversation"
+  ],
+  "summary": "A current case of digital platforms disrupting a market and of regulation proposed to protect a service with wider community benefits.",
+  "lede": "Network Ten's owner may sell or shut the unprofitable network, or outsource its news to a rival. A new report says the law should require commercial TV networks to provide their own news.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2g.4",
+    "P2h.3",
+    "P2i.2"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P5a.5"
+   ]
+  },
+  "issues": [],
+  "levers": [
+   "micro"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [],
+  "terms": [
+   {
+    "term": "Market failure",
+    "def": "When a market does not produce a good outcome for society."
+   },
+   {
+    "term": "Positive externality",
+    "def": "A benefit to people other than the buyer and seller."
+   },
+   {
+    "term": "Regulation",
+    "def": "Rules set by government."
+   }
+  ],
+  "angle": "News benefits the whole community, not just viewers and advertisers. Because businesses are not paid for that wider benefit, a market may supply less news than society wants.",
+  "questions": [
+   {
+    "q": "Identify one reason TV networks are earning less advertising revenue.",
+    "marks": 1
+   },
+   {
+    "q": "Explain why a market might produce less news than society wants.",
+    "marks": 3
+   }
+  ],
+  "note": "Opinion piece by the co-directors of the centre that commissioned the report; the report was not opened. Ten's sale or closure is an unconfirmed media report.",
+  "file": {
+   "path": "files/2026-12/2026-12-09-tv-news-obligation-proposal.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "The Conversation, 9 Dec 2026",
+    "url": "https://theconversation.com/australian-commercial-tv-networks-are-under-no-obligation-to-provide-news-that-needs-to-change-298372"
    }
   ]
  }
