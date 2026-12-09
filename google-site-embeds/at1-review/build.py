@@ -1,9 +1,12 @@
 """AT 1 Review page panels (Assessment > Assessment Tasks > AT 1 Review), December 2026.
 
-Three self-contained embeds for Google Sites (Insert > Embed > Embed code, paste the whole file):
+Self-contained embeds for Google Sites (Insert > Embed > Embed code, paste the whole file):
   at1-cycles.html    flow chart: the three reflection cycles and which files to open in each
   at1-examples.html  heading + one card per cohort example, sitting above the row of Drive previews
   at1-kit.html       heading + self-marking path + one card per marking-kit file, above the second row
+
+9 Dec 2026: the page now uses only at1-examples-heading.html and at1-kit-heading.html (a heading plus a title
+above each Drive preview). The fuller card versions are kept here in case they are wanted again.
 
 Each is drawn 529 px wide (the width of a row of three Drive previews, 167 px each with 14 px gaps)
 and zooms to fit the embed, so the cards line up with the previews below them.
@@ -165,7 +168,28 @@ def kit():
                      % (ICON[ic], name, ''.join('<span class="when">%s</span>' % w for w in when), pages, what, EYE, use))
     return page(head + path + '<div class="row">' + ''.join(cards) + '</div><div class="down">Open each file</div>')
 
+# ---------- headings only (9 Dec 2026: teacher asked to restrain the page to headings) ----------
+HCSS = """<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}html,body{margin:0;background:#fff}body{font-family:Manrope,Arial,sans-serif;color:#0b1330}
+#p{width:529px;padding:2px 0}
+.hd{display:flex;gap:10px;align-items:center;border-bottom:3px solid #ffd24a;padding-bottom:7px;margin-bottom:8px}
+.ic{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;flex:none}.ic svg{width:25px;height:25px}
+.hd b{font-size:19px;font-weight:800;letter-spacing:.01em}
+.row{display:grid;grid-template-columns:167px 167px 167px;gap:14px}
+.row div{font-size:13px;font-weight:800;line-height:1.2;padding:6px 8px;border-radius:7px;text-align:center;display:flex;align-items:center;justify-content:center;min-height:42px}
+</style>"""
+
+def headings(title, icon_key, colour, tint, labels):
+    return ('<!DOCTYPE html><meta charset="utf-8">' + HCSS + '<div id="p"><div class="hd"><span class="ic" style="background:%s">%s</span><b style="color:%s">%s</b></div><div class="row">%s</div></div>' % (
+        colour, ICON[icon_key], colour, title, ''.join('<div style="background:%s;color:%s">%s</div>' % (tint, colour, l) for l in labels)) + ZOOM)
+
+def examples_head():
+    return headings('Example responses from our cohort', 'Read', '#7c3aed', '#f1eafe', ['Example 1', 'Example 2', 'Example 3'])
+
+def kit_head():
+    return headings('Marking kit', 'Worksheet', '#0e8a8a', '#e2f4f4', ['Marking Criteria', 'Answers Could Include', 'Notes from the Marking Centre'])
+
 if __name__ == '__main__':
-    for fn, f in [('at1-cycles.html', cycles), ('at1-examples.html', examples), ('at1-kit.html', kit)]:
+    for fn, f in [('at1-cycles.html', cycles), ('at1-examples.html', examples), ('at1-kit.html', kit), ('at1-examples-heading.html', examples_head), ('at1-kit-heading.html', kit_head)]:
         open(os.path.join(HERE, fn), 'w').write(f())
         print('wrote', fn)
