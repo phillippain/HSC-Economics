@@ -49381,16 +49381,17 @@
  },
  {
   "id": "2026-12-08-us-fed-rate-rise-expected",
-  "title": "US Federal Reserve expected to lift rates again",
-  "date": "2026-12-08",
+  "title": "US Federal Reserve lifts rates to 4.00–4.25%",
+  "date": "2026-12-10",
   "added": "2026-12-09",
   "type": "news",
   "outlets": [
+   "ABC News",
    "AP",
    "Reuters"
   ],
-  "summary": "Shows inflation and tighter monetary policy are global, with US rates transmitting to Australia through the exchange rate and capital flows.",
-  "lede": "The US central bank is expected to raise its policy rate by 0.25 percentage points to about 4.1%, its second rise this year, because core inflation climbed to 3.3%. The decision was still pending when this was written.",
+  "summary": "Current evidence of contractionary monetary policy in the world's largest economy and its spillovers to global growth and the AUD.",
+  "lede": "The US Federal Reserve raised its policy rate by 0.25 percentage points to 4.00–4.25%, its second rise of 2026, and projected further increases in 2027. Tighter US monetary policy slows the world's largest economy and moves global capital flows.",
   "about": {
    "h09": [
     "1A.8",
@@ -49428,53 +49429,74 @@
   ],
   "figures": [
    {
-    "label": "Expected US policy rate after the rise",
-    "value": "about 4.1%",
-    "asAt": "as reported 8 Dec 2026",
+    "label": "US policy rate (federal funds target range)",
+    "value": "4.00–4.25% (up 0.25 points)",
+    "asAt": "9 Dec 2026",
     "issue": "rates",
-    "source": "AP"
+    "source": "ABC News"
    },
    {
-    "label": "US core inflation, year to October",
+    "label": "Officials expecting 0.75 points more in 2027",
+    "value": "8 of 18 (all expect at least 0.5)",
+    "asAt": "Dec 2026 projections",
+    "issue": "rates",
+    "source": "ABC News"
+   },
+   {
+    "label": "US inflation, Fed projection",
+    "value": "3.7% (2.4% by end of 2027)",
+    "asAt": "2026",
+    "issue": "inflation",
+    "source": "ABC News"
+   },
+   {
+    "label": "US GDP growth, Fed projection",
+    "value": "2.9% (2.5% in 2027)",
+    "asAt": "2026",
+    "issue": "growth",
+    "source": "ABC News"
+   },
+   {
+    "label": "US core inflation",
     "value": "3.3%",
-    "asAt": "as reported 8 Dec 2026",
+    "asAt": "Year to Oct 2026",
     "issue": "inflation",
     "source": "AP"
    },
    {
-    "label": "Market chance of a 0.25-point rise",
-    "value": "94.6%",
-    "asAt": "as reported 8 Dec 2026",
+    "label": "RBNZ official cash rate",
+    "value": "3.0% (up 0.25 points)",
+    "asAt": "9 Dec 2026",
     "issue": "rates",
-    "source": "AP"
+    "source": "ABC News markets blog"
    }
   ],
   "terms": [
    {
-    "term": "Core inflation",
-    "def": "Inflation excluding volatile food and energy prices."
-   },
-   {
     "term": "Contractionary monetary policy",
-    "def": "Higher interest rates used to slow demand and inflation."
+    "def": "Raising interest rates to slow spending and reduce inflation."
    },
    {
-    "term": "International business cycle",
-    "def": "Shared ups and downs in activity across economies."
+    "term": "Inflation target",
+    "def": "The inflation rate a central bank aims for; 2% in the US."
+   },
+   {
+    "term": "Central bank independence",
+    "def": "Setting interest rates free from direction by politicians."
    }
   ],
-  "angle": "Evidence that inflation and tighter policy are global, not only Australian. Higher US rates slow US demand, lift the US dollar and transmit to Australia through trade, capital flows and the exchange rate.",
+  "angle": "Use as current evidence of the international business cycle and of policy in a major economy: US tightening slows global demand and, by narrowing the interest rate differential, puts downward pressure on the AUD.",
   "questions": [
    {
-    "q": "Explain how a rise in US interest rates could affect the value of the Australian dollar.",
-    "marks": 3
+    "q": "Explain how a rise in US interest rates could affect economic growth in other economies.",
+    "marks": 4
    },
    {
-    "q": "Explain one way US monetary policy affects economic activity in other economies.",
-    "marks": 4
+    "q": "Outline ONE reason a central bank is kept independent of government.",
+    "marks": 2
    }
   ],
-  "note": "A preview: the decision was due after this was filed. Add the result when it is released.",
+  "note": "Updated 10 Dec 2026: the decision is in. The Fed raised rates 0.25 points to 4.00–4.25% by unanimous vote and projected more rises in 2027; the card's two summaries were replaced with pages on the decision (the 8 Dec preview pages remain in the topic folders). The RBNZ figure is from the ABC markets blog, not the RBNZ.",
   "file": {
    "path": "files/2026-12/2026-12-08-us-fed-rate-rise-expected.pdf",
    "label": "Topic 1 news summary",
@@ -49487,6 +49509,14 @@
   },
   "links": [
    {
+    "label": "ABC News, 10 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066"
+   },
+   {
+    "label": "ABC News markets blog, 10 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+   },
+   {
     "label": "AP via The Boston Globe, 8 Dec 2026",
     "url": "https://www.bostonglobe.com/2026/12/08/business/federal-reserve-interest-rates/"
    },
@@ -49494,7 +49524,8 @@
     "label": "Reuters via Business Recorder, 8 Dec 2026",
     "url": "https://www.brecorder.com/news/40452597/aussie-dollar-near-one-year-low-after-rba-hold-fed-looms"
    }
-  ]
+  ],
+  "dateText": "8–10 Dec 2026"
  },
  {
   "id": "2026-12-08-aud-one-year-low-rba-hold",
@@ -51458,6 +51489,1249 @@
    {
     "label": "The Conversation, 9 Dec 2026",
     "url": "https://theconversation.com/australian-commercial-tv-networks-are-under-no-obligation-to-provide-news-that-needs-to-change-298372"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-us-trade-deficit-widens",
+  "title": "US trade deficit widens despite record tariffs",
+  "date": "2026-12-09",
+  "added": "2026-12-10",
+  "type": "news",
+  "outlets": [
+   "The Sydney Morning Herald",
+   "Trading Economics"
+  ],
+  "summary": "Evidence that tariffs redirect trade rather than shrink a deficit that reflects a saving–investment gap.",
+  "lede": "The US trade deficit rose 15% to US$120.3 billion in October, a 19-month high, despite the highest average US tariffs since the 1930s. Columnist Stephen Bartholomeusz argues this shows tariffs cannot fix a deficit caused by low national saving.",
+  "about": {
+   "h09": [
+    "1C.2",
+    "1A.3"
+   ],
+   "y12": [
+    "Y3a.7",
+    "Y3a.15"
+   ],
+   "y11": [
+    "P6a.1",
+    "P6a.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "1E.1",
+    "2D.4"
+   ],
+   "y12": [
+    "Y3a.8",
+    "Y3e.3"
+   ],
+   "y11": [
+    "P1a.6"
+   ]
+  },
+  "issues": [
+   "global",
+   "trade"
+  ],
+  "levers": [
+   "trade",
+   "global"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "US trade deficit (goods and services)",
+    "value": "US$120.3b (up 15%, 19-month high)",
+    "asAt": "Oct 2026",
+    "issue": "trade",
+    "source": "SMH"
+   },
+   {
+    "label": "China's trade surplus",
+    "value": "US$1.16tn",
+    "asAt": "Jan–Nov 2026",
+    "issue": "trade",
+    "source": "SMH; Trading Economics"
+   },
+   {
+    "label": "China's exports",
+    "value": "+30.2% (to US$429.7b)",
+    "asAt": "Year to Nov 2026",
+    "issue": "trade",
+    "source": "SMH; Trading Economics"
+   },
+   {
+    "label": "China's exports to South-East Asia",
+    "value": "+44.6%",
+    "asAt": "Year to Nov 2026",
+    "issue": "trade",
+    "source": "SMH"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Trade deficit",
+    "def": "Imports of goods and services exceed exports."
+   },
+   {
+    "term": "Trade diversion",
+    "def": "Trade shifting to other partners or routes to avoid a tariff."
+   },
+   {
+    "term": "Saving–investment gap",
+    "def": "National saving below investment, funded by borrowing from overseas."
+   }
+  ],
+  "angle": "Evidence that protection has limits: tariffs changed the direction of trade (trade diversion) but not the US deficit, which reflects a saving–investment imbalance. Attribute the argument to Bartholomeusz (opinion).",
+  "questions": [
+   {
+    "q": "Explain why a tariff may change the direction of a nation's trade without reducing its trade deficit.",
+    "marks": 4
+   },
+   {
+    "q": "Define the term 'trade deficit'.",
+    "marks": 2
+   }
+  ],
+  "note": "Subscriber opinion article by Stephen Bartholomeusz; attribute the argument to him. China's trade figures are also on card 2026-12-08-china-november-trade-surplus.",
+  "file": {
+   "path": "files/2026-12/2026-12-09-us-trade-deficit-widens.pdf",
+   "label": "Topic 1 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-09-us-trade-deficit-widens-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "SMH (subscriber article)",
+    "url": "https://www.smh.com.au/business/the-economy/the-biggest-loser-trump-s-war-on-the-world-is-not-going-to-plan-20261209-p61kxb.html"
+   },
+   {
+    "label": "Trading Economics, China trade",
+    "url": "https://tradingeconomics.com/china/balance-of-trade/news/607655"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-china-november-cpi-ppi",
+  "title": "China: consumer prices barely rising as factory costs climb",
+  "date": "2026-12-09",
+  "added": "2026-12-10",
+  "type": "news",
+  "outlets": [
+   "ABC News",
+   "The Economy"
+  ],
+  "summary": "Current figures for the China case study: near-zero consumer inflation signals weak domestic demand behind export-led growth.",
+  "lede": "China's consumer price inflation slowed to 0.6% in the year to November while producer prices rose 5.3%. Weak household demand alongside rising input costs squeezes Chinese firms and keeps China reliant on exports for growth.",
+  "about": {
+   "h09": [
+    "1E.1",
+    "1A.8"
+   ],
+   "y12": [
+    "Y3e.3"
+   ],
+   "y11": [
+    "P2d.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "1D.9"
+   ],
+   "y12": [
+    "Y1c.1"
+   ],
+   "y11": [
+    "P2b.4"
+   ]
+  },
+  "issues": [
+   "global",
+   "inflation",
+   "growth"
+  ],
+  "levers": [
+   "global"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "China CPI inflation",
+    "value": "0.6% (Oct: 0.7%)",
+    "asAt": "Year to Nov 2026",
+    "issue": "inflation",
+    "source": "NBS via The Economy; ABC"
+   },
+   {
+    "label": "China producer prices",
+    "value": "5.3% (Oct: 5.7%)",
+    "asAt": "Year to Nov 2026",
+    "issue": "inflation",
+    "source": "NBS via The Economy; ABC"
+   },
+   {
+    "label": "China core inflation",
+    "value": "0.8%",
+    "asAt": "Year to Nov 2026",
+    "issue": "inflation",
+    "source": "NBS via The Economy"
+   },
+   {
+    "label": "China food prices",
+    "value": "–3.7%",
+    "asAt": "Year to Nov 2026",
+    "issue": "inflation",
+    "source": "NBS via The Economy"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Producer price index",
+    "def": "Measures prices received by producers at the factory gate."
+   },
+   {
+    "term": "Core inflation",
+    "def": "Inflation excluding volatile items such as food and energy."
+   },
+   {
+    "term": "Domestic demand",
+    "def": "Spending by a country's own households, firms and government."
+   }
+  ],
+  "angle": "Use for the China case study: very low consumer inflation signals weak domestic demand, which helps explain China's export-led growth and record trade surplus, and matters for Australia's commodity exports.",
+  "questions": [
+   {
+    "q": "Distinguish between the consumer price index and the producer price index.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how weak domestic demand in China could affect Australia's export income.",
+    "marks": 4
+   }
+  ],
+  "note": "Figures are from China's National Bureau of Statistics as reported by the ABC markets blog and a secondary site (The Economy); the NBS release itself was not opened.",
+  "file": {
+   "path": "files/2026-12/2026-12-09-china-november-cpi-ppi.pdf",
+   "label": "Topic 1 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-09-china-november-cpi-ppi-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News markets blog, 9 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
+   },
+   {
+    "label": "The Economy (reporting NBS data)",
+    "url": "https://economy.com.pk/china-november-2026-inflation-cpi-ppi-food-prices/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-aud-slips-after-fed-rise",
+  "title": "Australian dollar slips as the US rate gap narrows",
+  "date": "2026-12-10",
+  "added": "2026-12-10",
+  "type": "news",
+  "outlets": [
+   "ABC News",
+   "RBA"
+  ],
+  "summary": "Current evidence of interest rate differentials moving the AUD and of depreciation adding to imported inflation.",
+  "lede": "The Australian dollar eased to about US65.7 cents after the US Federal Reserve lifted rates to 4.00–4.25%, narrowing Australia's interest rate advantage. A weaker dollar raises import prices, adding to inflation the RBA is trying to contain.",
+  "about": {
+   "h09": [
+    "2C.2",
+    "2C.3",
+    "2C.6"
+   ],
+   "y12": [
+    "Y3c.4",
+    "Y3c.5",
+    "Y3c.6"
+   ],
+   "y11": [
+    "P6c.1",
+    "P6c.2"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4D.3",
+    "3C.3"
+   ],
+   "y12": [
+    "Y1c.4"
+   ],
+   "y11": []
+  },
+  "issues": [
+   "fx",
+   "rates",
+   "inflation"
+  ],
+  "levers": [
+   "monetary",
+   "global"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "AUD/USD",
+    "value": "US65.70c (down 0.11%)",
+    "asAt": "10 Dec 2026, about 7am AEDT",
+    "issue": "fx",
+    "source": "ABC News markets blog"
+   },
+   {
+    "label": "AUD/USD, RBA 4pm rate",
+    "value": "US65.93c",
+    "asAt": "9 Dec 2026",
+    "issue": "fx",
+    "source": "RBA"
+   },
+   {
+    "label": "Trade-weighted index",
+    "value": "61.6",
+    "asAt": "9 Dec 2026",
+    "issue": "fx",
+    "source": "RBA"
+   },
+   {
+    "label": "Iron ore price",
+    "value": "US$91.30 a tonne",
+    "asAt": "10 Dec 2026",
+    "issue": "trade",
+    "source": "ABC News markets blog"
+   },
+   {
+    "label": "US policy rate (RBA cash rate 4.85%)",
+    "value": "4.00–4.25%",
+    "asAt": "9 Dec 2026",
+    "issue": "rates",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Interest rate differential",
+    "def": "The gap between interest rates in two countries."
+   },
+   {
+    "term": "Depreciation",
+    "def": "A fall in a currency's value under a floating exchange rate."
+   },
+   {
+    "term": "Trade-weighted index",
+    "def": "The AUD's value against a basket of trading partners' currencies."
+   }
+  ],
+  "angle": "Use as current evidence of interest rate differentials driving the AUD through financial flows, and of depreciation's two-sided effects: imported inflation against improved export competitiveness.",
+  "questions": [
+   {
+    "q": "Explain how a rise in overseas interest rates can cause the Australian dollar to depreciate.",
+    "marks": 3
+   },
+   {
+    "q": "Outline ONE positive and ONE negative effect of a depreciation on the Australian economy.",
+    "marks": 4
+   }
+  ],
+  "note": "Morning market levels from the ABC live blog; only the 9 Dec 4pm rate and TWI are official RBA figures. Earlier in the week: card 2026-12-08-aud-one-year-low-rba-hold.",
+  "file": {
+   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise.pdf",
+   "label": "Topic 2 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News markets blog, 10 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+   },
+   {
+    "label": "RBA exchange rates",
+    "url": "https://www.rba.gov.au/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-qcoss-household-budget-shortfalls",
+  "title": "Low-income Queensland families up to $265 a week short",
+  "date": "2026-12-10",
+  "added": "2026-12-10",
+  "type": "news",
+  "outlets": [
+   "ABC News",
+   "QCOSS"
+  ],
+  "summary": "Shows inflation and rents falling hardest on low-income households, and the adequacy gap between JobSeeker and the age pension.",
+  "lede": "Modelling by the Queensland Council of Social Service finds a single parent with two children on income support is $265 a week short of covering basic costs. It shows inflation and rents falling hardest on the lowest incomes.",
+  "about": {
+   "h09": [
+    "3E.5",
+    "3E.6",
+    "3E.3"
+   ],
+   "y12": [
+    "Y1d.9",
+    "Y1c.7"
+   ],
+   "y11": [
+    "P3a.4",
+    "P3a.9"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3C.4"
+   ],
+   "y12": [
+    "Y1d.6",
+    "Y2b.10"
+   ],
+   "y11": [
+    "P2h.8",
+    "P1a.4"
+   ]
+  },
+  "issues": [
+   "inequality",
+   "inflation",
+   "housing"
+  ],
+  "levers": [
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Weekly shortfall, single parent with two children",
+    "value": "$265",
+    "asAt": "2026 (QCOSS model)",
+    "issue": "inequality",
+    "source": "QCOSS via ABC News"
+   },
+   {
+    "label": "Weekly shortfall, single adult on JobSeeker",
+    "value": "$89",
+    "asAt": "2026 (QCOSS model)",
+    "issue": "inequality",
+    "source": "QCOSS via ABC News"
+   },
+   {
+    "label": "Weekly surplus, senior couple on age pension",
+    "value": "$84",
+    "asAt": "2026 (QCOSS model)",
+    "issue": "inequality",
+    "source": "QCOSS via ABC News"
+   },
+   {
+    "label": "Surveyed households in rental stress",
+    "value": "80%+",
+    "asAt": "2026 (survey of 1,000)",
+    "issue": "housing",
+    "source": "QCOSS via ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Transfer payments",
+    "def": "Government payments such as JobSeeker made without a good or service in return."
+   },
+   {
+    "term": "Rental stress",
+    "def": "Spending more than 30% of income on rent."
+   },
+   {
+    "term": "Income inequality",
+    "def": "The uneven distribution of income between households."
+   }
+  ],
+  "angle": "Use to show the uneven costs of inflation: low-income households spend most of their income on essentials, so price rises cut their living standards most. Contrast the pensioner surplus with the JobSeeker shortfall to evaluate the adequacy of transfers.",
+  "questions": [
+   {
+    "q": "Explain why inflation affects low-income households more than high-income households.",
+    "marks": 3
+   },
+   {
+    "q": "Outline ONE government policy that could reduce income inequality.",
+    "marks": 2
+   }
+  ],
+  "note": "Queensland modelling of five renting households on income support, as reported by the ABC; the QCOSS report itself was not opened. The ABC headline says 'almost $300'; the article's largest figure is $265.",
+  "file": {
+   "path": "files/2026-12/2026-12-10-qcoss-household-budget-shortfalls.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-10-qcoss-household-budget-shortfalls-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, 10 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-10/qcoss-report-shows-weekly-budget-shortfalls/107480952"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-battery-rebate-fuel-credits-myefo",
+  "title": "Budget update: battery rebate and fuel credits under scrutiny",
+  "date": "2026-12-10",
+  "added": "2026-12-10",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A demand-driven subsidy that tripled in cost, set beside a larger diesel subsidy the government will not review: fiscal and environmental objectives in conflict.",
+  "lede": "Before Friday's mid-year budget update, the Treasurer has promised more than 100 savings. The home battery rebate, now costing over $7 billion, is expected to be cut further, while the $10.7 billion fuel tax credit scheme is not under review.",
+  "about": {
+   "h09": [
+    "4C.1",
+    "4C.2",
+    "4G.2"
+   ],
+   "y12": [
+    "Y2b.11",
+    "Y2f.3",
+    "Y2b.13"
+   ],
+   "y11": [
+    "P5c.3",
+    "P2i.2",
+    "P2i.5"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4H.3",
+    "4I.6"
+   ],
+   "y12": [
+    "Y2f.8",
+    "Y2b.14"
+   ],
+   "y11": [
+    "P1a.6",
+    "P2i.3"
+   ]
+  },
+  "issues": [
+   "budget",
+   "environment"
+  ],
+  "levers": [
+   "fiscal",
+   "environmental"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Cheaper Home Batteries scheme cost",
+    "value": "$7b+ (budgeted $2.3b)",
+    "asAt": "Dec 2026",
+    "issue": "budget",
+    "source": "ABC News"
+   },
+   {
+    "label": "Home batteries installed",
+    "value": "620,000+",
+    "asAt": "Dec 2026",
+    "issue": "environment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Fuel tax credit scheme cost",
+    "value": "$10.7b",
+    "asAt": "2026–27",
+    "issue": "budget",
+    "source": "ABC News"
+   },
+   {
+    "label": "Savings measures promised in MYEFO",
+    "value": "100+ (six over $1b each)",
+    "asAt": "Due 11 Dec 2026",
+    "issue": "budget",
+    "source": "ABC News"
+   },
+   {
+    "label": "Fraud or misconduct referrals to the Clean Energy Regulator",
+    "value": "85",
+    "asAt": "Dec 2025–Sept 2026",
+    "issue": "environment",
+    "source": "ABC News (FOI)"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Subsidy",
+    "def": "A government payment that lowers the price or cost of a good."
+   },
+   {
+    "term": "MYEFO",
+    "def": "Mid-Year Economic and Fiscal Outlook: the December budget update."
+   },
+   {
+    "term": "Means test",
+    "def": "Limiting a payment to people below an income or asset level."
+   }
+  ],
+  "angle": "Use to evaluate fiscal and environmental policy together: demand-driven subsidies can blow out, and a subsidy for clean energy sits beside a larger one for diesel, showing conflicting objectives and political constraints.",
+  "questions": [
+   {
+    "q": "Explain why the cost of a demand-driven subsidy is difficult to forecast.",
+    "marks": 3
+   },
+   {
+    "q": "Discuss ONE conflict between fiscal and environmental policy objectives shown in this story.",
+    "marks": 4
+   }
+  ],
+  "note": "A preview: which programs are cut is not confirmed until MYEFO on Friday 11 Dec; add the outcome then. The battery install count differs between ABC articles (622,000 and 640,000). Related cards: 2026-12-08-myefo-savings-preview and 2026-12-08-diesel-fuel-tax-credit-cap.",
+  "file": {
+   "path": "files/2026-12/2026-12-10-battery-rebate-fuel-credits-myefo.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-10-battery-rebate-fuel-credits-myefo-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, 10 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240"
+   },
+   {
+    "label": "ABC News, battery scheme fraud claims",
+    "url": "https://www.abc.net.au/news/2026-12-10/fraud-claims-solar-home-batter-program/107470154"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-interest-bill-to-pass-medicare",
+  "title": "Federal interest bill up $3.5b and set to pass Medicare",
+  "date": "2026-12-09",
+  "added": "2026-12-10",
+  "type": "news",
+  "outlets": [
+   "The Australian Financial Review"
+  ],
+  "summary": "Evidence for the cost of debt-financed deficits: interest is the fastest-growing spending area and limits future fiscal flexibility.",
+  "lede": "Friday's budget update will show interest on federal debt costing $3.5 billion more over four years than forecast in May. Interest is the fastest-growing area of spending and is forecast to overtake Medicare by 2028–29.",
+  "about": {
+   "h09": [
+    "4C.3",
+    "4C.1"
+   ],
+   "y12": [
+    "Y2b.6",
+    "Y2b.12"
+   ],
+   "y11": [
+    "P4c.1",
+    "P4c.3",
+    "P5c.2"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4H.2",
+    "4C.2"
+   ],
+   "y12": [
+    "Y2b.14",
+    "Y2b.2"
+   ],
+   "y11": [
+    "P4c.2",
+    "P1a.4"
+   ]
+  },
+  "issues": [
+   "budget",
+   "rates"
+  ],
+  "levers": [
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Rise in federal interest cost since May Budget",
+    "value": "$3.5b ($32.3b over ten years)",
+    "asAt": "Four years to 2029–30 (MYEFO, reported)",
+    "issue": "budget",
+    "source": "AFR"
+   },
+   {
+    "label": "Federal interest payments",
+    "value": "$41.9b a year",
+    "asAt": "2028–29 forecast",
+    "issue": "budget",
+    "source": "AFR"
+   },
+   {
+    "label": "Interest payments over the forward estimates",
+    "value": "$150b",
+    "asAt": "Four years (forecast)",
+    "issue": "budget",
+    "source": "AFR"
+   },
+   {
+    "label": "Treasury's assumed average borrowing rate",
+    "value": "5%",
+    "asAt": "MYEFO Dec 2026",
+    "issue": "rates",
+    "source": "AFR"
+   },
+   {
+    "label": "COVID-era bonds to be refinanced",
+    "value": "$165b",
+    "asAt": "Next four years",
+    "issue": "budget",
+    "source": "AFR"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Public debt",
+    "def": "The total amount the government owes from past borrowing."
+   },
+   {
+    "term": "Bond yield",
+    "def": "The interest rate a government pays investors on its bonds."
+   },
+   {
+    "term": "Forward estimates",
+    "def": "The budget year plus the following three years."
+   }
+  ],
+  "angle": "Use for the consequences of financing deficits by borrowing: rising interest payments are an opportunity cost that reduces fiscal flexibility and limits the government's capacity to respond to a downturn.",
+  "questions": [
+   {
+    "q": "Explain how higher bond yields affect the federal budget outcome.",
+    "marks": 3
+   },
+   {
+    "q": "Outline ONE way rising public debt interest limits future fiscal policy.",
+    "marks": 2
+   }
+  ],
+  "note": "Subscriber article. Figures are reported ahead of MYEFO (Friday 11 Dec); check them against the published update.",
+  "file": {
+   "path": "files/2026-12/2026-12-09-interest-bill-to-pass-medicare.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-09-interest-bill-to-pass-medicare-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "AFR (subscriber article)",
+    "url": "https://www.afr.com/policy/economy/chalmers-to-reveal-3-5b-debt-blowout-soon-to-top-medicare-20261209-p61kxx"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-means-test-top-20-percent",
+  "title": "Economists urge means tests on payments to the top 20%",
+  "date": "2026-12-09",
+  "added": "2026-12-10",
+  "type": "news",
+  "outlets": [
+   "The Australian Financial Review"
+  ],
+  "summary": "Figures for evaluating transfer payments: how much support reaches high-income households, and the equity and budget case for means testing.",
+  "lede": "A think tank estimates the highest-income 20% of households will receive about $25.6 billion this year from four major programs. Economists say tighter means testing could repair the budget while keeping support for those in need.",
+  "about": {
+   "h09": [
+    "3E.3",
+    "4C.2"
+   ],
+   "y12": [
+    "Y2b.10",
+    "Y2b.13"
+   ],
+   "y11": [
+    "P5a.1",
+    "P5a.4",
+    "P5c.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4I.5",
+    "4A.6"
+   ],
+   "y12": [
+    "Y1d.9",
+    "Y2d.3"
+   ],
+   "y11": [
+    "P2h.8",
+    "P1a.4"
+   ]
+  },
+  "issues": [
+   "budget",
+   "inequality"
+  ],
+  "levers": [
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Support to the top 20% of households, four programs",
+    "value": "$25.6b",
+    "asAt": "2026–27 (estimate)",
+    "issue": "inequality",
+    "source": "Policy Institute Australia via AFR"
+   },
+   {
+    "label": "Income threshold of the top 20% of households",
+    "value": "$182,000",
+    "asAt": "2026–27",
+    "issue": "inequality",
+    "source": "Policy Institute Australia via AFR"
+   },
+   {
+    "label": "Saving from a pension-style NDIS means test",
+    "value": "$5b (12% of scheme costs)",
+    "asAt": "Estimate",
+    "issue": "budget",
+    "source": "e61 Institute via AFR"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Means test",
+    "def": "Reducing or removing a payment as income or assets rise."
+   },
+   {
+    "term": "Progressive transfer",
+    "def": "A payment that gives relatively more to lower-income households."
+   },
+   {
+    "term": "Universality",
+    "def": "Providing a benefit to everyone regardless of income."
+   }
+  ],
+  "angle": "Use to evaluate fiscal policy's distribution role: means testing improves equity and the budget balance, but can weaken work incentives and public support for universal services. Note these are think-tank estimates.",
+  "questions": [
+   {
+    "q": "Outline how means testing can make government spending more progressive.",
+    "marks": 2
+   },
+   {
+    "q": "Discuss ONE argument for and ONE argument against means-testing government payments.",
+    "marks": 4
+   }
+  ],
+  "note": "Subscriber article. Think-tank estimates, not government figures; the headline's 'almost $30b' is larger than the $25.6b itemised in the article.",
+  "file": {
+   "path": "files/2026-12/2026-12-09-means-test-top-20-percent.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-09-means-test-top-20-percent-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "AFR (subscriber article)",
+    "url": "https://www.afr.com/policy/economy/chalmers-could-save-30b-a-year-with-one-policy-shift-say-economists-20261209-p61knk"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-office-to-homes-conversions",
+  "title": "Empty offices could become 40,000 city apartments",
+  "date": "2026-12-10",
+  "added": "2026-12-10",
+  "type": "news",
+  "outlets": [
+   "ABC News",
+   "AHURI"
+  ],
+  "summary": "A supply-side, low-budget-cost response to housing affordability that depends on regulatory reform.",
+  "lede": "Research for the Australian Housing and Urban Research Institute finds older offices in the Sydney and Melbourne CBDs could be converted into about 40,000 two-bedroom apartments, but planning rules favour demolition and new building.",
+  "about": {
+   "h09": [
+    "4E.2",
+    "4E.3"
+   ],
+   "y12": [
+    "Y2d.1",
+    "Y2d.4"
+   ],
+   "y11": [
+    "P2c.4",
+    "P2d.1",
+    "P5a.5"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4E.1",
+    "3F.4"
+   ],
+   "y12": [
+    "Y1d.6",
+    "Y2d.6"
+   ],
+   "y11": [
+    "P4c.7",
+    "P2i.4"
+   ]
+  },
+  "issues": [
+   "housing",
+   "environment"
+  ],
+  "levers": [
+   "micro"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Apartments possible from office conversions, Sydney and Melbourne CBDs",
+    "value": "40,000",
+    "asAt": "AHURI estimate, Dec 2026",
+    "issue": "housing",
+    "source": "AHURI via ABC News"
+   },
+   {
+    "label": "Share of Australia's waste from construction and demolition",
+    "value": "40% (of 79m tonnes)",
+    "asAt": "Last year",
+    "issue": "environment",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Microeconomic reform",
+    "def": "Policies that improve how individual markets and industries work."
+   },
+   {
+    "term": "Supply-side policy",
+    "def": "Policy that raises the economy's capacity to produce."
+   },
+   {
+    "term": "Adaptive reuse",
+    "def": "Converting an existing building to a new use."
+   }
+  ],
+  "angle": "Use as a microeconomic (supply-side) response to housing affordability: regulatory reform can raise supply without large budget cost, and reuse also reduces waste, linking to environmental sustainability.",
+  "questions": [
+   {
+    "q": "Explain how regulatory reform could increase the supply of housing.",
+    "marks": 3
+   },
+   {
+    "q": "Outline ONE environmental benefit of converting existing buildings.",
+    "marks": 2
+   }
+  ],
+  "note": "Research estimate of what is theoretically possible, not a plan; the AHURI report itself was not opened. The diagram on the page is hypothetical.",
+  "file": {
+   "path": "files/2026-12/2026-12-10-office-to-homes-conversions.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-10-office-to-homes-conversions-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, 10 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-10/new-ahuri-research-on-benefits-of-converting-offices-to-homes/107475032"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-woolworths-cyber-attack-outage",
+  "title": "Woolworths online shopping down for a third day",
+  "date": "2026-12-09",
+  "added": "2026-12-10",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A live example of substitutes and market concentration: when one of two dominant sellers cannot sell, demand shifts to the other.",
+  "lede": "A cyber attack has kept Woolworths' website and app offline for three days, with no date for their return. Stores are open, but shoppers who usually order online are switching to rivals such as Coles.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2g.3",
+    "P2b.4",
+    "P2g.4"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2d.1"
+   ]
+  },
+  "issues": [],
+  "levers": [
+   "micro"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [],
+  "terms": [
+   {
+    "term": "Substitute",
+    "def": "A good that can be used in place of another."
+   },
+   {
+    "term": "Market concentration",
+    "def": "When a few large businesses make most of the sales."
+   },
+   {
+    "term": "Demand",
+    "def": "How much buyers are willing and able to buy at each price."
+   }
+  ],
+  "angle": "Two supermarket chains make most grocery sales in Australia. In a concentrated market, a problem at one seller quickly affects shoppers, workers and the other seller.",
+  "questions": [
+   {
+    "q": "Identify one substitute for Woolworths online shopping.",
+    "marks": 1
+   },
+   {
+    "q": "Use demand to explain why Coles needed a 'virtual queue' this week.",
+    "marks": 3
+   }
+  ],
+  "note": "A developing story: figures are analyst estimates and company statements as at 10 Dec. Lost-sales estimates differ (JP Morgan about $120m a week; RBC about $30m a week in food sales).",
+  "file": {
+   "path": "files/2026-12/2026-12-09-woolworths-cyber-attack-outage.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, 9 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406"
+   },
+   {
+    "label": "ABC News markets blog, 9 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
+   },
+   {
+    "label": "ABC News markets blog, 10 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-isis-sugar-mill-loan",
+  "title": "$9 million government loan keeps sugar mill running",
+  "date": "2026-12-10",
+  "added": "2026-12-10",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A simple case of government intervention to keep a regional business open, with its opportunity cost and risk of government failure.",
+  "lede": "The Queensland government will lend $9 million, interest-free, to the Isis Central Sugar Mill near Childers. It is Australia's last sugar mill owned by its growers and said it could not keep operating without help.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2i.2",
+    "P2i.5"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P5a.1",
+    "P1a.4"
+   ]
+  },
+  "issues": [],
+  "levers": [
+   "micro"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [],
+  "terms": [
+   {
+    "term": "Government intervention",
+    "def": "When government steps in to change a market outcome."
+   },
+   {
+    "term": "Opportunity cost",
+    "def": "The next best alternative given up when a choice is made."
+   },
+   {
+    "term": "Levy",
+    "def": "A charge collected for a specific purpose."
+   }
+  ],
+  "angle": "Governments sometimes help a business to protect jobs in a region. The money has an opportunity cost, and the help may only delay a closure, which would be a government failure.",
+  "questions": [
+   {
+    "q": "Identify how the loan will be repaid.",
+    "marks": 1
+   },
+   {
+    "q": "Explain one benefit and one opportunity cost of the government lending money to a struggling business.",
+    "marks": 4
+   }
+  ],
+  "note": "The ABC article attributes the mill's trouble to 'high' global sugar prices, which reads oddly; the page says only 'falling profits and breakdowns'. Job numbers differ in the article (about 1,500 across the supply chain; 200 growers and 200+ regional jobs).",
+  "file": {
+   "path": "files/2026-12/2026-12-10-isis-sugar-mill-loan.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, 10 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-10/qld-government-loan-secured-for-isis-central-sugar-mill/107475436"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-asic-debt-collection-review",
+  "title": "Regulator finds 'disturbing' debt collection tactics",
+  "date": "2026-12-10",
+  "added": "2026-12-10",
+  "type": "news",
+  "outlets": [
+   "ABC News",
+   "ASIC"
+  ],
+  "summary": "Shows why financial intermediaries are regulated: lenders hold more power and information than a borrower in hardship.",
+  "lede": "The financial regulator, ASIC, reviewed how lenders and debt collectors chase people who are behind on repayments. It found harassment, including one borrower who was called more than 40 times in a month.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P4a.2",
+    "P5a.5"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2h.7",
+    "P2i.1"
+   ]
+  },
+  "issues": [
+   "rates"
+  ],
+  "levers": [
+   "micro"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Extra mortgage interest paid after 2026's five rate rises",
+    "value": "$68m a day",
+    "asAt": "2026 (estimate)",
+    "issue": "rates",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Financial intermediary",
+    "def": "A business, such as a bank, that links savers and borrowers."
+   },
+   {
+    "term": "Regulation",
+    "def": "Rules set by government to control how businesses behave."
+   },
+   {
+    "term": "Debt",
+    "def": "Money that is owed and must be repaid."
+   }
+  ],
+  "angle": "Banks and lenders have more power and information than a single borrower. Regulators such as ASIC set rules so that this power is not misused.",
+  "questions": [
+   {
+    "q": "Identify the regulator that carried out the review.",
+    "marks": 1
+   },
+   {
+    "q": "Explain why the government regulates how lenders collect debts.",
+    "marks": 3
+   }
+  ],
+  "note": "ASIC says its 62 case files were targeted and are not representative of the industry. The ASIC report itself was not opened.",
+  "file": {
+   "path": "files/2026-12/2026-12-10-asic-debt-collection-review.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, 10 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-10/millions-of-borrowers-exposed-to-disturbing-debt-tactics/107477986"
    }
   ]
  }
