@@ -1,0 +1,50 @@
+<!DOCTYPE html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}html,body{margin:0;background:#fff}body{font-family:Manrope,Arial,sans-serif;color:#0b1330;font-size:12px;line-height:1.38}
+#p{width:529px;padding:2px 0}
+.ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;background:#1c3fb0;flex:none}
+.ic svg{width:19px;height:19px}.ic.s{width:22px;height:22px;border-radius:6px}.ic.s svg{width:14px;height:14px}
+.hd{display:flex;gap:10px;align-items:center;border-bottom:3px solid #ffd24a;padding-bottom:7px;margin-bottom:9px}
+.hd .ic{width:40px;height:40px;border-radius:10px}.hd .ic svg{width:25px;height:25px}
+.hd b{display:block;font-size:17px;font-weight:800;color:#1c3fb0;letter-spacing:.01em;line-height:1.15}
+.hd div span{display:block;font-size:11.5px;font-weight:600;color:#3b4663;line-height:1.3;margin-top:2px}
+.row{display:grid;grid-template-columns:167px 167px 167px;gap:14px}
+.card{border:1px solid #c9d2e4;border-top:5px solid #1c3fb0;border-radius:9px;padding:8px 9px 9px;background:#fff;display:flex;flex-direction:column}
+.card h3{margin:0;font-size:14px;font-weight:800;color:#0b1330;display:flex;align-items:center;gap:7px;line-height:1.15}
+.pill{display:inline-block;font-size:10px;font-weight:800;color:#1c3fb0;background:#e8edfb;border-radius:20px;padding:2px 8px;margin:6px 0 5px;letter-spacing:.02em}
+.lab{font-size:9.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#5a6580;margin:6px 0 3px}
+ul{margin:0;padding:0;list-style:none}li{position:relative;padding-left:15px;margin:0 0 4px;font-size:11px;font-weight:600;line-height:1.32}
+li:before{content:"";position:absolute;left:1px;top:3px;width:9px;height:5px;border-left:2px solid #1c8a4a;border-bottom:2px solid #1c8a4a;transform:rotate(-45deg)}
+.look{margin-top:auto;background:#fff8d9;border:1px solid #f1d77a;border-radius:7px;padding:6px 7px;font-size:10.8px;font-weight:600;line-height:1.32}
+.look b{display:flex;align-items:center;gap:5px;font-size:9.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#8a6400;margin-bottom:2px}
+.look b svg{width:13px;height:13px}
+.down{text-align:center;font-size:10px;font-weight:800;color:#5a6580;margin-top:6px;letter-spacing:.06em;text-transform:uppercase}
+.down:after{content:" \2193"}
+/* flow chart */
+.flow{display:grid;grid-template-columns:1fr 14px 1fr 14px 1fr;align-items:stretch}
+.arr{display:flex;align-items:center;justify-content:center}.arr svg{width:14px;height:22px}
+.st{border:1px solid #c9d2e4;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.st .top{background:#1c3fb0;color:#fff;padding:7px 8px;display:flex;align-items:center;gap:7px}
+.st .top .ic{background:#fff2;}
+.st .top i{font-style:normal;display:block;font-size:9.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#ffd24a}
+.st .top b{display:block;font-size:13.5px;font-weight:800;line-height:1.1}
+.st .bd{padding:7px 8px 8px;display:flex;flex-direction:column;gap:5px;flex:1}
+.st p{margin:0;font-size:11px;font-weight:600;line-height:1.32}
+.have{font-size:10.5px;color:#3b4663;font-weight:600}.have em{font-style:normal;font-weight:800;color:#0b1330}
+.open{margin-top:auto;border-top:1px dashed #c9d2e4;padding-top:6px}
+.chip{display:flex;align-items:center;gap:6px;font-size:10.8px;font-weight:700;margin-top:4px;line-height:1.2}
+.chip .tg{font-size:8.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:1px 4px;color:#fff;background:#1c3fb0}
+.chip .tg.k{background:#0e8a8a}.chip .tg.e{background:#7c3aed}
+.none{font-size:10.8px;font-weight:700;color:#5a6580;margin-top:4px}
+.foot{display:flex;gap:14px;justify-content:center;margin-top:8px;font-size:10.5px;font-weight:700;color:#3b4663}
+.foot span{display:flex;align-items:center;gap:5px}.foot s{display:inline-block;width:10px;height:10px;border-radius:2px;text-decoration:none}
+/* self-marking path */
+.path{display:flex;margin:0 0 10px}
+.ps{flex:1;position:relative;background:#e8edfb;padding:6px 6px 6px 15px;font-size:10.3px;font-weight:700;line-height:1.25;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 50%,calc(100% - 9px) 100%,0 100%,9px 50%);margin-right:-5px}
+.ps:first-child{clip-path:polygon(0 0,calc(100% - 9px) 0,100% 50%,calc(100% - 9px) 100%,0 100%);padding-left:8px;border-radius:7px 0 0 7px}
+.ps:nth-child(even){background:#d4ddf7}.ps:last-child{background:#ffd24a;clip-path:none;border-radius:0 7px 7px 0;margin-right:0}
+.ps b{display:block;font-size:9px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#1c3fb0}
+.ps:last-child b{color:#6b4d00}
+li.np{padding-left:0}li.np:before{display:none}
+.meta{font-size:10px;font-weight:700;color:#5a6580;margin:4px 0 2px}
+.when{display:inline-block;font-size:9.5px;font-weight:800;color:#fff;background:#0e8a8a;border-radius:4px;padding:1px 6px;margin-right:3px}
+</style><div id="p"><div class="hd"><span class="ic "><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#ffd24a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5C5 4.5 8.5 4.5 12 6.5c3.5-2 7-2 9-1v13c-2-1-5.5-1-9 1-3.5-2-7-2-9-1z"/><path d="M12 6.5v13"/></svg></span><div><b>Example responses from our cohort</b><span>Three AT 1 responses from this class, shared without names. Read them in Cycle 3 with the Marking Criteria beside you.</span></div></div><div class="row"><div class="card" style="border-top-color:#7c3aed"><h3><span class="ic s" style="background:#7c3aed"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#ffd24a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h7"/><path d="M7 17l1-4 9-9 3 3-9 9z"/><path d="M15 6l3 3"/></svg></span>Example 1</h3><span class="pill" style="color:#7c3aed;background:#f1eafe">China &middot; Bangladesh</span><div class="lab">Does well</div><ul><li>Separates growth from development in the introduction, then judges with Gini, HDI and poverty data</li><li>Names and dates strategies for both economies: Open Door Policy (1978), export processing zones (1980), the girls&rsquo; school stipend (1994)</li><li>Draws a Lorenz curve and a subsidy diagram, and explains what each shows</li></ul><div class="look"><b><svg viewBox="0 0 24 24" fill="none" stroke="#8a6400" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg>Read it for</b>How most paragraphs end with a verdict (&ldquo;partially effective&rdquo;) and a cost, such as China&rsquo;s rising Gini.</div></div><div class="card" style="border-top-color:#7c3aed"><h3><span class="ic s" style="background:#7c3aed"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#ffd24a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h7"/><path d="M7 17l1-4 9-9 3 3-9 9z"/><path d="M15 6l3 3"/></svg></span>Example 2</h3><span class="pill" style="color:#7c3aed;background:#f1eafe">China &middot; Cambodia</span><div class="lab">Does well</div><ul><li>Gives both economies similar depth, in clear, legible writing</li><li>Traces strategies through to living standards, e.g. the China&ndash;Swiss FTA &rarr; cheaper medicines &rarr; wider access to healthcare</li><li>Uses domestic strategies (social protection, Made in China 2025) as well as trade and FDI, and concedes costs such as Cambodia&rsquo;s debt to China</li></ul><div class="look"><b><svg viewBox="0 0 24 24" fill="none" stroke="#8a6400" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg>Read it for</b>The strategy &rarr; mechanism &rarr; living standards chain. Then ask: where is the verdict for each economy?</div></div><div class="card" style="border-top-color:#7c3aed"><h3><span class="ic s" style="background:#7c3aed"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#ffd24a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h7"/><path d="M7 17l1-4 9-9 3 3-9 9z"/><path d="M15 6l3 3"/></svg></span>Example 3</h3><span class="pill" style="color:#7c3aed;background:#f1eafe">China &middot; Bangladesh</span><div class="lab">Does well</div><ul><li>States a thesis in the first paragraph (effective for growth, uneven for development) and returns to it at the end</li><li>Organised by measure: growth, income distribution, HDI, sustainability, comparing both economies in each</li><li>Attributes its data (World Bank, UNDP, Our World in Data) and draws a Lorenz curve with Australia as a benchmark</li></ul><div class="look"><b><svg viewBox="0 0 24 24" fill="none" stroke="#8a6400" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg>Read it for</b>How the conclusion separates &ldquo;extremely effective&rdquo; for growth from &ldquo;marginally effective&rdquo; for development.</div></div></div><div class="down">Open each response</div></div><script>function z(){document.getElementById('p').style.zoom=innerWidth/529}addEventListener('resize',z);z()</script>

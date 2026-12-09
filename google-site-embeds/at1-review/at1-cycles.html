@@ -1,0 +1,50 @@
+<!DOCTYPE html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}html,body{margin:0;background:#fff}body{font-family:Manrope,Arial,sans-serif;color:#0b1330;font-size:12px;line-height:1.38}
+#p{width:529px;padding:2px 0}
+.ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;background:#1c3fb0;flex:none}
+.ic svg{width:19px;height:19px}.ic.s{width:22px;height:22px;border-radius:6px}.ic.s svg{width:14px;height:14px}
+.hd{display:flex;gap:10px;align-items:center;border-bottom:3px solid #ffd24a;padding-bottom:7px;margin-bottom:9px}
+.hd .ic{width:40px;height:40px;border-radius:10px}.hd .ic svg{width:25px;height:25px}
+.hd b{display:block;font-size:17px;font-weight:800;color:#1c3fb0;letter-spacing:.01em;line-height:1.15}
+.hd div span{display:block;font-size:11.5px;font-weight:600;color:#3b4663;line-height:1.3;margin-top:2px}
+.row{display:grid;grid-template-columns:167px 167px 167px;gap:14px}
+.card{border:1px solid #c9d2e4;border-top:5px solid #1c3fb0;border-radius:9px;padding:8px 9px 9px;background:#fff;display:flex;flex-direction:column}
+.card h3{margin:0;font-size:14px;font-weight:800;color:#0b1330;display:flex;align-items:center;gap:7px;line-height:1.15}
+.pill{display:inline-block;font-size:10px;font-weight:800;color:#1c3fb0;background:#e8edfb;border-radius:20px;padding:2px 8px;margin:6px 0 5px;letter-spacing:.02em}
+.lab{font-size:9.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#5a6580;margin:6px 0 3px}
+ul{margin:0;padding:0;list-style:none}li{position:relative;padding-left:15px;margin:0 0 4px;font-size:11px;font-weight:600;line-height:1.32}
+li:before{content:"";position:absolute;left:1px;top:3px;width:9px;height:5px;border-left:2px solid #1c8a4a;border-bottom:2px solid #1c8a4a;transform:rotate(-45deg)}
+.look{margin-top:auto;background:#fff8d9;border:1px solid #f1d77a;border-radius:7px;padding:6px 7px;font-size:10.8px;font-weight:600;line-height:1.32}
+.look b{display:flex;align-items:center;gap:5px;font-size:9.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#8a6400;margin-bottom:2px}
+.look b svg{width:13px;height:13px}
+.down{text-align:center;font-size:10px;font-weight:800;color:#5a6580;margin-top:6px;letter-spacing:.06em;text-transform:uppercase}
+.down:after{content:" \2193"}
+/* flow chart */
+.flow{display:grid;grid-template-columns:1fr 14px 1fr 14px 1fr;align-items:stretch}
+.arr{display:flex;align-items:center;justify-content:center}.arr svg{width:14px;height:22px}
+.st{border:1px solid #c9d2e4;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.st .top{background:#1c3fb0;color:#fff;padding:7px 8px;display:flex;align-items:center;gap:7px}
+.st .top .ic{background:#fff2;}
+.st .top i{font-style:normal;display:block;font-size:9.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#ffd24a}
+.st .top b{display:block;font-size:13.5px;font-weight:800;line-height:1.1}
+.st .bd{padding:7px 8px 8px;display:flex;flex-direction:column;gap:5px;flex:1}
+.st p{margin:0;font-size:11px;font-weight:600;line-height:1.32}
+.have{font-size:10.5px;color:#3b4663;font-weight:600}.have em{font-style:normal;font-weight:800;color:#0b1330}
+.open{margin-top:auto;border-top:1px dashed #c9d2e4;padding-top:6px}
+.chip{display:flex;align-items:center;gap:6px;font-size:10.8px;font-weight:700;margin-top:4px;line-height:1.2}
+.chip .tg{font-size:8.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:1px 4px;color:#fff;background:#1c3fb0}
+.chip .tg.k{background:#0e8a8a}.chip .tg.e{background:#7c3aed}
+.none{font-size:10.8px;font-weight:700;color:#5a6580;margin-top:4px}
+.foot{display:flex;gap:14px;justify-content:center;margin-top:8px;font-size:10.5px;font-weight:700;color:#3b4663}
+.foot span{display:flex;align-items:center;gap:5px}.foot s{display:inline-block;width:10px;height:10px;border-radius:2px;text-decoration:none}
+/* self-marking path */
+.path{display:flex;margin:0 0 10px}
+.ps{flex:1;position:relative;background:#e8edfb;padding:6px 6px 6px 15px;font-size:10.3px;font-weight:700;line-height:1.25;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 50%,calc(100% - 9px) 100%,0 100%,9px 50%);margin-right:-5px}
+.ps:first-child{clip-path:polygon(0 0,calc(100% - 9px) 0,100% 50%,calc(100% - 9px) 100%,0 100%);padding-left:8px;border-radius:7px 0 0 7px}
+.ps:nth-child(even){background:#d4ddf7}.ps:last-child{background:#ffd24a;clip-path:none;border-radius:0 7px 7px 0;margin-right:0}
+.ps b{display:block;font-size:9px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#1c3fb0}
+.ps:last-child b{color:#6b4d00}
+li.np{padding-left:0}li.np:before{display:none}
+.meta{font-size:10px;font-weight:700;color:#5a6580;margin:4px 0 2px}
+.when{display:inline-block;font-size:9.5px;font-weight:800;color:#fff;background:#0e8a8a;border-radius:4px;padding:1px 6px;margin-right:3px}
+</style><div id="p"><div class="hd"><span class="ic "><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#ffd24a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h8M17 8h2M5 16h2M11 16h8"/><circle cx="15" cy="8" r="2"/><circle cx="9" cy="16" r="2"/></svg></span><div><b>Your path through the review</b><span>Three cycles, one form each. The files below are for Cycles 2 and 3.</span></div></div><div class="flow"><div class="st"><div class="top"><span class="ic "><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#ffd24a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h7"/><path d="M7 17l1-4 9-9 3 3-9 9z"/><path d="M15 6l3 3"/></svg></span><div><i>Cycle 1</i><b>The beforehand</b></div></div><div class="bd"><p>Reflect on the task from memory and predict your mark range. Submit the Cycle 1 form.</p><div class="have">You have: <em>nothing yet</em></div><div class="open"><div class="lab" style="margin:0">Open from this page</div><div class="none">No files yet &ndash; answer honestly first</div></div></div></div><div class="arr"><svg viewBox="0 0 14 22"><path d="M2 3l9 8-9 8" fill="none" stroke="#1c3fb0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="st"><div class="top"><span class="ic "><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#ffd24a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 11l1.5 1.5 2.5-3M8.5 17l1.5 1.5 2.5-3M14.5 11.5h2M14.5 17.5h2"/></svg></span><div><i>Cycle 2</i><b>The in-between</b></div></div><div class="bd"><p>Read your script and the marker&rsquo;s comments. Place yourself on the criteria. Submit the Cycle 2 form.</p><div class="have">You have: <em>your extended response script</em></div><div class="open"><div class="lab" style="margin:0">Open from this page</div><div class="chip"><span class="tg k">Kit</span>Marking Criteria</div></div></div></div><div class="arr"><svg viewBox="0 0 14 22"><path d="M2 3l9 8-9 8" fill="none" stroke="#1c3fb0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="st"><div class="top"><span class="ic "><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#ffd24a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg></span><div><i>Cycle 3</i><b>Afterwards</b></div></div><div class="bd"><p>Compare your result with your predictions, then set your next steps. Submit the Cycle 3 form.</p><div class="have">You have: <em>your full script and feedback sheet</em></div><div class="open"><div class="lab" style="margin:0">Open from this page</div><div class="chip"><span class="tg e">Essays</span>Examples 1, 2 and 3</div><div class="chip"><span class="tg k">Kit</span>Answers Could Include</div><div class="chip"><span class="tg k">Kit</span>Notes from Marking Centre</div></div></div></div></div><div class="foot"><span><s style="background:#7c3aed"></s>Example essays &ndash; first row below</span><span><s style="background:#0e8a8a"></s>Marking kit &ndash; second row below</span></div></div><script>function z(){document.getElementById('p').style.zoom=innerWidth/529}addEventListener('resize',z);z()</script>
