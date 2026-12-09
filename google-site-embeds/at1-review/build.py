@@ -5,8 +5,8 @@ Self-contained embeds for Google Sites (Insert > Embed > Embed code, paste the w
   at1-examples.html  heading + one card per cohort example, sitting above the row of Drive previews
   at1-kit.html       heading + self-marking path + one card per marking-kit file, above the second row
 
-9 Dec 2026: the page now uses only at1-examples-heading.html and at1-kit-heading.html (a heading plus a title
-above each Drive preview). The fuller card versions are kept here in case they are wanted again.
+9 Dec 2026: the page now uses only at1-examples-heading.html and at1-kit-heading.html (a heading plus a button for each
+PDF; the Drive previews were removed the same day). The fuller card versions are kept here in case they are wanted again.
 
 Each is drawn 529 px wide (the width of a row of three Drive previews, 167 px each with 14 px gaps)
 and zooms to fit the embed, so the cards line up with the previews below them.
@@ -176,18 +176,33 @@ HCSS = """<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;
 .ic{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;flex:none}.ic svg{width:25px;height:25px}
 .hd b{font-size:19px;font-weight:800;letter-spacing:.01em}
 .row{display:grid;grid-template-columns:167px 167px 167px;gap:14px}
-.row div{font-size:13px;font-weight:800;line-height:1.2;padding:6px 8px;border-radius:7px;text-align:center;display:flex;align-items:center;justify-content:center;min-height:42px}
+.row a{font-size:13px;font-weight:800;line-height:1.2;padding:7px 10px;border-radius:9px;display:flex;align-items:center;gap:8px;min-height:48px;color:#fff;text-decoration:none;box-shadow:0 2px 0 rgba(11,19,48,.18);transition:transform .12s,box-shadow .12s,filter .12s}
+.row a:hover{transform:translateY(-1px);box-shadow:0 4px 8px rgba(11,19,48,.22);filter:brightness(1.08)}
+.row a span{flex:1}.row a svg{width:16px;height:16px;flex:none}
+.row a i{display:block;font-style:normal;font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.85;margin-top:2px}
 </style>"""
+OPEN = '<svg viewBox="0 0 24 24" fill="none" stroke="#ffd24a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>'
+DRIVE = 'https://drive.google.com/file/d/%s/view'
 
-def headings(title, icon_key, colour, tint, labels):
-    return ('<!DOCTYPE html><meta charset="utf-8">' + HCSS + '<div id="p"><div class="hd"><span class="ic" style="background:%s">%s</span><b style="color:%s">%s</b></div><div class="row">%s</div></div>' % (
-        colour, ICON[icon_key], colour, title, ''.join('<div style="background:%s;color:%s">%s</div>' % (tint, colour, l) for l in labels)) + ZOOM)
+
+def headings(title, icon_key, colour, labels):
+    """labels: (title, Drive file id, page count). Each becomes a button that opens the PDF in a new tab."""
+    btns = ''.join('<a href="%s" target="_blank" rel="noopener" style="background:%s"><span>%s<i>PDF &middot; %s</i></span>%s</a>'
+                   % (DRIVE % fid, colour, l, pages, OPEN) for l, fid, pages in labels)
+    return ('<!DOCTYPE html><meta charset="utf-8">' + HCSS + '<div id="p"><div class="hd"><span class="ic" style="background:%s">%s</span><b style="color:%s">%s</b></div><div class="row">%s</div></div>'
+            % (colour, ICON[icon_key], colour, title, btns) + ZOOM)
 
 def examples_head():
-    return headings('Example responses from our cohort', 'Read', '#7c3aed', '#f1eafe', ['Example 1', 'Example 2', 'Example 3'])
+    return headings('Example responses from our cohort', 'Read', '#7c3aed', [
+        ('Example 1', '1e3L6cZrL0rhZlB0Xd01IHDbY1N0QL_qg', '7 pages'),
+        ('Example 2', '1tOqTatNqorTxVBoLwQ9gVUeHceOii4CI', '5 pages'),
+        ('Example 3', '1Cok23KmFK2sZy_RTotOH10dHvXAntqNA', '7 pages')])
 
 def kit_head():
-    return headings('Marking kit', 'Worksheet', '#0e8a8a', '#e2f4f4', ['Marking Criteria', 'Answers Could Include', 'Notes from the Marking Centre'])
+    return headings('Marking kit', 'Worksheet', '#0e8a8a', [
+        ('Marking Criteria', '13OBGkMShtg-4qLxogo31lIKUAyiWmGCY', '2 pages'),
+        ('Answers Could Include', '13LYapdqQpzzCorCC_IB-7TCQdmYY84gN', '2 pages'),
+        ('Notes from the Marking Centre', '1MVq7c8EgChymUvuYRokXqxe34iI3OjwR', '4 pages')])
 
 if __name__ == '__main__':
     for fn, f in [('at1-cycles.html', cycles), ('at1-examples.html', examples), ('at1-kit.html', kit), ('at1-examples-heading.html', examples_head), ('at1-kit-heading.html', kit_head)]:
