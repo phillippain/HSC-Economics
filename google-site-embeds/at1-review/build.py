@@ -200,8 +200,8 @@ def examples_head():
 
 def kit_head():
     return headings('Marking kit', 'Worksheet', '#0e8a8a', [
-        ('Marking Criteria', '13OBGkMShtg-4qLxogo31lIKUAyiWmGCY', '2 pages'),
-        ('Answers Could Include', '13LYapdqQpzzCorCC_IB-7TCQdmYY84gN', '2 pages'),
+        ('Response Feedback', '1Dkt_hSgt_YFYpXM6dfWvxYuey8wlorOy', '2 pages'),
+        ('Answers Could Include', '1JVL2NC9mcu8HlddOa4pRVaathlRS3xb0', '2 pages'),
         ('Notes from the Marking Centre', '1MVq7c8EgChymUvuYRokXqxe34iI3OjwR', '4 pages')])
 
 if __name__ == '__main__':
