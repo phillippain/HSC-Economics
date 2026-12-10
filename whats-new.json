@@ -2,6 +2,10 @@
  "_how_to": "Newest first. Add a line at the top: date as YYYY-MM-DD, text under about 110 characters, plain words for students. The Home page shows the five newest. Push to GitHub and the site updates by itself within a few minutes.",
  "items": [
   {
+   "date": "2026-12-11",
+   "text": "The Economy This Week for 11 Dec is up: the Fed rate rise, US tariffs, China's surplus, the AUD and the RBA."
+  },
+  {
    "date": "2026-12-04",
    "text": "The Economy This Week for 4 Dec is up: US tariffs, OPEC+, the EU trade deal, gas and junior pay."
   },
