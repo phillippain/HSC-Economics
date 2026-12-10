@@ -189,8 +189,10 @@ def headings(title, icon_key, colour, labels):
     """labels: (title, Drive file id, page count). Each becomes a button that opens the PDF in a new tab."""
     btns = ''.join('<a href="%s" target="_blank" rel="noopener" style="background:%s"><span>%s<i>PDF &middot; %s</i></span>%s</a>'
                    % (DRIVE % fid, colour, l, pages, OPEN) for l, fid, pages in labels)
-    return ('<!DOCTYPE html><meta charset="utf-8">' + HCSS + '<div id="p"><div class="hd"><span class="ic" style="background:%s">%s</span><b style="color:%s">%s</b></div><div class="row">%s</div></div>'
-            % (colour, ICON[icon_key], colour, title, btns) + ZOOM)
+    # three files line up in 167 px columns; any other number shares the 529 px width equally
+    grid = '' if len(labels) == 3 else ' style="grid-template-columns:repeat(%d,1fr);gap:10px"' % len(labels)
+    return ('<!DOCTYPE html><meta charset="utf-8">' + HCSS + '<div id="p"><div class="hd"><span class="ic" style="background:%s">%s</span><b style="color:%s">%s</b></div><div class="row"%s>%s</div></div>'
+            % (colour, ICON[icon_key], colour, title, grid, btns) + ZOOM)
 
 def examples_head():
     return headings('Example responses from our cohort', 'Read', '#7c3aed', [
@@ -200,6 +202,7 @@ def examples_head():
 
 def kit_head():
     return headings('Marking kit', 'Worksheet', '#0e8a8a', [
+        ('Marking Criteria', '1iucsZ6E0eXhJJKe1PNvEf0YErrFol3B4', '1 page'),
         ('Response Feedback', '1Dkt_hSgt_YFYpXM6dfWvxYuey8wlorOy', '2 pages'),
         ('Answers Could Include', '1JVL2NC9mcu8HlddOa4pRVaathlRS3xb0', '2 pages'),
         ('Notes from the Marking Centre', '1MVq7c8EgChymUvuYRokXqxe34iI3OjwR', '4 pages')])
