@@ -1,0 +1,884 @@
+[
+ {
+  "id": "2026-12-10-us-china-truce-extension",
+  "title": "Trump says US–China tariff truce will be extended",
+  "date": "2026-12-10",
+  "added": "2026-12-11",
+  "type": "news",
+  "outlets": [
+   "AFP"
+  ],
+  "summary": "A current example of tariffs used as a bargaining tool, and of how a truce between the two largest economies lowers the risk to global trade.",
+  "lede": "President Trump says the US–China tariff truce, due to expire on 10 January, will be extended. He is expected to meet Xi Jinping at the G20 in Miami on 14–15 December, easing the risk of a new round of protection between the two largest economies.",
+  "about": {
+   "h09": [
+    "1C.2",
+    "1B.3"
+   ],
+   "y12": [
+    "Y3a.7",
+    "Y3a.15"
+   ],
+   "y11": [
+    "P6a.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "2D.4",
+    "1A.8"
+   ],
+   "y12": [
+    "Y3e.3"
+   ],
+   "y11": [
+    "P1a.6"
+   ]
+  },
+  "issues": [
+   "global",
+   "trade"
+  ],
+  "levers": [
+   "trade",
+   "global"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Current US–China truce expires",
+    "value": "10 Jan 2027",
+    "asAt": "as at 10 Dec 2026",
+    "issue": "trade",
+    "source": "AFP"
+   },
+   {
+    "label": "Peak US tariff on Chinese goods",
+    "value": "100%+",
+    "asAt": "2025, before the truce",
+    "issue": "trade",
+    "source": "AFP"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Tariff",
+    "def": "A tax on imports that raises their domestic price."
+   },
+   {
+    "term": "Protectionism",
+    "def": "Policies that shield local producers from foreign competition."
+   },
+   {
+    "term": "G20",
+    "def": "Forum of 19 major economies plus the EU and African Union."
+   }
+  ],
+  "angle": "Use as a current example of protectionism and its limits: tariffs became a bargaining tool, and the truce shows both sides face costs. Link to effects on global trade and on Australia's exports to China.",
+  "questions": [
+   {
+    "q": "Outline TWO effects of a tariff on the economy that imposes it.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how a trade dispute between the US and China can affect the Australian economy.",
+    "marks": 4
+   }
+  ],
+  "note": "An announcement of intent: no new expiry date or terms were given, and Beijing had not confirmed Xi's attendance at the G20. Earlier in the week: cards 2026-12-08-china-november-trade-surplus and 2026-12-07-china-politburo-industrial-upgrading.",
+  "file": {
+   "path": "files/2026-12/2026-12-10-us-china-truce-extension.pdf",
+   "label": "Topic 1 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-10-us-china-truce-extension-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "AFP via Yahoo News, 10 Dec 2026",
+    "url": "https://sg.news.yahoo.com/trump-says-extend-china-trade-153025852.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-china-import-dependence-report",
+  "title": "Australia more dependent on China for critical imports",
+  "date": "2026-12-10",
+  "added": "2026-12-11",
+  "type": "news",
+  "outlets": [
+   "The Sydney Morning Herald"
+  ],
+  "summary": "Evidence on the direction and composition of Australia's imports and the supply-chain risk of relying on one trading partner.",
+  "lede": "A UK think-tank report finds Australia depended on China for 982 categories of imports in 2025, up from 723 in 2015. That is the highest exposure of the Five Eyes countries and leaves Australia open to supply-chain shocks.",
+  "about": {
+   "h09": [
+    "2A.1"
+   ],
+   "y12": [
+    "Y3a.4",
+    "Y3e.1"
+   ],
+   "y11": [
+    "P6a.2"
+   ]
+  },
+  "also": {
+   "h09": [
+    "1A.3",
+    "2D.1"
+   ],
+   "y12": [
+    "Y3a.3"
+   ],
+   "y11": [
+    "P6a.1",
+    "P1a.4"
+   ]
+  },
+  "issues": [
+   "trade",
+   "global"
+  ],
+  "levers": [
+   "trade"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Import categories where Australia depends on China",
+    "value": "982 (723 in 2015)",
+    "asAt": "2025",
+    "issue": "trade",
+    "source": "The Sydney Morning Herald"
+   },
+   {
+    "label": "Categories where China depends on Australia",
+    "value": "13",
+    "asAt": "2025",
+    "issue": "trade",
+    "source": "The Sydney Morning Herald"
+   },
+   {
+    "label": "Change in US dependence on China",
+    "value": "–42%",
+    "asAt": "2015 to 2025",
+    "issue": "trade",
+    "source": "The Sydney Morning Herald"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Direction of trade",
+    "def": "The countries a nation buys from and sells to."
+   },
+   {
+    "term": "Supply chain",
+    "def": "The linked stages that take a product from inputs to buyers."
+   },
+   {
+    "term": "Trade diversification",
+    "def": "Spreading trade across more partners to cut risk."
+   }
+  ],
+  "angle": "Evidence on the direction and composition of Australia's imports and on the vulnerability that comes with concentrated trade. Weigh the gains from specialisation against the risk, and the cost of building sovereign capability.",
+  "questions": [
+   {
+    "q": "Describe ONE trend in the direction of Australia's import trade.",
+    "marks": 2
+   },
+   {
+    "q": "Discuss the costs and benefits for Australia of relying heavily on one trading partner.",
+    "marks": 5
+   }
+  ],
+  "note": "Subscriber article. Figures are from a Henry Jackson Society (UK think tank) report as reported by the SMH; the report itself was not opened, and its definition of 'dependence' is not given in the article.",
+  "file": {
+   "path": "files/2026-12/2026-12-10-china-import-dependence-report.pdf",
+   "label": "Topic 2 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-10-china-import-dependence-report-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "The Sydney Morning Herald, 10 Dec 2026 (subscriber article)",
+    "url": "https://www.smh.com.au/politics/federal/disturbing-australia-more-dependent-on-china-for-crucial-supplies-than-before-covid-20261210-p61ldg.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-ai-job-ads-analysis",
+  "title": "AI and the job market: what 20 years of job ads show",
+  "date": "2026-12-11",
+  "added": "2026-12-11",
+  "type": "news",
+  "outlets": [
+   "The Australian Financial Review"
+  ],
+  "summary": "Occupation-level job-ad data to separate structural (technology) from cyclical causes of rising unemployment.",
+  "lede": "An AFR analysis of Jobs and Skills Australia data finds job ads for software developers are down 59% from their 2022 peak, with large falls in other jobs exposed to AI. Economists say it hints at structural change, though a weak economy clouds the picture.",
+  "about": {
+   "h09": [
+    "3B.3",
+    "3B.2"
+   ],
+   "y12": [
+    "Y1b.5",
+    "Y1b.6",
+    "Y1b.11"
+   ],
+   "y11": [
+    "P3d.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "1A.6"
+   ],
+   "y12": [
+    "Y1b.12"
+   ],
+   "y11": [
+    "P3c.5",
+    "P2g.4"
+   ]
+  },
+  "issues": [
+   "employment",
+   "productivity"
+  ],
+  "levers": [
+   "labour"
+  ],
+  "diagrams": [
+   "ds",
+   "flow",
+   "chart"
+  ],
+  "figures": [
+   {
+    "label": "Software developer job ads",
+    "value": "–59%",
+    "asAt": "2026 v 2022 peak",
+    "issue": "employment",
+    "source": "The Australian Financial Review"
+   },
+   {
+    "label": "Share of job ads in highly automatable jobs",
+    "value": "30.9% (about 34% in 2022)",
+    "asAt": "2026",
+    "issue": "employment",
+    "source": "The Australian Financial Review"
+   },
+   {
+    "label": "Management consultant job ads",
+    "value": "–38%",
+    "asAt": "2026 v 2022",
+    "issue": "employment",
+    "source": "The Australian Financial Review"
+   },
+   {
+    "label": "Unemployment rate",
+    "value": "4.9% (3.4% in Oct 2022)",
+    "asAt": "Oct 2026",
+    "issue": "employment",
+    "source": "The Australian Financial Review"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Structural unemployment",
+    "def": "Job loss from a mismatch between workers' skills and available jobs."
+   },
+   {
+    "term": "Cyclical unemployment",
+    "def": "Job loss caused by a downturn in economic activity."
+   },
+   {
+    "term": "Automation",
+    "def": "Using technology to do tasks once done by people."
+   }
+  ],
+  "angle": "Use to distinguish structural from cyclical unemployment in 2026: occupation-level falls point to technology, while the rise to 4.9% is mainly cyclical. Note the evidence is job ads, not job losses.",
+  "questions": [
+   {
+    "q": "Distinguish between structural and cyclical unemployment.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how technological change can alter the pattern of employment in Australia.",
+    "marks": 4
+   }
+  ],
+  "note": "Subscriber article. The AFR's own analysis of Jobs and Skills Australia online job-ad data: ads are not job losses, and economists quoted say a weak economy makes AI's effect hard to isolate.",
+  "file": {
+   "path": "files/2026-12/2026-12-11-ai-job-ads-analysis.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-11-ai-job-ads-analysis-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "The Australian Financial Review, 11 Dec 2026 (subscriber article)",
+    "url": "https://www.afr.com/policy/economy/ai-is-reshaping-australia-s-job-market-here-s-proof-in-six-charts-20261211-p61hbo"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-budget-savings-arrive-late",
+  "title": "Economists: budget savings arrive too late for inflation",
+  "date": "2026-12-10",
+  "added": "2026-12-11",
+  "type": "news",
+  "outlets": [
+   "The Australian Financial Review",
+   "ABC News"
+  ],
+  "summary": "Shows the time lags and political limits of fiscal policy: most announced savings fall years away, and delaying projects does not fix the structural deficit.",
+  "lede": "About 86% of the net savings in May's Budget do not arrive until the last year of the forward estimates. Economists want cuts in this year or next, and say delaying projects eases inflation but does not repair the structural deficit.",
+  "about": {
+   "h09": [
+    "4C.1",
+    "4H.1",
+    "4H.3"
+   ],
+   "y12": [
+    "Y2b.5",
+    "Y2b.14",
+    "Y2b.13"
+   ],
+   "y11": [
+    "P5c.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4C.2",
+    "4I.3"
+   ],
+   "y12": [
+    "Y2b.3",
+    "Y2g.1"
+   ],
+   "y11": [
+    "P5c.2",
+    "P1a.4"
+   ]
+  },
+  "issues": [
+   "budget",
+   "inflation"
+  ],
+  "levers": [
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Share of May Budget's net savings in the final year",
+    "value": "86% (68% at last MYEFO)",
+    "asAt": "May 2026 Budget",
+    "issue": "budget",
+    "source": "The Australian Financial Review · ABC News"
+   },
+   {
+    "label": "Rise in staffing costs, 40 largest agencies",
+    "value": "$5.9b",
+    "asAt": "since 2022",
+    "issue": "budget",
+    "source": "The Australian Financial Review · ABC News"
+   },
+   {
+    "label": "Annual spending cuts urged by AMP economists",
+    "value": "$20b a year",
+    "asAt": "for three years",
+    "issue": "budget",
+    "source": "The Australian Financial Review · ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Structural deficit",
+    "def": "The deficit that remains when the economy is at its normal level."
+   },
+   {
+    "term": "Forward estimates",
+    "def": "The Budget year plus the following three years."
+   },
+   {
+    "term": "Time lag",
+    "def": "The delay between a policy decision and its effect."
+   }
+  ],
+  "angle": "Use for limitations of fiscal policy: implementation lags and political constraints push savings into later years. Separate the cyclical task (inflation now) from the structural task (the deficit over time).",
+  "questions": [
+   {
+    "q": "Distinguish between the structural and cyclical components of the budget outcome.",
+    "marks": 2
+   },
+   {
+    "q": "Explain TWO limitations of fiscal policy in reducing inflation.",
+    "marks": 4
+   }
+  ],
+  "note": "Subscriber article. Published before MYEFO on Friday 11 Dec; the MYEFO savings profile is on card 2026-12-08-myefo-savings-preview.",
+  "file": {
+   "path": "files/2026-12/2026-12-10-budget-savings-arrive-late.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-10-budget-savings-arrive-late-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "The Australian Financial Review, 10 Dec 2026 (subscriber article)",
+    "url": "https://www.afr.com/policy/economy/program-cutbacks-not-infrastructure-delays-will-repair-the-deficit-20261210-p61kyn"
+   },
+   {
+    "label": "ABC News, 10 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-10/myefo-update-to-confirm-net-savings/107486114"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-rate-rise-pain-lags",
+  "title": "Why the pain of five rate rises has not fully arrived",
+  "date": "2026-12-11",
+  "added": "2026-12-11",
+  "type": "news",
+  "outlets": [
+   "The Sydney Morning Herald",
+   "RBA"
+  ],
+  "summary": "A plain account of the transmission mechanism and the 12 to 18 month lag in monetary policy, with the risk of overshooting into recession.",
+  "lede": "Economics writer Millie Muroi argues the full effect of 2026's five rate rises is still to come, because monetary policy works with a lag of 12 to 18 months. The RBA held the cash rate at 4.85% on 8 December.",
+  "about": {
+   "h09": [
+    "4D.3",
+    "4H.1"
+   ],
+   "y12": [
+    "Y2c.5",
+    "Y2c.8"
+   ],
+   "y11": [
+    "P4c.3",
+    "P4c.7"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4D.2"
+   ],
+   "y12": [
+    "Y2c.7",
+    "Y2c.4"
+   ],
+   "y11": [
+    "P1a.6"
+   ]
+  },
+  "issues": [
+   "rates",
+   "inflation",
+   "housing"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "adas",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Cash rate",
+    "value": "4.85% (held)",
+    "asAt": "8 Dec 2026",
+    "issue": "rates",
+    "source": "The Sydney Morning Herald · RBA"
+   },
+   {
+    "label": "Extra monthly interest on a $600,000 loan after five rises",
+    "value": "about $500",
+    "asAt": "2026",
+    "issue": "rates",
+    "source": "The Sydney Morning Herald · RBA"
+   },
+   {
+    "label": "Time for rate changes to take full effect",
+    "value": "12–18 months",
+    "asAt": "general estimate",
+    "issue": "rates",
+    "source": "The Sydney Morning Herald · RBA"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Transmission mechanism",
+    "def": "How a cash rate change flows through to spending and prices."
+   },
+   {
+    "term": "Time lag",
+    "def": "The delay between a policy change and its effect."
+   },
+   {
+    "term": "Restrictive policy",
+    "def": "Interest rates high enough to slow demand."
+   }
+  ],
+  "angle": "A clear account of the impact lag in monetary policy and the risk of overshooting: the RBA sets policy on forecasts, not today's data. Use the 4.9% inflation and unemployment figures to show the trade-off.",
+  "questions": [
+   {
+    "q": "Outline TWO reasons for time lags in monetary policy.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how an increase in the cash rate affects economic activity and inflation.",
+    "marks": 5
+   }
+  ],
+  "note": "Subscriber article and an opinion column. The $500 figure and the 50% recession risk are the columnist's and unnamed economists' estimates. The decision itself is on card 2026-12-08-rba-holds-4-85-december.",
+  "file": {
+   "path": "files/2026-12/2026-12-11-rate-rise-pain-lags.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-11-rate-rise-pain-lags-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "The Sydney Morning Herald (opinion), 11 Dec 2026 (subscriber article)",
+    "url": "https://www.smh.com.au/business/the-economy/interest-rates-will-go-down-but-sorry-to-say-the-real-pain-hasn-t-hit-yet-20261211-p61lbr.html"
+   },
+   {
+    "label": "RBA, Monetary Policy Decision, 8 Dec 2026",
+    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-gas-export-tax-push",
+  "title": "Labor MP breaks ranks to back a tax on gas exports",
+  "date": "2026-12-10",
+  "added": "2026-12-11",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A live tax reform debate: taxing resource exports to raise revenue, and the political constraints on doing so.",
+  "lede": "Labor backbencher Gordon Reid has publicly called for gas exporters to pay more tax, adding to pressure from unions and crossbenchers. The government shelved the idea before the May Budget and has ruled out new revenue measures in the mid-year update.",
+  "about": {
+   "h09": [
+    "4C.2",
+    "4H.3"
+   ],
+   "y12": [
+    "Y2b.11",
+    "Y2b.14"
+   ],
+   "y11": [
+    "P5b.7",
+    "P5b.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4C.1",
+    "3E.3"
+   ],
+   "y12": [
+    "Y2b.10"
+   ],
+   "y11": [
+    "P5b.2",
+    "P5b.6"
+   ]
+  },
+  "issues": [
+   "budget",
+   "trade"
+  ],
+  "levers": [
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Gas export tax proposed by Senator Pocock",
+    "value": "25%",
+    "asAt": "proposal, 2026",
+    "issue": "budget",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Resource rent tax",
+    "def": "A tax on profits above a normal return from extracting resources."
+   },
+   {
+    "term": "Export tax",
+    "def": "A tax charged on goods sold overseas."
+   },
+   {
+    "term": "Political constraint",
+    "def": "A limit on policy from electoral or party pressures."
+   }
+  ],
+  "angle": "Use for tax reform and the revenue side of fiscal policy: a resource tax could fund deficit reduction and shift the tax base, but raises investment and trade concerns. Also a neat example of political constraints.",
+  "questions": [
+   {
+    "q": "Outline ONE argument for and ONE argument against a new tax on gas exports.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how political constraints can limit the effectiveness of fiscal policy.",
+    "marks": 4
+   }
+  ],
+  "note": "An analysis piece. A proposal the government has shelved, not policy; the article gives no revenue estimate.",
+  "file": {
+   "path": "files/2026-12/2026-12-10-gas-export-tax-push.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-10-gas-export-tax-push-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News (analysis), 10 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-10/gas-tax-pressure-labor-mp-breaks-ranks/107480540"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-reia-mortgage-repayments-half-income",
+  "title": "Mortgage repayments now take half of family income",
+  "date": "2026-12-09",
+  "added": "2026-12-11",
+  "type": "news",
+  "outlets": [
+   "API Magazine",
+   "REIA"
+  ],
+  "summary": "State-by-state figures linking interest rates to housing affordability.",
+  "lede": "New figures from the Real Estate Institute of Australia show the average home loan repayment takes 50.4% of a middle-income family's pay. Rent takes 24.0%.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P4c.7",
+    "P4c.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4D.3"
+   ],
+   "y12": [
+    "Y2c.5"
+   ],
+   "y11": [
+    "P4a.1"
+   ]
+  },
+  "issues": [
+   "housing",
+   "rates"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Loan repayments as a share of median family income",
+    "value": "50.4% (NSW 57.1%, ACT 33.5%)",
+    "asAt": "Sept qtr 2026",
+    "issue": "housing",
+    "source": "API Magazine · REIA"
+   },
+   {
+    "label": "Rent as a share of median family income",
+    "value": "24.0%",
+    "asAt": "Sept qtr 2026",
+    "issue": "housing",
+    "source": "API Magazine · REIA"
+   },
+   {
+    "label": "Average owner-occupier loan",
+    "value": "$735,638 ($6,058 a month)",
+    "asAt": "Sept qtr 2026",
+    "issue": "housing",
+    "source": "API Magazine · REIA"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Housing affordability",
+    "def": "How easily people can pay for housing out of their income."
+   },
+   {
+    "term": "Mortgage",
+    "def": "A loan used to buy a home."
+   },
+   {
+    "term": "Interest rate",
+    "def": "The price of borrowing money, as a percentage."
+   }
+  ],
+  "angle": "Most people borrow to buy a home, so the interest rate is part of the price. Higher rates mean bigger repayments, even when house prices fall.",
+  "questions": [
+   {
+    "q": "Identify the least affordable state for home loans and its figure.",
+    "marks": 1
+   },
+   {
+    "q": "House prices fell in 2026, yet housing became less affordable for borrowers. Explain how both can be true.",
+    "marks": 3
+   }
+  ],
+  "note": "Industry data (Real Estate Institute of Australia) reported by API Magazine, not official statistics; the REIA report was not opened. The quarter pre-dates the two most recent rate rises.",
+  "file": {
+   "path": "files/2026-12/2026-12-09-reia-mortgage-repayments-half-income.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "API Magazine (REIA data), 9 Dec 2026",
+    "url": "https://www.apimagazine.com.au/news/article/housing-affordability-shows-tentative-signs-of-improvement-but-jobs-shadow-looms"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-kimberley-marine-park-fishers",
+  "title": "Marine park rules push Kimberley fishers out",
+  "date": "2026-12-10",
+  "added": "2026-12-11",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A concrete case of regulation to protect a shared resource, and of who bears the cost of government intervention.",
+  "lede": "More than 60 commercial fishing licences have been handed back in Western Australia's Kimberley after no-fishing zones were set up in new marine parks.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2h.1",
+    "P2i.2",
+    "P2i.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3F.4",
+    "4G.1"
+   ],
+   "y12": [
+    "Y2f.2",
+    "Y1e.2"
+   ],
+   "y11": [
+    "P2c.4",
+    "P2h.3"
+   ]
+  },
+  "issues": [
+   "environment"
+  ],
+  "levers": [
+   "environmental"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Kimberley fishing licences surrendered",
+    "value": "60+",
+    "asAt": "to Dec 2026",
+    "issue": "environment",
+    "source": "ABC News"
+   },
+   {
+    "label": "WA funding for buybacks and compensation",
+    "value": "$5m",
+    "asAt": "WA budget",
+    "issue": "environment",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Market failure",
+    "def": "When a market does not produce the best result for society."
+   },
+   {
+    "term": "Regulation",
+    "def": "Rules set by government to control behaviour."
+   },
+   {
+    "term": "Supply",
+    "def": "The amount producers are willing to sell at each price."
+   }
+  ],
+  "angle": "Fish in the sea belong to no one, so a free market can lead to overfishing. Governments step in with rules, but the rules create costs for some people.",
+  "questions": [
+   {
+    "q": "Identify how many fishing licences have been surrendered.",
+    "marks": 1
+   },
+   {
+    "q": "Explain one benefit and one cost of the marine park rules, and say who bears each.",
+    "marks": 3
+   }
+  ],
+  "note": "The article does not report fish prices or supply; the supply diagram on the page shows what theory predicts. The halved fishing area and doubled costs are one fisher's account.",
+  "file": {
+   "path": "files/2026-12/2026-12-10-kimberley-marine-park-fishers.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News (ABC Kimberley), 10 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-10/kimberley-commercial-fishers-exit-industry-marine-park/107479112"
+   }
+  ]
+ }
+]
