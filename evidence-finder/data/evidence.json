@@ -48349,7 +48349,9 @@
   "added": "2026-12-08",
   "type": "news",
   "outlets": [
-   "Reuters"
+   "Reuters",
+   "Xinhua",
+   "Global Times"
   ],
   "summary": "A current case of export-led growth exposed to protectionism, with a flow-on to Australia through commodity demand.",
   "lede": "China's Politburo put industrial upgrading first for 2027, with no new consumer support spelled out. Exports are carrying growth, but the US–China tariff truce expires on 10 January 2027 and export growth is expected to slow sharply.",
@@ -48420,6 +48422,20 @@
     "asAt": "as at 7 Dec 2026",
     "issue": "trade",
     "source": "Reuters"
+   },
+   {
+    "label": "China GDP growth (official)",
+    "value": "4.6%",
+    "asAt": "first three quarters of 2026",
+    "issue": "growth",
+    "source": "Global Times"
+   },
+   {
+    "label": "Share of growth from domestic demand (official)",
+    "value": "70%+",
+    "asAt": "first three quarters of 2026",
+    "issue": "growth",
+    "source": "Global Times"
    }
   ],
   "terms": [
@@ -48443,11 +48459,11 @@
     "marks": 6
    }
   ],
-  "note": "The 20% and 40% tariffs are US proposals, not duties in force. ANZ's view that 2027 export growth will be about a third of 2026's pace is a forecast. November trade data and the Central Economic Work Conference are due this week: add the results.",
+  "note": "Updated 14 Dec 2026: the Central Economic Work Conference (9–10 Dec) put domestic demand and employment first for 2027, with more proactive fiscal policy and accommodative monetary policy; no growth target until March. The HSC summary now points to a new page on the conference (the Year 11 page is unchanged). Conference figures are from Chinese state media. The 20% and 40% tariffs are US proposals, not duties in force. ANZ's view that 2027 export growth will be about a third of 2026's pace is a forecast. November trade data and the Central Economic Work Conference are due this week: add the results.",
   "file": {
-   "path": "files/2026-12/2026-12-07-china-politburo-industrial-upgrading.pdf",
-   "label": "Topic 1 news summary",
-   "pages": 1
+   "path": "files/2026-12/2026-12-07-china-politburo-industrial-upgrading-14dec.pdf",
+   "pages": 1,
+   "label": "Topic 1 news summary"
   },
   "file11": {
    "path": "files/2026-12/2026-12-07-china-politburo-industrial-upgrading-year11.pdf",
@@ -48458,6 +48474,14 @@
    {
     "label": "Reuters via WHBL, China vows to push industrial upgrading as exports carry its economy, 7 Dec 2026",
     "url": "https://whbl.com/2026/12/07/china-vows-to-push-industrial-upgrading-as-exports-carry-its-economy/"
+   },
+   {
+    "label": "Global Times release via Yahoo Finance, 11 Dec 2026",
+    "url": "https://finance.yahoo.com/economy/policy/articles/global-times-china-holds-central-064400740.html"
+   },
+   {
+    "label": "Xinhua, 10 Dec 2026",
+    "url": "https://english.news.cn/20261210/8acf553143a2427c956584511b4420f4/c.html"
    }
   ]
  },
@@ -48582,7 +48606,8 @@
   "added": "2026-12-08",
   "type": "news",
   "outlets": [
-   "ABC News"
+   "ABC News",
+   "Treasury"
   ],
   "summary": "Official forecasts that show the conflict between price stability and full employment: growth and consumption downgraded, unemployment rising, inflation still above target.",
   "lede": "Treasury forecasts released ahead of the 11 December mid-year budget update cut real GDP growth to 1.5% in 2026-27 and lift unemployment to 5% in 2026-27 and 5.25% in 2027-28, with inflation above 3% through 2027. Treasury does not forecast a recession.",
@@ -48681,6 +48706,27 @@
     "asAt": "calendar 2027",
     "issue": "inflation",
     "source": "Treasury via ABC News"
+   },
+   {
+    "label": "Inflation forecast (CPI, through the year)",
+    "value": "3½% (2½% by June 2028)",
+    "asAt": "June quarter 2027",
+    "issue": "inflation",
+    "source": "Treasury MYEFO"
+   },
+   {
+    "label": "Wage price index forecast",
+    "value": "3½% (3¼% in 2027–28)",
+    "asAt": "2026–27",
+    "issue": "employment",
+    "source": "Treasury MYEFO"
+   },
+   {
+    "label": "Tax receipts revision",
+    "value": "–$21.1b (+$8.7b in 2026–27)",
+    "asAt": "three years to 2029–30",
+    "issue": "budget",
+    "source": "Treasury MYEFO"
    }
   ],
   "terms": [
@@ -48704,14 +48750,14 @@
     "marks": 4
    }
   ],
-  "note": "FORECASTS released before MYEFO. UPDATE DUE: check them against the mid-year update on Friday 11 December. 'More than 100,000 job losses' is the ABC's calculation from the forecasts. The budget side of this story is on the 3 December budget update card.",
+  "note": "Updated 14 Dec 2026: MYEFO (11 Dec) confirmed the forecasts: GDP 1½% and 1¾%, unemployment 5% (June 2027) and 5¼% (June 2028), and added CPI of 3½% by June 2027 and 2½% by June 2028; the card's two summaries now point to new pages on the published forecasts. Still forecasts, not results. FORECASTS released before MYEFO. UPDATE DUE: check them against the mid-year update on Friday 11 December. 'More than 100,000 job losses' is the ABC's calculation from the forecasts. The budget side of this story is on the 3 December budget update card.",
   "file": {
-   "path": "files/2026-12/2026-12-07-treasury-forecasts-unemployment-5-25.pdf",
-   "label": "Topic 3 news summary",
-   "pages": 1
+   "path": "files/2026-12/2026-12-07-treasury-forecasts-unemployment-5-25-14dec.pdf",
+   "pages": 1,
+   "label": "Topic 3 news summary"
   },
   "file11": {
-   "path": "files/2026-12/2026-12-07-treasury-forecasts-unemployment-5-25-year11.pdf",
+   "path": "files/2026-12/2026-12-07-treasury-forecasts-unemployment-5-25-14dec-year11.pdf",
    "label": "Year 11 version",
    "pages": 1
   },
@@ -48719,6 +48765,14 @@
    {
     "label": "ABC News, Treasury forecasts job losses and subdued household spending in difficult 2027, 7 Dec 2026",
     "url": "https://www.abc.net.au/news/2026-12-07/treasury-forecasts-high-unemployment-and-weaker-households/107470994"
+   },
+   {
+    "label": "ABC News (analysis), 11 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-11/thunderclap-of-tax-downgrades-heralds-economic-storm-ahead/107488406"
+   },
+   {
+    "label": "Treasury, MYEFO 2026–27 Part 1",
+    "url": "https://budget.gov.au/content/myefo/download/01_Part_1.pdf"
    }
   ]
  },
@@ -49388,7 +49442,8 @@
   "outlets": [
    "ABC News",
    "AP",
-   "Reuters"
+   "Reuters",
+   "ShareCafe"
   ],
   "summary": "Current evidence of contractionary monetary policy in the world's largest economy and its spillovers to global growth and the AUD.",
   "lede": "The US Federal Reserve raised its policy rate by 0.25 percentage points to 4.00–4.25%, its second rise of 2026, and projected further increases in 2027. Tighter US monetary policy slows the world's largest economy and moves global capital flows.",
@@ -49476,6 +49531,27 @@
     "asAt": "latest at 10 Dec 2026",
     "issue": "inflation",
     "source": "The Sydney Morning Herald"
+   },
+   {
+    "label": "US CPI inflation",
+    "value": "3.7% (–0.1% in the month)",
+    "asAt": "Year to Nov 2026",
+    "issue": "inflation",
+    "source": "ShareCafe"
+   },
+   {
+    "label": "S&P 500, one-day fall",
+    "value": "–2.9% (Dow –3.1%, Nasdaq –3.3%)",
+    "asAt": "10 Dec 2026",
+    "issue": "global",
+    "source": "ABC News"
+   },
+   {
+    "label": "ASX 200, one-day fall",
+    "value": "–2.39% (to 8,879)",
+    "asAt": "11 Dec 2026",
+    "issue": "global",
+    "source": "ABC News"
    }
   ],
   "terms": [
@@ -49503,14 +49579,14 @@
     "marks": 2
    }
   ],
-  "note": "Updated 10 Dec 2026: the decision is in. The Fed raised rates 0.25 points to 4.00–4.25% by unanimous vote and projected more rises in 2027; the card's two summaries were replaced with pages on the decision (the 8 Dec preview pages remain in the topic folders). The RBNZ figure is from the ABC markets blog, not the RBNZ. Updated 11 Dec 2026: added headline PCE inflation and an SMH column (subscriber article); the SMH counts 8 of 19 officials projecting three rises in 2027, where the ABC says 8 of 18.",
+  "note": "Updated 14 Dec 2026: US inflation for November was 3.7% and US shares fell about 3% on 10 Dec, with the ASX down 2.39% on 11 Dec; the card's two summaries now point to new pages on the market reaction (earlier pages remain in the topic folders and in files/). Analysts' reasons for the fall (rate fears, AI funding worries) are their reading, not confirmed causes. Updated 10 Dec 2026: the decision is in. The Fed raised rates 0.25 points to 4.00–4.25% by unanimous vote and projected more rises in 2027; the card's two summaries were replaced with pages on the decision (the 8 Dec preview pages remain in the topic folders). The RBNZ figure is from the ABC markets blog, not the RBNZ. Updated 11 Dec 2026: added headline PCE inflation and an SMH column (subscriber article); the SMH counts 8 of 19 officials projecting three rises in 2027, where the ABC says 8 of 18.",
   "file": {
-   "path": "files/2026-12/2026-12-08-us-fed-rate-rise-expected.pdf",
-   "label": "Topic 1 news summary",
-   "pages": 1
+   "path": "files/2026-12/2026-12-08-us-fed-rate-rise-expected-14dec.pdf",
+   "pages": 1,
+   "label": "Topic 1 news summary"
   },
   "file11": {
-   "path": "files/2026-12/2026-12-08-us-fed-rate-rise-expected-year11.pdf",
+   "path": "files/2026-12/2026-12-08-us-fed-rate-rise-expected-14dec-year11.pdf",
    "label": "Year 11 version",
    "pages": 1
   },
@@ -49534,6 +49610,14 @@
    {
     "label": "The Sydney Morning Herald (opinion), 10 Dec 2026 (subscriber article)",
     "url": "https://www.smh.com.au/business/the-economy/not-consequential-the-fed-ignores-trump-s-message-and-lifts-interest-rates-20261210-p61lae.html"
+   },
+   {
+    "label": "ShareCafe, 11 Dec 2026",
+    "url": "https://www.sharecafe.com.au/2026/12/11/asx-set-to-fall-1-5-as-wall-street-tumbles/"
+   },
+   {
+    "label": "ABC News markets blog, 11 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
    }
   ],
   "dateText": "8–10 Dec 2026"
@@ -50628,10 +50712,11 @@
   "type": "news",
   "outlets": [
    "The Sydney Morning Herald",
-   "ABC News"
+   "ABC News",
+   "Treasury"
   ],
   "summary": "A preview of discretionary fiscal tightening intended to support monetary policy against inflation.",
-  "lede": "Briefings before Friday's Mid-Year Economic and Fiscal Outlook show $13.2 billion in net savings to 2029–30, but only $300 million this year. The government is tightening fiscal policy to help the RBA with inflation without deepening the slowdown.",
+  "lede": "The Mid-Year Economic and Fiscal Outlook, released 11 December, cuts the 2026–27 deficit to $25.1 billion and books $13.2 billion in net savings to 2029–30, but only $300 million this year. Weaker revenue makes later deficits larger.",
   "about": {
    "h09": [
     "4C.1",
@@ -50704,17 +50789,45 @@
    },
    {
     "label": "Underlying deficit, 2026–27",
-    "value": "mid-to-high $20 billions (May Budget $31.5b)",
-    "asAt": "reported 10 Dec 2026",
+    "value": "$25.1b (0.8% of GDP; May Budget $31.5b)",
+    "asAt": "MYEFO, 11 Dec 2026",
     "issue": "budget",
-    "source": "The Sydney Morning Herald"
+    "source": "Treasury MYEFO"
    },
    {
     "label": "Tax revenue change",
-    "value": "+$8b this year (–$26b mid-2027 to mid-2030)",
-    "asAt": "reported 10 Dec 2026",
+    "value": "+$8.7b this year (–$21.1b over the three years to 2029–30)",
+    "asAt": "MYEFO, 11 Dec 2026",
     "issue": "budget",
-    "source": "The Sydney Morning Herald"
+    "source": "Treasury MYEFO"
+   },
+   {
+    "label": "Underlying deficits, later years",
+    "value": "$34.2b, $46.6b, $29.8b",
+    "asAt": "2027–28 to 2029–30",
+    "issue": "budget",
+    "source": "Treasury MYEFO"
+   },
+   {
+    "label": "Savings and reprioritisations",
+    "value": "$26.6b",
+    "asAt": "MYEFO, 11 Dec 2026",
+    "issue": "budget",
+    "source": "Treasury MYEFO"
+   },
+   {
+    "label": "Gross debt",
+    "value": "$1,026b (33.2% of GDP)",
+    "asAt": "2026–27",
+    "issue": "budget",
+    "source": "Treasury MYEFO"
+   },
+   {
+    "label": "Largest savings measures",
+    "value": "$9b infrastructure delayed ($4.3b tax compliance, $3.5b NDIS freeze, $3.2b battery subsidies)",
+    "asAt": "MYEFO, 11 Dec 2026",
+    "issue": "budget",
+    "source": "SMH"
    }
   ],
   "terms": [
@@ -50742,14 +50855,14 @@
     "marks": 4
    }
   ],
-  "note": "Updated 11 Dec 2026: pre-release briefings (ABC, SMH 10 Dec) put net savings at $13.2b over four years, with $300m in 2026–27; the earlier '$6b+' figure was removed and the card's two summaries now point to new pages on these figures (the 8 Dec preview pages remain in the topic folders and in files/). Still pre-release: check against the published MYEFO of Friday 11 Dec. Subscriber article among the sources. Treasury forecasts are also on card 2026-12-07-treasury-forecasts-unemployment-5-25.",
+  "note": "Updated 14 Dec 2026: MYEFO is out. The 2026–27 deficit is $25.1b and the four-year bottom line is $13.4b worse than in May; the deficit and tax figures were replaced with Treasury's, and the card's two summaries now point to new pages on the release (earlier pages remain in the topic folders and in files/). Measure amounts are from the SMH (subscriber article). Updated 11 Dec 2026: pre-release briefings (ABC, SMH 10 Dec) put net savings at $13.2b over four years, with $300m in 2026–27; the earlier '$6b+' figure was removed and the card's two summaries now point to new pages on these figures (the 8 Dec preview pages remain in the topic folders and in files/). Still pre-release: check against the published MYEFO of Friday 11 Dec. Subscriber article among the sources. Treasury forecasts are also on card 2026-12-07-treasury-forecasts-unemployment-5-25.",
   "file": {
-   "path": "files/2026-12/2026-12-08-myefo-savings-preview-11dec.pdf",
-   "label": "Topic 4 news summary",
-   "pages": 1
+   "path": "files/2026-12/2026-12-08-myefo-savings-preview-14dec.pdf",
+   "pages": 1,
+   "label": "Topic 4 news summary"
   },
   "file11": {
-   "path": "files/2026-12/2026-12-08-myefo-savings-preview-11dec-year11.pdf",
+   "path": "files/2026-12/2026-12-08-myefo-savings-preview-14dec-year11.pdf",
    "label": "Year 11 version",
    "pages": 1
   },
@@ -50773,6 +50886,14 @@
    {
     "label": "ABC News markets blog, 8 Dec 2026",
     "url": "https://www.abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304"
+   },
+   {
+    "label": "Treasury, MYEFO 2026–27 Part 1",
+    "url": "https://budget.gov.au/content/myefo/download/01_Part_1.pdf"
+   },
+   {
+    "label": "SMH (subscriber article), 11 Dec 2026",
+    "url": "https://www.smh.com.au/politics/federal/chalmer-s-mid-year-budget-overhaul-at-a-glance-what-s-cut-what-s-delayed-what-s-blowing-out-20261211-p61kyu.html"
    }
   ]
  },
@@ -51868,6 +51989,27 @@
     "asAt": "9 Dec 2026",
     "issue": "rates",
     "source": "ABC News"
+   },
+   {
+    "label": "AUD/USD",
+    "value": "US64.8c (down 0.3%)",
+    "asAt": "11 Dec 2026, late trade",
+    "issue": "fx",
+    "source": "ABC News"
+   },
+   {
+    "label": "Iron ore price",
+    "value": "US$90.98 a tonne",
+    "asAt": "11 Dec 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "10-year bond yield, Australia",
+    "value": "4.71% (US 4.88%)",
+    "asAt": "11 Dec 2026",
+    "issue": "rates",
+    "source": "ABC News"
    }
   ],
   "terms": [
@@ -51895,14 +52037,14 @@
     "marks": 4
    }
   ],
-  "note": "Morning market levels from the ABC live blog; only the 9 Dec 4pm rate and TWI are official RBA figures. Earlier in the week: card 2026-12-08-aud-one-year-low-rba-hold.",
+  "note": "Updated 14 Dec 2026: the dollar fell further to about US64.8c on 11 Dec as the US dollar hit a three-month high and the ASX 200 fell 2.39%; the card's two summaries now point to new pages on these levels. Market levels are from the ABC live blog, not official RBA rates. Morning market levels from the ABC live blog; only the 9 Dec 4pm rate and TWI are official RBA figures. Earlier in the week: card 2026-12-08-aud-one-year-low-rba-hold.",
   "file": {
-   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise.pdf",
-   "label": "Topic 2 news summary",
-   "pages": 1
+   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise-14dec.pdf",
+   "pages": 1,
+   "label": "Topic 2 news summary"
   },
   "file11": {
-   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise-year11.pdf",
+   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise-14dec-year11.pdf",
    "label": "Year 11 version",
    "pages": 1
   },
@@ -51914,6 +52056,14 @@
    {
     "label": "RBA exchange rates",
     "url": "https://www.rba.gov.au/"
+   },
+   {
+    "label": "ABC News markets blog, 11 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+   },
+   {
+    "label": "ShareCafe, 11 Dec 2026",
+    "url": "https://www.sharecafe.com.au/2026/12/11/asx-set-to-fall-1-5-as-wall-street-tumbles/"
    }
   ]
  },
@@ -52571,7 +52721,22 @@
    "ds",
    "flow"
   ],
-  "figures": [],
+  "figures": [
+   {
+    "label": "Cut in pig deliveries Woolworths asked of producers",
+    "value": "about 50%",
+    "asAt": "11 Dec 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "Woolworths stores (all open)",
+    "value": "1,000+",
+    "asAt": "12 Dec 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   }
+  ],
   "terms": [
    {
     "term": "Substitute",
@@ -52597,11 +52762,11 @@
     "marks": 3
    }
   ],
-  "note": "A developing story: figures are analyst estimates and company statements as at 10 Dec. Lost-sales estimates differ (JP Morgan about $120m a week; RBC about $30m a week in food sales).",
+  "note": "Updated 14 Dec 2026: by 12 Dec the attack had left some shelves empty (mainly Vic, Qld, SA and NT) and Woolworths had asked pork producers to halve pig deliveries; the summary now points to a new page on the supply effects. No prices were reported: the demand diagram shows what theory predicts. A developing story: figures are analyst estimates and company statements as at 10 Dec. Lost-sales estimates differ (JP Morgan about $120m a week; RBC about $30m a week in food sales).",
   "file": {
-   "path": "files/2026-12/2026-12-09-woolworths-cyber-attack-outage.pdf",
-   "label": "Year 11 news summary",
-   "pages": 1
+   "path": "files/2026-12/2026-12-09-woolworths-cyber-attack-outage-14dec.pdf",
+   "pages": 1,
+   "label": "Year 11 news summary"
   },
   "links": [
    {
@@ -52615,6 +52780,10 @@
    {
     "label": "ABC News markets blog, 10 Dec 2026",
     "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+   },
+   {
+    "label": "ABC News, 12 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774"
    }
   ]
  },
@@ -53654,6 +53823,677 @@
    {
     "label": "ABC News (ABC Kimberley), 10 Dec 2026",
     "url": "https://www.abc.net.au/news/2026-12-10/kimberley-commercial-fishers-exit-industry-marine-park/107479112"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-g20-miami-summit",
+  "title": "G20 leaders meet in Miami as trade truce deadline nears",
+  "date": "2026-12-14",
+  "added": "2026-12-14",
+  "type": "news",
+  "outlets": [
+   "SBS News"
+  ],
+  "summary": "A current example of a government economic forum: no binding power, but the setting for US–China trade talks.",
+  "lede": "Leaders from about 35 countries meet in Miami on 14–15 December to discuss growth, energy security, trade, deregulation and AI. The G20 makes no binding decisions, but it is where the US and China will talk before their trade truce expires.",
+  "about": {
+   "h09": [
+    "1B.3"
+   ],
+   "y12": [
+    "Y3a.15"
+   ],
+   "y11": [
+    "P6a.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "1C.2",
+    "2D.4"
+   ],
+   "y12": [
+    "Y3e.3"
+   ],
+   "y11": []
+  },
+  "issues": [
+   "global",
+   "trade"
+  ],
+  "levers": [
+   "global",
+   "trade"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Countries represented at the G20 summit",
+    "value": "about 35",
+    "asAt": "14–15 Dec 2026",
+    "issue": "global",
+    "source": "SBS News"
+   },
+   {
+    "label": "US–China trade truce expires",
+    "value": "10 Jan 2027",
+    "asAt": "as at 14 Dec 2026",
+    "issue": "trade",
+    "source": "SBS News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "G20",
+    "def": "Forum of the world's largest advanced and emerging economies."
+   },
+   {
+    "term": "Economic forum",
+    "def": "Meeting where governments coordinate policy without binding rules."
+   },
+   {
+    "term": "Trade truce",
+    "def": "Agreement to pause new tariffs and trade restrictions."
+   }
+  ],
+  "angle": "Use as a current example of a government economic forum: the G20 has no binding power, so its influence comes from coordination and side meetings, such as US–China talks on tariffs.",
+  "questions": [
+   {
+    "q": "Outline the role of the G20 in the global economy.",
+    "marks": 2
+   },
+   {
+    "q": "Explain why a forum that makes no binding decisions can still influence world trade.",
+    "marks": 4
+   }
+  ],
+  "note": "A preview written as the summit opened: no outcomes yet. Add the communiqué and any US–China announcement when released. Truce background: card 2026-12-10-us-china-truce-extension.",
+  "file": {
+   "path": "files/2026-12/2026-12-14-g20-miami-summit.pdf",
+   "label": "Topic 1 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "SBS News, 14 Dec 2026",
+    "url": "https://www.sbs.com.au/news/article/trade-war-and-ai-the-big-issues-facing-world-leaders-at-the-g20-this-week/unzxg848j"
+   }
+  ],
+  "file11": {
+   "path": "files/2026-12/2026-12-14-g20-miami-summit-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-13-us-vietnam-trade-deal",
+  "title": "US and Vietnam to sign trade deal at the G20",
+  "date": "2026-12-13",
+  "added": "2026-12-14",
+  "type": "news",
+  "outlets": [
+   "Reuters"
+  ],
+  "summary": "A bilateral deal reached under threat of tariffs: evidence for protectionism trends and the bilateral versus multilateral debate.",
+  "lede": "President Trump is to sign a trade agreement with Vietnam at the G20. Vietnam will remove tariffs on US industrial goods and most farm goods, showing how the threat of protection is being used to win market access.",
+  "about": {
+   "h09": [
+    "1B.4",
+    "1C.2"
+   ],
+   "y12": [
+    "Y3a.13",
+    "Y3a.7",
+    "Y3a.15"
+   ],
+   "y11": [
+    "P6a.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "2D.4"
+   ],
+   "y12": [
+    "Y3a.6",
+    "Y3a.11"
+   ],
+   "y11": []
+  },
+  "issues": [
+   "trade",
+   "global"
+  ],
+  "levers": [
+   "trade"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Vietnam's tariff on US industrial goods under the deal",
+    "value": "0%",
+    "asAt": "announced 13 Dec 2026",
+    "issue": "trade",
+    "source": "Reuters"
+   },
+   {
+    "label": "US tariff cap for Vietnam with a deal",
+    "value": "20% (35% threatened without one)",
+    "asAt": "earlier US statements, Nov 2026",
+    "issue": "trade",
+    "source": "Reuters"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Tariff",
+    "def": "A tax on imported goods."
+   },
+   {
+    "term": "Bilateral agreement",
+    "def": "A trade deal between two countries."
+   },
+   {
+    "term": "Market access",
+    "def": "How freely exporters can sell in another country."
+   }
+  ],
+  "angle": "An example of a bilateral agreement reached under threat of protection. Contrast it with multilateral WTO rules, and note the effects on trade flows, Vietnam's exporters and US consumers.",
+  "questions": [
+   {
+    "q": "Distinguish between a bilateral and a multilateral trade agreement.",
+    "marks": 2
+   },
+   {
+    "q": "Explain why Vietnam would remove its tariffs on US goods while still facing a US tariff on its exports.",
+    "marks": 3
+   }
+  ],
+  "note": "Announced ahead of signing: the US tariff rate on Vietnamese goods was not stated in these reports (20% and 35% are earlier US statements), and it is unclear whether signing ends negotiations. Add the signed terms. The tariff diagram is illustrative.",
+  "file": {
+   "path": "files/2026-12/2026-12-13-us-vietnam-trade-deal.pdf",
+   "label": "Topic 1 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "Reuters via Yahoo News, 12 Dec 2026",
+    "url": "https://www.yahoo.com/news/articles/trump-sign-trade-deal-vietnam-180825226.html"
+   },
+   {
+    "label": "Reuters via AOL, 13 Dec 2026",
+    "url": "https://www.aol.com/articles/vietnam-cut-tariffs-us-industrial-155723000.html"
+   }
+  ],
+  "file11": {
+   "path": "files/2026-12/2026-12-13-us-vietnam-trade-deal-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-13-rba-stagflation-risk",
+  "title": "Can the RBA beat inflation without a recession?",
+  "date": "2026-12-13",
+  "added": "2026-12-14",
+  "type": "news",
+  "outlets": [
+   "AFR"
+  ],
+  "summary": "A clear statement of the conflict between price stability and full employment, and of the limits of a single policy instrument.",
+  "lede": "A Bloomberg column in the AFR argues the RBA faces a hard choice in 2027: keep rates high to beat inflation and risk recession, or ease and risk inflation staying high. It is a clear case of conflicting objectives.",
+  "about": {
+   "h09": [
+    "4A.7",
+    "4D.3",
+    "4H.1"
+   ],
+   "y12": [
+    "Y1c.1",
+    "Y2a.2",
+    "Y2c.8"
+   ],
+   "y11": [
+    "P4c.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3C.2",
+    "3B.2"
+   ],
+   "y12": [
+    "Y1c.6",
+    "Y2c.7"
+   ],
+   "y11": [
+    "P4a.1",
+    "P1e.5"
+   ]
+  },
+  "issues": [
+   "inflation",
+   "rates",
+   "growth",
+   "employment"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "adas",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Cash rate",
+    "value": "4.85% (held; 18-year high)",
+    "asAt": "8 Dec 2026",
+    "issue": "rates",
+    "source": "AFR"
+   },
+   {
+    "label": "Rate rises in 2026",
+    "value": "5",
+    "asAt": "2026",
+    "issue": "rates",
+    "source": "AFR"
+   },
+   {
+    "label": "Market pricing for 2027",
+    "value": "at least one 0.25-point cut",
+    "asAt": "as at 13 Dec 2026",
+    "issue": "rates",
+    "source": "AFR"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Stagflation",
+    "def": "High inflation together with weak growth and rising unemployment."
+   },
+   {
+    "term": "Recession",
+    "def": "A sustained fall in economic activity."
+   },
+   {
+    "term": "Inflation target",
+    "def": "The RBA's goal of 2–3% inflation over time."
+   }
+  ],
+  "angle": "Use for conflicts among objectives and limits of monetary policy: one instrument cannot lower inflation and unemployment together, and the 2025 cuts show the cost of misjudging timing.",
+  "questions": [
+   {
+    "q": "Define stagflation.",
+    "marks": 2
+   },
+   {
+    "q": "Explain why stagflation is difficult for a central bank to respond to.",
+    "marks": 4
+   }
+  ],
+  "note": "Subscriber article and an opinion column (Bloomberg Opinion, Daniel Moss). The stagflation and recession risks are the columnist's view; the RBA does not forecast a contraction. The SRAS diagram on the HSC page is illustrative. The decision is on card 2026-12-08-rba-holds-4-85-december.",
+  "file": {
+   "path": "files/2026-12/2026-12-13-rba-stagflation-risk.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "AFR (subscriber article), 13 Dec 2026",
+    "url": "https://www.afr.com/policy/economy/can-the-rba-save-australia-s-economic-miracle-20261213-p61m2w"
+   }
+  ],
+  "file11": {
+   "path": "files/2026-12/2026-12-13-rba-stagflation-risk-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-11-myefo-automatic-stabilisers",
+  "title": "Why Chalmers did not cut harder in MYEFO",
+  "date": "2026-12-11",
+  "added": "2026-12-14",
+  "type": "news",
+  "outlets": [
+   "SMH"
+  ],
+  "summary": "Separates automatic stabilisers from discretionary decisions in the mid-year update, with dollar figures for each payment.",
+  "lede": "Shane Wright argues the budget update was shaped by forces outside the government's control. Payments that rise automatically in a slowdown added $11.5 billion, and deep cuts now would risk a sharper downturn.",
+  "about": {
+   "h09": [
+    "4C.1",
+    "4C.2"
+   ],
+   "y12": [
+    "Y2b.5",
+    "Y2b.9",
+    "Y2b.14"
+   ],
+   "y11": [
+    "P5a.1",
+    "P5a.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4H.3",
+    "4B.1"
+   ],
+   "y12": [
+    "Y2b.3",
+    "Y2b.13"
+   ],
+   "y11": [
+    "P5c.2",
+    "P1e.7"
+   ]
+  },
+  "issues": [
+   "budget",
+   "employment"
+  ],
+  "levers": [
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Upward revision to four payments (age pension, JobSeeker, DSP, veterans)",
+    "value": "$11.5b ($5b, $2.7b, $1.8b, $2b)",
+    "asAt": "MYEFO, 11 Dec 2026",
+    "issue": "budget",
+    "source": "SMH"
+   },
+   {
+    "label": "Extra unemployed implied by forecasts",
+    "value": "100,000+",
+    "asAt": "v May 2026 Budget",
+    "issue": "employment",
+    "source": "SMH"
+   },
+   {
+    "label": "Net savings in 2026–27",
+    "value": "$300m",
+    "asAt": "MYEFO, 11 Dec 2026",
+    "issue": "budget",
+    "source": "Treasury"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Automatic stabilisers",
+    "def": "Payments and taxes that change with the cycle without new decisions."
+   },
+   {
+    "term": "Discretionary fiscal policy",
+    "def": "Deliberate changes to spending or taxes."
+   },
+   {
+    "term": "Means testing",
+    "def": "Limiting payments to people under an income or asset limit."
+   }
+  ],
+  "angle": "A clear example separating cyclical from structural changes in the budget. Use it to explain why a wider deficit in a slowdown is not necessarily an expansionary decision.",
+  "questions": [
+   {
+    "q": "Distinguish between automatic stabilisers and discretionary fiscal policy.",
+    "marks": 2
+   },
+   {
+    "q": "Explain, using an example from the update, how automatic stabilisers affect the budget outcome in a slowdown.",
+    "marks": 4
+   }
+  ],
+  "note": "Subscriber article and analysis (Shane Wright). The 100,000 figure is his calculation from the forecasts; that Treasury warned against deep cuts is his inference. The MYEFO numbers are on card 2026-12-08-myefo-savings-preview.",
+  "file": {
+   "path": "files/2026-12/2026-12-11-myefo-automatic-stabilisers.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "SMH (subscriber article), 11 Dec 2026",
+    "url": "https://www.smh.com.au/politics/federal/chalmers-modest-sequel-to-the-big-budget-leaves-us-on-a-cliffhanger-20261211-p61kyr.html"
+   },
+   {
+    "label": "Treasury, MYEFO 2026–27 Part 1",
+    "url": "https://budget.gov.au/content/myefo/download/01_Part_1.pdf"
+   }
+  ],
+  "file11": {
+   "path": "files/2026-12/2026-12-11-myefo-automatic-stabilisers-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-14-help-to-buy-8-9b",
+  "title": "Help to Buy grows to $8.9b as house prices fall",
+  "date": "2026-12-14",
+  "added": "2026-12-14",
+  "type": "news",
+  "outlets": [
+   "AFR"
+  ],
+  "summary": "A case for evaluating demand-side housing policy, and for how off-budget spending adds to debt without showing in the deficit.",
+  "lede": "The budget update adds about $1.9 billion to the Help to Buy shared-equity scheme just as house prices fall. Economists say it exposes taxpayers to losses and adds to housing demand rather than supply.",
+  "about": {
+   "h09": [
+    "4E.2",
+    "4C.1"
+   ],
+   "y12": [
+    "Y2d.4",
+    "Y2d.6"
+   ],
+   "y11": [
+    "P2i.2",
+    "P2i.5",
+    "P4c.7"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4C.3"
+   ],
+   "y12": [
+    "Y2b.12"
+   ],
+   "y11": [
+    "P2i.4"
+   ]
+  },
+  "issues": [
+   "housing",
+   "budget"
+  ],
+  "levers": [
+   "micro",
+   "fiscal"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Help to Buy scheme size",
+    "value": "$8.9b (May Budget: $6.9b)",
+    "asAt": "MYEFO, 11 Dec 2026",
+    "issue": "housing",
+    "source": "AFR"
+   },
+   {
+    "label": "Maximum government equity stake, new home",
+    "value": "40% (deposit from 2%)",
+    "asAt": "Dec 2026",
+    "issue": "housing",
+    "source": "AFR"
+   },
+   {
+    "label": "Capital city home prices from peak",
+    "value": "–10%",
+    "asAt": "Dec 2026",
+    "issue": "housing",
+    "source": "AFR"
+   },
+   {
+    "label": "Help to Buy applications approved",
+    "value": "4,808 (of 9,000+)",
+    "asAt": "since Dec 2025",
+    "issue": "housing",
+    "source": "AFR"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Shared equity",
+    "def": "The government owns part of the home and shares any gain."
+   },
+   {
+    "term": "Off-budget spending",
+    "def": "Investments not counted in the underlying deficit."
+   },
+   {
+    "term": "Negative equity",
+    "def": "When a home is worth less than its loan."
+   }
+  ],
+  "angle": "Use to evaluate housing policy: demand-side assistance versus supply-side reform. It also shows a limit of budget measures, since off-budget spending adds to debt without appearing in the underlying cash balance.",
+  "questions": [
+   {
+    "q": "Outline what is meant by off-budget spending.",
+    "marks": 2
+   },
+   {
+    "q": "Using demand and supply, explain why a scheme that helps buyers pay more could raise house prices over time.",
+    "marks": 4
+   }
+  ],
+  "note": "Subscriber article. Losses to taxpayers are a risk described by economists, not a realised result; the demand diagram shows what theory predicts over time while prices are currently falling.",
+  "file": {
+   "path": "files/2026-12/2026-12-14-help-to-buy-8-9b.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "AFR (subscriber article), 14 Dec 2026",
+    "url": "https://www.afr.com/policy/economy/labor-increases-its-stake-in-tanking-property-market-to-8-9b-20261214-p61m0i"
+   }
+  ],
+  "file11": {
+   "path": "files/2026-12/2026-12-14-help-to-buy-8-9b-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-10-indigenous-business-snapshot",
+  "title": "Indigenous businesses earn $32b and create 186,000 jobs",
+  "date": "2026-12-10",
+  "added": "2026-12-14",
+  "type": "news",
+  "outlets": [
+   "NITV"
+  ],
+  "summary": "Size and reach of the Indigenous business sector, with figures for revenue, jobs and wages.",
+  "lede": "A university study counts more than 18,000 Indigenous-owned businesses earning over $32 billion a year. More than half operate in rural and remote areas, where they create jobs and income.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P1e.3",
+    "P3c.1",
+    "P2h.2"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": []
+  },
+  "issues": [
+   "growth",
+   "employment"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Active Indigenous-owned businesses",
+    "value": "18,466",
+    "asAt": "2023–24",
+    "issue": "growth",
+    "source": "NITV"
+   },
+   {
+    "label": "Revenue of Indigenous-owned businesses",
+    "value": "$32b+",
+    "asAt": "2023–24",
+    "issue": "growth",
+    "source": "NITV"
+   },
+   {
+    "label": "Jobs created",
+    "value": "186,000+",
+    "asAt": "2023–24",
+    "issue": "employment",
+    "source": "NITV"
+   },
+   {
+    "label": "Wages paid",
+    "value": "$8b+ ($1.88b to First Nations workers)",
+    "asAt": "2023–24",
+    "issue": "employment",
+    "source": "NITV"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Revenue",
+    "def": "The money a business receives from its sales."
+   },
+   {
+    "term": "Wages",
+    "def": "Income paid to workers for their labour."
+   },
+   {
+    "term": "Circular flow of income",
+    "def": "How money moves between households and businesses."
+   }
+  ],
+  "angle": "Businesses turn resources into goods and services and pay incomes to households. Indigenous-owned businesses do this in remote places where there are few other employers.",
+  "questions": [
+   {
+    "q": "Identify how many jobs Indigenous-owned businesses created in 2023–24."
+   },
+   {
+    "q": "Explain two ways these businesses add to the circular flow of income in remote communities."
+   }
+  ],
+  "note": "NITV report of the Indigenous Business and Corporation Snapshot Study (Dilin Duwa Centre, University of Melbourne, with University of Queensland researchers); the study itself was not opened. A different measure from the Supply Nation procurement figure on card 2026-12-07-indigenous-business-spend-record.",
+  "file": {
+   "path": "files/2026-12/2026-12-10-indigenous-business-snapshot.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "NITV (SBS), 10 Dec 2026",
+    "url": "https://sbs.com.au/nitv/article/indigenous-businesses-generate-8-billion-in-wages-create-186-000-jobs-report/48g4r49ly"
    }
   ]
  }
