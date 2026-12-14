@@ -49456,7 +49456,8 @@
     "Y3e.3"
    ],
    "y11": [
-    "P4c.3"
+    "P4c.3",
+    "P4b.1"
    ]
   },
   "also": {
@@ -49552,6 +49553,20 @@
     "asAt": "11 Dec 2026",
     "issue": "global",
     "source": "ABC News"
+   },
+   {
+    "label": "S&P 500, Monday afternoon trade",
+    "value": "–0.7% (after an early +0.9%)",
+    "asAt": "14 Dec 2026 (US)",
+    "issue": "global",
+    "source": "SMH (AP)"
+   },
+   {
+    "label": "US 10-year bond yield",
+    "value": "4.85% (4.88% on 11 Dec)",
+    "asAt": "14 Dec 2026 (US)",
+    "issue": "rates",
+    "source": "SMH (AP)"
    }
   ],
   "terms": [
@@ -49579,14 +49594,14 @@
     "marks": 2
    }
   ],
-  "note": "Updated 14 Dec 2026: US inflation for November was 3.7% and US shares fell about 3% on 10 Dec, with the ASX down 2.39% on 11 Dec; the card's two summaries now point to new pages on the market reaction (earlier pages remain in the topic folders and in files/). Analysts' reasons for the fall (rate fears, AI funding worries) are their reading, not confirmed causes. Updated 10 Dec 2026: the decision is in. The Fed raised rates 0.25 points to 4.00–4.25% by unanimous vote and projected more rises in 2027; the card's two summaries were replaced with pages on the decision (the 8 Dec preview pages remain in the topic folders). The RBNZ figure is from the ABC markets blog, not the RBNZ. Updated 11 Dec 2026: added headline PCE inflation and an SMH column (subscriber article); the SMH counts 8 of 19 officials projecting three rises in 2027, where the ABC says 8 of 18.",
+  "note": "Updated 15 Dec 2026: US shares slipped again on 14 Dec (S&P 500 down 0.7% in afternoon trade, bank shares weakest) and the US 10-year yield was 4.85%; the card's two summaries now point to new pages on this (earlier pages remain in the topic folders and in files/). Figures are from mid-session, not the close. Updated 14 Dec 2026: US inflation for November was 3.7% and US shares fell about 3% on 10 Dec, with the ASX down 2.39% on 11 Dec; the card's two summaries now point to new pages on the market reaction (earlier pages remain in the topic folders and in files/). Analysts' reasons for the fall (rate fears, AI funding worries) are their reading, not confirmed causes. Updated 10 Dec 2026: the decision is in. The Fed raised rates 0.25 points to 4.00–4.25% by unanimous vote and projected more rises in 2027; the card's two summaries were replaced with pages on the decision (the 8 Dec preview pages remain in the topic folders). The RBNZ figure is from the ABC markets blog, not the RBNZ. Updated 11 Dec 2026: added headline PCE inflation and an SMH column (subscriber article); the SMH counts 8 of 19 officials projecting three rises in 2027, where the ABC says 8 of 18.",
   "file": {
-   "path": "files/2026-12/2026-12-08-us-fed-rate-rise-expected-14dec.pdf",
+   "path": "files/2026-12/2026-12-08-us-fed-rate-rise-expected-15dec.pdf",
    "pages": 1,
    "label": "Topic 1 news summary"
   },
   "file11": {
-   "path": "files/2026-12/2026-12-08-us-fed-rate-rise-expected-14dec-year11.pdf",
+   "path": "files/2026-12/2026-12-08-us-fed-rate-rise-expected-15dec-year11.pdf",
    "label": "Year 11 version",
    "pages": 1
   },
@@ -49618,6 +49633,10 @@
    {
     "label": "ABC News markets blog, 11 Dec 2026",
     "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+   },
+   {
+    "label": "SMH markets report (AP), 15 Dec 2026 (subscriber article)",
+    "url": "https://www.smh.com.au/business/markets/asx-set-to-decline-as-wall-street-wobbles-aussie-dollar-falls-20261215-p61mfs.html"
    }
   ],
   "dateText": "8–10 Dec 2026"
@@ -52010,6 +52029,34 @@
     "asAt": "11 Dec 2026",
     "issue": "rates",
     "source": "ABC News"
+   },
+   {
+    "label": "AUD/USD",
+    "value": "US64.57c (down about 1%)",
+    "asAt": "15 Dec 2026, about 5am AEDT",
+    "issue": "fx",
+    "source": "SMH"
+   },
+   {
+    "label": "AUD/USD",
+    "value": "US65.15c (flat)",
+    "asAt": "14 Dec 2026, ASX close",
+    "issue": "fx",
+    "source": "ABC News markets blog"
+   },
+   {
+    "label": "Iron ore price",
+    "value": "US$88.70 a tonne (down 1.1%)",
+    "asAt": "14 Dec 2026",
+    "issue": "trade",
+    "source": "ABC News markets blog"
+   },
+   {
+    "label": "10-year bond yield, Australia",
+    "value": "4.70% (US 4.91%)",
+    "asAt": "14 Dec 2026",
+    "issue": "rates",
+    "source": "ABC News markets blog"
    }
   ],
   "terms": [
@@ -52037,14 +52084,14 @@
     "marks": 4
    }
   ],
-  "note": "Updated 14 Dec 2026: the dollar fell further to about US64.8c on 11 Dec as the US dollar hit a three-month high and the ASX 200 fell 2.39%; the card's two summaries now point to new pages on these levels. Market levels are from the ABC live blog, not official RBA rates. Morning market levels from the ABC live blog; only the 9 Dec 4pm rate and TWI are official RBA figures. Earlier in the week: card 2026-12-08-aud-one-year-low-rba-hold.",
+  "note": "Updated 15 Dec 2026: the dollar fell about 1% overnight to US64.57c and iron ore eased to US$88.70; the card's two summaries now point to new pages on these levels. Market levels are from the ABC live blog and the SMH, not official RBA rates. Updated 14 Dec 2026: the dollar fell further to about US64.8c on 11 Dec as the US dollar hit a three-month high and the ASX 200 fell 2.39%; the card's two summaries now point to new pages on these levels. Market levels are from the ABC live blog, not official RBA rates. Morning market levels from the ABC live blog; only the 9 Dec 4pm rate and TWI are official RBA figures. Earlier in the week: card 2026-12-08-aud-one-year-low-rba-hold.",
   "file": {
-   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise-14dec.pdf",
+   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise-15dec.pdf",
    "pages": 1,
    "label": "Topic 2 news summary"
   },
   "file11": {
-   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise-14dec-year11.pdf",
+   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise-15dec-year11.pdf",
    "label": "Year 11 version",
    "pages": 1
   },
@@ -52064,6 +52111,14 @@
    {
     "label": "ShareCafe, 11 Dec 2026",
     "url": "https://www.sharecafe.com.au/2026/12/11/asx-set-to-fall-1-5-as-wall-street-tumbles/"
+   },
+   {
+    "label": "ABC News markets blog, 14 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+   },
+   {
+    "label": "SMH markets report (AP), 15 Dec 2026 (subscriber article)",
+    "url": "https://www.smh.com.au/business/markets/asx-set-to-decline-as-wall-street-wobbles-aussie-dollar-falls-20261215-p61mfs.html"
    }
   ]
  },
@@ -52710,7 +52765,8 @@
    "h09": [],
    "y12": [],
    "y11": [
-    "P2d.1"
+    "P2d.1",
+    "P5a.5"
    ]
   },
   "issues": [],
@@ -52734,6 +52790,27 @@
     "value": "1,000+",
     "asAt": "12 Dec 2026",
     "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "Woolworths group sales lost",
+    "value": "$180m ($140m in Australian supermarkets)",
+    "asAt": "8–13 Dec 2026",
+    "issue": "growth",
+    "source": "Woolworths Group ASX update"
+   },
+   {
+    "label": "Woolworths share price",
+    "value": "–4.7% (to $37.32; Coles +2.8%)",
+    "asAt": "14 Dec 2026",
+    "issue": "investment",
+    "source": "ABC News markets blog"
+   },
+   {
+    "label": "Rise in demand at Drakes Supermarkets",
+    "value": "25%",
+    "asAt": "since the attack, as at 14 Dec 2026",
+    "issue": "growth",
     "source": "ABC News"
    }
   ],
@@ -52762,9 +52839,9 @@
     "marks": 3
    }
   ],
-  "note": "Updated 14 Dec 2026: by 12 Dec the attack had left some shelves empty (mainly Vic, Qld, SA and NT) and Woolworths had asked pork producers to halve pig deliveries; the summary now points to a new page on the supply effects. No prices were reported: the demand diagram shows what theory predicts. A developing story: figures are analyst estimates and company statements as at 10 Dec. Lost-sales estimates differ (JP Morgan about $120m a week; RBC about $30m a week in food sales).",
+  "note": "Updated 15 Dec 2026: Woolworths told the ASX the attacks cut sales by about $180m in six days, its shares fell 4.7%, and the Treasurer made a declaration letting the ACCC authorise competitors to cooperate on cyber contingency plans from 15 Dec; the summary now points to a new page on this. Suppliers: card 2026-12-14-nippys-woolworths-suppliers; logistics: card 2026-12-14-woolworths-just-in-time-undone. Updated 14 Dec 2026: by 12 Dec the attack had left some shelves empty (mainly Vic, Qld, SA and NT) and Woolworths had asked pork producers to halve pig deliveries; the summary now points to a new page on the supply effects. No prices were reported: the demand diagram shows what theory predicts. A developing story: figures are analyst estimates and company statements as at 10 Dec. Lost-sales estimates differ (JP Morgan about $120m a week; RBC about $30m a week in food sales).",
   "file": {
-   "path": "files/2026-12/2026-12-09-woolworths-cyber-attack-outage-14dec.pdf",
+   "path": "files/2026-12/2026-12-09-woolworths-cyber-attack-outage-15dec.pdf",
    "pages": 1,
    "label": "Year 11 news summary"
   },
@@ -52784,6 +52861,18 @@
    {
     "label": "ABC News, 12 Dec 2026",
     "url": "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774"
+   },
+   {
+    "label": "ABC News, 14 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898"
+   },
+   {
+    "label": "ABC News markets blog, 14 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+   },
+   {
+    "label": "Woolworths Group ASX update, 14 Dec 2026",
+    "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf"
    }
   ]
  },
@@ -53883,6 +53972,20 @@
     "asAt": "as at 14 Dec 2026",
     "issue": "trade",
     "source": "SBS News"
+   },
+   {
+    "label": "Vietnam's tariff on US industrial goods under the deal",
+    "value": "0%",
+    "asAt": "stated by the US Trade Representative, 13 Dec 2026",
+    "issue": "trade",
+    "source": "AP via PBS NewsHour"
+   },
+   {
+    "label": "US tariff on Canadian autos and parts",
+    "value": "50%",
+    "asAt": "due at the start of 2027",
+    "issue": "trade",
+    "source": "Yahoo Finance"
    }
   ],
   "terms": [
@@ -53910,9 +54013,9 @@
     "marks": 4
    }
   ],
-  "note": "A preview written as the summit opened: no outcomes yet. Add the communiqué and any US–China announcement when released. Truce background: card 2026-12-10-us-china-truce-extension.",
+  "note": "Updated 15 Dec 2026: the summit opened on 14 Dec with the White House playing down any consensus declaration; a US–Vietnam trade agreement was scheduled for signing that day and Trump said the US–China truce would be extended; the card's two summaries now point to new pages on this. The reports read were published before the signing, so it is not confirmed here; the Vietnam terms are on card 2026-12-13-us-vietnam-trade-deal. Add the communiqué and the outcome of the Trump–Xi dinner when released. A preview written as the summit opened: no outcomes yet. Add the communiqué and any US–China announcement when released. Truce background: card 2026-12-10-us-china-truce-extension.",
   "file": {
-   "path": "files/2026-12/2026-12-14-g20-miami-summit.pdf",
+   "path": "files/2026-12/2026-12-14-g20-miami-summit-15dec.pdf",
    "label": "Topic 1 news summary",
    "pages": 1
   },
@@ -53920,10 +54023,18 @@
    {
     "label": "SBS News, 14 Dec 2026",
     "url": "https://www.sbs.com.au/news/article/trade-war-and-ai-the-big-issues-facing-world-leaders-at-the-g20-this-week/unzxg848j"
+   },
+   {
+    "label": "AP via PBS NewsHour, 14 Dec 2026",
+    "url": "https://www.pbs.org/newshour/world/mar-a-lago-g20-summit-talks-expected-to-touch-on-ai-and-war-in-ukraine"
+   },
+   {
+    "label": "Yahoo Finance, 14 Dec 2026",
+    "url": "https://finance.yahoo.com/markets/article/g20-summit-kicks-off-in-miami-with-a-vietnam-trade-deal-expected-and-another-trump-xi-meeting-100000131.html"
    }
   ],
   "file11": {
-   "path": "files/2026-12/2026-12-14-g20-miami-summit-year11.pdf",
+   "path": "files/2026-12/2026-12-14-g20-miami-summit-15dec-year11.pdf",
    "label": "Year 11 version",
    "pages": 1
   }
@@ -54353,6 +54464,13 @@
     "asAt": "since Dec 2025",
     "issue": "housing",
     "source": "AFR"
+   },
+   {
+    "label": "Capital city auction clearance rate (preliminary)",
+    "value": "45.5% (below 50% for a fifth week)",
+    "asAt": "week to 13 Dec 2026",
+    "issue": "housing",
+    "source": "Cotality via ABC News markets blog"
    }
   ],
   "terms": [
@@ -54380,7 +54498,7 @@
     "marks": 4
    }
   ],
-  "note": "Subscriber article. Losses to taxpayers are a risk described by economists, not a realised result; the demand diagram shows what theory predicts over time while prices are currently falling.",
+  "note": "Updated 15 Dec 2026: added the latest auction clearance rate; the story ran again in the 15 Dec digest with no new pages. Subscriber article. Losses to taxpayers are a risk described by economists, not a realised result; the demand diagram shows what theory predicts over time while prices are currently falling.",
   "file": {
    "path": "files/2026-12/2026-12-14-help-to-buy-8-9b.pdf",
    "label": "Topic 4 news summary",
@@ -54390,6 +54508,10 @@
    {
     "label": "AFR (subscriber article), 14 Dec 2026",
     "url": "https://www.afr.com/policy/economy/labor-increases-its-stake-in-tanking-property-market-to-8-9b-20261214-p61m0i"
+   },
+   {
+    "label": "ABC News markets blog, 14 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
    }
   ],
   "file11": {
@@ -54496,5 +54618,573 @@
     "url": "https://sbs.com.au/nitv/article/indigenous-businesses-generate-8-billion-in-wages-create-186-000-jobs-report/48g4r49ly"
    }
   ]
+ },
+ {
+  "id": "2026-12-14-jobless-welfare-bill",
+  "title": "Rising unemployment adds $5.7 billion to the welfare bill",
+  "date": "2026-12-14",
+  "outlets": [
+   "Australian Financial Review"
+  ],
+  "summary": "A costed example of the economic cost of unemployment and of automatic stabilisers, with cyclical and structural (AI) causes side by side.",
+  "lede": "The mid-year budget update forecasts unemployment at or above 5% from next year until 2030, adding $5.7 billion to unemployment benefits over four years. NAB expects 5.5% by early 2028 and rate cuts from May.",
+  "about": {
+   "h09": [
+    "3B.2",
+    "3B.3",
+    "3B.6"
+   ],
+   "y12": [
+    "Y1b.5",
+    "Y1b.6",
+    "Y1b.10",
+    "Y1b.11"
+   ],
+   "y11": [
+    "P3d.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4C.1",
+    "4D.3"
+   ],
+   "y12": [
+    "Y2b.5"
+   ],
+   "y11": [
+    "P5c.2",
+    "P1e.7"
+   ]
+  },
+  "issues": [
+   "employment",
+   "budget"
+  ],
+  "levers": [
+   "fiscal",
+   "monetary"
+  ],
+  "diagrams": [
+   "adas",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Extra unemployment benefits v May Budget",
+    "value": "$5.7b ($2.7b JobSeeker)",
+    "asAt": "four years to 2029–30, MYEFO 11 Dec 2026",
+    "issue": "budget",
+    "source": "AFR"
+   },
+   {
+    "label": "Unemployment rate",
+    "value": "4.9% (five-year high)",
+    "asAt": "Oct 2026",
+    "issue": "employment",
+    "source": "AFR"
+   },
+   {
+    "label": "Unemployment forecast, NAB",
+    "value": "5.5%",
+    "asAt": "early 2028",
+    "issue": "employment",
+    "source": "AFR"
+   },
+   {
+    "label": "Workforce in AI-disrupted occupations",
+    "value": "27% (13% in AI-augmented jobs)",
+    "asAt": "Deloitte Access Economics, Dec 2026",
+    "issue": "employment",
+    "source": "AFR"
+   },
+   {
+    "label": "Job growth in AI-disrupted occupations",
+    "value": "0.6% a year (from 1.3%)",
+    "asAt": "projection",
+    "issue": "employment",
+    "source": "AFR"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Cyclical unemployment",
+    "def": "Unemployment caused by a downturn in aggregate demand."
+   },
+   {
+    "term": "Structural unemployment",
+    "def": "Unemployment from a mismatch of skills, such as after new technology."
+   },
+   {
+    "term": "Automatic stabilisers",
+    "def": "Budget items that change with the business cycle without new decisions."
+   }
+  ],
+  "angle": "Distinguish cyclical causes (rate rises, weak demand) from structural ones (AI), then use the $5.7b as an economic cost of unemployment and an example of automatic stabilisers widening the deficit.",
+  "questions": [
+   {
+    "q": "Distinguish between cyclical and structural unemployment, using an example of each from this article.",
+    "marks": 4
+   },
+   {
+    "q": "Explain why rising unemployment worsens the budget outcome.",
+    "marks": 3
+   }
+  ],
+  "note": "Subscriber article. The 5% and 5.5% rates are Treasury and NAB forecasts; the AI shares are Deloitte projections. November Labour Force is due 17 Dec 2026. Related: card 2026-12-11-myefo-automatic-stabilisers.",
+  "file": {
+   "path": "files/2026-12/2026-12-14-jobless-welfare-bill.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-14-jobless-welfare-bill-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "AFR, 14 Dec 2026 (subscriber article)",
+    "url": "https://www.afr.com/policy/economy/rising-joblessness-adds-5-7b-to-welfare-bill-fuels-rate-cut-bets-20261214-p61m6x"
+   }
+  ],
+  "added": "2026-12-15",
+  "type": "news"
+ },
+ {
+  "id": "2026-12-14-nab-four-rate-cuts-2027",
+  "title": "NAB tips four RBA rate cuts in 2027, starting in May",
+  "date": "2026-12-14",
+  "outlets": [
+   "The Adviser",
+   "ABC News"
+  ],
+  "summary": "A current forecast that shows the conflict between price stability and full employment, and the time lags of monetary policy.",
+  "lede": "NAB now expects the RBA to cut the cash rate four times in 2027, from 4.85% to 3.85%, starting in May. It forecasts growth of 1% and unemployment near 5.5% by early 2028.",
+  "about": {
+   "h09": [
+    "4D.2",
+    "4D.3",
+    "4A.7"
+   ],
+   "y12": [
+    "Y2c.4",
+    "Y2c.5",
+    "Y2c.8"
+   ],
+   "y11": [
+    "P4c.3",
+    "P4c.7"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4H.1",
+    "3A.7"
+   ],
+   "y12": [
+    "Y2a.2",
+    "Y1c.6"
+   ],
+   "y11": [
+    "P4a.1"
+   ]
+  },
+  "issues": [
+   "rates",
+   "growth",
+   "employment",
+   "inflation"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "adas",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Cash rate forecast, NAB",
+    "value": "3.85% (now 4.85%)",
+    "asAt": "end of 2027",
+    "issue": "rates",
+    "source": "The Adviser"
+   },
+   {
+    "label": "RBA easing forecast, NAB",
+    "value": "100 basis points (was 50)",
+    "asAt": "2027, from May",
+    "issue": "rates",
+    "source": "The Adviser"
+   },
+   {
+    "label": "GDP growth forecast, NAB",
+    "value": "1%",
+    "asAt": "2027",
+    "issue": "growth",
+    "source": "The Adviser"
+   },
+   {
+    "label": "Unemployment forecast, NAB",
+    "value": "5.5%",
+    "asAt": "early 2028",
+    "issue": "employment",
+    "source": "The Adviser"
+   },
+   {
+    "label": "Headline inflation",
+    "value": "4.9%",
+    "asAt": "Oct 2026",
+    "issue": "inflation",
+    "source": "The Adviser"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Cash rate",
+    "def": "The RBA's target interest rate on overnight loans between banks."
+   },
+   {
+    "term": "Basis point",
+    "def": "One hundredth of a percentage point."
+   },
+   {
+    "term": "Time lag",
+    "def": "The delay before a policy change affects the economy."
+   }
+  ],
+  "angle": "A forecast, not a decision. Use it to show the policy conflict (inflation 4.9%, unemployment rising) and time lags: 2026's rate rises are still slowing the economy as forecasters already expect a reversal.",
+  "questions": [
+   {
+    "q": "Explain why the RBA might keep the cash rate on hold even as unemployment rises.",
+    "marks": 4
+   },
+   {
+    "q": "Outline how a cut in the cash rate affects aggregate demand.",
+    "marks": 2
+   }
+  ],
+  "note": "A bank forecast, not an RBA decision: ANZ, CBA and Westpac expect two cuts, from June or August. NAB's own report was not opened; figures are as reported by The Adviser. Next RBA decision 9 Feb 2027.",
+  "file": {
+   "path": "files/2026-12/2026-12-14-nab-four-rate-cuts-2027.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-14-nab-four-rate-cuts-2027-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "The Adviser, 14 Dec 2026",
+    "url": "https://www.theadviser.com.au/borrower/49400-nab-tips-4-cuts-in-2027-starting-in-may"
+   },
+   {
+    "label": "ABC News markets blog, 14 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+   }
+  ],
+  "added": "2026-12-15",
+  "type": "news"
+ },
+ {
+  "id": "2026-12-15-off-budget-spending-107b",
+  "title": "$107 billion of federal spending sits 'off budget'",
+  "date": "2026-12-15",
+  "outlets": [
+   "Australian Financial Review"
+  ],
+  "summary": "Shows why the underlying deficit understates government borrowing: the difference between the underlying and headline cash balances, with current figures.",
+  "lede": "The mid-year update shows a record $107.2 billion of spending over four years classed as investment and left out of the underlying deficit. Economists say it hides the true fiscal stance and adds to public debt.",
+  "about": {
+   "h09": [
+    "4C.1",
+    "4C.3"
+   ],
+   "y12": [
+    "Y2b.2",
+    "Y2b.6",
+    "Y2b.12"
+   ],
+   "y11": [
+    "P5a.4",
+    "P5c.2"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4C.2"
+   ],
+   "y12": [
+    "Y2b.3"
+   ],
+   "y11": [
+    "P5c.3",
+    "P1a.4"
+   ]
+  },
+  "issues": [
+   "budget"
+  ],
+  "levers": [
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Off-budget spending",
+    "value": "$107.2b ($35.3b in 2026–27)",
+    "asAt": "four years, MYEFO 11 Dec 2026",
+    "issue": "budget",
+    "source": "AFR"
+   },
+   {
+    "label": "Rise in off-budget spending since May Budget",
+    "value": "$12.8b (about $7b Snowy 2.0; $1.9b Help to Buy)",
+    "asAt": "MYEFO 11 Dec 2026",
+    "issue": "budget",
+    "source": "AFR"
+   },
+   {
+    "label": "Headline cash deficit",
+    "value": "$60.4b",
+    "asAt": "2026–27 forecast",
+    "issue": "budget",
+    "source": "AFR"
+   },
+   {
+    "label": "Underlying cash deficit",
+    "value": "$25.1b",
+    "asAt": "2026–27 forecast",
+    "issue": "budget",
+    "source": "AFR"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Underlying cash balance",
+    "def": "Receipts minus payments, excluding investments in financial assets."
+   },
+   {
+    "term": "Headline cash balance",
+    "def": "The underlying balance plus net cash flows from investments in financial assets."
+   },
+   {
+    "term": "Public debt",
+    "def": "The stock of money the government owes from past borrowing."
+   }
+  ],
+  "angle": "Use it to qualify claims about the fiscal stance: the underlying deficit of $25.1b understates government borrowing, because $35.3b of 'investment' this year still adds to debt and demand.",
+  "questions": [
+   {
+    "q": "Distinguish between the underlying cash balance and the headline cash balance.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how off-budget spending can affect the stance of fiscal policy and the level of public debt.",
+    "marks": 4
+   }
+  ],
+  "note": "Subscriber article. The criticisms are the views of the economists quoted (Gene Tunny, Shane Oliver); the Finance Minister says both sides of politics have used off-budget financing. Figures are as reported by the AFR; MYEFO itself was not opened. Related: card 2026-12-14-help-to-buy-8-9b.",
+  "file": {
+   "path": "files/2026-12/2026-12-15-off-budget-spending-107b.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-15-off-budget-spending-107b-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "AFR, 15 Dec 2026 (subscriber article)",
+    "url": "https://www.afr.com/policy/economy/chalmers-pushes-107b-of-extra-spending-off-the-books-20261215-p61m70"
+   },
+   {
+    "label": "Treasury, MYEFO 2026–27 Part 1",
+    "url": "https://budget.gov.au/content/myefo/download/01_Part_1.pdf"
+   }
+  ],
+  "added": "2026-12-15",
+  "type": "news"
+ },
+ {
+  "id": "2026-12-14-nippys-woolworths-suppliers",
+  "title": "Juice maker stuck with stock as Woolworths orders stall",
+  "date": "2026-12-14",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A small supplier's view of a concentrated market: what happens when one big buyer stops ordering, with an opportunity cost decision.",
+  "lede": "South Australian drink maker Nippy's has about 24 pallets of juice and milk drinks that Woolworths has not collected since its cyber attack. It could lose up to $50,000 a week, while its Coles order has almost doubled.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2g.3",
+    "P2d.1",
+    "P1a.4"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2h.6"
+   ]
+  },
+  "issues": [],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Possible weekly loss for Nippy's",
+    "value": "up to $50,000",
+    "asAt": "as at 14 Dec 2026",
+    "issue": "growth",
+    "source": "ABC News"
+   },
+   {
+    "label": "Pallets of Nippy's drinks not collected",
+    "value": "about 24",
+    "asAt": "as at 14 Dec 2026",
+    "issue": "growth",
+    "source": "ABC News"
+   },
+   {
+    "label": "Stores supplied by Woolworths' Adelaide distribution centre",
+    "value": "about 70 (SA, Vic, NT)",
+    "asAt": "Dec 2026",
+    "issue": "growth",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Supplier",
+    "def": "A business that sells goods to another business."
+   },
+   {
+    "term": "Perishable good",
+    "def": "A product that spoils or expires quickly."
+   },
+   {
+    "term": "Opportunity cost",
+    "def": "The next best alternative given up when a choice is made."
+   }
+  ],
+  "angle": "When one big buyer stops ordering, a small supplier has few other places to sell. Nippy's must choose between waiting for Woolworths and selling elsewhere, and each choice has an opportunity cost.",
+  "questions": [
+   {
+    "q": "Identify how much Nippy's says it could lose each week."
+   },
+   {
+    "q": "Explain the opportunity cost for Nippy's of holding its stock for Woolworths to collect."
+   }
+  ],
+  "note": "The $50,000 is the company's own estimate. Part of the Woolworths cyber attack story: card 2026-12-09-woolworths-cyber-attack-outage.",
+  "file": {
+   "path": "files/2026-12/2026-12-14-nippys-woolworths-suppliers.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "ABC News, 14 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636"
+   }
+  ],
+  "added": "2026-12-15",
+  "type": "news"
+ },
+ {
+  "id": "2026-12-14-woolworths-just-in-time-undone",
+  "title": "Woolworths goes back to manual work to keep shelves stocked",
+  "date": "2026-12-14",
+  "outlets": [
+   "The Sydney Morning Herald"
+  ],
+  "summary": "Shows how technology and scale raise a business's productivity, by showing what happens when the technology is switched off.",
+  "lede": "With its IT systems shut down after a cyber attack, Woolworths is trucking food between states, counting stock by hand and having suppliers deliver straight to stores. Daily store deliveries have doubled to 2,400.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P3c.4",
+    "P3c.5"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P3c.6",
+    "P2g.4"
+   ]
+  },
+  "issues": [
+   "productivity"
+  ],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Woolworths daily store deliveries",
+    "value": "2,400 (double the rate of 9 Dec)",
+    "asAt": "14 Dec 2026",
+    "issue": "productivity",
+    "source": "SMH"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Productivity",
+    "def": "Output produced per unit of input, such as per worker."
+   },
+   {
+    "term": "Economies of scale",
+    "def": "Lower cost per unit as a business grows larger."
+   },
+   {
+    "term": "Just-in-time delivery",
+    "def": "Bringing in stock only when it is needed, to hold less in storage."
+   }
+  ],
+  "angle": "Automation lets a business move more goods with fewer workers and less stock, which lowers its cost per item. Without it, the same job takes more trucks, more labour and more time.",
+  "questions": [
+   {
+    "q": "Identify how many store deliveries Woolworths is now making each day."
+   },
+   {
+    "q": "Explain how automation in a warehouse raises a business's productivity."
+   }
+  ],
+  "note": "Subscriber article. The interstate trucking and direct supplier deliveries are from unnamed industry sources; Woolworths declined to add to its public statements. That costs rise is an inference from theory, not a reported figure. Part of the Woolworths cyber attack story: card 2026-12-09-woolworths-cyber-attack-outage.",
+  "file": {
+   "path": "files/2026-12/2026-12-14-woolworths-just-in-time-undone.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  },
+  "links": [
+   {
+    "label": "SMH, 14 Dec 2026 (subscriber article)",
+    "url": "https://www.smh.com.au/business/companies/woolworths-concedes-difficult-days-coming-as-it-enlists-long-haul-trucking-20261214-p61mav.html"
+   },
+   {
+    "label": "ABC News, 14 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898"
+   }
+  ],
+  "added": "2026-12-15",
+  "type": "news"
  }
 ]
