@@ -466,6 +466,18 @@ body{font-weight:500}
 :root:not([data-theme="dark"]) .mast-chart circle{fill:#1c3fb0}
 }
 </style>
+<style id="yr-picker">
+.yr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;padding:4px 2px 10px}
+.yr-btn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;border:1px solid var(--line);border-radius:10px;
+  background:var(--surface);color:var(--ink);padding:8px 10px;cursor:pointer;font:inherit;text-align:left}
+.yr-btn:hover{background:var(--surface-2)}
+.yr-btn[aria-current="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
+.yr-btn .y{font-weight:800;font-size:1.05rem;line-height:1.1}
+.yr-btn .n{font-size:.74rem;color:var(--ink-2);font-weight:600}
+.yr-btn .t{font-family:"IBM Plex Mono",monospace;font-size:.64rem;color:var(--ink-3);letter-spacing:.02em}
+.yr-note{font-size:.78rem;color:var(--ink-3);margin:2px 2px 8px;line-height:1.4}
+.yr-range{display:inline-flex;align-items:center;gap:6px}
+</style>
 </head>
 <body>
 <!-- SITEMENU:START built by build/build_sitemenu.py; edit the list of tools there, not here -->
@@ -600,6 +612,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
     <div class="tabs" role="tablist">
       <button role="tab" data-tab="syl" aria-selected="true">Syllabus</button>
       <button role="tab" data-tab="sk" aria-selected="false">Skills</button>
+      <button role="tab" data-tab="yr" aria-selected="false">Years</button>
     </div>
     <div class="searchwrap">
       <input id="q" type="search" aria-label="Search syllabus dot points and skills"
@@ -620,14 +633,11 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
         <button data-sec="III" aria-pressed="true">Section III</button>
         <button data-sec="IV" aria-pressed="true">Section IV</button>
       </div>
-      <label class="tool" for="from">From
-        <select id="from">
-          <option value="0">all years</option>
-          <option value="2009">2009</option>
-          <option value="2016">2016</option>
-          <option value="2021">2021</option>
-        </select>
-      </label>
+      <span class="tool yr-range"><label for="from">From</label>
+        <select id="from" aria-label="Earliest year"><option value="0">all years</option></select>
+        <label for="to">to</label>
+        <select id="to" aria-label="Latest year"><option value="9999">latest</option></select>
+      </span>
       <div class="chipset">
         <button id="tickall" type="button">Select all</button>
         <button id="untickall" type="button">Clear</button>
@@ -705,13 +715,14 @@ const PRACN = {}; DATA.prac.forEach(p => PRACN[p.k] = p.n);
 const SSKN = {}; DATA.ssk.forEach(t => t.d.forEach(d => SSKN[d.c] = d.t));
 const DOTN = {}; DATA.syl.forEach(t => t.h.forEach(h => h.d.forEach(d => DOTN[d.c] = d.t)));
 
-const byCode = {}, byPrac = {}, bySsk = {};
+const byCode = {}, byPrac = {}, bySsk = {}, byYear = {};
 DATA.items.forEach((it, i) => {
   it.id = it.s + it.y + it.l;
   it.i = i;
   it.c.forEach(c => (byCode[c] = byCode[c] || []).push(it));
   it.k.forEach(k => (byPrac[k] = byPrac[k] || []).push(it));
   if (it.p) (bySsk[it.p] = bySsk[it.p] || []).push(it);
+  (byYear[it.y] = byYear[it.y] || []).push(it);
 });
 
 const CRIT = DATA.crit, MCQ = DATA.mcq, KEY = DATA.key;
@@ -798,9 +809,10 @@ const save = () => { try { localStorage.setItem('hsc-qf-done', JSON.stringify([.
 const state = {
   tab: 'syl', query: '', sel: null,
   level: 0, ti: 0, hi: 0, skLevel: 0, skTi: 0,
-  secs: {I:true, II:true, III:true, IV:true}, from: 0, hideDone: false
+  secs: {I:true, II:true, III:true, IV:true}, from: 0, to: 9999, hideDone: false
 };
 
+const inRange = it => it.y >= state.from && it.y <= state.to;
 let booted = false;
 function pick(kind, key, title, sub) {
   state.sel = {kind, key, title, sub};
@@ -816,6 +828,7 @@ function itemsFor(sel) {
     sel.key.forEach(c => (byCode[c] || []).forEach(it => { if (!seen.has(it.i)) { seen.add(it.i); out.push(it); } })); }
   else if (sel.kind === 'prac') out = byPrac[sel.key] || [];
   else if (sel.kind === 'ssk') out = bySsk[sel.key] || [];
+  else if (sel.kind === 'year') out = byYear[sel.key] || [];
   else if (sel.kind === 'text') { const q = sel.key.toLowerCase();
     // search the words a student can see as well as the note behind the reveal,
     // so both "Gini" in the summary and "Lorenz" in the stem find the question
@@ -868,11 +881,23 @@ function renderTree() {
         if (!(d.t.toLowerCase().includes(q) || d.c.toLowerCase().includes(q))) return; hits++;
         html += skillBtn(d.c, d.t, 'ssk', (bySsk[d.c] || []).length, t.n, d.c); }));
     }
+    if (state.tab === 'yr') {
+      const ym = YEARS.filter(y => String(y).includes(q));
+      if (ym.length) { hits += ym.length; html += `<div class="yr-grid">${ym.map(yearBtn).join('')}</div>`; }
+    }
     if (!hits) html += `<p class="nomatch">No dot point matches that. Try a shorter word, or search every question above.</p>`;
     tree.innerHTML = html;
     return;
   }
 
+  if (state.tab === 'yr') {
+    html += `<div class="heading"><span>HSC papers, newest first</span></div>
+      <p class="yr-note">Choose a year to see every question in that paper. To narrow a dot point or skill
+      to certain years instead, use the From / to boxes above the questions.</p>
+      <div class="yr-grid">${YEARS.map(yearBtn).join('')}</div>`;
+    tree.innerHTML = html;
+    return;
+  }
   if (state.tab === 'syl') {
     if (state.level === 0) {
       DATA.syl.forEach((t, i) => {
@@ -920,6 +945,16 @@ function renderTree() {
   tree.innerHTML = html;
 }
 
+const YEARS = Object.keys(byYear).map(Number).sort((a, b) => b - a);
+function yearBtn(y) {
+  const g = byYear[y] || [];
+  const cur = state.sel && state.sel.kind === 'year' && +state.sel.key === y;
+  const tally = ['I','II','III','IV'].map(s => s + '&nbsp;' + g.filter(i => i.s === s).length).join(' · ');
+  return `<button class="yr-btn" aria-current="${cur}" data-act="year" data-key="${y}"
+    data-title="${y} HSC Economics paper" data-sub="Whole paper"
+    aria-label="${y} paper, ${g.length} questions"><span class="y">${y}</span>
+    <span class="n">${g.length} questions</span><span class="t">${tally}</span></button>`;
+}
 function skillBtn(key, label, kind, n, sub, code) {
   const cur = state.sel && state.sel.kind === kind && state.sel.key === key;
   return `<button class="dot${n ? '' : ' none'}" aria-current="${cur}" data-act="${kind}" data-key="${key}"
@@ -931,14 +966,19 @@ function skillBtn(key, label, kind, n, sub, code) {
 /* ---------------- results ---------------- */
 function renderResults() {
   const sel = state.sel, all = itemsFor(sel);
-  const shown = all.filter(it => state.secs[it.s] && it.y >= state.from && !(state.hideDone && done.has(it.id)));
+  const shown = all.filter(it => state.secs[it.s] && inRange(it) && !(state.hideDone && done.has(it.id)));
   const head = document.getElementById('rhead');
   const nDone = all.filter(it => done.has(it.id)).length;
   const years = all.map(it => it.y);
   const last = years.length ? Math.max(...years) : null;
 
   let notes = '';
-  if (!all.length) {
+  if (sel && sel.kind === 'year') {
+    const y = +sel.key, pl = nesa(y), ml = mgLink(y);
+    notes = `<div class="note info">Every question in the ${y} paper, by section.
+      ${pl ? `<a href="${pl}" target="_blank" rel="noopener">Open the ${y} paper</a>` : ''}
+      ${ml ? ` · <a href="${ml}" target="_blank" rel="noopener">Marking guidelines (PDF)</a>` : ''}</div>`;
+  } else if (!all.length) {
     notes = `<div class="note warn"><b>Never examined.</b> No question in any paper in this collection
       has this as its main focus. That does not make it unexaminable — it makes it overdue.</div>`;
   } else if (last && last <= 2019) {
@@ -1059,7 +1099,7 @@ const lineBox = m => {
 function buildWorksheet() {
   const sel = state.sel;
   const order = {I:0, II:1, III:2, IV:3};
-  const picked = itemsFor(sel).filter(it => state.secs[it.s] && it.y >= state.from && done.has(it.id))
+  const picked = itemsFor(sel).filter(it => state.secs[it.s] && inRange(it) && done.has(it.id))
     .sort((a, b) => order[a.s] - order[b.s] || a.y - b.y || a.q - b.q || a.l.localeCompare(b.l));
   if (!picked.length) {
     alert('Select some questions first — tick the boxes, or use Select all.');
@@ -1159,7 +1199,8 @@ document.addEventListener('click', e => {
     const act = b.dataset.act;
     if (act === 'codes') pick('codes', b.dataset.key.split(','), b.dataset.title, b.dataset.sub);
     else if (act === 'text') pick('text', b.dataset.key, `Questions mentioning “${b.dataset.key}”`, 'Free text search');
-    else pick(act, b.dataset.key, b.dataset.title, b.dataset.sub);
+    else { if (act === 'year' && !inRange({y: +b.dataset.key})) { state.from = 0; state.to = 9999; syncRange(); }
+      pick(act, b.dataset.key, b.dataset.title, b.dataset.sub); }
     return;
   }
   const tb = e.target.closest('.tabs button');
@@ -1178,9 +1219,13 @@ document.addEventListener('change', e => {
   }
 });
 document.getElementById('q').addEventListener('input', e => { state.query = e.target.value; renderTree(); });
-document.getElementById('from').addEventListener('change', e => { state.from = +e.target.value; renderResults(); });
+function syncRange() { document.getElementById('from').value = state.from; document.getElementById('to').value = state.to; }
+document.getElementById('from').addEventListener('change', e => {
+  state.from = +e.target.value; if (state.to < state.from) state.to = 9999; syncRange(); renderResults(); });
+document.getElementById('to').addEventListener('change', e => {
+  state.to = +e.target.value; if (state.from > state.to) state.from = 0; syncRange(); renderResults(); });
 document.getElementById('hidedone').addEventListener('change', e => { state.hideDone = e.target.checked; renderResults(); });
-const visible = () => itemsFor(state.sel).filter(it => state.secs[it.s] && it.y >= state.from);
+const visible = () => itemsFor(state.sel).filter(it => state.secs[it.s] && inRange(it));
 document.getElementById('tickall').addEventListener('click', () => {
   visible().forEach(it => done.add(it.id));
   save(); renderResults();
@@ -1203,7 +1248,7 @@ document.getElementById('sheet').addEventListener('click', () => {
 document.getElementById('print').addEventListener('click', () => window.print());
 document.getElementById('copy').addEventListener('click', async () => {
   const sel = state.sel; if (!sel) return;
-  const all = itemsFor(sel).filter(it => state.secs[it.s] && it.y >= state.from);
+  const all = itemsFor(sel).filter(it => state.secs[it.s] && inRange(it));
   const txt = [sel.title, ''].concat(['I','II','III','IV'].flatMap(s => {
     const g = all.filter(i => i.s === s).sort((a, b) => a.y - b.y || a.q - b.q || a.l.localeCompare(b.l));
     return g.length ? [SEC[s].name].concat(g.map(i => `  ${i.y} ${i.l}${i.m ? ` (${i.m})` : ''} — ${i.t}`), '') : [];
@@ -1219,6 +1264,8 @@ document.getElementById('copy').addEventListener('click', async () => {
   document.getElementById('m-q').textContent = DATA.items.length;
   document.getElementById('m-p').textContent = ys.length;
   document.getElementById('m-y').textContent = ys[0] + '–' + ys[ys.length - 1];
+  document.getElementById('from').insertAdjacentHTML('beforeend', ys.map(y => `<option value="${y}">${y}</option>`).join(''));
+  document.getElementById('to').insertAdjacentHTML('beforeend', ys.slice().reverse().map(y => `<option value="${y}">${y}</option>`).join(''));
 })();
 state.level = 0;
 pick('codes', topicCodes(DATA.syl[0]), DATA.syl[0].n, 'Whole topic');
