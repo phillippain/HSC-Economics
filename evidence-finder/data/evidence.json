@@ -50131,11 +50131,13 @@
   },
   "also": {
    "h09": [
-    "3E.5"
+    "3E.5",
+    "3A.1"
    ],
    "y12": [
     "Y1d.1",
-    "Y1c.8"
+    "Y1c.8",
+    "Y1a.6"
    ],
    "y11": [
     "P2d.1",
@@ -50175,6 +50177,48 @@
     "asAt": "as reported 8 Dec 2026",
     "issue": "housing",
     "source": "ABC News"
+   },
+   {
+    "label": "Total value of Australian homes",
+    "value": "$11.7tn ($12.2tn a year earlier)",
+    "asAt": "Nov 2026",
+    "issue": "housing",
+    "source": "Cotality via ABC News"
+   },
+   {
+    "label": "National dwelling values, annual change",
+    "value": "–5.8% (Sydney –11.7%; +7.5% the year before)",
+    "asAt": "year to Nov 2026",
+    "issue": "housing",
+    "source": "Cotality via ABC News"
+   },
+   {
+    "label": "Housing share of household wealth",
+    "value": "55.8%",
+    "asAt": "Nov 2026",
+    "issue": "inequality",
+    "source": "Cotality via ABC News"
+   },
+   {
+    "label": "Median time on market",
+    "value": "42 days (longest since Aug 2020)",
+    "asAt": "Nov 2026",
+    "issue": "housing",
+    "source": "Cotality via ABC News"
+   },
+   {
+    "label": "Home sales, annual change",
+    "value": "–15.1% (total listings +23.5%)",
+    "asAt": "year to Nov 2026",
+    "issue": "housing",
+    "source": "Cotality via ABC News"
+   },
+   {
+    "label": "Estimated hit to consumer spending from lower housing wealth",
+    "value": "about 1.8% (about 1.1% of GDP)",
+    "asAt": "estimate, Dec 2026",
+    "issue": "growth",
+    "source": "AMP (Shane Oliver) via ABC News"
    }
   ],
   "terms": [
@@ -50202,14 +50246,14 @@
     "marks": 4
    }
   ],
-  "note": "Cotality, Roy Morgan and Capital Economics figures as reported by ABC News; the 20% fall is a forecast.",
+  "note": "Updated 16 Dec 2026: Cotality's December figures put total home values at $11.7tn, about $500b less than a year earlier, with national values down 5.8% over the year; the card's two summaries now point to new pages on this (earlier pages remain in the topic folders and in files/). The spending and GDP effects and the 18% peak-to-trough fall are AMP estimates. Cotality, Roy Morgan and Capital Economics figures as reported by ABC News; the 20% fall is a forecast.",
   "file": {
-   "path": "files/2026-12/2026-12-08-housing-market-2026-wrap.pdf",
+   "path": "files/2026-12/2026-12-08-housing-market-2026-wrap-16dec.pdf",
    "label": "Topic 3 news summary",
    "pages": 1
   },
   "file11": {
-   "path": "files/2026-12/2026-12-08-housing-market-2026-wrap-year11.pdf",
+   "path": "files/2026-12/2026-12-08-housing-market-2026-wrap-16dec-year11.pdf",
    "label": "Year 11 version",
    "pages": 1
   },
@@ -50217,6 +50261,10 @@
    {
     "label": "ABC News, 8 Dec 2026",
     "url": "https://abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332"
+   },
+   {
+    "label": "ABC News, Australian housing market loses $500 billion in value in 2026, 16 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826"
    }
   ]
  },
@@ -52758,12 +52806,15 @@
    "y11": [
     "P2g.3",
     "P2b.4",
-    "P2g.4"
+    "P2g.4",
+    "P3d.3"
    ]
   },
   "also": {
    "h09": [],
-   "y12": [],
+   "y12": [
+    "Y2e.3"
+   ],
    "y11": [
     "P2d.1",
     "P5a.5"
@@ -52812,6 +52863,27 @@
     "asAt": "since the attack, as at 14 Dec 2026",
     "issue": "growth",
     "source": "ABC News"
+   },
+   {
+    "label": "Expected earnings hit at supplier Inghams",
+    "value": "$10–20m",
+    "asAt": "15 Dec 2026",
+    "issue": "employment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Extra store deliveries by Coles",
+    "value": "3,000 (over 3.6m cartons)",
+    "asAt": "15 Dec 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "Income lost by one casual delivery driver",
+    "value": "over $200 a day",
+    "asAt": "15 Dec 2026",
+    "issue": "employment",
+    "source": "ABC News"
    }
   ],
   "terms": [
@@ -52839,9 +52911,9 @@
     "marks": 3
    }
   ],
-  "note": "Updated 15 Dec 2026: Woolworths told the ASX the attacks cut sales by about $180m in six days, its shares fell 4.7%, and the Treasurer made a declaration letting the ACCC authorise competitors to cooperate on cyber contingency plans from 15 Dec; the summary now points to a new page on this. Suppliers: card 2026-12-14-nippys-woolworths-suppliers; logistics: card 2026-12-14-woolworths-just-in-time-undone. Updated 14 Dec 2026: by 12 Dec the attack had left some shelves empty (mainly Vic, Qld, SA and NT) and Woolworths had asked pork producers to halve pig deliveries; the summary now points to a new page on the supply effects. No prices were reported: the demand diagram shows what theory predicts. A developing story: figures are analyst estimates and company statements as at 10 Dec. Lost-sales estimates differ (JP Morgan about $120m a week; RBC about $30m a week in food sales).",
+  "note": "Updated 16 Dec 2026: a week on, ordering and rostering systems were still down, casual shifts were being cancelled and some permanent staff asked to take leave, Inghams flagged a $10–20m earnings hit and Coles added 3,000 deliveries; the summary now points to a new page on the effect on workers. Staff accounts are from internal messages and interviews reported by the ABC; Woolworths did not respond by its deadline. Updated 15 Dec 2026: Woolworths told the ASX the attacks cut sales by about $180m in six days, its shares fell 4.7%, and the Treasurer made a declaration letting the ACCC authorise competitors to cooperate on cyber contingency plans from 15 Dec; the summary now points to a new page on this. Suppliers: card 2026-12-14-nippys-woolworths-suppliers; logistics: card 2026-12-14-woolworths-just-in-time-undone. Updated 14 Dec 2026: by 12 Dec the attack had left some shelves empty (mainly Vic, Qld, SA and NT) and Woolworths had asked pork producers to halve pig deliveries; the summary now points to a new page on the supply effects. No prices were reported: the demand diagram shows what theory predicts. A developing story: figures are analyst estimates and company statements as at 10 Dec. Lost-sales estimates differ (JP Morgan about $120m a week; RBC about $30m a week in food sales).",
   "file": {
-   "path": "files/2026-12/2026-12-09-woolworths-cyber-attack-outage-15dec.pdf",
+   "path": "files/2026-12/2026-12-09-woolworths-cyber-attack-outage-16dec.pdf",
    "pages": 1,
    "label": "Year 11 news summary"
   },
@@ -52873,6 +52945,14 @@
    {
     "label": "Woolworths Group ASX update, 14 Dec 2026",
     "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf"
+   },
+   {
+    "label": "ABC News, Woolworths struggles to track stock and roster staff, 15 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-15/woolworths-staff-and-stock-chaos/107500698"
+   },
+   {
+    "label": "ABC News, markets blog, 15 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
    }
   ]
  },
@@ -53922,7 +54002,9 @@
   "added": "2026-12-14",
   "type": "news",
   "outlets": [
-   "SBS News"
+   "SBS News",
+   "Al Jazeera",
+   "Reuters"
   ],
   "summary": "A current example of a government economic forum: no binding power, but the setting for US–China trade talks.",
   "lede": "Leaders from about 35 countries meet in Miami on 14–15 December to discuss growth, energy security, trade, deregulation and AI. The G20 makes no binding decisions, but it is where the US and China will talk before their trade truce expires.",
@@ -53940,10 +54022,12 @@
   "also": {
    "h09": [
     "1C.2",
-    "2D.4"
+    "2D.4",
+    "1B.4"
    ],
    "y12": [
-    "Y3e.3"
+    "Y3e.3",
+    "Y3a.13"
    ],
    "y11": []
   },
@@ -53986,6 +54070,27 @@
     "asAt": "due at the start of 2027",
     "issue": "trade",
     "source": "Yahoo Finance"
+   },
+   {
+    "label": "US tariff on Indian goods, per PM Modi",
+    "value": "18% (50% in 2025; final rates not announced)",
+    "asAt": "14 Dec 2026",
+    "issue": "trade",
+    "source": "Al Jazeera; Reuters"
+   },
+   {
+    "label": "Indian purchases of US goods pledged",
+    "value": "US$500b (over five years)",
+    "asAt": "14 Dec 2026",
+    "issue": "trade",
+    "source": "Al Jazeera"
+   },
+   {
+    "label": "US–India two-way trade",
+    "value": "US$239.8b (US deficit US$58.4b)",
+    "asAt": "2025",
+    "issue": "trade",
+    "source": "ABC News"
    }
   ],
   "terms": [
@@ -54013,9 +54118,9 @@
     "marks": 4
    }
   ],
-  "note": "Updated 15 Dec 2026: the summit opened on 14 Dec with the White House playing down any consensus declaration; a US–Vietnam trade agreement was scheduled for signing that day and Trump said the US–China truce would be extended; the card's two summaries now point to new pages on this. The reports read were published before the signing, so it is not confirmed here; the Vietnam terms are on card 2026-12-13-us-vietnam-trade-deal. Add the communiqué and the outcome of the Trump–Xi dinner when released. A preview written as the summit opened: no outcomes yet. Add the communiqué and any US–China announcement when released. Truce background: card 2026-12-10-us-china-truce-extension.",
+  "note": "Updated 16 Dec 2026: the US and India signed an interim trade agreement at the summit on 14 Dec (US tariff on Indian goods 18% according to PM Modi, 17% in some reports; Reuters says final rates were not announced), and the US Trade Representative said the US–China truce would be extended without announcing it; the card's two summaries now point to new pages on this. The reports read pre-date the Trump–Xi dinner: add its outcome and any communiqué. Updated 15 Dec 2026: the summit opened on 14 Dec with the White House playing down any consensus declaration; a US–Vietnam trade agreement was scheduled for signing that day and Trump said the US–China truce would be extended; the card's two summaries now point to new pages on this. The reports read were published before the signing, so it is not confirmed here; the Vietnam terms are on card 2026-12-13-us-vietnam-trade-deal. Add the communiqué and the outcome of the Trump–Xi dinner when released. A preview written as the summit opened: no outcomes yet. Add the communiqué and any US–China announcement when released. Truce background: card 2026-12-10-us-china-truce-extension.",
   "file": {
-   "path": "files/2026-12/2026-12-14-g20-miami-summit-15dec.pdf",
+   "path": "files/2026-12/2026-12-14-g20-miami-summit-16dec.pdf",
    "label": "Topic 1 news summary",
    "pages": 1
   },
@@ -54031,10 +54136,18 @@
    {
     "label": "Yahoo Finance, 14 Dec 2026",
     "url": "https://finance.yahoo.com/markets/article/g20-summit-kicks-off-in-miami-with-a-vietnam-trade-deal-expected-and-another-trump-xi-meeting-100000131.html"
+   },
+   {
+    "label": "Al Jazeera, US and India announce trade deal at G20 summit, 14 Dec 2026",
+    "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+   },
+   {
+    "label": "Reuters via Yahoo Finance, Trump signs trade deal with India, 15 Dec 2026",
+    "url": "https://finance.yahoo.com/news/india-us-likely-sign-trade-160610772.html"
    }
   ],
   "file11": {
-   "path": "files/2026-12/2026-12-14-g20-miami-summit-15dec-year11.pdf",
+   "path": "files/2026-12/2026-12-14-g20-miami-summit-16dec-year11.pdf",
    "label": "Year 11 version",
    "pages": 1
   }
@@ -55186,5 +55299,680 @@
   ],
   "added": "2026-12-15",
   "type": "news"
+ },
+ {
+  "id": "2026-12-15-china-november-activity",
+  "title": "China: factories slow and shoppers stay home in November",
+  "date": "2026-12-15",
+  "added": "2026-12-16",
+  "type": "news",
+  "outlets": [
+   "Reuters",
+   "ABC News"
+  ],
+  "summary": "Current evidence that China's growth is export-led while consumption and investment weaken, with flow-on effects for iron ore and Australia's terms of trade.",
+  "lede": "China's November data show industrial output growth slowing to 4.6%, retail sales up only 0.5% and fixed-asset investment down 8.9% for the year to date. Leaders have given no sign of major stimulus.",
+  "about": {
+   "h09": [
+    "1E.1",
+    "1A.8"
+   ],
+   "y12": [
+    "Y3e.3"
+   ],
+   "y11": [
+    "P6a.2"
+   ]
+  },
+  "also": {
+   "h09": [
+    "1D.9",
+    "2A.1"
+   ],
+   "y12": [
+    "Y1a.7"
+   ],
+   "y11": []
+  },
+  "issues": [
+   "global",
+   "growth",
+   "trade"
+  ],
+  "levers": [
+   "global"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "China industrial output growth",
+    "value": "4.6% (Oct 4.8%; forecast 5%)",
+    "asAt": "year to Nov 2026",
+    "issue": "growth",
+    "source": "Reuters via Investing.com"
+   },
+   {
+    "label": "China retail sales growth",
+    "value": "0.5% (Oct 0.4%)",
+    "asAt": "year to Nov 2026",
+    "issue": "growth",
+    "source": "Reuters via Investing.com"
+   },
+   {
+    "label": "China fixed-asset investment",
+    "value": "–8.9% (Jan–Oct –8.1%; private –12.1%)",
+    "asAt": "Jan–Nov 2026",
+    "issue": "investment",
+    "source": "Reuters via Investing.com"
+   },
+   {
+    "label": "Iron ore price",
+    "value": "US$89.71 a tonne (down 0.75%)",
+    "asAt": "15 Dec 2026",
+    "issue": "trade",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Fixed-asset investment",
+    "def": "Spending on buildings, machinery and infrastructure."
+   },
+   {
+    "term": "Export-led growth",
+    "def": "Growth driven by foreign rather than domestic demand."
+   },
+   {
+    "term": "Terms of trade",
+    "def": "Export prices relative to import prices."
+   }
+  ],
+  "angle": "Use for the Topic 1 case study and the international business cycle: weak consumption and investment in China lower steel demand, iron ore prices and Australia's export income.",
+  "questions": [
+   {
+    "q": "Outline two features of China's recent economic performance.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how falling investment in China can affect Australia's terms of trade.",
+    "marks": 4
+   }
+  ],
+  "note": "National Bureau of Statistics figures as reported by Reuters; the NBS release itself was not opened. Related cards: 2026-12-08-china-november-trade-surplus and 2026-12-09-china-november-cpi-ppi.",
+  "links": [
+   {
+    "label": "Reuters via Investing.com, China's factory output slows in November, 15 Dec 2026",
+    "url": "https://www.investing.com/news/economy-news/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly-5086103"
+   },
+   {
+    "label": "ABC News, markets blog, 15 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+   }
+  ],
+  "file": {
+   "path": "files/2026-12/2026-12-15-china-november-activity.pdf",
+   "label": "Topic 1 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-15-china-november-activity-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-15-rba-gold-sale",
+  "title": "RBA sells almost half its gold to rebalance its reserves",
+  "date": "2026-12-15",
+  "added": "2026-12-16",
+  "type": "news",
+  "outlets": [
+   "RBA",
+   "SMH"
+  ],
+  "summary": "Shows why the RBA holds reserve assets under a floating exchange rate: to be able to intervene in a disorderly market, which it has not done since 2008.",
+  "lede": "The RBA has sold about 36 of its 80 tonnes of gold since late September, raising A$7.2 billion that stays in foreign currencies. Gold's price surge had lifted it to about 22% of reserves; the new benchmark is 10%.",
+  "about": {
+   "h09": [
+    "2C.5",
+    "2C.4"
+   ],
+   "y12": [
+    "Y3c.3",
+    "Y3c.1"
+   ],
+   "y11": [
+    "P6c.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "2B.2"
+   ],
+   "y12": [
+    "Y3c.6"
+   ],
+   "y11": [
+    "P4a.1"
+   ]
+  },
+  "issues": [
+   "fx"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "fx",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Gold sold by the RBA",
+    "value": "36 tonnes (of 80 held since 1997)",
+    "asAt": "late Sept–early Dec 2026",
+    "issue": "fx",
+    "source": "RBA"
+   },
+   {
+    "label": "Proceeds of gold sales",
+    "value": "A$7.2b (average US$4,140 an ounce)",
+    "asAt": "late Sept–early Dec 2026",
+    "issue": "fx",
+    "source": "RBA"
+   },
+   {
+    "label": "Gold share of RBA reserves",
+    "value": "about 22% (new benchmark 10%)",
+    "asAt": "before the sales, 2026",
+    "issue": "fx",
+    "source": "RBA"
+   },
+   {
+    "label": "RBA foreign currency liquidity (FX and gold)",
+    "value": "A$97.9b (A$93.5b at 31 July)",
+    "asAt": "30 Nov 2026",
+    "issue": "fx",
+    "source": "RBA"
+   },
+   {
+    "label": "Last RBA foreign exchange intervention",
+    "value": "2008",
+    "asAt": "as at Dec 2026",
+    "issue": "fx",
+    "source": "RBA"
+   },
+   {
+    "label": "AUD/USD, RBA 4pm rate",
+    "value": "US64.45c (TWI 60.5)",
+    "asAt": "15 Dec 2026",
+    "issue": "fx",
+    "source": "RBA"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Official reserve assets",
+    "def": "Foreign currency and gold held by the central bank."
+   },
+   {
+    "term": "Intervention",
+    "def": "The RBA buying or selling Australian dollars to influence the exchange rate."
+   },
+   {
+    "term": "Floating exchange rate",
+    "def": "A currency whose value is set by market demand and supply."
+   }
+  ],
+  "angle": "Use to show the RBA's influence on a floating dollar: it holds liquid reserves to intervene in disorderly markets, but has not done so since 2008, so the float does most of the adjusting.",
+  "questions": [
+   {
+    "q": "Define 'official reserve assets'.",
+    "marks": 1
+   },
+   {
+    "q": "Explain how the RBA can use its reserve assets to influence the value of the Australian dollar.",
+    "marks": 4
+   }
+  ],
+  "note": "From Assistant Governor Kent's speech of 15 Dec 2026 and a subscriber SMH article. The RBA said the sale was not a view on the gold price. The diagram shows a hypothetical intervention; none has occurred.",
+  "links": [
+   {
+    "label": "RBA, Kent: Managing Australia's Official Reserve Assets, 15 Dec 2026",
+    "url": "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html"
+   },
+   {
+    "label": "SMH (subscriber article), Reserve Bank offloads 36 tonnes of gold, 15 Dec 2026",
+    "url": "https://www.smh.com.au/politics/federal/reserve-bank-offloads-half-its-gold-36-tons-for-eye-watering-amount-20261215-p61mj6.html"
+   }
+  ],
+  "file": {
+   "path": "files/2026-12/2026-12-15-rba-gold-sale.pdf",
+   "label": "Topic 2 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-15-rba-gold-sale-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-15-consumer-sentiment-december",
+  "title": "Consumer sentiment bounces, but job fears hit a post-COVID high",
+  "date": "2026-12-15",
+  "added": "2026-12-16",
+  "type": "news",
+  "outlets": [
+   "Westpac–Melbourne Institute",
+   "ABC News"
+  ],
+  "summary": "A leading indicator for consumption: confidence lifted on the rate hold, but rising fear of unemployment points to more saving and weaker demand.",
+  "lede": "The Westpac–Melbourne Institute index rose 6.7% to 83.5 in December after three monthly falls, helped by the RBA's hold and cheaper petrol. Unemployment expectations rose to their highest since COVID.",
+  "about": {
+   "h09": [
+    "3A.1",
+    "3A.7"
+   ],
+   "y12": [
+    "Y1a.6",
+    "Y1a.15"
+   ],
+   "y11": [
+    "P3a.4",
+    "P3a.6"
+   ]
+  },
+  "also": {
+   "h09": [
+    "3B.2"
+   ],
+   "y12": [
+    "Y1b.11"
+   ],
+   "y11": [
+    "P1e.7"
+   ]
+  },
+  "issues": [
+   "growth",
+   "employment",
+   "rates"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Consumer sentiment index",
+    "value": "83.5 (Nov 78.2; Dec 2025 94.5)",
+    "asAt": "Dec 2026",
+    "issue": "growth",
+    "source": "Westpac–Melbourne Institute"
+   },
+   {
+    "label": "Consumers expecting higher mortgage rates",
+    "value": "about 58% (Nov 72%)",
+    "asAt": "Dec 2026",
+    "issue": "rates",
+    "source": "Westpac–Melbourne Institute"
+   },
+   {
+    "label": "Unemployment expectations index",
+    "value": "151.3 (up 4.8%; post-COVID high)",
+    "asAt": "Dec 2026",
+    "issue": "employment",
+    "source": "Westpac–Melbourne Institute"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Consumer sentiment",
+    "def": "A survey measure of household confidence; below 100 means pessimists outnumber optimists."
+   },
+   {
+    "term": "Precautionary saving",
+    "def": "Saving more because of fear of lost income."
+   },
+   {
+    "term": "Consumption",
+    "def": "Household spending, the largest part of aggregate demand."
+   }
+  ],
+  "angle": "Use as a leading indicator of consumption: confidence affects C in aggregate demand, and fear of unemployment raises saving, which slows growth and inflation.",
+  "questions": [
+   {
+    "q": "Outline two factors that influence consumer confidence.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how a fall in consumer confidence can affect economic growth.",
+    "marks": 4
+   }
+  ],
+  "note": "Survey figures as reported by ABC News and StockAnalysis; the Westpac release itself was not opened. The share expecting higher mortgage rates is reported as 57.7% and 58%.",
+  "links": [
+   {
+    "label": "ABC News, markets blog, 15 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+   },
+   {
+    "label": "StockAnalysis, Australian consumer sentiment rises 6.7% to 83.5 in December",
+    "url": "https://stockanalysis.com/news/australia-consumer-sentiment-december-2026/"
+   }
+  ],
+  "file": {
+   "path": "files/2026-12/2026-12-15-consumer-sentiment-december.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-15-consumer-sentiment-december-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-15-apprentice-wage-subsidy-list",
+  "title": "Apprentice wage subsidies to be cut for bakers, butchers and cooks",
+  "date": "2026-12-15",
+  "added": "2026-12-16",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A labour market policy example: training subsidies target skills shortages, and spending restraint forces a choice about which skills to fund.",
+  "lede": "The federal government plans to remove eight occupations, including bakers, butchers and cooks, from its apprentice wage subsidy list to restrain spending, the ABC reports. Hospitality employers oppose the change.",
+  "about": {
+   "h09": [
+    "4F.5"
+   ],
+   "y12": [
+    "Y2e.6"
+   ],
+   "y11": [
+    "P5c.3",
+    "P1a.6"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4C.2"
+   ],
+   "y12": [
+    "Y2b.11"
+   ],
+   "y11": [
+    "P2i.2",
+    "P5c.2"
+   ]
+  },
+  "issues": [
+   "employment",
+   "budget",
+   "productivity"
+  ],
+  "levers": [
+   "labour",
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Occupations to lose the apprentice wage subsidy",
+    "value": "8",
+    "asAt": "reported 15 Dec 2026",
+    "issue": "employment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Apprentice payment, housing construction and energy",
+    "value": "$10,000 ($4,000 to employers)",
+    "asAt": "Dec 2026",
+    "issue": "budget",
+    "source": "ABC News"
+   },
+   {
+    "label": "Payment in other listed occupations",
+    "value": "$2,500 (to apprentice and to employer)",
+    "asAt": "Dec 2026",
+    "issue": "budget",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Wage subsidy",
+    "def": "A government payment that lowers the cost of employing a worker."
+   },
+   {
+    "term": "Skills shortage",
+    "def": "Too few qualified workers to fill vacancies."
+   },
+   {
+    "term": "Structural unemployment",
+    "def": "Unemployment from a mismatch of skills and jobs."
+   }
+  ],
+  "angle": "Use as a labour market policy example: training subsidies target skills shortages to lift productivity, but fiscal restraint forces the government to choose which skills to fund.",
+  "questions": [
+   {
+    "q": "Outline the purpose of a wage subsidy for apprentices.",
+    "marks": 2
+   },
+   {
+    "q": "Explain one trade-off the government faces in targeting training subsidies.",
+    "marks": 3
+   }
+  ],
+  "note": "Reported from unnamed sources before any announcement; the government says next year's priority list has not been released. Add the final list when it is published.",
+  "links": [
+   {
+    "label": "ABC News, Apprentice bakers and butchers face wage subsidy cuts, 15 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-15/apprentice-bakers-butchers-cooks-age-subsidy-cut-hospitality-/107500488"
+   }
+  ],
+  "file": {
+   "path": "files/2026-12/2026-12-15-apprentice-wage-subsidy-list.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-15-apprentice-wage-subsidy-list-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-15-skilled-migration-points-test",
+  "title": "New skilled migration points test favours building trades",
+  "date": "2026-12-15",
+  "added": "2026-12-16",
+  "type": "news",
+  "outlets": [
+   "Minister for Home Affairs"
+  ],
+  "summary": "Migration policy used as labour market and microeconomic policy: selecting scarce skills to raise productivity and ease the supply constraint in housing.",
+  "lede": "Regulations made in December 2026 rewrite the points test for the 189, 190 and 491 skilled visas, with the change complete by 1 July 2027. Trade-qualified migrants in priority housing construction jobs get extra points equal to a PhD holder's.",
+  "about": {
+   "h09": [
+    "4E.1"
+   ],
+   "y12": [
+    "Y2e.6"
+   ],
+   "y11": [
+    "P3b.1"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4F.5",
+    "1A.7"
+   ],
+   "y12": [
+    "Y2d.2",
+    "Y1b.4"
+   ],
+   "y11": [
+    "P1b.1"
+   ]
+  },
+  "issues": [
+   "employment",
+   "productivity",
+   "housing"
+  ],
+  "levers": [
+   "labour",
+   "micro"
+  ],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "New points test fully in place",
+    "value": "1 July 2027",
+    "asAt": "announced 15 Dec 2026",
+    "issue": "employment",
+    "source": "Minister for Home Affairs"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Points test",
+    "def": "A system ranking migrants by skills, age, education and English."
+   },
+   {
+    "term": "Skilled migration",
+    "def": "Migration selected to fill labour market needs."
+   },
+   {
+    "term": "Productivity",
+    "def": "Output per unit of input, such as per hour worked."
+   }
+  ],
+  "angle": "Use as migration policy working as labour market and microeconomic policy: selecting scarce skills raises aggregate supply and productivity and eases a supply constraint in housing.",
+  "questions": [
+   {
+    "q": "Outline how skilled migration can raise productivity.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how an increase in the supply of construction labour could affect housing supply.",
+    "marks": 3
+   }
+  ],
+  "note": "From the minister's media release, which gives no points values or visa numbers; the productivity and housing effects are the government's stated aims. The labour supply diagram shows what theory predicts.",
+  "links": [
+   {
+    "label": "Minister for Home Affairs, New skilled migration points test, 15 Dec 2026",
+    "url": "https://minister.homeaffairs.gov.au/TonyBurke/Pages/new-skilled-migration-points-test-to-strengthen-australias-future-workforce.aspx"
+   }
+  ],
+  "file": {
+   "path": "files/2026-12/2026-12-15-skilled-migration-points-test.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-15-skilled-migration-points-test-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-15-gascoyne-mango-season",
+  "title": "Mango growers face a near-fruitless season after extreme heat",
+  "date": "2026-12-15",
+  "added": "2026-12-16",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A clear example of a decrease in supply from a non-price factor (weather), with substitutes from other regions limiting the price effect.",
+  "lede": "Mango growers near Carnarvon in WA have almost no fruit this season after a January heatwave near 50°C and two cyclones. Fruit from other regions is expected to help fill the gap.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2c.4",
+    "P2d.1"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P2d.2",
+    "P2e.4"
+   ]
+  },
+  "issues": [],
+  "levers": [],
+  "diagrams": [
+   "ds",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "One Carnarvon grower's crop",
+    "value": "about 100 cartons (expected 4,000)",
+    "asAt": "2026–27 season",
+    "issue": "trade",
+    "source": "ABC News"
+   },
+   {
+    "label": "Carnarvon mango trays sent to market",
+    "value": "228,433 (more than 1,800 tonnes)",
+    "asAt": "2025–26 season",
+    "issue": "trade",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Supply",
+    "def": "How much sellers are willing and able to sell at each price."
+   },
+   {
+    "term": "Shortage",
+    "def": "When buyers want more than sellers have at the current price."
+   },
+   {
+    "term": "Substitute",
+    "def": "A good that can be used in place of another."
+   }
+  ],
+  "angle": "Weather is a non-price factor: it changes how much growers can sell at every price, so the whole supply curve shifts left.",
+  "questions": [
+   {
+    "q": "Identify two causes of the poor mango harvest."
+   },
+   {
+    "q": "Explain, using supply, what is likely to happen to the price of Carnarvon mangoes, and why Queensland mangoes might limit the rise."
+   }
+  ],
+  "note": "The article reports no prices: the supply diagram shows what theory predicts. Crop figures are growers' own estimates.",
+  "links": [
+   {
+    "label": "ABC News, Mango growers in WA's Gascoyne facing fruitless season, 15 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-15/mango-growers-fruitless-season-in-gascoyne-wa-heatwaves-cyclones/107471544"
+   }
+  ],
+  "file": {
+   "path": "files/2026-12/2026-12-15-gascoyne-mango-season.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  }
  }
 ]
