@@ -50111,7 +50111,8 @@
   "added": "2026-12-09",
   "type": "news",
   "outlets": [
-   "ABC News"
+   "ABC News",
+   "The Conversation"
   ],
   "summary": "Shows monetary policy working through housing, and the uneven effect on owners, recent buyers and renters.",
   "lede": "Cotality data show national home values down 8.5% from their peak, the fastest comparable fall in at least 40 years, after five rate rises. Mortgage repayments and rents are both taking a larger share of household income.",
@@ -50219,6 +50220,41 @@
     "asAt": "estimate, Dec 2026",
     "issue": "growth",
     "source": "AMP (Shane Oliver) via ABC News"
+   },
+   {
+    "label": "Extra monthly repayment on an average new loan after five rate rises",
+    "value": "close to $600 (borrowing capacity –$90,000)",
+    "asAt": "2026",
+    "issue": "rates",
+    "source": "ABC News"
+   },
+   {
+    "label": "Capital city auction clearance rate, average",
+    "value": "40.7% (64.4% at February peak)",
+    "asAt": "late 2026",
+    "issue": "housing",
+    "source": "ABC News"
+   },
+   {
+    "label": "Price fall implied by five rate rises, RBA rule of thumb",
+    "value": "just over 9% (tax changes: under 2%)",
+    "asAt": "estimate, Dec 2026",
+    "issue": "housing",
+    "source": "Grattan Institute, The Conversation"
+   },
+   {
+    "label": "Investor lending for existing homes, annual change",
+    "value": "–38% (first home buyers –4%)",
+    "asAt": "past year to late 2026",
+    "issue": "housing",
+    "source": "Grattan Institute, The Conversation"
+   },
+   {
+    "label": "Top 10%'s share of negative gearing tax benefits",
+    "value": "almost half",
+    "asAt": "Grattan estimate",
+    "issue": "inequality",
+    "source": "Grattan Institute, The Conversation"
    }
   ],
   "terms": [
@@ -50246,14 +50282,14 @@
     "marks": 4
    }
   ],
-  "note": "Updated 16 Dec 2026: Cotality's December figures put total home values at $11.7tn, about $500b less than a year earlier, with national values down 5.8% over the year; the card's two summaries now point to new pages on this (earlier pages remain in the topic folders and in files/). The spending and GDP effects and the 18% peak-to-trough fall are AMP estimates. Cotality, Roy Morgan and Capital Economics figures as reported by ABC News; the 20% fall is a forecast.",
+  "note": "Updated 17 Dec 2026: added a Grattan Institute analysis (The Conversation) arguing homes are cheaper but not yet more affordable because higher rates offset lower prices, with rate rises explaining far more of the fall than the tax changes; the card's two summaries now point to new pages that combine this with the $500b fall. Updated 16 Dec 2026: Cotality's December figures put total home values at $11.7tn, about $500b less than a year earlier, with national values down 5.8% over the year; the card's two summaries now point to new pages on this (earlier pages remain in the topic folders and in files/). The spending and GDP effects and the 18% peak-to-trough fall are AMP estimates. Cotality, Roy Morgan and Capital Economics figures as reported by ABC News; the 20% fall is a forecast.",
   "file": {
-   "path": "files/2026-12/2026-12-08-housing-market-2026-wrap-16dec.pdf",
+   "path": "files/2026-12/2026-12-08-housing-market-2026-wrap-17dec.pdf",
    "label": "Topic 3 news summary",
    "pages": 1
   },
   "file11": {
-   "path": "files/2026-12/2026-12-08-housing-market-2026-wrap-16dec-year11.pdf",
+   "path": "files/2026-12/2026-12-08-housing-market-2026-wrap-17dec-year11.pdf",
    "label": "Year 11 version",
    "pages": 1
   },
@@ -50265,6 +50301,10 @@
    {
     "label": "ABC News, Australian housing market loses $500 billion in value in 2026, 16 Dec 2026",
     "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826"
+   },
+   {
+    "label": "The Conversation (Grattan Institute), Housing is cheaper, but not yet more affordable, 16 Dec 2026",
+    "url": "https://theconversation.com/housing-is-cheaper-but-not-yet-more-affordable-heres-what-might-happen-next-298586"
    }
   ]
  },
@@ -52002,24 +52042,31 @@
   "also": {
    "h09": [
     "4D.3",
-    "3C.3"
+    "3C.3",
+    "2A.1"
    ],
    "y12": [
-    "Y1c.4"
+    "Y1c.4",
+    "Y1a.7"
    ],
-   "y11": []
+   "y11": [
+    "P6a.2",
+    "P2d.1"
+   ]
   },
   "issues": [
    "fx",
    "rates",
-   "inflation"
+   "inflation",
+   "trade"
   ],
   "levers": [
    "monetary",
    "global"
   ],
   "diagrams": [
-   "flow"
+   "flow",
+   "ds"
   ],
   "figures": [
    {
@@ -52105,6 +52152,34 @@
     "asAt": "14 Dec 2026",
     "issue": "rates",
     "source": "ABC News markets blog"
+   },
+   {
+    "label": "Iron ore price (Platts spot)",
+    "value": "US$86.90 a tonne (down 2.1%; four-year low)",
+    "asAt": "14 Dec 2026",
+    "issue": "trade",
+    "source": "FinScans, citing OilPrice.com"
+   },
+   {
+    "label": "Iron ore price",
+    "value": "US$86.40 a tonne (up 0.6%)",
+    "asAt": "16 Dec 2026",
+    "issue": "trade",
+    "source": "ABC News markets blog"
+   },
+   {
+    "label": "Forecast seaborne iron ore surplus",
+    "value": "about 23m tonnes (about 12m before)",
+    "asAt": "forecast for 2027",
+    "issue": "trade",
+    "source": "S&P Global and ING, via FinScans"
+   },
+   {
+    "label": "AUD/USD",
+    "value": "US64.26c (down 0.2%)",
+    "asAt": "16 Dec 2026, market close",
+    "issue": "fx",
+    "source": "ABC News markets blog"
    }
   ],
   "terms": [
@@ -52132,14 +52207,14 @@
     "marks": 4
    }
   ],
-  "note": "Updated 15 Dec 2026: the dollar fell about 1% overnight to US64.57c and iron ore eased to US$88.70; the card's two summaries now point to new pages on these levels. Market levels are from the ABC live blog and the SMH, not official RBA rates. Updated 14 Dec 2026: the dollar fell further to about US64.8c on 11 Dec as the US dollar hit a three-month high and the ASX 200 fell 2.39%; the card's two summaries now point to new pages on these levels. Market levels are from the ABC live blog, not official RBA rates. Morning market levels from the ABC live blog; only the 9 Dec 4pm rate and TWI are official RBA figures. Earlier in the week: card 2026-12-08-aud-one-year-low-rba-hold.",
+  "note": "Updated 17 Dec 2026: iron ore fell to a four-year low of US$86.90 a tonne on 14 Dec (more than 20% below its May peak) with analysts forecasting a larger surplus in 2027, and the dollar closed at US64.26c on 16 Dec; the card's two summaries now point to new pages on iron ore and the dollar. Iron ore figures are from a secondary report (FinScans, citing OilPrice.com) and the ABC live blog; the surplus is a forecast. Updated 15 Dec 2026: the dollar fell about 1% overnight to US64.57c and iron ore eased to US$88.70; the card's two summaries now point to new pages on these levels. Market levels are from the ABC live blog and the SMH, not official RBA rates. Updated 14 Dec 2026: the dollar fell further to about US64.8c on 11 Dec as the US dollar hit a three-month high and the ASX 200 fell 2.39%; the card's two summaries now point to new pages on these levels. Market levels are from the ABC live blog, not official RBA rates. Morning market levels from the ABC live blog; only the 9 Dec 4pm rate and TWI are official RBA figures. Earlier in the week: card 2026-12-08-aud-one-year-low-rba-hold.",
   "file": {
-   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise-15dec.pdf",
+   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise-17dec.pdf",
    "pages": 1,
    "label": "Topic 2 news summary"
   },
   "file11": {
-   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise-15dec-year11.pdf",
+   "path": "files/2026-12/2026-12-10-aud-slips-after-fed-rise-17dec-year11.pdf",
    "label": "Year 11 version",
    "pages": 1
   },
@@ -52167,6 +52242,14 @@
    {
     "label": "SMH markets report (AP), 15 Dec 2026 (subscriber article)",
     "url": "https://www.smh.com.au/business/markets/asx-set-to-decline-as-wall-street-wobbles-aussie-dollar-falls-20261215-p61mfs.html"
+   },
+   {
+    "label": "FinScans (citing OilPrice.com), Iron ore hits 4-year low, 16 Dec 2026",
+    "url": "https://finscans.com/news/2026/12/16/iron-ore-hits-4-year-low-of-8690-as-2027-surplus-forecasts"
+   },
+   {
+    "label": "ABC News markets blog, 16 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
    }
   ]
  },
@@ -52817,7 +52900,8 @@
    ],
    "y11": [
     "P2d.1",
-    "P5a.5"
+    "P5a.5",
+    "P2g.1"
    ]
   },
   "issues": [],
@@ -52884,6 +52968,20 @@
     "asAt": "15 Dec 2026",
     "issue": "employment",
     "source": "ABC News"
+   },
+   {
+    "label": "Estimated Woolworths sales lost with online out into 2027",
+    "value": "at least $890m (pre-tax profit –$320m)",
+    "asAt": "J.P. Morgan estimate, 16 Dec 2026",
+    "issue": "trade",
+    "source": "ABC News markets blog"
+   },
+   {
+    "label": "Lost Woolworths sales Coles may gain",
+    "value": "about $424m",
+    "asAt": "J.P. Morgan estimate, 16 Dec 2026",
+    "issue": "trade",
+    "source": "ABC News markets blog"
    }
   ],
   "terms": [
@@ -52911,9 +53009,9 @@
     "marks": 3
    }
   ],
-  "note": "Updated 16 Dec 2026: a week on, ordering and rostering systems were still down, casual shifts were being cancelled and some permanent staff asked to take leave, Inghams flagged a $10–20m earnings hit and Coles added 3,000 deliveries; the summary now points to a new page on the effect on workers. Staff accounts are from internal messages and interviews reported by the ABC; Woolworths did not respond by its deadline. Updated 15 Dec 2026: Woolworths told the ASX the attacks cut sales by about $180m in six days, its shares fell 4.7%, and the Treasurer made a declaration letting the ACCC authorise competitors to cooperate on cyber contingency plans from 15 Dec; the summary now points to a new page on this. Suppliers: card 2026-12-14-nippys-woolworths-suppliers; logistics: card 2026-12-14-woolworths-just-in-time-undone. Updated 14 Dec 2026: by 12 Dec the attack had left some shelves empty (mainly Vic, Qld, SA and NT) and Woolworths had asked pork producers to halve pig deliveries; the summary now points to a new page on the supply effects. No prices were reported: the demand diagram shows what theory predicts. A developing story: figures are analyst estimates and company statements as at 10 Dec. Lost-sales estimates differ (JP Morgan about $120m a week; RBC about $30m a week in food sales).",
+  "note": "Updated 17 Dec 2026: Woolworths confirmed on 16 Dec that online shopping will not return before 2027, J.P. Morgan lifted its lost-sales estimate to at least $890m (the ABC blog also carries an earlier $850m estimate), and independent grocers' peak body renewed calls to break up the Coles–Woolworths duopoly; the summary now points to a new page on market concentration. Updated 16 Dec 2026: a week on, ordering and rostering systems were still down, casual shifts were being cancelled and some permanent staff asked to take leave, Inghams flagged a $10–20m earnings hit and Coles added 3,000 deliveries; the summary now points to a new page on the effect on workers. Staff accounts are from internal messages and interviews reported by the ABC; Woolworths did not respond by its deadline. Updated 15 Dec 2026: Woolworths told the ASX the attacks cut sales by about $180m in six days, its shares fell 4.7%, and the Treasurer made a declaration letting the ACCC authorise competitors to cooperate on cyber contingency plans from 15 Dec; the summary now points to a new page on this. Suppliers: card 2026-12-14-nippys-woolworths-suppliers; logistics: card 2026-12-14-woolworths-just-in-time-undone. Updated 14 Dec 2026: by 12 Dec the attack had left some shelves empty (mainly Vic, Qld, SA and NT) and Woolworths had asked pork producers to halve pig deliveries; the summary now points to a new page on the supply effects. No prices were reported: the demand diagram shows what theory predicts. A developing story: figures are analyst estimates and company statements as at 10 Dec. Lost-sales estimates differ (JP Morgan about $120m a week; RBC about $30m a week in food sales).",
   "file": {
-   "path": "files/2026-12/2026-12-09-woolworths-cyber-attack-outage-16dec.pdf",
+   "path": "files/2026-12/2026-12-09-woolworths-cyber-attack-outage-17dec.pdf",
    "pages": 1,
    "label": "Year 11 news summary"
   },
@@ -52953,6 +53051,14 @@
    {
     "label": "ABC News, markets blog, 15 Dec 2026",
     "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+   },
+   {
+    "label": "ABC News, Independent grocers unscathed by Woolworths hack spark calls for change, 16 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-16/call-to-break-up-supermarket-duopoly/107503388"
+   },
+   {
+    "label": "ABC News markets blog, 16 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
    }
   ]
  },
@@ -54004,7 +54110,8 @@
   "outlets": [
    "SBS News",
    "Al Jazeera",
-   "Reuters"
+   "Reuters",
+   "Latin Times"
   ],
   "summary": "A current example of a government economic forum: no binding power, but the setting for US–China trade talks.",
   "lede": "Leaders from about 35 countries meet in Miami on 14–15 December to discuss growth, energy security, trade, deregulation and AI. The G20 makes no binding decisions, but it is where the US and China will talk before their trade truce expires.",
@@ -54091,6 +54198,27 @@
     "asAt": "2025",
     "issue": "trade",
     "source": "ABC News"
+   },
+   {
+    "label": "G20 members backing the Doral Declaration",
+    "value": "19 of 21 (Brazil refused; South Africa not invited)",
+    "asAt": "15 Dec 2026",
+    "issue": "global",
+    "source": "Latin Times"
+   },
+   {
+    "label": "Trump–Xi dinner",
+    "value": "about 2.5 hours (no truce extension announced)",
+    "asAt": "15 Dec 2026",
+    "issue": "trade",
+    "source": "Reuters; Latin Times"
+   },
+   {
+    "label": "US duty on Brazilian goods (Section 301)",
+    "value": "12.5%",
+    "asAt": "as at 15 Dec 2026",
+    "issue": "trade",
+    "source": "Latin Times"
    }
   ],
   "terms": [
@@ -54118,9 +54246,9 @@
     "marks": 4
    }
   ],
-  "note": "Updated 16 Dec 2026: the US and India signed an interim trade agreement at the summit on 14 Dec (US tariff on Indian goods 18% according to PM Modi, 17% in some reports; Reuters says final rates were not announced), and the US Trade Representative said the US–China truce would be extended without announcing it; the card's two summaries now point to new pages on this. The reports read pre-date the Trump–Xi dinner: add its outcome and any communiqué. Updated 15 Dec 2026: the summit opened on 14 Dec with the White House playing down any consensus declaration; a US–Vietnam trade agreement was scheduled for signing that day and Trump said the US–China truce would be extended; the card's two summaries now point to new pages on this. The reports read were published before the signing, so it is not confirmed here; the Vietnam terms are on card 2026-12-13-us-vietnam-trade-deal. Add the communiqué and the outcome of the Trump–Xi dinner when released. A preview written as the summit opened: no outcomes yet. Add the communiqué and any US–China announcement when released. Truce background: card 2026-12-10-us-china-truce-extension.",
+  "note": "Updated 17 Dec 2026: the summit closed on 15 Dec with a Doral Declaration backed by 19 of 21 members (Brazil refused to endorse it; it does not mention climate, tariffs or Ukraine), Brazil, Canada and Mexico launched their own cooperation framework, and a Trump–Xi dinner ended with no announced extension of the truce (still due to expire 10 Jan 2027); the card's two summaries now point to new pages on the outcome. Declaration details are as reported by Latin Times; the declaration itself was not opened. Updated 16 Dec 2026: the US and India signed an interim trade agreement at the summit on 14 Dec (US tariff on Indian goods 18% according to PM Modi, 17% in some reports; Reuters says final rates were not announced), and the US Trade Representative said the US–China truce would be extended without announcing it; the card's two summaries now point to new pages on this. The reports read pre-date the Trump–Xi dinner: add its outcome and any communiqué. Updated 15 Dec 2026: the summit opened on 14 Dec with the White House playing down any consensus declaration; a US–Vietnam trade agreement was scheduled for signing that day and Trump said the US–China truce would be extended; the card's two summaries now point to new pages on this. The reports read were published before the signing, so it is not confirmed here; the Vietnam terms are on card 2026-12-13-us-vietnam-trade-deal. Add the communiqué and the outcome of the Trump–Xi dinner when released. A preview written as the summit opened: no outcomes yet. Add the communiqué and any US–China announcement when released. Truce background: card 2026-12-10-us-china-truce-extension.",
   "file": {
-   "path": "files/2026-12/2026-12-14-g20-miami-summit-16dec.pdf",
+   "path": "files/2026-12/2026-12-14-g20-miami-summit-17dec.pdf",
    "label": "Topic 1 news summary",
    "pages": 1
   },
@@ -54144,10 +54272,18 @@
    {
     "label": "Reuters via Yahoo Finance, Trump signs trade deal with India, 15 Dec 2026",
     "url": "https://finance.yahoo.com/news/india-us-likely-sign-trade-160610772.html"
+   },
+   {
+    "label": "Reuters via BNN Bloomberg, G20 leaders diverge from Trump as US and China discuss trade, 16 Dec 2026",
+    "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/16/g20-leaders-diverge-from-trump-as-us-and-china-discuss-trade/"
+   },
+   {
+    "label": "Latin Times, G20 summit ends with Brazil rejecting declaration, 16 Dec 2026",
+    "url": "https://www.latintimes.com/g20-summit-brazil-rejects-doral-declaration-trump-xi-truce-602874"
    }
   ],
   "file11": {
-   "path": "files/2026-12/2026-12-14-g20-miami-summit-16dec-year11.pdf",
+   "path": "files/2026-12/2026-12-14-g20-miami-summit-17dec-year11.pdf",
    "label": "Year 11 version",
    "pages": 1
   }
@@ -55971,6 +56107,720 @@
   ],
   "file": {
    "path": "files/2026-12/2026-12-15-gascoyne-mango-season.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-16-pmi-slump-amp-recession-call",
+  "title": "Business activity slumps as AMP tips a mild recession",
+  "date": "2026-12-16",
+  "added": "2026-12-17",
+  "type": "news",
+  "outlets": [
+   "AFR",
+   "ABC News",
+   "Market Index"
+  ],
+  "summary": "A leading indicator of the downswing, and forecasts showing how lagged rate rises can push an economy towards recession.",
+  "lede": "S&P Global's flash composite PMI fell to 42.4 in December from 46.3, the sharpest fall in private sector output since mid-2020. AMP now puts the chance of a mild recession in 2027 at 55% and expects four rate cuts from May.",
+  "about": {
+   "h09": [
+    "3A.7",
+    "3A.1",
+    "3B.3"
+   ],
+   "y12": [
+    "Y1a.5",
+    "Y1a.6",
+    "Y1a.15"
+   ],
+   "y11": [
+    "P1e.4",
+    "P1e.5"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4D.3",
+    "4H.1"
+   ],
+   "y12": [
+    "Y1b.6",
+    "Y2c.8"
+   ],
+   "y11": [
+    "P1e.6",
+    "P1d.5"
+   ]
+  },
+  "issues": [
+   "growth",
+   "employment",
+   "rates"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "adas",
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Flash composite PMI",
+    "value": "42.4 (Nov 46.3)",
+    "asAt": "Dec 2026",
+    "issue": "growth",
+    "source": "S&P Global, via ABC News and Market Index"
+   },
+   {
+    "label": "Flash manufacturing PMI",
+    "value": "45.7 (Nov 49.1)",
+    "asAt": "Dec 2026",
+    "issue": "growth",
+    "source": "S&P Global, via Market Index"
+   },
+   {
+    "label": "Chance of a mild recession in 2027, AMP",
+    "value": "55%",
+    "asAt": "forecast, 16 Dec 2026",
+    "issue": "growth",
+    "source": "AFR"
+   },
+   {
+    "label": "Unemployment forecast, AMP",
+    "value": "5.75% (4.9% in Oct 2026)",
+    "asAt": "forecast for 2027",
+    "issue": "employment",
+    "source": "AFR"
+   },
+   {
+    "label": "Cash rate forecast, AMP",
+    "value": "3.85% (now 4.85%; four cuts from May)",
+    "asAt": "forecast for end 2027",
+    "issue": "rates",
+    "source": "AFR"
+   },
+   {
+    "label": "GDP growth forecast, AMP",
+    "value": "about 0.5%",
+    "asAt": "through 2027",
+    "issue": "growth",
+    "source": "AFR"
+   },
+   {
+    "label": "ASX 200",
+    "value": "8,721 (down 1.3%)",
+    "asAt": "16 Dec 2026",
+    "issue": "investment",
+    "source": "ABC News markets blog"
+   }
+  ],
+  "terms": [
+   {
+    "term": "PMI",
+    "def": "Survey index of business activity; below 50 means contraction."
+   },
+   {
+    "term": "Recession",
+    "def": "A sustained fall in output, often two negative quarters of GDP."
+   },
+   {
+    "term": "Wealth effect",
+    "def": "Households spend less when their assets lose value."
+   }
+  ],
+  "angle": "Use the PMI as a leading indicator and the forecasts as evidence of monetary policy lags; note that economists disagree and the RBA does not forecast a contraction.",
+  "questions": [
+   {
+    "q": "Distinguish between a contraction in the business cycle and a recession.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how contractionary monetary policy can lead to higher cyclical unemployment.",
+    "marks": 4
+   }
+  ],
+  "note": "Subscriber article. Recession, unemployment and rate-cut figures are AMP forecasts; Barrenjoey does not forecast a recession and sees no cut before August 2027. The AFR gives the PMI as 45.7 from 49.1, which Market Index reports as the manufacturing index (composite 42.4 from 46.3); the ABC blog gives AMP's unemployment forecast as 6%. November Labour Force was due 17 Dec 2026.",
+  "links": [
+   {
+    "label": "AFR (subscriber article), Australia may be on cusp of recession as 'horrific' growth data emerges, 16 Dec 2026",
+    "url": "https://www.afr.com/policy/economy/amp-tips-recession-as-business-indicator-flashes-red-20261216-p61mxv"
+   },
+   {
+    "label": "ABC News markets blog, 16 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+   },
+   {
+    "label": "Market Index, ASX 200 Live, 16 Dec 2026",
+    "url": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+   }
+  ],
+  "file": {
+   "path": "files/2026-12/2026-12-16-pmi-slump-amp-recession-call.pdf",
+   "label": "Topic 3 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-16-pmi-slump-amp-recession-call-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-17-super-tax-concessions-90b",
+  "title": "Super tax breaks set to cost more than $90 billion a year",
+  "date": "2026-12-17",
+  "added": "2026-12-17",
+  "type": "news",
+  "outlets": [
+   "AFR"
+  ],
+  "summary": "Shows that tax concessions, not just tax rates, shape the Budget and the distribution of income and wealth.",
+  "lede": "Treasury's annual Tax Expenditures and Insights Statement estimates revenue forgone on superannuation tax concessions at $80 billion this financial year, passing $90 billion by 2029–30, while the cost of the capital gains tax discount more than halves.",
+  "about": {
+   "h09": [
+    "4C.2",
+    "3E.3"
+   ],
+   "y12": [
+    "Y2b.10"
+   ],
+   "y11": [
+    "P5b.7",
+    "P5a.4",
+    "P4a.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4C.1"
+   ],
+   "y12": [],
+   "y11": [
+    "P5b.4",
+    "P1a.6"
+   ]
+  },
+  "issues": [
+   "budget",
+   "inequality"
+  ],
+  "levers": [
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Revenue forgone on super contributions and earnings concessions",
+    "value": "$80b ($90b+ by 2029–30)",
+    "asAt": "2026–27",
+    "issue": "budget",
+    "source": "Treasury Tax Expenditures and Insights Statement, via AFR"
+   },
+   {
+    "label": "Revenue forgone on the CGT discount for pre-July 2027 gains",
+    "value": "$12.7b (from $26.7b)",
+    "asAt": "over four years to 2029–30",
+    "issue": "budget",
+    "source": "Treasury, via AFR"
+   },
+   {
+    "label": "Tax rate on concessional super contributions",
+    "value": "15%",
+    "asAt": "2026",
+    "issue": "budget",
+    "source": "AFR"
+   },
+   {
+    "label": "Revenue gain if super concessions were removed, Grattan estimate",
+    "value": "about $58b",
+    "asAt": "2025–26",
+    "issue": "budget",
+    "source": "Grattan Institute, via AFR"
+   },
+   {
+    "label": "Super tax concessions as a share of GDP",
+    "value": "about 1.7%",
+    "asAt": "2026",
+    "issue": "budget",
+    "source": "Treasury Intergenerational Report, via AFR"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Tax expenditure",
+    "def": "Revenue forgone through a concession or exemption."
+   },
+   {
+    "term": "Marginal tax rate",
+    "def": "The tax rate on the next dollar earned."
+   },
+   {
+    "term": "Progressive tax",
+    "def": "Higher incomes pay a higher share in tax."
+   }
+  ],
+  "angle": "A flat 15% rate gives the largest benefit to those on the highest marginal rates, weakening progressivity while encouraging retirement saving.",
+  "questions": [
+   {
+    "q": "Define the term 'tax expenditure'.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how superannuation tax concessions can affect the distribution of income and wealth.",
+    "marks": 4
+   }
+  ],
+  "note": "Subscriber article; Treasury's statement itself was not opened. Figures are projections of revenue forgone, which is not what abolishing the concessions would raise. The projections do not include the effect of the May Budget's property tax changes.",
+  "links": [
+   {
+    "label": "AFR (subscriber article), Cost of super tax breaks to surge past $90b as CGT concessions halve, 17 Dec 2026",
+    "url": "https://www.afr.com/policy/economy/cost-of-super-tax-breaks-to-surge-past-90b-as-cgt-concessions-halve-20261217-p61mt7"
+   }
+  ],
+  "file": {
+   "path": "files/2026-12/2026-12-17-super-tax-concessions-90b.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-17-super-tax-concessions-90b-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-16-victoria-vni-west-gas",
+  "title": "Victoria scraps VNI West power line and backs more gas",
+  "date": "2026-12-16",
+  "added": "2026-12-17",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A current example of political constraints on environmental policy and the trade-off between energy reliability, cost and emissions.",
+  "lede": "Victoria's new Coalition government will cancel the 240 km VNI West transmission line to NSW, review the Western Renewables Link, promote gas exploration and reverse bans on new gas connections, while keeping the state's net zero targets.",
+  "about": {
+   "h09": [
+    "4G.1",
+    "4H.3"
+   ],
+   "y12": [
+    "Y2f.2",
+    "Y2f.8"
+   ],
+   "y11": [
+    "P5a.5",
+    "P2h.3"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4G.3",
+    "3F.2",
+    "3F.4"
+   ],
+   "y12": [
+    "Y2f.6",
+    "Y1e.5"
+   ],
+   "y11": [
+    "P2i.2",
+    "P1a.4"
+   ]
+  },
+  "issues": [
+   "environment"
+  ],
+  "levers": [
+   "environmental",
+   "micro"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "VNI West transmission line (cancelled)",
+    "value": "240 km",
+    "asAt": "Dec 2026",
+    "issue": "environment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Amplitude Energy's Otway Basin gas program",
+    "value": "over $1b (four new wells)",
+    "asAt": "Dec 2026",
+    "issue": "investment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Projected gas and electricity shortfalls in Victoria",
+    "value": "from 2029",
+    "asAt": "AEMO projection",
+    "issue": "environment",
+    "source": "Environment Victoria, via ABC News"
+   },
+   {
+    "label": "Wooreen battery, Latrobe Valley",
+    "value": "$700m (powers 230,000 homes for four hours)",
+    "asAt": "due 2027",
+    "issue": "environment",
+    "source": "ABC News"
+   },
+   {
+    "label": "Yallourn coal power station closes",
+    "value": "2028",
+    "asAt": "planned",
+    "issue": "environment",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Negative externality",
+    "def": "A cost of production borne by third parties."
+   },
+   {
+    "term": "Regulation",
+    "def": "A rule that restricts or requires behaviour."
+   },
+   {
+    "term": "Net zero",
+    "def": "Emissions balanced by removals."
+   }
+  ],
+  "angle": "Use to show how a change of government can reverse regulations and public investment, limiting the effectiveness of environmental policy.",
+  "questions": [
+   {
+    "q": "Outline ONE regulation governments can use to reduce greenhouse gas emissions.",
+    "marks": 2
+   },
+   {
+    "q": "Explain how political constraints can limit the effectiveness of environmental policies.",
+    "marks": 4
+   }
+  ],
+  "note": "Announced intentions of a government less than two weeks old; an energy review is still to report. Effects on bills, supply and emissions are the views of those quoted.",
+  "links": [
+   {
+    "label": "ABC News (7.30), Gas exploration back on agenda as Victoria's Coalition government reverses Labor's policies, 16 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-16/victoria-scraps-vni-west-prioritising-gas-exploration-energy/107497364"
+   }
+  ],
+  "file": {
+   "path": "files/2026-12/2026-12-16-victoria-vni-west-gas.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-16-victoria-vni-west-gas-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-16-means-testing-myefo-debate",
+  "title": "Is means testing a spending cut or a hidden tax rise?",
+  "date": "2026-12-16",
+  "added": "2026-12-17",
+  "type": "news",
+  "outlets": [
+   "The Conversation"
+  ],
+  "summary": "A counter-argument for evaluating targeted versus universal payments: means tests raise effective marginal tax rates.",
+  "lede": "After a mid-year budget update that relied on deferring infrastructure, economist Ben Spies-Butcher argues the government was right not to tighten means tests, which look like spending cuts but act like a less efficient tax rise.",
+  "about": {
+   "h09": [
+    "3E.3",
+    "4C.2"
+   ],
+   "y12": [
+    "Y2b.10"
+   ],
+   "y11": [
+    "P5c.3",
+    "P5a.4"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4I.5"
+   ],
+   "y12": [
+    "Y2d.3"
+   ],
+   "y11": [
+    "P5c.1",
+    "P1a.6"
+   ]
+  },
+  "issues": [
+   "budget",
+   "inequality"
+  ],
+  "levers": [
+   "fiscal"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Age pension withdrawn per extra dollar of income above the free area",
+    "value": "50 cents",
+    "asAt": "2026",
+    "issue": "inequality",
+    "source": "The Conversation"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Means test",
+    "def": "Reduces a payment as income or assets rise."
+   },
+   {
+    "term": "Effective marginal tax rate",
+    "def": "Share of an extra dollar lost to tax and withdrawn benefits."
+   },
+   {
+    "term": "Transfer payment",
+    "def": "Government payment made without a good or service in return."
+   }
+  ],
+  "angle": "Weigh targeting (lower cost, help directed to low incomes) against higher effective marginal tax rates and weaker work incentives.",
+  "questions": [
+   {
+    "q": "Define the term 'means test'.",
+    "marks": 2
+   },
+   {
+    "q": "Discuss ONE argument for and ONE argument against tighter means testing of government payments.",
+    "marks": 5
+   }
+  ],
+  "note": "An opinion article by one academic (who discloses he is CEO of the Centre for Future Work). The opposing case is on card 2026-12-09-means-test-top-20-percent.",
+  "links": [
+   {
+    "label": "The Conversation, Should the government have tightened means testing in the mid-year budget? Maybe not, 16 Dec 2026",
+    "url": "https://theconversation.com/should-the-government-have-tightened-means-testing-in-the-mid-year-budget-maybe-not-298872"
+   }
+  ],
+  "file": {
+   "path": "files/2026-12/2026-12-16-means-testing-myefo-debate.pdf",
+   "label": "Topic 4 news summary",
+   "pages": 1
+  },
+  "file11": {
+   "path": "files/2026-12/2026-12-16-means-testing-myefo-debate-year11.pdf",
+   "label": "Year 11 version",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-16-super-funds-marketing-spend",
+  "title": "Super funds spent $571 million on marketing last year",
+  "date": "2026-12-16",
+  "added": "2026-12-17",
+  "type": "news",
+  "outlets": [
+   "ABC News"
+  ],
+  "summary": "A Year 11 example of superannuation funds as financial intermediaries, economies of scale and opportunity cost.",
+  "lede": "Superannuation funds spent $571 million of members' money on advertising and sponsorship in 2025–26, up 9.3% in a year. Funds say growth lowers fees; consumer groups say members are not better off.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P4a.3",
+    "P4a.2"
+   ]
+  },
+  "also": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P3c.6",
+    "P1a.4"
+   ]
+  },
+  "issues": [],
+  "levers": [],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Super fund marketing spend",
+    "value": "$571m (up 9.3%)",
+    "asAt": "2025–26",
+    "issue": "investment",
+    "source": "APRA, via ABC News"
+   },
+   {
+    "label": "Aware Super marketing spend",
+    "value": "$74.8m ($55.42 a member)",
+    "asAt": "2025–26",
+    "issue": "investment",
+    "source": "APRA, via ABC News"
+   },
+   {
+    "label": "Hostplus sports sponsorship spend",
+    "value": "$16.6m (just over $8 a member)",
+    "asAt": "2025–26",
+    "issue": "investment",
+    "source": "APRA, via ABC News"
+   },
+   {
+    "label": "Super fund spending on IT systems",
+    "value": "$1.1b",
+    "asAt": "2025–26",
+    "issue": "investment",
+    "source": "APRA, via ABC News"
+   },
+   {
+    "label": "Size of the superannuation system",
+    "value": "about $5tn",
+    "asAt": "2026",
+    "issue": "investment",
+    "source": "ABC News"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Superannuation",
+    "def": "Money saved during working life for retirement."
+   },
+   {
+    "term": "Financial intermediary",
+    "def": "A business that connects savers with borrowers and investments."
+   },
+   {
+    "term": "Economies of scale",
+    "def": "Lower cost per unit as a business gets bigger."
+   }
+  ],
+  "angle": "Funds argue marketing brings scale and lower fees per member; the opportunity cost is money not invested for members.",
+  "questions": [
+   {
+    "q": "Identify the super fund that spent the most on marketing."
+   },
+   {
+    "q": "Explain how gaining more members could lower a super fund's cost per member."
+   }
+  ],
+  "note": "APRA disclosure figures as reported by the ABC; the APRA release itself was not opened.",
+  "links": [
+   {
+    "label": "ABC News, Superannuation funds spend members' money spruiking their services, 16 Dec 2026",
+    "url": "https://abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360"
+   }
+  ],
+  "file": {
+   "path": "files/2026-12/2026-12-16-super-funds-marketing-spend.pdf",
+   "label": "Year 11 news summary",
+   "pages": 1
+  }
+ },
+ {
+  "id": "2026-12-17-economic-literacy-rba-survey",
+  "title": "Most Australians misunderstand how interest rates work",
+  "date": "2026-12-17",
+  "added": "2026-12-17",
+  "type": "news",
+  "outlets": [
+   "SMH"
+  ],
+  "summary": "A first-lesson hook on why economics matters, and an example of survey data informing public policy.",
+  "lede": "A Reserve Bank survey found just under 60% of adults wrongly think raising interest rates increases inflation; only 27% knew rates are raised to bring inflation down. Year 12 economics enrolments have fallen to about 13,000.",
+  "about": {
+   "h09": [],
+   "y12": [],
+   "y11": [
+    "P1a.7",
+    "P1a.11"
+   ]
+  },
+  "also": {
+   "h09": [
+    "4D.1"
+   ],
+   "y12": [
+    "Y2c.1"
+   ],
+   "y11": [
+    "P4c.3"
+   ]
+  },
+  "issues": [
+   "rates",
+   "inflation"
+  ],
+  "levers": [
+   "monetary"
+  ],
+  "diagrams": [
+   "flow"
+  ],
+  "figures": [
+   {
+    "label": "Adults who know rate rises aim to reduce inflation",
+    "value": "27% (just under 60% think they raise it)",
+    "asAt": "RBA survey, 2026",
+    "issue": "rates",
+    "source": "RBA, via SMH"
+   },
+   {
+    "label": "Adults answering all five financial literacy questions correctly",
+    "value": "48% (about a third of under-25s)",
+    "asAt": "latest HILDA survey",
+    "issue": "inequality",
+    "source": "HILDA, via SMH"
+   },
+   {
+    "label": "Year 12 economics enrolments",
+    "value": "about 13,000 (about 40,000 in early 1990s)",
+    "asAt": "2023",
+    "issue": "productivity",
+    "source": "RBA research, via SMH"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Inflation",
+    "def": "A general rise in prices over time."
+   },
+   {
+    "term": "Interest rate",
+    "def": "The price of borrowing money."
+   },
+   {
+    "term": "Reserve Bank of Australia",
+    "def": "Australia's central bank, which sets the cash rate."
+   }
+  ],
+  "angle": "Use the survey results to show why economic understanding matters for trust in institutions such as the RBA.",
+  "questions": [
+   {
+    "q": "Identify the share of adults who knew why interest rates are raised."
+   },
+   {
+    "q": "Using demand, explain one step in how higher interest rates reduce inflation."
+   }
+  ],
+  "note": "Subscriber article and a long feature; survey figures are as reported by the SMH and the RBA and HILDA reports were not opened. The link between economic literacy and voting is the view of the researchers quoted.",
+  "links": [
+   {
+    "label": "SMH (subscriber article), Australians seem more confused than ever about economics, 17 Dec 2026",
+    "url": "https://www.smh.com.au/business/the-economy/australians-seem-more-confused-than-ever-about-economics-is-it-pushing-voters-to-the-political-fringes-20261217-p61iww.html"
+   }
+  ],
+  "file": {
+   "path": "files/2026-12/2026-12-17-economic-literacy-rba-survey.pdf",
    "label": "Year 11 news summary",
    "pages": 1
   }
