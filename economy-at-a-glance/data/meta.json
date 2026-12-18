@@ -1,23 +1,23 @@
 {
  "title": "Economy at a glance",
- "updated": "2026-12-17T14:29:25+00:00",
+ "updated": "2026-12-18T14:05:44+00:00",
  "weeklyCheck": "2026-11-11",
  "auto": {
   "unemp": {
-   "asOf": "2026-10-31",
-   "by": "manual update from ABS release"
+   "asOf": "2026-11-30",
+   "by": "RBA statistical tables"
   },
   "unempsc": {
-   "asOf": "2026-10-31",
-   "by": "manual update from ABS release"
+   "asOf": "2026-11-30",
+   "by": "RBA statistical tables"
   },
   "partic": {
-   "asOf": "2026-10-31",
-   "by": "manual update from ABS release"
+   "asOf": "2026-11-30",
+   "by": "RBA statistical tables"
   },
   "particsc": {
-   "asOf": "2026-10-31",
-   "by": "manual update from ABS release"
+   "asOf": "2026-11-30",
+   "by": "RBA statistical tables"
   },
   "wpi": {
    "asOf": "2026-09-30",
@@ -60,23 +60,23 @@
    "by": "RBA statistical tables"
   },
   "audchg": {
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "by": "RBA statistical tables"
   },
   "audsc": {
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "by": "RBA statistical tables"
   },
   "twi": {
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "by": "RBA statistical tables"
   },
   "twisc": {
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "by": "RBA statistical tables"
   },
   "debtinc": {
-   "asOf": "2026-06-30",
+   "asOf": "2026-09-30",
    "by": "RBA statistical tables"
   }
  },

@@ -3,10 +3,10 @@
   "id": "unemp",
   "panel": "C",
   "label": "Unemployment",
-  "display": "4.9%",
-  "period": "Oct 2026",
+  "display": "4.8%",
+  "period": "Nov 2026",
   "source": "ABS 6202",
-  "note": "Seasonally adjusted; up from **4.7%** in Sep, the highest since Oct 2021. RBA's NAIRU estimate is about 4.5%."
+  "note": "Seasonally adjusted; down 0.1 pts on Oct (**4.9%**)."
  },
  {
   "id": "underut",
@@ -21,10 +21,10 @@
   "id": "partic",
   "panel": "C",
   "label": "Participation rate",
-  "display": "66.6%",
-  "period": "Oct 2026",
+  "display": "66.5%",
+  "period": "Nov 2026",
   "source": "ABS 6202",
-  "note": "Down 0.2 pts on Sep (**66.8%**)."
+  "note": "Steady on Oct (**66.5%**)."
  },
  {
   "id": "wpi",
@@ -67,9 +67,9 @@
   "panel": "C",
   "label": "Debt : income",
   "display": "178%",
-  "period": "Jun qtr 2026",
+  "period": "Sep qtr 2026",
   "source": "RBA table E2",
-  "note": "Household debt as a share of annual disposable income; **177%** in the Mar qtr 2026."
+  "note": "Household debt as a share of annual disposable income; **178%** in the Jun qtr 2026."
  },
  {
   "id": "cpi",
@@ -228,10 +228,10 @@
   "id": "audchg",
   "panel": "XM",
   "label": "AUD/USD % Δ",
-  "display": "−3.2%",
-  "period": "Year to 17 Dec 2026",
+  "display": "−2.1%",
+  "period": "Year to 18 Dec 2026",
   "source": "RBA",
-  "note": "64.03 US cents on 17 Dec 2026 vs **66.16** a year earlier."
+  "note": "64.66 US cents on 18 Dec 2026 vs **66.02** a year earlier."
  },
  {
   "id": "ca",
@@ -282,8 +282,8 @@
   "id": "twi",
   "panel": "XM",
   "label": "TWI",
-  "display": "60.3",
-  "period": "17 Dec 2026",
+  "display": "60.7",
+  "period": "18 Dec 2026",
   "source": "RBA",
   "note": "**61.9** on 30 Nov 2026. Trade-weighted index, May 1970 = 100."
  }
