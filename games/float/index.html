@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Float</title>
+<meta name="claude:search" content="A classroom economics game for HSC Economics on the Australian dollar and the foreign exchange market. In part one students shift the demand and supply curves for the AUD on a live diagram in response to events; in part two they play eight quarters as an FX trader, exporter, importer, RBA analyst, Treasury economist and mining CFO, predicting how the dollar moves and making decisions, starting from real December 2026 rates. Instant feedback, charts of AUD/USD, the trade-weighted index, the rate gap, iron ore and the trade balance, a score and an HSC-style extended response debrief. Green and gold trading-floor style; a currency or exchange rate simulator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f6f1,#07160f);--ink:light-dark(#10231a,#e9f3ec);--soft:light-dark(#4a6457,#a9c4b5);
+--gr:light-dark(#0c4a33,#0c3d2b);--gr2:light-dark(#137451,#2fae7c);--deep:light-dark(#082f21,#04201a);
+--gold:#ffc72c;--paper:light-dark(#ffffff,#0e2a1f);--line:light-dark(#d6e2da,#1f4536);
+--up:light-dark(#0a7a4f,#5fe0a4);--down:light-dark(#c2341f,#ff8a74);
+--dc:light-dark(#b07800,#ffc72c);--sc:light-dark(#2453a6,#7fb0ff);
+--ok:light-dark(#0b7a55,#58d6a2);--okbg:light-dark(#e2f5ec,#12352a);--bad:light-dark(#b42318,#ff8f7a);--badbg:light-dark(#fde8e4,#3d1a1a);--mid:light-dark(#8a5a00,#f2c66d);--midbg:light-dark(#fbf0d4,#3a2f12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html.big{font-size:125%}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:700;font-family:"Space Grotesk",Inter,system-ui,sans-serif}
+button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+.btn{min-height:48px;padding:10px 22px;border-radius:10px;border:0;background:var(--gold);color:#1f1600;font-weight:700;font-size:1.05rem}
+.btn:hover{filter:brightness(1.05)}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.small{font-size:.92rem;color:var(--soft)}
+header{background:var(--deep);color:#eaf6ef}
+header .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding-block:10px}
+.brand{display:flex;gap:10px;align-items:center;font:700 1.3rem "Space Grotesk",Inter,sans-serif;background:none;border:0;padding:4px 0;color:#eaf6ef}
+.brand svg{width:32px;height:32px}
+.hud{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.hud b{font-size:1.2rem;color:var(--gold)}
+.hud button{min-height:44px;background:transparent;border:1.5px solid #eaf6ef66;border-radius:8px;padding:6px 12px;color:#eaf6ef}
+.hud button[aria-pressed=true]{background:#eaf6ef;color:var(--deep)}
+.hero{background:var(--gr);color:#eef8f2}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,60px)}
+.hero h1{font-size:clamp(2.6rem,6vw,3.6rem)}
+.hero p{font-size:1.15rem;max-width:34em;color:#d3eadc}
+.hero .lead{margin:14px 0 18px}
+.hero svg{width:100%;height:auto}
+.opts2{display:flex;flex-wrap:wrap;gap:10px 18px;margin:0 0 20px}
+.tog{display:flex;gap:8px;align-items:center;min-height:44px;background:#ffffff1a;border:1.5px solid #ffffff40;border-radius:10px;padding:6px 12px;color:#fff;font-weight:600}
+.tog[aria-pressed=true]{background:#fff;color:var(--deep)}
+.tog i{width:18px;height:18px;border-radius:5px;border:2px solid currentColor;display:inline-grid;place-items:center;font-style:normal;font-size:.8rem}
+.tog[aria-pressed=true] i::after{content:"✓"}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.now{background:var(--paper);border-bottom:1px solid var(--line)}
+.now .wrap{padding-block:clamp(22px,3.5vw,40px)}
+.now h2,.band h2.sec{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:6px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:18px 0 10px}
+.fig{border-top:4px solid var(--gr2);padding-top:8px}
+.fig b{display:block;font:700 clamp(1.8rem,3.4vw,2.4rem)/1.1 "Space Grotesk",Inter,sans-serif}
+.fig span{display:block;font-weight:600}
+.fig small{color:var(--soft)}
+.band{padding-block:clamp(24px,4vw,48px)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.how div{border-top:3px solid var(--gold);padding-top:10px}
+.how h3{font-size:1.2rem;margin-bottom:4px}
+.track{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0;padding:0;list-style:none}
+.track li{padding:5px 11px;border-radius:999px;background:light-dark(#e2ece5,#123528);color:var(--soft);font-weight:600;font-size:.9rem}
+.track li.on{background:var(--gr2);color:#fff}
+.track li.done{background:light-dark(#d5f0e6,#173a30);color:var(--ok)}
+.track li.miss{background:var(--badbg);color:var(--bad)}
+.track li.part{background:var(--midbg);color:var(--mid)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.tile{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.tile span{display:block;font-weight:600;color:var(--soft);font-size:.9rem}
+.tile b{font:700 clamp(1.4rem,2.6vw,1.8rem)/1.15 "Space Grotesk",Inter,sans-serif}
+.tile small{display:block;color:var(--soft);font-size:.86rem}
+.tile .d{font-weight:700;font-size:.92rem;margin-left:6px;font-family:Inter,sans-serif}
+.upc{color:var(--up)}.dnc{color:var(--down)}.flat{color:var(--soft)}
+.game{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(16px,3vw,30px);padding-block:8px 48px;align-items:start}
+@media(max-width:940px){.game{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.5vw,26px)}
+.panel+.panel{margin-top:16px}
+.news{border-left:6px solid var(--gold)}
+.kick{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:700;color:var(--gr2);margin-bottom:6px}
+.role{background:var(--gold);color:#1f1600;border-radius:999px;padding:2px 10px;font-size:.9rem}
+.panel h2{font-size:clamp(1.45rem,2.8vw,2rem);margin-bottom:10px}
+.panel h3{font-size:1.2rem;margin:18px 0 10px}
+.why{display:grid;gap:8px}
+.wy{text-align:left;min-height:50px;padding:10px 14px;border-radius:10px;border:2px solid var(--line);background:transparent;line-height:1.35}
+.wy:hover:not(:disabled){border-color:var(--gr2)}
+.wy[aria-pressed=true]{border-color:var(--gr2);box-shadow:inset 0 0 0 2px var(--gr2)}
+.wy:disabled{cursor:default}
+.shifts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+@media(max-width:520px){.shifts{grid-template-columns:minmax(0,1fr)}}
+.wy b.dl{color:var(--dc)}.wy b.sl{color:var(--sc)}
+.best{border-color:var(--ok)!important;background:var(--okbg)!important}
+.part{border-color:var(--mid)!important;background:var(--midbg)!important}
+.wrong{border-color:var(--bad)!important;background:var(--badbg)!important}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+.fb{margin-top:14px;border-radius:12px;padding:12px 16px;border-left:6px solid var(--ok);background:var(--okbg)}
+.fb.mid{border-color:var(--mid);background:var(--midbg)}
+.fb.bad{border-color:var(--bad);background:var(--badbg)}
+.fb.info{border-color:var(--gr2);background:light-dark(#e5f3eb,#103426)}
+.fb p{margin:.35em 0}
+.pts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.pts span{padding:6px 12px;border-radius:999px;background:light-dark(#e6efe9,#143a2c);font-weight:700}
+.diag{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.diag h3{font-size:1.05rem;margin:0 0 2px}
+.diag p{margin:0;font-size:.88rem;color:var(--soft)}
+.diag svg{display:block;width:100%;height:auto;max-height:360px}
+.diag svg text{font:13px Inter,sans-serif;fill:var(--soft)}
+.diag svg .lab{font-weight:700;font-size:15px}
+.charts{display:grid;gap:14px}
+.ch{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px 6px}
+.ch h3{font-size:1.05rem;margin:0 0 2px}
+.ch p{margin:0;font-size:.88rem;color:var(--soft)}
+.ch svg{display:block;width:100%;height:170px}
+.ch svg text{font:12px Inter,sans-serif;fill:var(--soft)}
+.ch svg .lab{font-weight:700;font-size:13px}
+.key{display:flex;flex-wrap:wrap;gap:12px;font-size:.88rem;color:var(--soft);margin-top:2px}
+.key i{display:inline-block;width:14px;height:8px;border-radius:2px;vertical-align:middle;margin-right:5px}
+.wl{display:grid;gap:6px;margin:10px 0 0}
+.wl div{display:grid;grid-template-columns:1.6em minmax(0,13em) minmax(0,1fr);gap:8px;align-items:start;padding:6px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.wl div b{font-weight:700}
+.wl .ar{font-weight:800;font-size:1.05rem;line-height:1.3}
+@media(max-width:560px){.wl div{grid-template-columns:1.6em minmax(0,1fr)}.wl div span:last-child{grid-column:2}}
+details.mech{margin-top:16px;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+details.mech summary{cursor:pointer;font-weight:700;min-height:28px}
+.drv{display:grid;gap:6px;margin:10px 0}
+.dv{display:grid;grid-template-columns:10em minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:.92rem;font-weight:600}
+.dv .tr{height:16px;position:relative;background:light-dark(#e6efe9,#143a2c);border-radius:8px}
+.dv .tr i{position:absolute;top:0;bottom:0;border-radius:8px}
+.dv .tr::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.5}
+.dv span:last-child{text-align:right}
+.endtop{background:var(--gr);color:#eef8f2}
+.endtop .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);padding-block:clamp(26px,4vw,52px);align-items:center}
+@media(max-width:860px){.endtop .wrap{grid-template-columns:minmax(0,1fr)}}
+.score{font:700 clamp(3.4rem,9vw,5.4rem)/1 "Space Grotesk",Inter,sans-serif;color:var(--gold)}
+.endtop h2{font-size:clamp(1.8rem,3.6vw,2.5rem);margin:8px 0}
+.endtop p{color:#d3eadc}
+.rbars{display:grid;gap:8px}
+.rb{display:grid;grid-template-columns:6.5em minmax(0,1fr) 3em;gap:10px;align-items:center;font-weight:600}
+.rb .tr{height:16px;border-radius:8px;background:#ffffff26;overflow:hidden;display:flex}
+.rb .tr i{display:block;height:100%}
+.legend2{display:flex;flex-wrap:wrap;gap:14px;font-size:.9rem;color:#d3eadc;margin-top:8px}
+.legend2 i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:700}
+.qs{display:grid;gap:10px;margin:12px 0}
+.q{text-align:left;padding:14px 16px;border-radius:12px;border:2px solid var(--line);background:var(--paper);min-height:52px}
+.q[aria-pressed=true]{border-color:var(--gold);box-shadow:inset 0 0 0 2px var(--gold)}
+textarea{width:100%;min-height:200px;font:1rem/1.5 Inter,sans-serif;padding:12px;border-radius:10px;border:2px solid var(--line);background:var(--paper);color:inherit}
+.cols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(18px,3vw,36px)}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.guide li{margin:5px 0}
+footer{border-top:1px solid var(--line)}
+footer details{padding:18px 0}
+footer summary{font-weight:700;cursor:pointer;min-height:28px}
+footer li{margin:4px 0}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.fb,.panel.res{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div class="wrap">
+  <button class="brand" id="home" aria-label="Float, back to start"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="#ffc72c"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="#082f21" stroke-width="1.5"/><text x="16" y="21" text-anchor="middle" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="14" fill="#082f21">$</text></svg>Float</button>
+  <div class="hud"><span id="hudround"></span><span>Score <b id="hudscore">0</b></span><button id="bigtxt" aria-pressed="false">Large text</button></div>
+</div></header>
+<main id="app"><div class="wrap band"><p>Opening the trading desk…</p></div></main>
+<footer><div class="wrap"><details><summary>Teacher notes: data, model and syllabus links</summary>
+<p>Built for HSC Economics: Topic 2 Australia's Place in the Global Economy in the 2009 syllabus (exchange rates: the determination of the value of the Australian dollar in the foreign exchange market, factors that influence its value, floating, managed and fixed regimes, the trade-weighted index, the effects of appreciation and depreciation, and the role of the Reserve Bank in the foreign exchange market). It also suits the exchange rate content in the Economics 11–12 Syllabus (2025), which Year 12 starts in Term 4, 2027.</p>
+<p><b>Starting figures are real, as at 17 December 2026:</b></p>
+<ul>
+<li>AUD/USD 0.6403 (64.03 US cents) and trade-weighted index 60.3, from the RBA's 4pm exchange rates for 17 December 2026 (down from 0.6445 and 60.5 on 15 December). Other 4pm rates that day: 4.3001 Chinese renminbi, 103.80 Japanese yen and 0.5996 euro per Australian dollar.</li>
+<li>TWI weights from 7 January 2026 (RBA): Chinese renminbi 27.6%, US dollar 13.4%, Japanese yen 9.0%, euro 8.5%, South Korean won 5.6%. The TWI is an index (May 1970 = 100).</li>
+<li>RBA cash rate target 4.85%, held at the December 2026 meeting after five increases during 2026.</li>
+<li>US Federal Reserve target range 4.00–4.25% after a 0.25 percentage point rise on 9 December 2026 (Federal Reserve press release). That cut the gap between the RBA cash rate and the top of the Fed's range from 0.85 to 0.60 percentage points.</li>
+<li>Market reports on 17 December 2026 had the AUD briefly below 64 US cents, its weakest since June 2025, pointing to the narrower rate gap and lower prices for iron ore, coal and gas. Iron ore was back just above US$90 a tonne in early December (CommBank, 3 December 2026).</li>
+<li>Balance on goods and services −$12.9b in the September quarter 2026, about −1.7% of quarterly GDP (ABS Balance of Payments, released December 2026).</li>
+</ul>
+<p><b>Everything from the March quarter 2027 onward is a fictional scenario.</b> The stimulus, rate moves, market panic, commodity slump and peg proposal are invented teaching events, not forecasts.</p>
+<p><b>How the model works.</b> A small, deliberately simplified quarterly model. Each quarter the AUD/USD changes by about 3% for each percentage point change in the gap between Australian and US interest rates, 0.25% for each 1% change in iron ore prices, 0.1% for each point of change in global risk appetite, −0.8% for each 1% rise in the broad US dollar, plus speculative flows and any RBA intervention. The TWI moves with the AUD/USD minus most of the part caused by broad US dollar strength, since the US dollar is only about 13% of the basket. The balance on goods and services responds to iron ore prices and to the TWI with a J-curve: a fall in the dollar worsens it in the first quarter (import prices rise before volumes change) and improves it over the next three. Import prices in A$ rise by about half of any fall in the TWI. Directions and rough sizes are realistic; the numbers are not forecasts.</p>
+<p><b>Scoring.</b> Part 1: ten events, 3 points for the right curve and direction (2 for a secondary shift that's also valid) and 2 for the right outcome (50). Part 2: eight quarters, 4 points for the prediction and 6 for the decision (80). Total 130.</p>
+<p><b>Ideas for class.</b> Run Part 1 on a projector with Large text on and have students sketch each shift before revealing it. Let pairs play Part 2 and justify each decision aloud, then use the debrief questions for a timed paragraph. Turn on Shuffle so groups can't copy each other's order. Scores stay in this browser only.</p>
+</details></div></footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+const neg=s=>s.replace(/^-/,"−");
+const f1=v=>neg((Math.round(v*10)/10).toFixed(1)).replace(/^−0\.0$/,"0.0"),f2=v=>neg((Math.round(v*100)/100).toFixed(2)).replace(/^−0\.00$/,"0.00");
+const fm=v=>Math.round(Math.abs(v)).toLocaleString("en-AU");
+const sp=v=>(v>0?"+":"")+f1(v)+"%";
+const app=$("app");
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------- Part 1: shift the curves ---------- */
+const SH={Dr:["Demand for AUD increases","D shifts right","dl"],Dl:["Demand for AUD decreases","D shifts left","dl"],Sr:["Supply of AUD increases","S shifts right","sl"],Sl:["Supply of AUD decreases","S shifts left","sl"]};
+const ITEMS=[
+{t:"Iron ore prices surge",d:"Chinese steel mills pay much higher prices for Australian iron ore. Miners earn more US dollars and convert them into Australian dollars.",o:{Dr:3},out:"up",show:{dD:45},
+ f:"Higher commodity prices lift Australia's terms of trade. Export earnings converted into AUD raise demand for the dollar, so D shifts right and the AUD appreciates. This is why the AUD is called a commodity currency: it reached a post-float high of about US$1.10 in July 2011, near the peak of the mining boom."},
+{t:"The RBA raises interest rates",d:"The RBA lifts the cash rate while the US Federal Reserve holds steady, widening the gap between Australian and US interest rates.",o:{Dr:3,Sl:2},out:"up",show:{dD:40},
+ f:"A wider interest rate differential makes Australian bonds and deposits more attractive. Foreign investors buy AUD to invest here, so demand shifts right and the dollar appreciates. Australians also keep more savings at home and supply fewer AUD, which pushes the same way, but the inflow of foreign capital is the main channel."},
+{t:"Australians holiday overseas",d:"A record number of Australians fly to Japan and Europe and need yen and euros to spend while they're there.",o:{Sr:3},out:"down",show:{dS:40},
+ f:"Spending overseas is an import of travel services. To get yen and euros, Australians sell Australian dollars, so the supply of AUD shifts right and the dollar depreciates."},
+{t:"The US Fed raises rates",d:"The US Federal Reserve raises its interest rate while the RBA holds. (This really happened on 9 December 2026, when the Fed moved to 4.00–4.25%.)",o:{Dl:3,Sr:2},out:"down",show:{dD:-35},
+ f:"The rate gap in Australia's favour narrows, so Australian assets look less attractive. Foreign investors demand fewer AUD (D shifts left) and some Australians move money into US assets, supplying more AUD. After the Fed's rise the gap to the top of its range fell from 0.85 to 0.60 percentage points, and on 17 December 2026 the AUD dipped below 64 US cents, its weakest since June 2025."},
+{t:"Super funds invest offshore",d:"Australian superannuation funds move billions of dollars of members' savings into US and European shares.",o:{Sr:3},out:"down",show:{dS:40},
+ f:"To buy foreign shares, super funds must sell Australian dollars for foreign currency, so the supply of AUD shifts right and the dollar depreciates. With trillions of dollars in savings, super funds are among the biggest players in the Australian dollar market."},
+{t:"Panic in world markets",d:"A global financial scare sends share markets tumbling. Nervous investors sell riskier assets and rush into US government bonds.",o:{Dl:3,Sr:2},out:"down",show:{dD:-45},
+ f:"The AUD is a 'risk-on' currency: it tends to fall when investors turn fearful, while the US dollar rises as a safe haven. Demand for AUD shifts left. In the global financial crisis the AUD fell from about 98 US cents in July 2008 to near 60 US cents by October 2008."},
+{t:"Speculators bet on a rise",d:"Hedge funds become convinced the AUD will rise next month, so they buy Australian dollars now to profit.",o:{Dr:3},out:"up",show:{dD:35},
+ f:"Speculative buying raises demand for AUD, so the expected rise happens: speculation can be self-fulfilling. Most daily turnover in currency markets is financial rather than trade in goods and services, which is why expectations can move the dollar so quickly and sometimes make it overshoot."},
+{t:"Inflation runs hot",d:"For several years Australia's inflation runs well above its trading partners', and interest rates don't change.",o:{Dl:3,Sr:3},out:"down",show:{dD:-25,dS:25},
+ f:"Higher inflation makes Australian goods dearer relative to foreign goods. Foreigners buy fewer exports (demand for AUD falls) and Australians buy more imports (supply of AUD rises), so both shifts are right and the dollar depreciates over time. In practice high inflation often leads the RBA to raise rates, which pushes the other way, which is why the question holds rates steady."},
+{t:"A foreign takeover",d:"A Japanese company buys a large Australian gas project outright for A$8 billion.",o:{Dr:3},out:"up",show:{dD:40},
+ f:"This is direct investment flowing into Australia. The buyer has to swap yen for Australian dollars to pay, so demand for AUD shifts right and the dollar appreciates."},
+{t:"The RBA steps in",d:"In a disorderly market where the AUD is plunging and buyers have vanished, the RBA sells some of its US dollar reserves and buys Australian dollars.",o:{Dr:3},out:"up",show:{dD:35},
+ f:"Buying AUD with foreign reserves adds to demand for the dollar, so D shifts right and the fall is slowed or reversed. Under the float the RBA intervenes rarely and only to calm disorderly markets, as it did in late 2008, not to hold the dollar at a set level."}];
+
+/* ---------- Part 2: on the desk ---------- */
+const QL=["Dec 2026","Mar 2027","Jun 2027","Sep 2027","Dec 2027","Mar 2028","Jun 2028","Sep 2028","Dec 2028"];
+const QS2=["Dec 26","Mar 27","Jun 27","Sep 27","Dec 27","Mar 28","Jun 28","Sep 28","Dec 28"];
+const PQ="Predict: what happens to the Australian dollar this quarter?";
+const SC=[
+{role:"FX trader",kind:"trader",title:"China's stimulus lifts iron ore",
+ news:"Beijing announces a huge infrastructure and housing package. Over the quarter iron ore jumps from about US$90 to US$108 a tonne and world share markets rally. You run an A$10 million position on a bank's currency desk.",
+ sh:{iron:20,risk:5},
+ pred:[{t:"The AUD appreciates: higher export prices raise demand for Australian dollars",p:4},{t:"The AUD depreciates: miners will send more profits to their foreign shareholders",p:1},{t:"Little change: iron ore is priced in US dollars, so the AUD isn't affected",p:0}],
+ dq:"Decide: what position do you take?",
+ dec:[{t:"Buy Australian dollars (go long AUD)",p:6,side:1},{t:"Stay out of the market until the trend is clear",p:2,side:0},{t:"Sell Australian dollars (go short AUD)",p:0,side:-1}],
+ why:"A 20% jump in iron ore prices lifts Australia's terms of trade. Export earnings converted into AUD raise demand for the dollar, and a brighter global mood ('risk on') adds to it. Larger profits paid to foreign owners of mines do send some money back out, but that effect is much smaller."},
+{role:"Wine exporter",kind:"exporter",title:"Markets expect an RBA rate rise",
+ news:"Inflation is still above the 2–3% target. Markets expect the RBA to lift the cash rate from 4.85% to 5.10% at its next meeting while the US Fed holds. Your Barossa winery is owed US$2 million by American distributors, payable in three months.",
+ sh:{au:0.25,spec:1},
+ pred:[{t:"The AUD appreciates: a wider interest rate gap attracts foreign capital into Australian assets",p:4},{t:"The AUD depreciates: higher rates will slow the economy, so investors leave",p:1},{t:"Little change: interest rates only affect borrowers inside Australia",p:0}],
+ dq:"Decide: how do you manage the US$2 million you're owed?",
+ dec:[{t:"Lock in today's exchange rate with a forward contract (hedge)",p:6,hedge:1,c:"A forward contract fixes the rate you'll convert at in three months, so a rising AUD can't eat into your A$ revenue."},
+  {t:"Wait and convert the US dollars when they arrive",p:0,hedge:0,c:"Unhedged, you carry the exchange rate risk: when the AUD rises, every US dollar you earn converts into fewer Australian dollars."},
+  {t:"Raise your US dollar prices to make up for any rise in the AUD",p:2,hedge:0,c:"Higher US dollar prices only work if buyers accept them. In a competitive wine market that risks losing sales to Chile and France, and it doesn't protect the US$2 million already owed."}],
+ why:"The RBA's rise widened the gap between Australian and US interest rates. Higher returns on Australian bonds and deposits drew in foreign funds, so demand for AUD rose and the dollar appreciated. Speculators buying before the meeting added to the move. For exporters an appreciation is a squeeze: each US dollar earned converts into fewer Australian dollars and Australian wine costs more abroad."},
+{role:"RBA analyst",kind:"rba",title:"Panic in global markets",
+ news:"A US banking scare sends world share markets down 12% in a week. Investors flee to US government bonds and the US dollar rises against almost every currency. On the worst day the AUD drops 4 US cents in an hour, banks stop quoting prices and trading almost dries up. The Governor asks for your advice.",
+ sh:{risk:-25,usd:4,spec:-1.5},
+ pq:"Predict: what happens to AUD/USD and the trade-weighted index (TWI)?",
+ pred:[{t:"AUD/USD falls sharply, but the TWI falls by less, because much of the move is the US dollar rising against everything",p:4},{t:"AUD/USD and the TWI fall by exactly the same amount",p:1},{t:"The AUD rises, because investors see Australia as a safe haven",p:0}],
+ dq:"Decide: what do you advise the Governor?",
+ dec:[{t:"Intervene briefly: sell some foreign reserves to buy AUD and restore orderly trading",p:6,e:{int:1.5},c:"The RBA intervenes rarely, and only when the market stops working properly, as in late 2008. The aim is to let buyers and sellers trade again, not to set the level of the dollar."},
+  {t:"Do nothing: a floating dollar should absorb the shock",p:3,c:"Usually that's right, since the float is a shock absorber. But here the market has stopped functioning, which is exactly when the RBA has stepped in before."},
+  {t:"Fix the AUD at today's level and defend it with reserves",p:0,e:{fix:1},c:"Holding a fixed level against a global stampede could drain the RBA's reserves within weeks and would mean giving up independent monetary policy. Australia moved away from fixed and crawling pegs when it floated the dollar in December 1983."}],
+ why:"In a 'risk-off' panic, investors dump currencies seen as risky, like the AUD, and buy the US dollar as a safe haven, so demand for AUD falls. Because the US dollar rose against nearly all currencies, the AUD fell further against the US dollar than against the basket in the TWI, where the US dollar's weight is only about 13%."},
+{role:"Electronics importer",kind:"importer",title:"The Fed hikes again",
+ news:"US inflation stays stubborn and the Fed lifts its target range to 4.25–4.50% while the RBA holds at 5.10%. Your Sydney electronics chain must pay US$1.5 million to suppliers, invoiced in US dollars, in three months.",
+ sh:{us:0.25,usd:1,spec:-0.5},
+ pred:[{t:"The AUD depreciates: the interest rate gap narrows, so capital flows toward the US",p:4},{t:"The AUD depreciates: Australians will buy more imports",p:1},{t:"The AUD appreciates: higher US rates slow the US economy, so investors buy Australian assets",p:0}],
+ dq:"Decide: how do you manage the US$1.5 million you owe?",
+ dec:[{t:"Hedge: buy US dollars forward at today's rate for the next six months of invoices",p:6,hedge:1,c:"Forward cover fixes your cost in Australian dollars, so a falling AUD can't push up what you pay."},
+  {t:"Wait: the AUD usually bounces back, so buy US dollars when the bills are due",p:0,hedge:0,c:"That's a bet on the exchange rate, not a plan. When the AUD falls, every US dollar of stock costs more."},
+  {t:"Raise shelf prices by 10% straight away, before costs go up",p:2,hedge:0,c:"You may have to pass on higher costs eventually, but a 10% rise now, ahead of the cost increase, invites customers to shop at rivals or online. Hedging buys time."}],
+ why:"When US rates rise and Australian rates don't, the interest rate differential narrows. Australian assets become relatively less attractive, so demand for AUD falls and supply rises. For importers a depreciation raises the A$ cost of goods priced in US dollars, and as businesses pass that on, imported inflation rises."},
+{role:"Treasury economist",kind:"jcurve",title:"What happens to the trade balance?",
+ news:"The AUD has slid from its mid-2027 high (see the chart). Iron ore eases a little, but calmer world markets lift the mood. The Treasurer asks how the lower dollar will affect Australia's trade balance over the next two years.",
+ sh:{iron:-5,risk:10},
+ pq:"Predict: what path will the balance on goods and services follow after a depreciation?",
+ pred:[{t:"It worsens at first, then improves as export and import volumes respond (a J-curve)",p:4},{t:"It improves straight away, because Australian exports become cheaper overnight",p:1},{t:"It worsens and keeps getting worse, because imports cost more",p:0}],
+ dq:"Decide: what do you advise the Treasurer?",
+ dec:[{t:"Let the float work: exports like tourism, education and manufacturing will gain over time, but watch imported inflation",p:6,c:"A lower dollar makes Australian exports cheaper abroad and imports dearer at home. Over time that shifts spending toward Australian-made goods and services, but higher import prices feed into inflation."},
+  {t:"Put a tariff on imports to fix the trade balance quickly",p:0,c:"Tariffs raise costs for consumers and businesses, invite retaliation and cut across Australia's free trade agreements. The depreciation is already doing the adjusting."},
+  {t:"Ask the RBA to raise rates to push the AUD back up",p:1,c:"The RBA is independent and sets the cash rate for its inflation and employment goals, not to target the exchange rate. A higher dollar would also undo the gain in competitiveness."}],
+ why:"In the short run, trade contracts are already signed and volumes barely change, so imports simply cost more in Australian dollars and the trade balance worsens. Over the following year or so, cheaper Australian exports win buyers and dearer imports lose them, so volumes adjust and the balance improves. Plotted over time, the path traces a J."},
+{role:"FX trader",kind:"trader",title:"Speculators get caught out",
+ news:"Hedge funds have piled into the AUD on rumours of another RBA rate rise. Instead, unemployment climbs to 5.2% and the RBA cuts the cash rate from 5.10% to 4.85%, saying inflation is easing back toward the target.",
+ sh:{au:-0.25,spec:-2},
+ pred:[{t:"The AUD falls by more than the rate cut alone would suggest, as speculators rush to sell",p:4},{t:"The AUD falls a little, just enough to match the narrower rate gap",p:2},{t:"The AUD rises: lower rates will boost growth and attract investors",p:0}],
+ dq:"Decide: what position do you take?",
+ dec:[{t:"Sell AUD (go short) before the speculators finish selling",p:6,side:-1},{t:"Stay out of the market",p:2,side:0},{t:"Buy AUD (go long): the rumour might still be right",p:0,side:1}],
+ why:"A surprise cut narrows the interest rate differential, which lowers demand for AUD. The bigger move came from expectations: speculators who had bought AUD expecting a hike all sold at once. This is overshooting. Exchange rates often move further than the fundamentals alone justify, because expectations change much faster than trade flows."},
+{role:"Mining company CFO",kind:"cfo",title:"Commodity prices slump",
+ news:"Steel demand in China slows and iron ore slides 15% in US dollar terms; coal and gas prices fall too. Your iron ore miner sells in US dollars but pays most wages and costs in Australian dollars. The board asks what the slump means.",
+ sh:{iron:-15,risk:-5},
+ pred:[{t:"The AUD depreciates as the terms of trade fall, which softens the hit to miners' A$ revenue",p:4},{t:"The AUD depreciates, which makes the hit to miners even worse",p:1},{t:"The AUD appreciates, because Australia now imports less",p:0}],
+ dq:"Decide: what do you tell the board?",
+ dec:[{t:"The lower AUD is a buffer: A$ revenue falls by less than the US$ price, so keep producing and review costs",p:6,c:"Your revenue is in US dollars but your costs are in Australian dollars, so a falling AUD props up your A$ margin."},
+  {t:"Cut production by a third straight away to protect margins",p:1,c:"A rash cut sheds workers and market share, and the falling AUD has already softened the blow."},
+  {t:"Lobby the government to fix the AUD so its value stops swinging",p:0,c:"A fixed dollar would remove the very buffer that's protecting you: the A$ price of your iron ore would fall by the full 15%."}],
+ why:"Lower commodity prices cut Australia's terms of trade, so demand for AUD falls and the dollar depreciates. That depreciation is a shock absorber: it cushions exporters' A$ income, keeps Australian products competitive and spreads the adjustment across the economy instead of forcing deep cuts to output and jobs."},
+{role:"RBA analyst",kind:"rba",title:"Should Australia peg the dollar?",
+ news:"The US economy slows, the Fed cuts its target range to 4.00–4.25% and the US dollar eases against most currencies. After two bumpy years, a senator proposes pegging the AUD to the US dollar 'to end the rollercoaster'. The Governor asks for a briefing note.",
+ sh:{us:-0.25,usd:-2},
+ pred:[{t:"The AUD appreciates: the rate gap widens in Australia's favour and the US dollar weakens",p:4},{t:"The AUD depreciates: a weaker US economy will buy fewer Australian exports",p:1},{t:"No change: the AUD only responds to Australian news",p:0}],
+ dq:"Decide: what does your briefing note recommend?",
+ dec:[{t:"Keep the free float: it absorbs shocks and lets the RBA set rates for Australia, with intervention only if markets become disorderly",p:6,c:"Since December 1983 the market has set the AUD's value, leaving the RBA free to run monetary policy for domestic goals."},
+  {t:"Adopt a managed band: let the AUD move only within 5% either side of 65 US cents",p:2,c:"A band reduces swings but forces the RBA to use interest rates or reserves to defend it, as in the crawling peg era of 1976–83, and invites speculative attacks near its edges."},
+  {t:"Peg the AUD at 65 US cents",p:0,c:"A peg means following US monetary policy, holding large reserves and letting commodity shocks hit output and jobs instead of the exchange rate."}],
+ why:"With the Fed cutting, Australian assets offer a relatively better return and the US dollar softens broadly, so the AUD rises against the US dollar. Under a float, those swings are the price of an automatic shock absorber and an independent monetary policy."}];
+
+/* ---------- model ---------- */
+function init(){return{q:0,aud:64.03,twi:60.3,au:4.85,us:4.125,iron:90,risk:50,usd:100,tb:-1.70,imp:100,twiH:[],pct:0,twiPct:0,parts:{}}}
+const gap=s=>s.au-(s.us+0.125);
+function step(s0,sh,ef){sh=sh||{};ef=ef||{};const s={...s0,twiH:s0.twiH.slice()};s.q=s0.q+1;
+ s.au=Math.round((s0.au+(sh.au||0))*100)/100;s.us=s0.us+(sh.us||0);
+ s.iron=s0.iron*(1+(sh.iron||0)/100);s.risk=cl(s0.risk+(sh.risk||0),0,100);s.usd=s0.usd*(1+(sh.usd||0)/100);
+ const P={rates:3*(gap(s)-gap(s0)),comm:0.25*(sh.iron||0),risk:0.1*(sh.risk||0),usd:-0.8*(sh.usd||0),spec:sh.spec||0,rba:ef.int||0};
+ if(ef.fix)P.rba=-(P.rates+P.comm+P.risk+P.usd+P.spec);
+ const pct=P.rates+P.comm+P.risk+P.usd+P.spec+P.rba,twiPct=pct-0.65*P.usd;
+ s.aud=s0.aud*(1+pct/100);s.twi=s0.twi*(1+twiPct/100);s.twiH.push(twiPct);
+ const H=s.twiH,n=H.length,lag=k=>H[n-1-k]||0;
+ s.tb=s0.tb+0.04*(sh.iron||0)+0.04*twiPct-0.04*(lag(1)+lag(2)+lag(3));
+ s.imp=s0.imp*(1-0.5*twiPct/100);s.pct=pct;s.twiPct=twiPct;s.parts=P;return s}
+
+/* ---------- state ---------- */
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function fresh(k){k=k||{};return{scr:"intro",big:!!k.big,shuffle:!!k.shuffle,ai:0,aOrder:ITEMS.map((_,i)=>i),aPick:{s:null,o:null},aChk:false,aRes:[],skipA:false,
+ hist:[init()],dec:[],pick:{p:null,r:null},omap:[],qi:0,answer:""}}
+let G=fresh();
+const scoreA=()=>G.aRes.reduce((a,r)=>a+r.ps+r.po,0);
+const scoreB=()=>G.dec.reduce((a,d)=>a+d.pp+d.pr,0);
+const total=()=>scoreA()+scoreB();
+const cur=()=>G.hist[G.hist.length-1];
+const round=()=>G.dec.length;
+
+/* ---------- render ---------- */
+function hud(){$("hudscore").textContent=total();document.documentElement.classList.toggle("big",G.big);$("bigtxt").setAttribute("aria-pressed",G.big);
+ $("hudround").textContent=G.scr==="sort"?`Part 1 · ${Math.min(G.ai+1,10)} of 10`:["brief","result"].includes(G.scr)?`Part 2 · Quarter ${Math.min(round()+(G.scr==="brief"?1:0),8)} of 8`:G.scr==="end"?"Debrief":""}
+function render(){hud();({intro:introView,sort:sortView,mid:midView,brief:gameView,result:gameView,end:endView})[G.scr]()}
+
+function heroArt(){const rows=[["AUD/USD","0.6403","▼ 0.0022"],["TWI","60.3","▼ 0.1"],["AUD/CNY","4.3001",""],["AUD/JPY","103.80",""],["AUD/EUR","0.5996",""]];
+ return`<svg viewBox="0 0 520 380" role="img" aria-label="A currency board showing the RBA's 4pm rates for 17 December 2026: AUD/USD 0.6403, TWI 60.3, 4.3001 renminbi, 103.80 yen and 0.5996 euro per Australian dollar, beside a demand and supply diagram for the AUD">
+ <rect x="0" y="0" width="520" height="380" rx="18" fill="#04201a"/>
+ <text x="26" y="40" fill="#ffc72c" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="17">RBA 4pm rates · 17 Dec 2026</text>
+ ${rows.map((r,i)=>`<g transform="translate(26 ${70+i*44})"><rect width="290" height="36" rx="8" fill="#0c3d2b"/><text x="12" y="24" fill="#d3eadc" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="600">${r[0]}</text><text x="${r[2]?178:278}" y="25" text-anchor="end" fill="#ffffff" font-family="Space Grotesk,Arial,sans-serif" font-size="19" font-weight="700">${r[1]}</text>${r[2]?`<text x="280" y="24" text-anchor="end" fill="#ff8a74" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">${r[2]}</text>`:""}</g>`).join("")}
+ <g transform="translate(336 72)"><rect width="160" height="210" rx="10" fill="#0c3d2b"/>
+ <line x1="22" y1="18" x2="22" y2="180" stroke="#d3eadc" stroke-width="2"/><line x1="22" y1="180" x2="148" y2="180" stroke="#d3eadc" stroke-width="2"/>
+ <line x1="34" y1="40" x2="138" y2="160" stroke="#ffc72c" stroke-width="3"/><line x1="34" y1="160" x2="138" y2="40" stroke="#7fb0ff" stroke-width="3"/>
+ <line x1="18" y1="40" x2="110" y2="160" stroke="#ffc72c" stroke-width="3" stroke-dasharray="5 5" opacity=".55"/>
+ <circle cx="86" cy="100" r="5" fill="#fff"/><circle cx="68" cy="114" r="5" fill="#ff8a74"/>
+ <text x="140" y="172" fill="#ffc72c" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="end">D</text><text x="140" y="38" fill="#7fb0ff" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="end">S</text>
+ <text x="80" y="200" fill="#d3eadc" font-family="Inter,Arial,sans-serif" font-size="12" text-anchor="middle">Quantity of AUD</text></g>
+ <text x="26" y="318" fill="#d3eadc" font-family="Inter,Arial,sans-serif" font-size="15">Fed rate rise on 9 Dec narrowed the rate gap</text>
+ <text x="26" y="344" fill="#d3eadc" font-family="Inter,Arial,sans-serif" font-size="15">from 0.85 to 0.60 percentage points.</text>
+ <text x="494" y="344" text-anchor="end" fill="#ffc72c" font-family="Space Grotesk,Arial,sans-serif" font-size="26" font-weight="700">64.03¢</text></svg>`}
+
+function introView(){
+ app.innerHTML=`<section class="hero"><div class="wrap"><div><h1>Float: trade the Aussie dollar</h1>
+ <p class="lead">Read the news, shift the curves and call the dollar. First you move demand and supply for the AUD on a live diagram, then you play eight quarters as a trader, exporter, importer, RBA analyst and more, starting from today's real exchange rates.</p>
+ <div class="opts2"><button class="tog" id="shuf" aria-pressed="${G.shuffle}"><i></i>Shuffle Part 1</button></div>
+ <div class="actions" style="margin-top:0"><button class="btn" id="startA">Start Part 1</button><button class="btn ghost" id="skipA" style="color:#fff">Skip to Part 2</button></div></div>
+ <div>${heroArt()}</div></div></section>
+ <section class="now"><div class="wrap"><h2>Where the dollar stands now</h2><p class="small" style="margin:0">Real figures as at 17 December 2026. Part 2 starts here.</p>
+ <div class="figs">
+ <div class="fig"><b>64.03¢</b><span>AUD/USD</span><small>RBA 4pm rate, 17 Dec; weakest since June 2025 on market reports</small></div>
+ <div class="fig"><b>60.3</b><span>Trade-weighted index</span><small>RBA, 17 Dec (May 1970 = 100)</small></div>
+ <div class="fig"><b>4.85%</b><span>RBA cash rate</span><small>Held in December after five rises in 2026</small></div>
+ <div class="fig"><b>4.00–4.25%</b><span>US Fed target range</span><small>Raised 0.25 points on 9 Dec</small></div>
+ <div class="fig"><b>27.6%</b><span>China's weight in the TWI</span><small>US dollar 13.4%, yen 9.0%, euro 8.5%</small></div>
+ </div></div></section>
+ <section class="band"><div class="wrap how">
+ <div><h3>Part 1: Shift the curves</h3><p style="margin:0">Ten events hit the foreign exchange market. Pick which curve shifts and which way, then say whether the AUD appreciates or depreciates. The diagram moves to show you.</p></div>
+ <div><h3>Part 2: On the desk</h3><p style="margin:0">Eight quarters of fictional news, from March 2027 to December 2028. Predict the dollar's move, then make the call your role demands. Charts track the AUD, the TWI and the trade balance.</p></div>
+ <div><h3>Debrief</h3><p style="margin:0">See who gained and lost along the way, then plan an HSC extended response using your own game as evidence. Worth 130 points in all.</p></div>
+ </div></section>`;
+ $("startA").onclick=startA;
+ $("skipA").onclick=()=>{const k={big:G.big,shuffle:G.shuffle};G=fresh(k);G.skipA=true;G.ai=10;G.scr="brief";render();scrollTo(0,0)};
+ $("shuf").onclick=()=>{G.shuffle=!G.shuffle;render()}}
+
+function startA(){const k={big:G.big,shuffle:G.shuffle};G=fresh(k);if(G.shuffle)G.aOrder=shuf(G.aOrder);G.scr="sort";render();scrollTo(0,0)}
+
+/* ---------- demand and supply diagram ---------- */
+const K=190/260;
+function dsSVG(o){const dD=o.dD||0,dS=o.dS||0,t=o.t==null?1:o.t,a=dD*t,b=dS*t,shift=(dD||dS)&&t>0;
+ const X=(d,s)=>220+(d+s)/2,Y=(d,s)=>50+K*(130+(s-d)/2);
+ const x0=X(0,0),y0=Y(0,0),x1=X(a,b),y1=Y(a,b),up=y1<y0-0.5,dn=y1>y0+0.5,col=up?"var(--up)":dn?"var(--down)":"var(--soft)";
+ const ln=(x1,y1,x2,y2,c,dash,w)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w||3.5}" stroke-linecap="round"${dash?' stroke-dasharray="7 7" opacity=".55"':""}/>`;
+ let s=`<line x1="60" y1="20" x2="60" y2="270" stroke="var(--ink)" stroke-width="2"/><line x1="60" y1="270" x2="400" y2="270" stroke="var(--ink)" stroke-width="2"/>
+ <text x="66" y="16">Price of AUD (US cents)</text><text x="398" y="292" text-anchor="end">Quantity of AUD traded</text>`;
+ const dLine=d=>[90+d,50,350+d,240],sLine=d=>[90+d,240,350+d,50];
+ if(dD&&t>0)s+=ln(...dLine(0),"var(--dc)",1);if(dS&&t>0)s+=ln(...sLine(0),"var(--sc)",1);
+ s+=ln(...dLine(a),"var(--dc)")+ln(...sLine(b),"var(--sc)");
+ s+=`<text class="lab" x="${352+a}" y="${258}" style="fill:var(--dc)">${dD&&t>0?"D₁":"D"}</text><text class="lab" x="${352+b}" y="${46}" style="fill:var(--sc)">${dS&&t>0?"S₁":"S"}</text>`;
+ if(Math.abs(a)>=20)s+=`<text class="lab" x="352" y="258" style="fill:var(--dc);opacity:.6">D</text>`;
+ if(Math.abs(b)>=20)s+=`<text class="lab" x="352" y="46" style="fill:var(--sc);opacity:.6">S</text>`;
+ s+=`<line x1="60" y1="${y0}" x2="${x0}" y2="${y0}" stroke="var(--soft)" stroke-dasharray="4 4"/><line x1="${x0}" y1="${y0}" x2="${x0}" y2="270" stroke="var(--soft)" stroke-dasharray="4 4"/>`;
+ s+=`<text x="54" y="${y0+(shift&&up?14:shift&&dn?-6:4)}" text-anchor="end">${o.p0!=null?f1(o.p0)+"¢":"e₀"}</text><circle cx="${x0}" cy="${y0}" r="6" fill="var(--ink)"/>`;
+ if(shift&&(up||dn)){s+=`<line x1="60" y1="${y1}" x2="${x1}" y2="${y1}" stroke="${col}" stroke-dasharray="4 4"/><line x1="${x1}" y1="${y1}" x2="${x1}" y2="270" stroke="${col}" stroke-dasharray="4 4"/>
+  <text x="54" y="${y1+(up?-2:12)}" text-anchor="end" style="fill:${col};font-weight:700">${o.p1!=null?f1(o.p1)+"¢":"e₁"}</text><circle cx="${x1}" cy="${y1}" r="6.5" fill="${col}"/>
+  ${t>=1?`<path d="M70 ${y0} L70 ${y1+(up?6:-6)}" stroke="${col}" stroke-width="3"/><path d="M64 ${y1+(up?8:-8)} L70 ${y1} L76 ${y1+(up?8:-8)}" fill="none" stroke="${col}" stroke-width="3"/>
+  <text x="${x1+12}" y="${y1+(up?-10:22)}" style="fill:${col};font-weight:700">${up?"AUD appreciates":"AUD depreciates"}</text>`:""}`}
+ return`<svg viewBox="0 0 420 300" role="img" aria-label="${esc(o.aria||"Demand and supply for the Australian dollar")}">${s}</svg>`}
+let anim=0;
+function animDS(id,o){const el=$(id);if(!el)return;cancelAnimationFrame(anim);if(RM){el.innerHTML=dsSVG({...o,t:1});return}
+ const t0=performance.now(),dur=900;const f=n=>{const t=cl((n-t0)/dur,0,1),e=1-(1-t)**3;el.innerHTML=dsSVG({...o,t:e});if(t<1)anim=requestAnimationFrame(f)};el.innerHTML=dsSVG({...o,t:0});anim=requestAnimationFrame(f)}
+
+/* ---------- Part 1 view ---------- */
+function sortView(){const k=G.ai;if(k>=10){G.scr="mid";return render()}
+ const it=ITEMS[G.aOrder[k]],chk=G.aChk,pk=G.aPick,res=chk?G.aRes[k]:null;
+ const track=`<ol class="track" aria-label="Events">${ITEMS.map((_,j)=>{const r=G.aRes[j];return`<li class="${j===k&&!chk?"on":r?(r.ps+r.po===5?"done":r.ps+r.po>=3?"part":"miss"):""}">${j+1}</li>`}).join("")}</ol>`;
+ const cls=(key,ok)=>!chk?"":ok?"best":(pk.s===key?"wrong":"");
+ const sBtns=Object.keys(SH).map(key=>{const v=it.o[key]||0,c=!chk?"":v===3?"best":v===2?"part":pk.s===key?"wrong":"";return`<button class="wy ${c}" data-s="${key}" aria-pressed="${pk.s===key}" ${chk?"disabled":""}><b class="${SH[key][2]}">${SH[key][0]}</b><br><span class="small">${SH[key][1]}</span></button>`}).join("");
+ const oBtns=[["up","The AUD appreciates"],["down","The AUD depreciates"]].map(([key,l])=>`<button class="wy ${cls(key,chk&&it.out===key)}" data-o="${key}" aria-pressed="${pk.o===key}" ${chk?"disabled":""}><b>${l}</b></button>`).join("");
+ let fb="";
+ if(chk){const tot=res.ps+res.po,ok=tot===5,best=Object.keys(it.o).filter(x=>it.o[x]===3).map(x=>SH[x][0].toLowerCase()+" ("+SH[x][1]+")");
+  fb=`<div class="fb ${ok?"":tot>=3?"mid":"bad"}"><p><b>${ok?"Spot on.":tot>=3?"Partly right.":"Not this time."}</b> ${res.ps===3?"Right curve and direction.":res.ps===2?"That shift is also true, but it isn't the main one.":"The main shift is "+best.join(", or ")+"."} ${res.po===2?"Right outcome.":"The AUD "+(it.out==="up"?"appreciates":"depreciates")+"."}</p><p>${esc(it.f)}</p></div>
+  <div class="pts"><span>Curve +${res.ps}</span><span>Outcome +${res.po}</span></div>`}
+ app.innerHTML=`<div class="wrap">${track}<div class="game" style="padding-top:18px">
+ <div><div class="panel news"><span class="kick">Event ${k+1} of 10</span><h2>${esc(it.t)}</h2><p style="margin:0">${esc(it.d)}</p></div>
+ <div class="panel"><h3 style="margin-top:0">1. Which curve shifts, and which way?</h3><div class="shifts">${sBtns}</div>
+ <h3>2. What happens to the value of the AUD?</h3><div class="shifts">${oBtns}</div>${fb}
+ <div class="actions">${chk?`<button class="btn" id="next">${k<9?"Next event":"Finish Part 1"}</button>`:`<button class="btn" id="chk" ${pk.s&&pk.o?"":"disabled"}>Check</button><span class="small">${pk.s&&pk.o?"":"Pick a shift and an outcome."}</span>`}</div></div></div>
+ <div><div class="diag"><h3>The market for Australian dollars</h3><p>${chk?"The main shift for this event":"Demand for AUD (D) comes from foreigners buying Australian exports and assets; supply (S) comes from Australians buying imports and foreign assets."}</p><div id="ds">${dsSVG({aria:"Demand and supply for the Australian dollar at equilibrium"})}</div>
+ <div class="key"><span><i style="background:var(--dc)"></i>Demand for AUD</span><span><i style="background:var(--sc)"></i>Supply of AUD</span></div></div>
+ ${G.aRes.length?`<div class="panel" style="margin-top:16px"><h3 style="margin:0 0 6px">Part 1 so far</h3><p style="margin:0">${scoreA()} of ${G.aRes.length*5} points from ${G.aRes.length} event${G.aRes.length>1?"s":""}.</p></div>`:""}</div></div></div>`;
+ if(chk)animDS("ds",{...it.show,aria:`The diagram shows the shift for this event: the AUD ${it.out==="up"?"appreciates":"depreciates"}`});
+ app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{G.aPick.s=b.dataset.s;render()});
+ app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{G.aPick.o=b.dataset.o;render()});
+ if(!chk)$("chk").onclick=()=>{G.aRes.push({ps:it.o[pk.s]||0,po:pk.o===it.out?2:0,s:pk.s,o:pk.o});G.aChk=true;render()};
+ else $("next").onclick=()=>{G.ai++;G.aChk=false;G.aPick={s:null,o:null};render();scrollTo(0,0)}}
+
+function midView(){const a=scoreA(),s=G.hist[0];
+ app.innerHTML=`<section class="endtop"><div class="wrap"><div><div class="score">${a}<span style="font-size:.4em;color:#d3eadc"> / 50</span></div><h2>${a>=45?"You can read the market":a>=35?"Solid on the diagram":a>=25?"Getting the hang of the curves":"Worth another look at the diagram"}</h2>
+ <p>${a>=45?"You matched almost every event to the right shift.":"Remember: demand for AUD comes from foreigners buying Australian exports and assets; supply comes from Australians buying imports and foreign assets."}</p></div>
+ <div><p style="font-size:1.15rem;margin-top:0">Now take a seat on the desk. Each quarter brings fictional news and a new role: trader, exporter, importer, RBA analyst, Treasury economist or mining CFO. Predict the dollar's move (4 points), then make your call (6 points).</p>
+ <p>You start from the real position on 17 December 2026: AUD at ${f2(s.aud)} US cents, TWI ${f1(s.twi)}, cash rate ${f2(s.au)}% against a Fed range of 4.00–4.25%.</p>
+ <div class="actions"><button class="btn" id="go2">Start Part 2</button></div></div></div></section>`;
+ $("go2").onclick=()=>{G.scr="brief";render();scrollTo(0,0)}}
+
+/* ---------- Part 2 ---------- */
+const fedR=s=>`${f2(s.us-0.125)}–${f2(s.us+0.125)}%`;
+const mood=r=>r>=60?"Confident":r>=40?"Neutral":"Fearful";
+function dl(v,p,goodUp,unit,dp){const d=v-p;if(Math.abs(d)<(dp===0?0.5:dp===2?0.005:0.05))return`<span class="d flat">steady</span>`;const c=goodUp==null?(d>0?"upc":"dnc"):((goodUp?d>0:d<0)?"upc":"dnc");return`<span class="d ${c}">${d>0?"▲":"▼"} ${dp===2?f2(Math.abs(d)):dp===0?Math.round(Math.abs(d)):f1(Math.abs(d))}${unit}</span>`}
+function tiles(s,p){const d=(a,b,g,u,dp)=>p?dl(a,b,g,u,dp):"";
+ return`<div class="tiles">
+ <div class="tile"><span>AUD/USD</span><b>${f2(s.aud)}¢</b>${d(s.aud,p&&p.aud,null,"¢",2)}<small>US cents per A$</small></div>
+ <div class="tile"><span>Trade-weighted index</span><b>${f1(s.twi)}</b>${d(s.twi,p&&p.twi,null,"",1)}<small>Against a basket</small></div>
+ <div class="tile"><span>Rate gap</span><b>${f2(gap(s))}</b>${d(gap(s),p&&gap(p),null," pts",2)}<small>Cash rate ${f2(s.au)}%, Fed ${fedR(s)}</small></div>
+ <div class="tile"><span>Iron ore</span><b>US$${Math.round(s.iron)}</b>${d(s.iron,p&&p.iron,null,"",0)}<small>A tonne</small></div>
+ <div class="tile"><span>Global mood</span><b>${mood(s.risk)}</b><small>Risk appetite ${Math.round(s.risk)}/100</small></div>
+ <div class="tile"><span>Import prices</span><b>${f1(s.imp)}</b>${d(s.imp,p&&p.imp,false,"",1)}<small>In A$, Dec 2026 = 100</small></div></div>`}
+
+const CH=[{id:"cA",t:"The Aussie dollar",n:"AUD/USD and the TWI, indexed so December 2026 = 100",type:"aud"},
+ {id:"cG",t:"Interest rate gap",n:"RBA cash rate minus the top of the Fed's range, percentage points",type:"gap"},
+ {id:"cI",t:"Iron ore",n:"US dollars a tonne",type:"iron"},
+ {id:"cT",t:"Balance on goods and services",n:"% of GDP",type:"tb"}];
+const KEYS={aud:[["AUD/USD","var(--dc)"],["TWI","var(--gr2)"]]};
+function chartShells(){return CH.map(c=>`<div class="ch"><h3>${c.t}</h3><p>${c.n}</p><svg id="${c.id}" role="img" aria-label="${c.t} chart"></svg>${KEYS[c.type]?`<div class="key">${KEYS[c.type].map(x=>`<span><i style="background:${x[1]}"></i>${x[0]}</span>`).join("")}</div>`:""}</div>`).join("")}
+let chRO=null;
+function drawCharts(){if(chRO)chRO.disconnect();chRO=new ResizeObserver(()=>CH.forEach(drawOne));CH.forEach(c=>{const el=$(c.id);if(el){chRO.observe(el);drawOne(c)}})}
+function axis(W,H,L,R,T,B,lo,hi,stp,X,Y,lab){let o="";for(let v=Math.ceil(lo/stp-1e-9)*stp;v<=hi+1e-9;v+=stp)o+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"${Math.abs(v)<1e-9?' stroke-width="2"':""}/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${lab(v)}</text>`;
+ [0,2,4,6,8].forEach(k=>o+=`<text x="${X(k)}" y="${H-6}" text-anchor="middle">${QS2[k]}</text>`);return o}
+function line(pts,col,txt,W,dy){if(!pts.length)return"";let o=`<path d="${pts.map((p,j)=>(j?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join("")}" fill="none" stroke="${col}" stroke-width="3" stroke-linejoin="round"/>`;const l=pts[pts.length-1];o+=`<circle cx="${l[0]}" cy="${l[1]}" r="4" fill="${col}"/>`;
+ if(txt)o+=`<text class="lab" x="${Math.min(l[0]+7,W-4)}" y="${l[1]+4+(dy||0)}" ${l[0]+50>W?'text-anchor="end"':""} style="fill:${col}">${txt}</text>`;return o}
+function drawOne(c){const svg=$(c.id);if(!svg)return;const W=svg.clientWidth||320,H=170,L=38,R=62,T=14,B=24,hs=G.hist;const X=k=>L+(W-L-R)*k/8;let o="";
+ const sc=(vs,step,pad)=>{let lo=Math.floor(Math.min(...vs)/step)*step-pad,hi=Math.ceil(Math.max(...vs)/step)*step+pad;if(hi-lo<step*2)hi=lo+step*2;return[lo,hi]};
+ const mk=(vals,lo,hi)=>{const Y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));return[Y,vals.map((v,k)=>[X(k),Y(v)])]};
+ if(c.type==="aud"){const a=hs.map(s=>s.aud/hs[0].aud*100),t=hs.map(s=>s.twi/hs[0].twi*100),[lo,hi]=sc([...a,...t,100],5,0);const[Y,pa]=mk(a,lo,hi),pt=mk(t,lo,hi)[1];
+  const la=pa[pa.length-1][1],lt=pt[pt.length-1][1],sep=Math.abs(la-lt)<14?(la<=lt?[-7,7]:[7,-7]):[0,0];
+  o=axis(W,H,L,R,T,B,lo,hi,5,X,Y,v=>v)+line(pt,"var(--gr2)",f1(hs[hs.length-1].twi),W,sep[1])+line(pa,"var(--dc)",f1(hs[hs.length-1].aud)+"¢",W,sep[0])}
+ if(c.type==="gap"){const v=hs.map(gap),[lo,hi]=sc([...v,0],0.25,0.25);const[Y,p]=mk(v,lo,hi);o=axis(W,H,L,R,T,B,lo,hi,0.25,X,Y,x=>f2(x))+line(p,"var(--sc)",f2(v[v.length-1]),W)}
+ if(c.type==="iron"){const v=hs.map(s=>s.iron),[lo,hi]=sc(v,10,10);const[Y,p]=mk(v,lo,hi);o=axis(W,H,L,R,T,B,lo,hi,10,X,Y,x=>x)+line(p,"var(--dc)","$"+Math.round(v[v.length-1]),W)}
+ if(c.type==="tb"){const v=hs.map(s=>s.tb),[lo,hi]=sc([...v,0],0.5,0.5);const[Y,p]=mk(v,lo,hi);o=axis(W,H,L,R,T,B,lo,hi,0.5,X,Y,x=>f1(x))+line(p,"var(--gr2)",f1(v[v.length-1])+"%",W)}
+ svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=o}
+
+function gameView(){const r=round(),res=G.scr==="result",s=cur(),p=res?G.hist[G.hist.length-2]:null;
+ if(!res&&r>=8){G.scr="end";return render()}
+ const track=`<ol class="track" aria-label="Quarters">${SC.map((x,j)=>{const d=G.dec[j];return`<li class="${d?(d.pp+d.pr>=8?"done":d.pp+d.pr>=4?"part":"miss"):(!res&&j===r)?"on":""}">${QS2[j+1]}</li>`}).join("")}</ol>`;
+ let left;
+ if(!res){const sc=SC[r];if(!G.omap[r])G.omap[r]={p:shuf(sc.pred.map((_,i)=>i)),r:shuf(sc.dec.map((_,i)=>i))};const om=G.omap[r],ok=G.pick.p!==null&&G.pick.r!==null;
+  left=`<div class="panel news"><span class="kick">${QL[r+1]} quarter · scenario <span class="role">You: ${esc(sc.role)}</span></span><h2>${esc(sc.title)}</h2><p style="margin:0">${esc(sc.news)}</p></div>
+  <div class="panel"><h3 style="margin-top:0">1. ${esc(sc.pq||PQ)}</h3><div class="why">${om.p.map(i=>`<button class="wy" data-p="${i}" aria-pressed="${G.pick.p===i}">${esc(sc.pred[i].t)}</button>`).join("")}</div>
+  <h3>2. ${esc(sc.dq)}</h3><div class="why">${om.r.map(i=>`<button class="wy" data-r="${i}" aria-pressed="${G.pick.r===i}">${esc(sc.dec[i].t)}</button>`).join("")}</div>
+  <div class="actions"><button class="btn" id="go" ${ok?"":"disabled"}>Run the quarter</button><span class="small">${ok?"":"Make a prediction and a decision."}</span></div></div>`}
+ else left=resultPanel(G.dec[r-1]);
+ app.innerHTML=`<div class="wrap">${track}
+ <p class="small" style="margin:12px 0 0">${res?`Figures for the ${QL[r]} quarter, after the news and your decision`:`Latest figures, ${QL[r]} quarter${r===0?" (real, 17 December 2026)":""}`}</p>
+ ${tiles(s,p)}
+ <div class="game"><div>${left}</div><div class="charts" id="charts">${chartShells()}</div></div></div>`;
+ drawCharts();
+ if(!res){app.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{G.pick.p=+b.dataset.p;render()});app.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{G.pick.r=+b.dataset.r;render()});$("go").onclick=runQ}
+ else{const d=G.dec[r-1];animDS("ds2",dsOpts(d));if($("jc"))drawJ();
+  $("next").onclick=()=>{if(round()>=8)G.scr="end";else{G.scr="brief";G.pick={p:null,r:null}}render();scrollTo(0,0)}}}
+
+function runQ(){const r=round(),sc=SC[r],s=cur(),rp=sc.dec[G.pick.r],pp=sc.pred[G.pick.p];
+ const n=step(s,sc.sh,rp.e),nr=step(s,sc.sh,{});G.hist.push(n);
+ G.dec.push({k:r,pi:G.pick.p,ri:G.pick.r,pp:pp.p,pr:rp.p,noRBA:rp.e?nr.aud:null});G.scr="result";render();scrollTo(0,0)}
+
+function dsOpts(d){const s=G.hist[d.k+1],p=G.hist[d.k];const dD=cl(s.pct*9,-80,80);return{dD,p0:p.aud,p1:s.aud,aria:`Demand for AUD shifts ${dD>0?"right":"left"}; the AUD moves from ${f2(p.aud)} to ${f2(s.aud)} US cents`}}
+
+function wlRows(tw){if(Math.abs(tw)<0.5)return`<p style="margin:6px 0 0">The TWI barely moved (${sp(tw)}), so the effects on trade, prices and debt are small this quarter.</p>`;
+ const up=tw>0,G_=up?1:-1,R=[["Exporters",up?"Each US$ earned converts into fewer A$, and Australian goods cost more abroad":"Each US$ earned converts into more A$, and Australian goods are cheaper abroad",-G_],
+ ["Importers and shoppers",up?"Imported goods and inputs cost fewer A$":"Imported goods and inputs cost more A$",G_],
+ ["Tourism and education",up?"Australia becomes a dearer place to visit or study":"Australia becomes a cheaper place to visit or study",-G_],
+ ["Australians travelling",up?"Overseas holidays get cheaper":"Overseas holidays get dearer",G_],
+ ["Inflation",up?"Cheaper imports ease inflation":"Dearer imports add to inflation",G_],
+ ["Trade balance",up?"Better at first as imports cost less, then worse as volumes respond":"Worse at first as imports cost more, then better as volumes respond (J-curve)",-G_],
+ ["Foreign-currency debt",up?"Interest and repayments on unhedged foreign-currency debt cost fewer A$":"Interest and repayments on unhedged foreign-currency debt cost more A$",G_]];
+ return`<div class="wl">${R.map(x=>`<div><span class="ar ${x[2]>0?"upc":"dnc"}" aria-label="${x[2]>0?"gains":"loses"}">${x[2]>0?"▲":"▼"}</span><b>${x[0]}</b><span>${x[1]}</span></div>`).join("")}</div>`}
+
+function conseq(d){const sc=SC[d.k],s=G.hist[d.k+1],p=G.hist[d.k],o=sc.dec[d.ri];
+ if(sc.kind==="trader"){const pnl=o.side*10e6*(s.aud-p.aud)/100;return o.side===0?`<p>You stayed flat, so your book neither gained nor lost. A long position would have ${s.aud>p.aud?"made":"lost"} about US$${fm(10e6*(s.aud-p.aud)/100)}.</p>`:`<p>Your A$10 million ${o.side>0?"long":"short"} position ${pnl>=0?"made":"lost"} about <b>US$${fm(pnl)}</b> as the AUD moved from ${f2(p.aud)} to ${f2(s.aud)} US cents.</p>`}
+ if(sc.kind==="exporter"||sc.kind==="importer"){const amt=sc.kind==="exporter"?2e6:1.5e6,h=amt/(p.aud/100),u=amt/(s.aud/100),diff=Math.abs(h-u);
+  return sc.kind==="exporter"?`<p>At the old rate the US$2 million was worth A$${fm(h)}; at the new rate it's worth A$${fm(u)}. ${o.hedge?`Your hedge locked in the higher amount, A$${fm(diff)} more than waiting.`:`Not hedging cost you about A$${fm(diff)}.`}</p>`
+  :`<p>At the old rate the US$1.5 million cost A$${fm(h)}; at the new rate it costs A$${fm(u)}. ${o.hedge?`Your forward cover saved about A$${fm(diff)}.`:`Not hedging cost you about A$${fm(diff)} extra.`}</p>`}
+ if(sc.kind==="cfo"){const a=(0.85*p.aud/s.aud-1)*100;return`<p>Iron ore fell 15% in US dollars, but because the AUD fell from ${f2(p.aud)} to ${f2(s.aud)} US cents, its price in Australian dollars fell only about <b>${f1(Math.abs(a))}%</b>.</p>`}
+ if(d.noRBA!=null)return`<p>Without ${o.e.fix?"the peg":"intervention"} the AUD would have fallen to about ${f2(d.noRBA)} US cents; it finished at ${f2(s.aud)}.${o.e.fix?" Holding it there used up a large slice of the RBA's reserves in one quarter, so in this game the peg is dropped and the dollar floats again from next quarter.":""}</p>`;
+ return""}
+
+function resultPanel(d){const sc=SC[d.k],s=G.hist[d.k+1],p=G.hist[d.k],pp=sc.pred[d.pi],rp=sc.dec[d.ri];
+ const bestP=sc.pred.reduce((a,x)=>x.p>a.p?x:a),bestR=sc.dec.reduce((a,x)=>x.p>a.p?x:a);
+ const mv=Math.abs(s.pct)<0.1?`The AUD held at ${f2(s.aud)} US cents`:`The AUD ${s.pct>0?"appreciated":"depreciated"} from ${f2(p.aud)} to ${f2(s.aud)} US cents (${sp(s.pct)})`;
+ const P=s.parts,dv=[["Interest rate gap",P.rates],["Commodity prices",P.comm],["Global mood",P.risk],["US dollar",P.usd],["Speculators",P.spec],["RBA",P.rba]].filter(x=>Math.abs(x[1])>=0.05);
+ const mx=Math.max(3,...dv.map(x=>Math.abs(x[1])));
+ return`<div class="panel res"><span class="kick">${QL[d.k+1]} quarter · result <span class="role">${esc(sc.role)}</span></span><h2>${esc(mv)}</h2>
+ <p style="margin:0">The TWI moved ${sp(s.twiPct)} to ${f1(s.twi)}.</p>
+ <div class="drv" aria-label="What moved the dollar">${dv.map(x=>`<div class="dv"><span>${x[0]}</span><span class="tr"><i style="${x[1]>=0?`left:50%;width:${Math.abs(x[1])/mx*50}%;background:var(--up)`:`right:50%;width:${Math.abs(x[1])/mx*50}%;background:var(--down)`}"></i></span><span class="${x[1]>=0?"upc":"dnc"}">${sp(x[1])}</span></div>`).join("")}</div>
+ <div class="fb ${d.pp===4?"":d.pp>=2?"mid":"bad"}"><p><b>Your prediction (+${d.pp}):</b> ${esc(pp.t)}.</p>${d.pp<4?`<p><b>Best answer:</b> ${esc(bestP.t)}.</p>`:""}<p>${esc(sc.why)}</p></div>
+ <div class="diag" style="margin-top:14px"><h3>${sc.kind==="jcurve"?"This quarter in the market for AUD":"What happened in the market for AUD"}</h3><div id="ds2"></div></div>
+ ${sc.kind==="jcurve"?`<div class="diag" style="margin-top:14px"><h3>The J-curve</h3><p>Illustrative path of the trade balance after a 10% depreciation</p><svg id="jc" role="img" aria-label="A J-shaped curve: the trade balance dips for two quarters after a depreciation, then rises above its starting level" style="height:190px"></svg></div>`:""}
+ <div class="fb ${d.pr===6?"":d.pr>=2?"mid":"bad"}"><p><b>Your decision (+${d.pr}):</b> ${esc(rp.t)}.</p>${rp.c?`<p>${esc(rp.c)}</p>`:""}${conseq(d)}${d.pr<6?`<p><b>Best call:</b> ${esc(bestR.t)}.</p>`:""}</div>
+ <h3>Who gains, who loses from this move</h3>${wlRows(s.twiPct)}
+ <div class="actions"><button class="btn" id="next">${d.k<7?"Next quarter":"See your debrief"}</button><span class="small">Quarter score ${d.pp+d.pr}/10</span></div></div>`}
+
+function drawJ(){const svg=$("jc");if(!svg)return;const W=svg.clientWidth||320,H=190,L=38,R=16,T=14,B=28,v=[0,-0.45,-0.55,-0.3,0.05,0.35,0.55,0.65,0.7],lo=-0.8,hi=0.9;
+ const X=k=>L+(W-L-R)*k/8,Y=x=>T+(H-T-B)*(1-(x-lo)/(hi-lo));let o=`<line x1="${L}" x2="${W-R}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--ink)" stroke-width="1.5" opacity=".6"/><text x="${L-6}" y="${Y(0)+4}" text-anchor="end">0</text>`;
+ o+=`<path d="${v.map((y,k)=>(k?"L":"M")+X(k).toFixed(1)+" "+Y(y).toFixed(1)).join("")}" fill="none" stroke="var(--gr2)" stroke-width="3.5" stroke-linejoin="round"/>`;
+ o+=`<text x="${X(0)}" y="${H-8}">Depreciation</text><text x="${W-R}" y="${H-8}" text-anchor="end">Two years later</text>`;
+ o+=`<text x="${X(2)}" y="${Y(-0.55)+18}" text-anchor="middle" style="fill:var(--down);font-weight:700">Import bill jumps</text><text x="${X(7)}" y="${Y(0.65)-10}" text-anchor="end" style="fill:var(--up);font-weight:700">Volumes adjust</text>`;
+ svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=o}
+
+/* ---------- end ---------- */
+const QS=[
+ {q:"Analyse the factors that influence the value of the Australian dollar.",m:"20 marks"},
+ {q:"Assess the impact of a depreciation of the Australian dollar on the Australian economy.",m:"20 marks"},
+ {q:"Discuss the advantages and disadvantages of a floating exchange rate for Australia, with reference to the role of the Reserve Bank of Australia.",m:"20 marks"},
+ {q:"Using a demand and supply diagram, explain how a rise in Australia's terms of trade affects the value of the Australian dollar.",m:"6 marks"},
+ {q:"Distinguish between the AUD/USD exchange rate and the trade-weighted index.",m:"4 marks"}];
+function rank(t){return t>=115?["Chief currency strategist","You read the forces on the dollar and handled every role like a professional."]:t>=95?["Sharp on the Aussie","You understood most of the cause and effect, with a few costly calls."]:t>=75?["Learning the market","You have the basics, but some links between the news and the dollar caught you out."]:["Back to the diagram","Revisit demand and supply for the AUD, and who gains and loses when it moves."]}
+function endView(){const t=total(),[title,sub]=rank(t),s=cur(),s0=G.hist[0];
+ const pp=G.dec.reduce((x,d)=>x+d.pp,0),pr=G.dec.reduce((x,d)=>x+d.pr,0),ch=(s.aud/s0.aud-1)*100,ct=(s.twi/s0.twi-1)*100;
+ app.innerHTML=`<section class="endtop"><div class="wrap"><div><div class="score">${t}<span style="font-size:.4em;color:#d3eadc"> / ${G.skipA?80:130}</span></div><h2>${title}</h2><p>${sub}</p>
+ <p>Part 1 ${G.skipA?"skipped":scoreA()+"/50"}. Predictions ${pp}/32, decisions ${pr}/48. Over two years the AUD went from ${f2(s0.aud)} to <b>${f2(s.aud)} US cents</b> (${sp(ch)}) and the TWI from ${f1(s0.twi)} to <b>${f1(s.twi)}</b> (${sp(ct)}).</p>
+ <div class="actions"><button class="btn" id="again">Play again</button><button class="btn ghost" id="again2" style="color:#fff">Replay Part 2 only</button></div></div>
+ <div><div class="rbars">${G.dec.map((d,k)=>`<div class="rb"><span>${QS2[k+1]}</span><span class="tr" title="Prediction ${d.pp}, decision ${d.pr}"><i style="width:${d.pp*10}%;background:#ffc72c"></i><i style="width:${d.pr*10}%;background:#5fe0a4"></i></span><span>${d.pp+d.pr}</span></div>`).join("")}</div>
+ <div class="legend2"><span><i style="background:#ffc72c"></i>Prediction</span><span><i style="background:#5fe0a4"></i>Decision</span></div></div></div></section>
+ <section class="band"><div class="wrap"><div class="charts" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));display:grid" id="charts">${chartShells()}</div>
+ <h2 class="sec" style="margin-top:30px">Your quarters, one by one</h2>
+ <div class="scroll"><table class="stack"><thead><tr><th>Quarter</th><th>Role</th><th>News</th><th>Your call</th><th>Points</th><th>AUD after</th></tr></thead><tbody>
+ ${G.dec.map((d,k)=>{const n=G.hist[k+1];return`<tr><td>${QL[k+1]}</td><td>${esc(SC[d.k].role)}</td><td>${esc(SC[d.k].title)}</td><td>${esc(SC[d.k].dec[d.ri].t)}</td><td>${d.pp+d.pr}/10</td><td>${f2(n.aud)}¢ (${sp(n.pct)}), TWI ${f1(n.twi)}</td></tr>`}).join("")}
+ </tbody></table></div>
+ <div class="cols" style="margin-top:34px"><div><h2 class="sec">Debrief: write like it's the HSC</h2>
+ <p>Pick a question and plan or write your response. Use your own game as one piece of evidence, alongside the real December 2026 figures.</p>
+ <div class="qs" role="group" aria-label="Questions">${QS.map((x,k)=>`<button class="q" data-q="${k}" aria-pressed="${G.qi===k}"><b>${esc(x.q)}</b> <span class="small">(${x.m})</span></button>`).join("")}</div>
+ <label for="ans" class="small">Your plan or response</label><textarea id="ans" placeholder="Start with a clear judgement, then support it with the demand and supply diagram, cause and effect, current statistics and your game decisions.">${esc(G.answer)}</textarea>
+ <div class="actions"><button class="btn ghost" id="copy">Copy my response and game log</button><span class="small" id="copied" aria-live="polite"></span></div></div>
+ <div><h3 style="font-size:1.3rem;margin-bottom:8px">What markers look for</h3><ul class="guide">
+ <li>A clear judgement that answers the verb (analyse, assess, discuss, explain or distinguish) and is sustained throughout.</li>
+ <li>A correctly labelled diagram: price of AUD in foreign currency on the vertical axis, quantity of AUD on the horizontal, with the right curve shifting and the new equilibrium marked.</li>
+ <li>Sources of demand (exports, inflows of foreign investment, speculation, RBA buying) and supply (imports, Australian investment abroad, speculation, RBA selling).</li>
+ <li>Factors: interest rate differentials, the terms of trade and commodity prices, capital flows, global risk sentiment, relative inflation, the US dollar, expectations and speculation.</li>
+ <li>Effects of a change in the dollar on exporters, importers, tourism and education, inflation, the current account (including the J-curve) and the cost of servicing foreign-currency debt.</li>
+ <li>Regimes and the RBA: why Australia floated in December 1983, the float as a shock absorber, and intervention only to calm disorderly markets.</li>
+ <li>Current statistics: AUD 64.03 US cents and TWI 60.3 (RBA, 17 December 2026); cash rate 4.85% against a Fed range of 4.00–4.25%; China 27.6% of the TWI.</li>
+ <li>Your own game evidence: a quarter where the news, or your decision, changed the outcome.</li></ul></div></div>
+ </div></section>`;
+ drawCharts();
+ $("again").onclick=()=>startA();
+ $("again2").onclick=()=>{const k={big:G.big,shuffle:G.shuffle},ares=G.aRes,ord=G.aOrder,sk=G.skipA;G=fresh(k);G.aRes=ares;G.aOrder=ord;G.ai=10;G.skipA=sk;G.scr="brief";render();scrollTo(0,0)};
+ app.querySelectorAll(".q").forEach(b=>b.onclick=()=>{G.qi=+b.dataset.q;app.querySelectorAll(".q").forEach(x=>x.setAttribute("aria-pressed",x===b))});
+ $("ans").addEventListener("input",e=>{G.answer=e.target.value});
+ $("copy").onclick=async()=>{const log=G.dec.map((d,k)=>{const n=G.hist[k+1];return`${QL[k+1]} quarter (${SC[d.k].role}): ${SC[d.k].title}. Prediction: ${SC[d.k].pred[d.pi].t} (${d.pp}/4). Decision: ${SC[d.k].dec[d.ri].t} (${d.pr}/6). After: AUD ${f2(n.aud)} US cents, TWI ${f1(n.twi)}.`}).join("\n");
+  const txt=`Float score: ${t}/${G.skipA?80:130} (${title})\n\nQuestion: ${QS[G.qi].q}\n\n${G.answer}\n\nGame log\n${log}`;
+  try{await navigator.clipboard.writeText(txt);$("copied").textContent="Copied."}catch(e){$("copied").textContent="Copying isn't allowed here. Select the text box and copy it instead."}};
+}
+
+/* ---------- boot ---------- */
+$("home").onclick=()=>{const k={big:G.big,shuffle:G.shuffle};G=fresh(k);render();scrollTo(0,0)};
+$("bigtxt").onclick=()=>{G.big=!G.big;render()};
+window.__fx={step,init,SC,ITEMS};
+function start(d){G=d&&d.scr&&d.hist?d:fresh();render();window.claude?.hot?.snapshot?.(()=>G)}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

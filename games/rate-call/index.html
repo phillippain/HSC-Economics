@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rate call</title>
+<meta name="claude:search" content="A classroom economics game for HSC Economics where students sit on the Reserve Bank's Monetary Policy Board and set the cash rate at eight quarterly meetings, starting from Australia's real December 2026 settings. Each decision moves inflation, unemployment, growth and the Australian dollar through a simplified model with realistic lags and shocks, with instant feedback, live charts, a score and an HSC-style extended response debrief. Bright ultramarine and coral boardroom style; a central bank simulator or monetary policy game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f7fb,#0d1130);--ink:light-dark(#141834,#eceefb);--soft:light-dark(#4d5378,#b4b9dc);
+--blue:light-dark(#2236a8,#1b2a86);--blue2:light-dark(#3048c9,#3a52d6);--deep:light-dark(#18267a,#121c63);
+--coral:#ff5c39;--teal:light-dark(#0b7f7c,#4fd1c5);--paper:light-dark(#ffffff,#161b45);--line:light-dark(#dde0ee,#2c3266);
+--ok:light-dark(#0b7a55,#58d6a2);--okbg:light-dark(#e2f5ec,#12352a);--bad:light-dark(#b42318,#ff8f7a);--badbg:light-dark(#fde8e4,#3d1a1a);--mid:light-dark(#8a5a00,#f2c66d);--midbg:light-dark(#fbf0d4,#3a2f12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html.big{font-size:125%}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800}
+button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+.btn{min-height:48px;padding:10px 22px;border-radius:10px;border:0;background:var(--coral);color:#1d0a04;font-weight:800;font-size:1.05rem}
+.btn:hover{filter:brightness(1.05)}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.small{font-size:.92rem;color:var(--soft)}
+header{background:var(--deep);color:#eef0ff}
+header .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding-block:10px}
+.brand{display:flex;gap:10px;align-items:center;font-weight:800;font-size:1.25rem;background:none;border:0;padding:4px 0;color:#eef0ff}
+.brand svg{width:30px;height:30px}
+.hud{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.hud b{font-size:1.2rem;color:var(--coral)}
+.hud button{min-height:44px;background:transparent;border:1.5px solid #eef0ff66;border-radius:8px;padding:6px 12px;color:#eef0ff}
+/* intro */
+.hero{background:var(--blue);color:#f2f3ff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,60px)}
+.hero h1{font-size:clamp(2.4rem,5.4vw,3.4rem)}
+.hero p{font-size:1.15rem;max-width:34em;color:#dfe3ff}
+.hero .lead{margin:14px 0 18px}
+.hero svg{width:100%;height:auto}
+.opts2{display:flex;flex-wrap:wrap;gap:10px 18px;margin:0 0 20px}
+.tog{display:flex;gap:8px;align-items:center;min-height:44px;background:#ffffff1a;border:1.5px solid #ffffff40;border-radius:10px;padding:6px 12px;color:#fff;font-weight:600}
+.tog[aria-pressed=true]{background:#fff;color:var(--deep)}
+.tog i{width:18px;height:18px;border-radius:5px;border:2px solid currentColor;display:inline-grid;place-items:center;font-style:normal;font-size:.8rem}
+.tog[aria-pressed=true] i::after{content:"✓"}
+.now{background:var(--paper);border-bottom:1px solid var(--line)}
+.now .wrap{padding-block:clamp(22px,3.5vw,40px)}
+.now h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:6px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:18px 0 10px}
+.fig{border-top:4px solid var(--blue2);padding-top:8px}
+.fig b{display:block;font-size:clamp(1.8rem,3.4vw,2.4rem);line-height:1.1}
+.fig span{display:block;font-weight:600}
+.fig small{color:var(--soft)}
+.band{padding-block:clamp(24px,4vw,48px)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.how div{border-top:3px solid var(--coral);padding-top:10px}
+.how h3{font-size:1.2rem;margin-bottom:4px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+/* game */
+.track{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0;padding:0;list-style:none}
+.track li{padding:5px 11px;border-radius:999px;background:light-dark(#e6e8f3,#1f2558);color:var(--soft);font-weight:600;font-size:.9rem}
+.track li.on{background:var(--blue2);color:#fff}
+.track li.done{background:light-dark(#d5f0e6,#173a30);color:var(--ok)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.tile{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.tile span{display:block;font-weight:600;color:var(--soft);font-size:.92rem}
+.tile b{font-size:clamp(1.6rem,3vw,2rem);line-height:1.15}
+.tile small{display:block;color:var(--soft);font-size:.88rem}
+.tile .d{font-weight:700;font-size:.95rem;margin-left:6px}
+.up{color:var(--bad)}.dn{color:var(--ok)}.flat{color:var(--soft)}
+.tile.good{border-color:var(--ok);box-shadow:inset 0 -4px 0 var(--ok)}
+.tile.warn{border-color:var(--mid);box-shadow:inset 0 -4px 0 var(--mid)}
+.tile.badt{border-color:var(--bad);box-shadow:inset 0 -4px 0 var(--bad)}
+.game{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(16px,3vw,30px);padding-block:8px 48px;align-items:start}
+@media(max-width:940px){.game{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.5vw,26px)}
+.panel+.panel{margin-top:16px}
+.news{border-left:6px solid var(--coral)}
+.kick{display:inline-block;font-weight:700;color:var(--coral);margin-bottom:4px}
+.panel h2{font-size:clamp(1.5rem,2.8vw,2rem);margin-bottom:10px}
+.panel h3{font-size:1.25rem;margin:18px 0 10px}
+.moves{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+@media(max-width:520px){.moves{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mv{min-height:64px;border-radius:10px;border:2px solid var(--line);background:transparent;padding:6px 4px;font-weight:800;font-size:1.05rem;line-height:1.15}
+.mv small{display:block;font-weight:600;color:var(--soft);font-size:.85rem}
+.mv:hover{border-color:var(--blue2)}
+.mv[aria-pressed=true]{background:var(--blue2);border-color:var(--blue2);color:#fff}
+.mv[aria-pressed=true] small{color:#dfe3ff}
+.why{display:grid;gap:8px}
+.wy{text-align:left;min-height:50px;padding:10px 14px;border-radius:10px;border:2px solid var(--line);background:transparent}
+.wy:hover:not(:disabled){border-color:var(--blue2)}
+.wy[aria-pressed=true]{border-color:var(--blue2);box-shadow:inset 0 0 0 1px var(--blue2)}
+.wy:disabled{cursor:default}
+.wy.best{border-color:var(--ok);background:var(--okbg)}
+.wy.part{border-color:var(--mid);background:var(--midbg)}
+.wy.wrong{border-color:var(--bad);background:var(--badbg)}
+.staff{margin-top:16px;border:1px dashed var(--line);border-radius:12px;padding:12px 14px}
+.staff p{margin:.2em 0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+.fb{margin-top:14px;border-radius:12px;padding:12px 16px;border-left:6px solid var(--ok);background:var(--okbg)}
+.fb.mid{border-color:var(--mid);background:var(--midbg)}
+.fb.bad{border-color:var(--bad);background:var(--badbg)}
+.fb.info{border-color:var(--blue2);background:light-dark(#e9ecfb,#1c2354)}
+.fb p{margin:.35em 0}
+.pts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.pts span{padding:6px 12px;border-radius:999px;background:light-dark(#eceefa,#20265a);font-weight:700}
+details.mech{margin-top:16px;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+details.mech summary{cursor:pointer;font-weight:700;min-height:28px}
+.chain{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;padding:0;list-style:none}
+.chain li{background:light-dark(#eceefa,#20265a);border-radius:8px;padding:5px 10px;font-weight:600;font-size:.95rem}
+.chain li+li::before{content:"→";margin-right:6px;color:var(--coral)}
+.charts{display:grid;gap:14px}
+.ch{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px 6px}
+.ch h3{font-size:1.05rem;margin:0 0 2px}
+.ch p{margin:0;font-size:.88rem;color:var(--soft)}
+.ch svg{display:block;width:100%;height:170px}
+.ch svg text{font:12px Archivo,sans-serif;fill:var(--soft)}
+.ch svg .lab{font-weight:700;font-size:13px}
+.key{display:flex;flex-wrap:wrap;gap:12px;font-size:.88rem;color:var(--soft);margin-top:2px}
+.key i{display:inline-block;width:14px;height:4px;border-radius:2px;vertical-align:middle;margin-right:5px}
+/* end */
+.endtop{background:var(--blue);color:#f2f3ff}
+.endtop .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);padding-block:clamp(26px,4vw,52px);align-items:center}
+@media(max-width:860px){.endtop .wrap{grid-template-columns:minmax(0,1fr)}}
+.score{font:800 clamp(3.4rem,9vw,5.4rem)/1 Archivo,sans-serif;color:var(--coral)}
+.endtop h2{font-size:clamp(1.8rem,3.6vw,2.5rem);margin:8px 0}
+.endtop p{color:#dfe3ff}
+.rbars{display:grid;gap:8px}
+.rb{display:grid;grid-template-columns:5.2em minmax(0,1fr) 3em;gap:10px;align-items:center;font-weight:600}
+.rb .tr{height:16px;border-radius:8px;background:#ffffff26;overflow:hidden;display:flex}
+.rb .tr i{display:block;height:100%}
+.legend2{display:flex;flex-wrap:wrap;gap:14px;font-size:.9rem;color:#dfe3ff;margin-top:8px}
+.legend2 i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:700}
+.qs{display:grid;gap:10px;margin:12px 0}
+.q{text-align:left;padding:14px 16px;border-radius:12px;border:2px solid var(--line);background:var(--paper);min-height:52px}
+.q[aria-pressed=true]{border-color:var(--coral);box-shadow:inset 0 0 0 2px var(--coral)}
+textarea{width:100%;min-height:200px;font:1rem/1.5 Archivo,sans-serif;padding:12px;border-radius:10px;border:2px solid var(--line);background:var(--paper);color:inherit}
+.cols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(18px,3vw,36px)}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.guide li{margin:5px 0}
+footer{border-top:1px solid var(--line)}
+footer details{padding:18px 0}
+footer summary{font-weight:700;cursor:pointer;min-height:28px}
+footer li{margin:4px 0}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.fb,.panel.res{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div class="wrap">
+  <button class="brand" id="home" aria-label="Rate call, back to start"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="12" fill="none" stroke="#ff5c39" stroke-width="3" stroke-dasharray="56 80" transform="rotate(150 16 18)"/><path d="M16 18l7-6" stroke="#eef0ff" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="18" r="2.6" fill="#eef0ff"/></svg>Rate call</button>
+  <div class="hud"><span id="hudround"></span><span>Score <b id="hudscore">0</b></span><button id="bigtxt" aria-pressed="false">Large text</button></div>
+</div></header>
+<main id="app"><div class="wrap band"><p>Loading the board papers…</p></div></main>
+<footer><div class="wrap"><details><summary>Teacher notes: data, model and syllabus links</summary>
+<p>Built for HSC Economics: Topic 4 Economic Policies and Management in the 2009 syllabus (monetary policy, the inflation target, the transmission mechanism, lags, policy mix and external shocks). It also suits the Economic management of the Australian economy focus area in the Economics 11–12 Syllabus (2025), which Year 12 starts in Term 4, 2027.</p>
+<p><b>Starting settings are real, as at 17 December 2026:</b></p>
+<ul>
+<li>Cash rate target 4.85%, held on 8 December 2026 after a rise from 4.60% on 3 November, the fifth increase of 2026 (RBA Monetary Policy Board statements).</li>
+<li>CPI inflation 4.9% and trimmed mean 3.8% over the year to October 2026 (ABS monthly CPI, released 25 November 2026). Fuel was up 32.5% and electricity 25.2% over the year, the latter mainly because Commonwealth rebates ended.</li>
+<li>Unemployment rate 4.8% in November 2026, seasonally adjusted (ABS Labour Force, released 17 December 2026).</li>
+<li>Real GDP up 1.9% over the year to the September quarter 2026 (ABS National Accounts, released 2 December 2026). Wage Price Index up 3.5% over the year to September 2026.</li>
+<li>AUD about 64.4 US cents on 15 December 2026, its lowest in more than a year (market reports), with the US Federal Reserve's target at 4.00–4.25%.</li>
+</ul>
+<p><b>Everything from the February 2027 meeting onward is a fictional scenario.</b> The budget, wage decision, iron ore slump, ceasefire, floods, housing rebound and global downturn are invented teaching shocks, not forecasts.</p>
+<p><b>How the model works.</b> It is a small, deliberately simplified model of the economy, solved one quarter at a time. The cash rate is compared with expected inflation plus a neutral real rate of 1%, and that gap slows or speeds up spending with a lag spread over about a year. Spending drives the output gap, the output gap moves unemployment (Okun's law, with full employment taken as about 4.5%), and both feed underlying inflation along with inflation expectations (a Phillips curve). The AUD responds at once to the gap between Australian and US rates and to the terms of trade, and a lower dollar lifts import prices and net exports. Headline CPI is underlying inflation plus volatile fuel, food and energy effects that fade over time. Directions and rough sizes are realistic; the exact numbers are not forecasts.</p>
+<p><b>Scoring.</b> Each meeting earns up to 10 points for underlying (trimmed mean) inflation inside 2–3%, up to 10 for unemployment between 4.25% and 4.75%, and up to 5 for the reason the student picks. Underlying inflation is scored, not headline, so students who correctly look through a supply shock aren't punished for it. Total 200.</p>
+<p><b>Ideas for class.</b> Play in pairs and make each pair defend their move aloud before announcing it. On a projector, turn on Large text and have the class vote. Turn staff forecasts off for a harder game, or turn on random shocks so groups can't copy each other. Scores stay in this browser only.</p>
+</details></div></footer>
+<script>
+{
+/* ---------- data ---------- */
+const DATES=["Dec 2026","May 2027","Aug 2027","Nov 2027","Feb 2028","May 2028","Aug 2028","Nov 2028","Feb 2029"];
+const SHORT=["Dec 26","May 27","Aug 27","Nov 27","Feb 28","May 28","Aug 28","Nov 28","Feb 29"];
+const MEET=["February 2027","May 2027","August 2027","November 2027","February 2028","May 2028","August 2028","November 2028"];
+const P={rstar:1.0,ustar:4.5,pot:2.1};
+const MOVES=[-0.5,-0.25,0,0.25,0.5];
+const EV={
+open:{title:"Your first meeting",news:"Inflation is 4.9% and underlying (trimmed mean) inflation is 3.8%, both well above the 2–3% target. Fuel prices are still high after the Middle East conflict, unemployment has edged up to 4.8%, and the 2026 rate rises are still working through the economy.",eff:{},
+ reasons:[
+ {t:"Inflation is well above target and expectations are at risk, so policy needs to stay restrictive",p:5,f:"Exactly the Board's December 2026 reasoning. With underlying inflation at 3.8% and expectations creeping up, the priority is getting inflation back to target before it becomes entrenched."},
+ {t:"Unemployment is rising, so rates should come down quickly to protect jobs",p:2,f:"Full employment matters, since the RBA has a dual mandate. But at 4.8% unemployment is only a little above full employment, while inflation is far above target. Cutting now would trade a small jobs gain for a bigger inflation problem."},
+ {t:"Higher fuel prices are a supply shock, so the RBA should ignore all of this inflation",p:0,f:"The RBA can look through the first-round effect of a fuel price spike, but here trimmed mean inflation, which strips out the biggest price swings, is still 3.8%. Inflation is broad-based, not just fuel."},
+ {t:"The AUD is weak, so rates must rise to defend the dollar",p:0,f:"Australia has a floating exchange rate and the RBA doesn't target it. A lower dollar matters only through its effect on inflation and activity."}],
+ c:{cut:"Premature. Underlying inflation of 3.8% is well above the band and expectations have risen, so an early cut risks the RBA's credibility.",hold:"This matches what the real Board did in December 2026. Policy is already restrictive after five rises in 2026, and much of their effect hasn't arrived yet because of lags.",hike:"Defensible if you fear rising expectations, but the 2026 rises are still working through. Extra tightening now raises the risk of pushing unemployment up further than needed."}},
+budget:{title:"Federal Budget adds stimulus",news:"The Treasurer's Budget extends energy bill relief and adds cost-of-living payments worth about 0.5% of GDP. Treasury says the rebates will lower measured electricity prices this year.",eff:{f:0.35,h:-0.45},
+ reasons:[
+ {t:"The Budget adds to demand, so rates may need to stay higher for longer; the rebates lower headline CPI but not underlying inflation",p:5,f:"Spot on. This is the policy mix at work: expansionary fiscal policy pushes against restrictive monetary policy, and the rebate only shifts who pays the power bill. The RBA looks at trimmed mean to see past it."},
+ {t:"The RBA should hike straight away to fully offset the stimulus",p:2,f:"The direction is right, since the Budget adds demand, but trying to cancel it fully and immediately ignores lags and risks overshooting on unemployment."},
+ {t:"Headline inflation will fall because of the rebates, so the RBA can cut",p:0,f:"The fall is a measurement effect, not a slowing in price pressure. When rebates end, measured prices jump back, which is exactly what pushed electricity up 25% in 2026."},
+ {t:"Fiscal and monetary policy are separate, so the Budget doesn't matter for rates",p:0,f:"The two arms are run by different bodies but act on the same aggregate demand. The RBA always factors the Budget into its forecasts."}],
+ c:{cut:"Risky: with a stimulus Budget and a rate cut, both arms of policy are now pushing demand up while underlying inflation is above target.",hold:"Sound. Holding keeps conditions restrictive while the stimulus adds to demand, and you've seen past the rebate's effect on headline CPI.",hike:"Shows the policy mix in action: tighter monetary policy offsets looser fiscal policy. The cost is that mortgage holders carry the burden of the government's spending."}},
+wage:{title:"Award wages rise 4.5%",news:"The Fair Work Commission's Annual Wage Review lifts award wages by 4.5%, above the inflation target. Business groups warn of price rises because productivity growth is still weak.",eff:{core:0.12,pe:0.1,d:0.05},
+ reasons:[
+ {t:"Wages rising faster than productivity lift unit labour costs, risking a wage–price spiral if expectations shift",p:5,f:"Right. What matters is wages relative to productivity. A 4.5% rise with weak productivity growth raises firms' costs per unit of output, and they pass some of it on."},
+ {t:"Higher wages always cause inflation, so the RBA must hike hard",p:2,f:"Partly. Wage rises matched by productivity gains aren't inflationary, and one decision on award wages covers only part of the workforce. A measured response fits better than a hard one."},
+ {t:"Higher wages will lower unemployment, so the RBA can cut",p:0,f:"Higher wages lift workers' spending a little, but they don't create jobs on their own, and they add to cost pressure. This doesn't support a cut."},
+ {t:"Wages don't affect inflation; only interest rates do",p:0,f:"Labour is firms' biggest cost, so wage growth is one of the main drivers of services inflation. The RBA watches the Wage Price Index closely."}],
+ c:{cut:"Cutting into a cost shock while underlying inflation is above target risks letting wage and price rises feed each other.",hold:"Reasonable. Holding keeps pressure on demand while you watch whether the wage rise feeds into expectations.",hike:"A pre-emptive hike guards against a wage–price spiral, but it adds to the squeeze on households already facing high rates."}},
+iron:{title:"Iron ore prices slump",news:"Iron ore prices fall about 25% as Chinese steel output slows. Australia's terms of trade drop, mining profits fall and the AUD slides.",eff:{tot:-12,w:-0.2},
+ reasons:[
+ {t:"Lower terms of trade cut national income and demand, but the falling AUD cushions exporters and acts as a shock absorber",p:5,f:"Exactly. A floating dollar falls with commodity prices, which makes other exports and tourism more competitive and softens the hit to jobs."},
+ {t:"A lower dollar raises import prices, so inflation will surge and rates must rise",p:2,f:"Import prices do rise, but the effect is modest and spread out, while weaker national income lowers demand. On balance this shock is contractionary."},
+ {t:"The RBA should hike to stop the dollar falling",p:0,f:"The RBA doesn't target the exchange rate. Fighting the fall would add a second blow to an economy already losing income."},
+ {t:"Mining is a small part of the economy, so this can be ignored",p:0,f:"Mining is a large share of exports and company profits, so a terms of trade fall hits tax revenue, investment and incomes across the economy."}],
+ c:{cut:"Reasonable if underlying inflation is close to target: easing adds to the cushion the lower dollar provides.",hold:"Sensible. The lower dollar is doing some of the easing for you, so you can wait to see how far income and spending fall.",hike:"Works against you: the economy is losing income, and a hike adds a second contractionary force."}},
+oil:{title:"Ceasefire sends oil lower",news:"A ceasefire in the Middle East holds and shipping routes reopen. Brent crude falls from about US$85 to US$65 a barrel within weeks.",eff:{h:-0.9,core:-0.08,pe:-0.15,d:0.15},
+ reasons:[
+ {t:"A favourable supply shock lowers inflation and lifts real incomes, giving room to ease gradually",p:5,f:"Right. Cheaper fuel shifts aggregate supply to the right: prices fall while output and jobs hold up, so there's no trade-off to manage."},
+ {t:"Fuel prices are volatile, so look through them and focus on underlying inflation and expectations",p:2,f:"A good habit, but this shock also lowers business costs and expectations, which do feed into underlying inflation over time."},
+ {t:"Lower oil prices could cause deflation, so cut sharply",p:0,f:"A one-off fall in fuel prices lowers the price level, but it doesn't start a deflationary spiral, especially with underlying inflation still positive."},
+ {t:"Cheaper petrol boosts spending, so the RBA should hike",p:0,f:"Spending gets a small lift, but the much bigger effect is lower prices. Hiking would push the economy below its potential."}],
+ c:{cut:"Good timing if underlying inflation is near the band: falling fuel costs give you room to ease.",hold:"Fine, especially if underlying inflation is still above 3%. You let lower fuel prices pull inflation down before acting.",hike:"Hard to justify: a favourable supply shock is already lowering inflation."}},
+flood:{title:"Floods hit food and freight",news:"Severe flooding across Queensland and northern NSW wipes out crops and cuts rail freight. Fruit, vegetable and building costs jump, and economists expect a one-off rise in food prices.",eff:{h:0.7,core:0.08,d:-0.12,pe:0.05},
+ reasons:[
+ {t:"It's a temporary supply shock: look through the first-round price rise and watch for second-round effects",p:5,f:"This is the textbook response. Rates can't grow bananas. The risk to manage is that higher prices feed into wages and expectations."},
+ {t:"Inflation is rising, so hike to bring it straight back down",p:2,f:"Inflation is rising, but from lost supply, not excess demand. A hike would deepen the fall in output to fight a price rise that will reverse anyway."},
+ {t:"Output is falling, so cut aggressively",p:0,f:"Cutting sharply into a supply shock adds demand while supply is short, which risks turning a one-off price rise into lasting inflation."},
+ {t:"Lower demand will bring food prices back down",p:0,f:"Food prices rose because supply fell. Squeezing demand enough to offset that would cost many jobs."}],
+ c:{cut:"A small cut is defensible only if underlying inflation is already in the band; otherwise it risks second-round effects.",hold:"The classic response to a supply shock: look through the first-round price rise and keep watching expectations.",hike:"You're fighting a supply shock with a demand tool, which deepens the fall in output for little gain."}},
+house:{title:"Housing market rebounds",news:"Home prices jump 3% in a quarter as buyers return and first home buyer schemes expand. Credit growth hits its fastest pace in two years.",eff:{d:0.3,pe:0.05},
+ reasons:[
+ {t:"Rising home prices and credit boost spending through the wealth effect, adding to demand",p:5,f:"Correct. Higher home values make owners feel wealthier and more willing to borrow and spend, and more building lifts activity."},
+ {t:"The RBA targets house prices, so it must hike",p:2,f:"House prices aren't a target, but they matter through spending and financial stability. A response is about inflation, not the house price itself."},
+ {t:"House prices don't affect the wider economy",p:0,f:"Housing is households' biggest asset and the main use of credit, so it's one of the strongest channels of the transmission mechanism."},
+ {t:"Higher house prices lower inflation",p:0,f:"Housing booms usually add to inflation through construction costs, rents and stronger spending."}],
+ c:{cut:"Cutting into a credit boom adds fuel to demand and to household debt.",hold:"Reasonable: keep conditions steady and see whether the boom spills into broader spending.",hike:"A hike cools credit growth and signals concern, at some cost to jobs."}},
+global:{title:"Global downturn",news:"A US recession spreads to Europe and Asia. World trade falls, the US Federal Reserve cuts rates sharply, and share markets slump.",eff:{w:-0.6,tot:-6,ius:-0.75,aud:-1.5,pe:-0.05},
+ reasons:[
+ {t:"Falling world demand lowers both growth and inflation, so easing supports jobs without a trade-off",p:5,f:"Exactly. A demand shock moves inflation and unemployment in the same direction, so the RBA can ease to protect jobs while inflation pressure fades."},
+ {t:"Wait for the government to respond with fiscal policy first",p:2,f:"Fiscal policy can target help where it's needed, but monetary policy can move at the next meeting, and its lags mean waiting costs time."},
+ {t:"Australia is insulated from global downturns",p:0,f:"Exports are about a quarter of GDP, and commodity prices, confidence and financial markets all transmit global shocks to Australia."},
+ {t:"Falling share prices don't matter to the RBA",p:0,f:"Share prices affect household wealth, business confidence and the cost of raising funds, so they matter through demand."}],
+ c:{cut:"The textbook response to a global demand shock: easing cushions the fall in jobs while inflation pressure eases.",hold:"Holding is defensible if underlying inflation is still above target, but you risk falling behind as unemployment rises.",hike:"Raising rates into a global recession deepens the downturn and the rise in unemployment."}},
+quiet:{title:"Your final meeting",news:"No new shock this quarter. This is your last meeting, and your decision will play out after you hand over, so set policy for where the economy is heading.",eff:{},
+ reasons:[
+ {t:"Set policy for where inflation and unemployment will be in a year or two, because of lags",p:5,f:"Right. Monetary policy works with long and variable lags, so the Board sets the rate for the outlook, not for today's data."},
+ {t:"Keep rates unchanged so the RBA looks consistent",p:2,f:"Predictability helps, but consistency means following the framework, not freezing the rate. Sometimes staying credible means moving."},
+ {t:"React to the latest inflation figure, since that's the best guide",p:0,f:"One figure is noisy, and it reflects decisions made a year or more ago. The outlook is the better guide."},
+ {t:"Make a big move so the decision has an impact before handing over",p:0,f:"Policy isn't about leaving a mark. Large moves without a clear reason add volatility and can unsettle expectations."}],
+ c:null}
+};
+const MIDDLE=["budget","wage","iron","oil","flood","global"];
+const POOL=["budget","wage","iron","oil","flood","house","global"];
+
+/* ---------- model ---------- */
+function init(){return{i:4.85,ius:4.1,core:3.8,h:1.1,u:4.8,y:-0.2,g:1.9,yH:[0.2,0.1,0,-0.1],aud:64.4,audH:[66,65.8,65.2,64.4],pe:3.0,tot:100,gapH:[0.3,0.45,0.65,0.85],f:0,w:0,d:0}}
+function step(s0,newI,e){
+ const s=JSON.parse(JSON.stringify(s0));e=e||{};const di=newI-s.i;s.i=newI;
+ s.tot+=e.tot||0;s.ius+=e.ius||0;s.f=s.f*0.6+(e.f||0);s.w=s.w*0.6+(e.w||0);s.d=s.d*0.6+(e.d||0);
+ const tgt=64.4+2.5*((s.i-s.ius)-0.75)+0.3*(s.tot-100)+(e.aud||0);
+ const a0=s.aud;s.aud=s.aud+0.7*(tgt-s.aud);const dA=(s.aud-a0)/a0*100;
+ const coreP=s.core;
+ s.pe=0.65*s.pe+0.2*coreP+0.15*2.5-(coreP>3?0.5*di:0)+(e.pe||0);
+ s.gapH.push(s.i-s.pe-P.rstar);s.gapH.shift();
+ const g=s.gapH,L=0.1*g[3]+0.25*g[2]+0.35*g[1]+0.3*g[0];
+ const a4=s.audH[0],nx=-0.01*((s.aud-a4)/a4*100);
+ const yP=s.y;s.y=0.75*s.y-0.4*L+s.f+s.w+s.d+nx;
+ s.yH.push(s.y);const y4=s.yH.shift();s.audH.push(s.aud);s.audH.shift();
+ s.u=0.6*s.u+0.4*(P.ustar-0.6*s.y);
+ s.core=coreP+0.18*(s.pe-coreP)+0.15*yP+0.02*(-dA)+(e.core||0);
+ s.h=0.7*s.h+0.05*(-dA)+(e.h||0);
+ s.g=P.pot+(s.y-y4);return s}
+const head=s=>s.core+s.h;
+function ptsInf(c){const d=c<2?2-c:c>3?c-3:0;return Math.max(0,Math.round((10-7*d)*10)/10)}
+function ptsU(u){const d=u<4.25?4.25-u:u>4.75?u-4.75:0;return Math.max(0,Math.round((10-10*d)*10)/10)}
+const f1=x=>(Math.round(x*10)/10).toFixed(1),f2=x=>x.toFixed(2);
+
+/* ---------- state ---------- */
+let G;
+function fresh(keep){const k=keep||{};return{scr:"intro",random:!!k.random,staff:k.staff!==false,big:!!k.big,order:[],hist:[init()],dec:[],pick:{m:null,r:null},rmap:[],answer:"",qi:0}}
+
+const $=id=>document.getElementById(id);
+const app=$("app");
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function startGame(){const k={random:G.random,staff:G.staff,big:G.big};G=fresh(k);G.scr="brief";
+ const mid=G.random?shuffle(POOL).slice(0,6):MIDDLE;G.order=["open",...mid,"quiet"];
+ G.rmap=G.order.map(()=>shuffle([0,1,2,3]));render();scrollTo(0,0)}
+const round=()=>G.dec.length; // meetings completed
+const cur=()=>G.hist[G.hist.length-1];
+const total=()=>Math.round(G.dec.reduce((a,d)=>a+d.pi+d.pu+d.pr,0));
+
+/* ---------- views ---------- */
+function hud(){$("hudround").textContent=G.scr==="intro"?"":G.scr==="end"?"Game over":`Meeting ${Math.min(round()+1,8)} of 8`;$("hudscore").textContent=total()}
+function render(){document.documentElement.classList.toggle("big",G.big);$("bigtxt").setAttribute("aria-pressed",G.big);
+ if(G.scr==="intro")intro();else if(G.scr==="end")endView();else gameView();hud()}
+
+function boardSvg(){
+ const seats=Array.from({length:9},(_,k)=>{const a=Math.PI*(0.12+0.76*k/8);return[300-215*Math.cos(a),250-120*Math.sin(a)]});
+ return `<svg viewBox="0 0 600 360" role="img" aria-label="Nine chairs around a boardroom table with a dial showing the cash rate at 4.85%">
+ <ellipse cx="300" cy="300" rx="280" ry="46" fill="#00000030"/>
+ ${seats.map(([x,y],k)=>`<g transform="translate(${x} ${y})"><rect x="-22" y="-30" width="44" height="40" rx="12" fill="${k===4?"#ff5c39":"#ffffffd0"}"/><rect x="-18" y="6" width="36" height="12" rx="5" fill="#0d1557"/></g>`).join("")}
+ <path d="M40 250 Q300 120 560 250 Q560 300 300 300 Q40 300 40 250Z" fill="#141f73"/>
+ <path d="M60 252 Q300 140 540 252 Q535 285 300 286 Q65 285 60 252Z" fill="#2a3db8"/>
+ <g transform="translate(300 268)"><path d="M-110 0 A110 110 0 0 1 110 0" fill="none" stroke="#ffffff30" stroke-width="18"/>
+ <path d="M-110 0 A110 110 0 0 1 61 -91" fill="none" stroke="#ff5c39" stroke-width="18" stroke-linecap="round"/>
+ <path d="M0 0 L58 -78" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle r="12" fill="#fff"/>
+ <text x="0" y="-36" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="40" fill="#fff">4.85%</text>
+ <text x="0" y="-12" text-anchor="middle" font-family="Archivo" font-size="15" fill="#dfe3ff">cash rate target</text></g>
+ <g font-family="Archivo" font-size="14" fill="#dfe3ff"><text x="40" y="40">2–3% inflation</text><text x="452" y="40">full employment</text></g>
+ <path d="M70 52 q40 -18 80 0" stroke="#4fd1c5" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M462 52 q40 -18 80 0" stroke="#4fd1c5" stroke-width="4" fill="none" stroke-linecap="round"/>
+ </svg>`}
+
+function intro(){
+ app.innerHTML=`<section class="hero"><div class="wrap">
+ <div><h1>Rate call: you run the Reserve Bank</h1>
+ <p class="lead">It's February 2027. You sit on the RBA's Monetary Policy Board with inflation well above target and unemployment creeping up. Set the cash rate at eight quarterly meetings and steer the economy back to 2–3% inflation and full employment.</p>
+ <div class="opts2"><button class="tog" id="tstaff" aria-pressed="${G.staff}"><i></i>Staff forecasts</button><button class="tog" id="trand" aria-pressed="${G.random}"><i></i>Random shocks</button></div>
+ <button class="btn" id="go">Start the first meeting</button>
+ <p class="small" style="color:#cfd4ff;margin-top:12px">About 15–20 minutes. Works on a laptop or projector.</p></div>
+ <div>${boardSvg()}</div></div></section>
+ <section class="now"><div class="wrap"><h2>The economy you inherit</h2><p class="small">Real figures as at 17 December 2026, from the RBA and ABS.</p>
+ <div class="figs">
+ <div class="fig"><span>Cash rate target</span><b>4.85%</b><small>Held on 8 Dec 2026 after five rises in 2026</small></div>
+ <div class="fig"><span>CPI inflation</span><b>4.9%</b><small>Year to Oct 2026; trimmed mean 3.8%</small></div>
+ <div class="fig"><span>Unemployment</span><b>4.8%</b><small>November 2026</small></div>
+ <div class="fig"><span>Real GDP growth</span><b>1.9%</b><small>Year to Sept quarter 2026</small></div>
+ <div class="fig"><span>Australian dollar</span><b>64.4c</b><small>US cents, 15 Dec 2026</small></div>
+ </div></div></section>
+ <section class="band"><div class="wrap"><div class="how">
+ <div><h3>Read the board papers</h3><p>Each meeting brings new data and often a shock: a Budget, a commodity slump, a flood. Check the charts and, if they're on, the staff forecast.</p></div>
+ <div><h3>Make the call</h3><p>Cut, hold or hike the cash rate, and pick the reason you'd give in the media release. Your reason is marked too.</p></div>
+ <div><h3>Live with the lags</h3><p>The next quarter's data shows what happened. Most of a rate change takes a year or more to bite, so think ahead.</p></div>
+ <div><h3>Score</h3><p>Up to 25 points a meeting: 10 for underlying inflation in 2–3%, 10 for unemployment near 4.5%, and 5 for your reasoning. 200 in total.</p></div>
+ </div></div></section>`;
+ $("go").onclick=startGame;
+ $("tstaff").onclick=()=>{G.staff=!G.staff;render()};
+ $("trand").onclick=()=>{G.random=!G.random;render()};
+}
+
+function tileCls(kind,v){if(kind==="core")return v>=2&&v<=3?"good":Math.abs(v-2.5)<1.1?"warn":"badt";if(kind==="u")return v>=4.25&&v<=4.75?"good":Math.abs(v-4.5)<0.7?"warn":"badt";return""}
+function delta(a,b,dec,goodDown){if(b==null)return"";const d=a-b;if(Math.abs(d)<(dec===2?0.005:0.05))return`<span class="d flat">no change</span>`;const s=(d>0?"▲ ":"▼ ")+(dec===2?Math.abs(d).toFixed(2):f1(Math.abs(d)));const cls=goodDown==null?"flat":(d<0)===goodDown?"dn":"up";return`<span class="d ${cls}">${s}</span>`}
+function tiles(s,p){return`<div class="tiles">
+ <div class="tile"><span>Cash rate</span><b>${f2(s.i)}%</b>${delta(s.i,p&&p.i,2,null)}<small>US Fed ${f2(s.ius-0.125)}–${f2(s.ius+0.125)}%</small></div>
+ <div class="tile ${tileCls("core",s.core)}"><span>Underlying inflation</span><b>${f1(s.core)}%</b>${delta(s.core,p&&p.core,1,true)}<small>Trimmed mean, target 2–3%</small></div>
+ <div class="tile"><span>CPI inflation</span><b>${f1(head(s))}%</b>${delta(head(s),p&&head(p),1,true)}<small>Headline, yearly</small></div>
+ <div class="tile ${tileCls("u",s.u)}"><span>Unemployment</span><b>${f1(s.u)}%</b>${delta(s.u,p&&p.u,1,true)}<small>Full employment ≈ 4.5%</small></div>
+ <div class="tile"><span>GDP growth</span><b>${f1(s.g)}%</b>${delta(s.g,p&&p.g,1,false)}<small>Yearly, trend ≈ 2%</small></div>
+ <div class="tile"><span>AUD</span><b>${f1(s.aud)}c</b>${delta(s.aud,p&&p.aud,1,null)}<small>US cents</small></div>
+ </div>`}
+function track(){return`<ol class="track" aria-label="Meetings">${MEET.map((m,k)=>`<li class="${k<round()?"done":k===round()?"on":""}">${m.replace(/ (20\d\d)/," $1").replace("ruary","").replace("ember","").replace("ust","")}</li>`).join("")}</ol>`}
+
+function staffText(rate){let s=cur();const e=EV[G.order[round()]].eff;s=step(s,rate,e);const s1=s;for(let k=0;k<3;k++)s=step(s,rate,{});
+ return`<p><b>Staff forecast at ${f2(rate)}%:</b> if the rate stays here, underlying inflation is about <b>${f1(s1.core)}%</b> next quarter and <b>${f1(s.core)}%</b> in a year; unemployment about <b>${f1(s1.u)}%</b> next quarter and <b>${f1(s.u)}%</b> in a year.</p><p class="small">Staff can't see future shocks, so treat this as a guide.</p>`}
+
+function gameView(){
+ const r=round(),s=cur(),p=G.hist[G.hist.length-2],key=G.order[r],ev=EV[key];
+ const res=G.scr==="result",d=res?G.dec[r-1]:null;
+ let left="";
+ if(!res){
+  const pk=G.pick,rate=pk.m==null?null:Math.max(0,s.i+MOVES[pk.m]);
+  left=`<div class="panel news"><span class="kick">${MEET[r]} meeting</span><h2>${esc(ev.title)}</h2><p>${esc(ev.news)}</p></div>
+  <div class="panel"><h3 style="margin-top:0">1. Set the cash rate</h3>
+  <div class="moves" role="group" aria-label="Rate decision">${MOVES.map((m,k)=>`<button class="mv" data-m="${k}" aria-pressed="${pk.m===k}">${m===0?"Hold":(m>0?"+":"−")+Math.abs(m*100)+" bp"}<small>${f2(Math.max(0,s.i+m))}%</small></button>`).join("")}</div>
+  ${G.staff?`<div class="staff" id="staff">${rate==null?`<p class="small">Pick a move to see the staff forecast.</p>`:staffText(rate)}</div>`:""}
+  <h3>2. Choose the main reason for your media release</h3>
+  <div class="why" role="group" aria-label="Reason">${G.rmap[r].map(k=>`<button class="wy" data-r="${k}" aria-pressed="${pk.r===k}">${esc(ev.reasons[k].t)}</button>`).join("")}</div>
+  <div class="actions"><button class="btn" id="announce" ${pk.m==null||pk.r==null?"disabled":""}>Announce the decision</button><span class="small">bp = basis points; 25 bp is 0.25 percentage points.</span></div>
+  <details class="mech"><summary>How a cash rate change works its way through</summary>
+  <ol class="chain"><li>Cash rate</li><li>Loan and deposit rates</li><li>Borrowing, saving, asset prices, AUD</li><li>Spending (aggregate demand)</li><li>Output and jobs</li><li>Inflation</li></ol>
+  <p class="small">A higher rate raises mortgage repayments and the reward for saving, cools asset prices and tends to lift the AUD, which makes imports cheaper and exports dearer. The full effect on inflation takes one to two years.</p></details></div>`;
+ }else{
+  left=resultPanel(d,r);
+ }
+ app.innerHTML=`<div class="wrap">${track()}
+ <p class="small" style="margin:12px 0 0">${res?`Data for ${DATES[r]}, after your ${MEET[r-1]} decision`:`Latest data, ${DATES[r]}${r===0?" (real)":""}`}</p>
+ ${tiles(s,p)}
+ <div class="game"><div>${left}</div><div class="charts" id="charts">${chartShells()}</div></div></div>`;
+ drawCharts();
+ if(!res){
+  app.querySelectorAll(".mv").forEach(b=>b.onclick=()=>{G.pick.m=+b.dataset.m;render()});
+  app.querySelectorAll(".wy").forEach(b=>b.onclick=()=>{G.pick.r=+b.dataset.r;render()});
+  $("announce").onclick=announce;
+ }else{
+  $("next").onclick=()=>{if(round()>=8){G.scr="end"}else{G.scr="brief";G.pick={m:null,r:null}}render();scrollTo(0,0)};
+ }
+}
+
+function announce(){const r=round(),s=cur(),key=G.order[r],ev=EV[key],m=MOVES[G.pick.m],rate=Math.max(0,s.i+m);
+ const n=step(s,rate,ev.eff);G.hist.push(n);
+ const rs=ev.reasons[G.pick.r];
+ G.dec.push({key,m,rate,ri:G.pick.r,pr:rs.p,pi:ptsInf(n.core),pu:ptsU(n.u),a0:s.aud,a1:n.aud});
+ G.scr="result";render();scrollTo(0,0)}
+
+function moveWord(m,rate){return m===0?`holds the cash rate at ${f2(rate)}%`:`${m>0?"raises":"cuts"} the cash rate by ${Math.abs(m*100)} basis points to ${f2(rate)}%`}
+function resultPanel(d,r){const ev=EV[d.key],s=cur(),p=G.hist[G.hist.length-2],rs=ev.reasons[d.ri];
+ const kind=d.m<0?"cut":d.m>0?"hike":"hold";
+ const comment=ev.c?ev.c[kind]:finalComment(p,kind);
+ const big=Math.abs(d.m)===0.5?" A 50-point move signals urgency: markets react more strongly and the dollar swings further.":"";
+ const rcls=rs.p===5?"":rs.p>0?"mid":"bad";
+ const audTxt=Math.abs(d.a1-d.a0)<0.05?"The AUD barely moved.":`The AUD ${d.a1>d.a0?"rose":"fell"} from ${f1(d.a0)} to ${f1(d.a1)} US cents${d.m!==0?`, partly because ${d.m>0?"higher Australian rates attract capital from overseas":"lower Australian rates make Australian assets less attractive to overseas investors"}`:""}${ev.eff.tot?", and the terms of trade shift moved it too":""}.`;
+ const cTxt=s.core<p.core-0.05?`Underlying inflation eased from ${f1(p.core)}% to ${f1(s.core)}%, mostly from rate settings made in earlier meetings that are now slowing spending.`:s.core>p.core+0.05?`Underlying inflation rose from ${f1(p.core)}% to ${f1(s.core)}%, as ${ev.eff.core>0||ev.eff.pe>0?"the shock fed into costs and expectations":"stronger demand and expectations pushed prices up"}.`:`Underlying inflation held at about ${f1(s.core)}%.`;
+ const uTxt=s.u>p.u+0.05?`Unemployment rose to ${f1(s.u)}% as weaker demand meant firms hired fewer workers.`:s.u<p.u-0.05?`Unemployment fell to ${f1(s.u)}% as demand picked up and firms hired more.`:`Unemployment was steady at about ${f1(s.u)}%.`;
+ return`<div class="panel res"><span class="kick">${MEET[r-1]} decision</span><h2>The Board ${moveWord(d.m,d.rate)}</h2>
+ <div class="pts"><span>Inflation ${d.pi}/10</span><span>Employment ${d.pu}/10</span><span>Reasoning ${d.pr}/5</span></div>
+ <div class="fb info"><p><b>What happened by ${DATES[r]}.</b> ${audTxt} ${cTxt} ${uTxt}</p><p class="small">Only part of today's decision shows up yet: most of its effect arrives three to six quarters from now.</p></div>
+ <div class="fb"><p><b>The Board economist's view.</b> ${esc(comment)}${big}</p></div>
+ <h3>Your reason</h3><div class="why">${G.rmap[r-1].map(k=>{const o=ev.reasons[k];const c=o.p===5?"best":o.p>0?"part":"wrong";return`<button class="wy ${k===d.ri||o.p===5?c:""}" disabled aria-pressed="${k===d.ri}">${esc(o.t)}${k===d.ri?" <b>(your pick)</b>":""}</button>`}).join("")}</div>
+ <div class="fb ${rcls}"><p>${esc(rs.f)}</p>${rs.p<5?`<p><b>Best reason:</b> ${esc(ev.reasons.find(o=>o.p===5).f)}</p>`:""}</div>
+ <div class="actions"><button class="btn" id="next">${round()>=8?"See your debrief":"Go to the "+MEET[r]+" meeting"}</button></div></div>`}
+function finalComment(s,kind){const hi=s.core>3,lo=s.core<2,slack=s.u>4.9,tight=s.u<4.2;
+ if(kind==="cut")return hi?"Underlying inflation was still above 3%, so cutting on your way out leaves the next Board with an inflation problem.":slack?"Sensible: inflation was under control and unemployment above full employment, so easing supports jobs.":"Defensible if you expect inflation to keep falling, though with unemployment near full employment there was little need.";
+ if(kind==="hike")return hi&&!slack?"Reasonable if you expect inflation to stay sticky, since the economy wasn't weak.":"Hard to justify: inflation was close to target and a hike mainly costs jobs a year from now.";
+ return hi?"Holding keeps pressure on inflation, though you might have tightened further.":slack?"Holding is cautious; with spare capacity in the labour market, a cut could have helped.":"A steady hand: with inflation and unemployment near their goals, there's no need to move."}
+
+/* ---------- charts ---------- */
+const CH=[{id:"cInf",t:"Inflation",n:"Yearly %, 2–3% target band",band:[2,3],ser:[["core","Underlying","var(--coral)"],["head","CPI (headline)","var(--blue2)"]]},
+ {id:"cU",t:"Unemployment",n:"%, full employment band 4.25–4.75%",band:[4.25,4.75],ser:[["u","Unemployment","var(--coral)"]]},
+ {id:"cR",t:"Cash rate and the dollar",n:"Cash rate % (left) and AUD in US cents (labels)",band:null,ser:[["i","Cash rate","var(--coral)"]],aud:true}];
+function chartShells(){return CH.map(c=>`<div class="ch"><h3>${c.t}</h3><p>${c.n}</p><svg id="${c.id}" role="img" aria-label="${c.t} chart"></svg><div class="key">${c.ser.map(x=>`<span><i style="background:${x[2]}"></i>${x[1]}</span>`).join("")}${c.band?`<span><i style="background:var(--teal);opacity:.5"></i>Goal</span>`:""}</div></div>`).join("")}
+function val(s,k){return k==="head"?head(s):s[k]}
+let chRO;
+function drawCharts(){if(chRO)chRO.disconnect();chRO=new ResizeObserver(()=>CH.forEach(drawOne));CH.forEach(c=>{const el=$(c.id);if(el)chRO.observe(el)})}
+function drawOne(c){const svg=$(c.id);if(!svg)return;const W=svg.clientWidth||320,H=170,L=34,R=44,T=12,B=24;
+ const N=9,hs=G.hist;let vals=[];c.ser.forEach(x=>hs.forEach(s=>vals.push(val(s,x[0]))));if(c.band)vals.push(...c.band);
+ let lo=Math.floor(Math.min(...vals)*2)/2-0.25,hi=Math.ceil(Math.max(...vals)*2)/2+0.25;if(hi-lo<2){const m=(hi+lo)/2;lo=m-1;hi=m+1}
+ const X=k=>L+(W-L-R)*k/(N-1),Y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));
+ let o="";const step2=hi-lo>4?1:0.5;for(let v=Math.ceil(lo/step2)*step2;v<=hi;v+=step2)o+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v%1?v.toFixed(1):v}</text>`;
+ if(c.band)o+=`<rect x="${L}" width="${W-L-R}" y="${Y(c.band[1])}" height="${Y(c.band[0])-Y(c.band[1])}" fill="var(--teal)" opacity=".18"/>`;
+ [0,2,4,6,8].forEach(k=>o+=`<text x="${X(k)}" y="${H-6}" text-anchor="middle">${SHORT[k]}</text>`);
+ c.ser.forEach(([k,,col])=>{const pts=hs.map((s,j)=>[X(j),Y(val(s,k))]);
+  const d=k==="i"?pts.map((p,j)=>j?`H${p[0]}V${p[1]}`:`M${p[0]} ${p[1]}`).join(""):pts.map((p,j)=>(j?"L":"M")+p[0]+" "+p[1]).join("");
+  o+=`<path d="${d}" fill="none" stroke="${col}" stroke-width="3" stroke-linejoin="round"/>`;const l=pts[pts.length-1];o+=`<circle cx="${l[0]}" cy="${l[1]}" r="4" fill="${col}"/>`;
+  o+=`<text class="lab" x="${Math.min(l[0]+7,W-4)}" y="${l[1]+4}" ${l[0]+40>W?'text-anchor="end"':""} style="fill:${col}">${k==="i"?f2(val(hs[hs.length-1],k)):f1(val(hs[hs.length-1],k))}</text>`});
+ if(c.aud)hs.forEach((s,j)=>{if(j%2===0||j===hs.length-1)o+=`<text x="${X(j)}" y="${T+10}" text-anchor="middle" style="fill:var(--blue2)">${f1(s.aud)}c</text>`});
+ svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=o}
+
+/* ---------- end ---------- */
+const QS=[
+ {q:"Evaluate the effectiveness of monetary policy in achieving the Australian Government's economic objectives in recent years.",m:"20 marks"},
+ {q:"Analyse how changes in the cash rate are transmitted through the Australian economy, and explain why monetary policy operates with time lags.",m:"20 marks"},
+ {q:"Discuss the limitations of monetary policy in managing the Australian economy, with reference to external shocks and the interaction with fiscal policy.",m:"20 marks"}];
+function rank(t){return t>=165?["Steady hand at the Board","You kept inflation and jobs close to their goals through a run of shocks."]:t>=150?["Credible central banker","You brought the economy towards its goals with only a few costly calls."]:t>=130?["Learning on the job","Some decisions worked, but lags or shocks caught you out at times."]:["Back to the transmission mechanism","The economy drifted from its goals. Look at where your moves fought the lags."]}
+function endView(){const t=total(),[title,sub]=rank(t),s=cur();
+ const avgI=G.dec.reduce((a,d)=>a+d.pi,0),avgU=G.dec.reduce((a,d)=>a+d.pu,0),avgR=G.dec.reduce((a,d)=>a+d.pr,0);
+ app.innerHTML=`<section class="endtop"><div class="wrap"><div><div class="score">${t}<span style="font-size:.4em;color:#dfe3ff"> / 200</span></div><h2>${title}</h2><p>${sub}</p>
+ <p>You finished with underlying inflation at <b>${f1(s.core)}%</b>, unemployment at <b>${f1(s.u)}%</b> and the cash rate at <b>${f2(s.i)}%</b>. Inflation ${f1(avgI)}/80, employment ${f1(avgU)}/80, reasoning ${avgR}/40.</p>
+ <div class="actions"><button class="btn" id="again">Play again</button><button class="btn ghost" id="again2" style="color:#fff">Play again with random shocks</button></div></div>
+ <div><div class="rbars">${G.dec.map((d,k)=>`<div class="rb"><span>${SHORT[k+1]}</span><span class="tr" title="Inflation ${d.pi}, employment ${d.pu}, reasoning ${d.pr}"><i style="width:${d.pi*4}%;background:#ff5c39"></i><i style="width:${d.pu*4}%;background:#4fd1c5"></i><i style="width:${d.pr*4}%;background:#ffffff"></i></span><span>${Math.round(d.pi+d.pu+d.pr)}</span></div>`).join("")}</div>
+ <div class="legend2"><span><i style="background:#ff5c39"></i>Inflation</span><span><i style="background:#4fd1c5"></i>Employment</span><span><i style="background:#fff"></i>Reasoning</span></div></div></div></section>
+ <section class="band"><div class="wrap"><div class="charts" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));display:grid" id="charts">${chartShells()}</div>
+ <h2 style="margin:30px 0 10px;font-size:clamp(1.5rem,3vw,2rem)">Your decisions, meeting by meeting</h2>
+ <div class="scroll"><table class="stack"><thead><tr><th>Meeting</th><th>Shock</th><th>Decision</th><th>Your reason</th><th>Next quarter</th></tr></thead><tbody>
+ ${G.dec.map((d,k)=>{const n=G.hist[k+1];return`<tr><td>${MEET[k]}</td><td>${esc(EV[d.key].title)}</td><td>${d.m===0?"Hold":(d.m>0?"+":"−")+Math.abs(d.m*100)+" bp"} to ${f2(d.rate)}%</td><td>${esc(EV[d.key].reasons[d.ri].t)} (${d.pr}/5)</td><td>Underlying ${f1(n.core)}%, unemployment ${f1(n.u)}%</td></tr>`}).join("")}
+ </tbody></table></div>
+ <div class="cols" style="margin-top:34px"><div><h2 style="font-size:clamp(1.5rem,3vw,2rem);margin-bottom:6px">Debrief: write like it's the HSC</h2>
+ <p>Pick a question and plan or write your response. Use your own game as one piece of evidence, alongside the real 2026 data.</p>
+ <div class="qs" role="group" aria-label="Questions">${QS.map((x,k)=>`<button class="q" data-q="${k}" aria-pressed="${G.qi===k}"><b>${esc(x.q)}</b> <span class="small">(${x.m})</span></button>`).join("")}</div>
+ <label for="ans" class="small">Your plan or response</label><textarea id="ans" placeholder="Start with a clear judgement, then support it with the transmission mechanism, statistics and your game decisions.">${esc(G.answer)}</textarea>
+ <div class="actions"><button class="btn ghost" id="copy">Copy my response and decision log</button><span class="small" id="copied" aria-live="polite"></span></div></div>
+ <div><h3 style="font-size:1.3rem;margin-bottom:8px">What markers look for</h3><ul class="guide">
+ <li>A clear judgement that answers the verb (evaluate, analyse or discuss) and is sustained throughout.</li>
+ <li>The RBA's objectives: CPI inflation of 2–3% with a focus on the 2.5% midpoint, full employment, and the economic prosperity and welfare of Australians.</li>
+ <li>The transmission mechanism: cash rate to lending and deposit rates, then savings and investment, asset prices, the exchange rate, aggregate demand, output, employment and inflation.</li>
+ <li>Lags: rate rises through 2026 took the cash rate from 3.60% to 4.85%, yet inflation was still 4.9% in October 2026. Explain why.</li>
+ <li>Current statistics: trimmed mean 3.8%, unemployment 4.8%, GDP growth 1.9%, AUD near 64 US cents, wages up 3.5%.</li>
+ <li>Limits: supply shocks such as fuel and floods, the policy mix with fiscal policy, global rates, and monetary policy being a blunt tool that hits mortgage holders hardest.</li>
+ <li>Your own game evidence: a decision where lags or a shock changed the outcome.</li></ul></div></div>
+ </div></section>`;
+ drawCharts();
+ $("again").onclick=()=>{G.random=false;startGame()};$("again2").onclick=()=>{G.random=true;startGame()};
+ app.querySelectorAll(".q").forEach(b=>b.onclick=()=>{G.qi=+b.dataset.q;app.querySelectorAll(".q").forEach(x=>x.setAttribute("aria-pressed",x===b))});
+ $("ans").addEventListener("input",e=>{G.answer=e.target.value});
+ $("copy").onclick=async()=>{const log=G.dec.map((d,k)=>`${MEET[k]}: ${EV[d.key].title}. ${d.m===0?"Hold":(d.m>0?"+":"-")+Math.abs(d.m*100)+" bp"} to ${f2(d.rate)}%. Reason: ${EV[d.key].reasons[d.ri].t}. Next quarter underlying ${f1(G.hist[k+1].core)}%, unemployment ${f1(G.hist[k+1].u)}%.`).join("\n");
+  const txt=`Rate call score: ${t}/200 (${title})\n\nQuestion: ${QS[G.qi].q}\n\n${G.answer}\n\nDecision log\n${log}`;
+  try{await navigator.clipboard.writeText(txt);$("copied").textContent="Copied."}catch(e){$("copied").textContent="Copying isn't allowed here. Select the text box and copy it instead."}};
+}
+
+/* ---------- boot ---------- */
+$("home").onclick=()=>{const k={random:G.random,staff:G.staff,big:G.big};G=fresh(k);render();scrollTo(0,0)};
+$("bigtxt").onclick=()=>{G.big=!G.big;render()};
+function start(d){G=d&&d.scr?d:fresh();render();window.claude?.hot?.snapshot?.(()=>G)}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

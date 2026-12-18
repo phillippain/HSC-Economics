@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balancing act</title>
+<meta name="claude:search" content="A classroom economics game for HSC Economics on Australia's balance of payments. In part one students sort real-world transactions into the current account and the capital and financial account; in part two they steer Australia's external accounts through eight quarters of shocks, starting from the real September quarter 2026 figures, predicting effects and choosing policy responses. Instant feedback, live charts of the current account, net foreign liabilities, terms of trade and the dollar, a score and an HSC-style extended response debrief. Ocean teal and container orange shipping style; an external sector or balance of payments simulator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f2f7f8,#061a21);--ink:light-dark(#0f242b,#e8f3f5);--soft:light-dark(#46616a,#a8c3ca);
+--sea:light-dark(#0b5a6e,#0b4a5b);--sea2:light-dark(#0f7590,#2aa3c2);--deep:light-dark(#073f4e,#05313d);
+--org:#ff6b2c;--sand:light-dark(#f6d7a7,#f6d7a7);--paper:light-dark(#ffffff,#0d2a34);--line:light-dark(#d6e3e6,#1f4552);
+--ok:light-dark(#0b7a55,#58d6a2);--okbg:light-dark(#e2f5ec,#12352a);--bad:light-dark(#b42318,#ff8f7a);--badbg:light-dark(#fde8e4,#3d1a1a);--mid:light-dark(#8a5a00,#f2c66d);--midbg:light-dark(#fbf0d4,#3a2f12);
+--ca:light-dark(#e2531a,#ff7a45);--kfa:light-dark(#0f7590,#3fc1e0);--gs:light-dark(#f0a33a,#f6c26b);--pi:light-dark(#8b3a8f,#d58ad9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html.big{font-size:125%}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800}
+button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+.btn{min-height:48px;padding:10px 22px;border-radius:10px;border:0;background:var(--org);color:#1d0a04;font-weight:800;font-size:1.05rem}
+.btn:hover{filter:brightness(1.05)}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.small{font-size:.92rem;color:var(--soft)}
+header{background:var(--deep);color:#e9f6f8}
+header .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding-block:10px}
+.brand{display:flex;gap:10px;align-items:center;font-weight:800;font-size:1.25rem;background:none;border:0;padding:4px 0;color:#e9f6f8}
+.brand svg{width:32px;height:32px}
+.hud{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.hud b{font-size:1.2rem;color:var(--org)}
+.hud button{min-height:44px;background:transparent;border:1.5px solid #e9f6f866;border-radius:8px;padding:6px 12px;color:#e9f6f8}
+.hero{background:var(--sea);color:#eef9fb}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,60px)}
+.hero h1{font-size:clamp(2.4rem,5.4vw,3.4rem)}
+.hero p{font-size:1.15rem;max-width:34em;color:#d5eef3}
+.hero .lead{margin:14px 0 18px}
+.hero svg{width:100%;height:auto}
+.hero svg text{font-family:Archivo,sans-serif}
+.opts2{display:flex;flex-wrap:wrap;gap:10px 18px;margin:0 0 20px}
+.tog{display:flex;gap:8px;align-items:center;min-height:44px;background:#ffffff1a;border:1.5px solid #ffffff40;border-radius:10px;padding:6px 12px;color:#fff;font-weight:600}
+.tog[aria-pressed=true]{background:#fff;color:var(--deep)}
+.tog i{width:18px;height:18px;border-radius:5px;border:2px solid currentColor;display:inline-grid;place-items:center;font-style:normal;font-size:.8rem}
+.tog[aria-pressed=true] i::after{content:"✓"}
+.now{background:var(--paper);border-bottom:1px solid var(--line)}
+.now .wrap{padding-block:clamp(22px,3.5vw,40px)}
+.now h2,.band h2.sec{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:6px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:18px 0 10px}
+.fig{border-top:4px solid var(--sea2);padding-top:8px}
+.fig b{display:block;font-size:clamp(1.8rem,3.4vw,2.4rem);line-height:1.1}
+.fig span{display:block;font-weight:600}
+.fig small{color:var(--soft)}
+.band{padding-block:clamp(24px,4vw,48px)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.how div{border-top:3px solid var(--org);padding-top:10px}
+.how h3{font-size:1.2rem;margin-bottom:4px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.track{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0;padding:0;list-style:none}
+.track li{padding:5px 11px;border-radius:999px;background:light-dark(#e1ecef,#123540);color:var(--soft);font-weight:600;font-size:.9rem}
+.track li.on{background:var(--sea2);color:#fff}
+.track li.done{background:light-dark(#d5f0e6,#173a30);color:var(--ok)}
+.track li.miss{background:var(--badbg);color:var(--bad)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.tile{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.tile span{display:block;font-weight:600;color:var(--soft);font-size:.92rem}
+.tile b{font-size:clamp(1.5rem,2.8vw,1.9rem);line-height:1.15}
+.tile small{display:block;color:var(--soft);font-size:.88rem}
+.tile .d{font-weight:700;font-size:.95rem;margin-left:6px}
+.better{color:var(--ok)}.worse{color:var(--bad)}.flat{color:var(--soft)}
+.game{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(16px,3vw,30px);padding-block:8px 48px;align-items:start}
+@media(max-width:940px){.game{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.5vw,26px)}
+.panel+.panel{margin-top:16px}
+.news{border-left:6px solid var(--org)}
+.kick{display:inline-block;font-weight:700;color:var(--org);margin-bottom:4px}
+.panel h2{font-size:clamp(1.45rem,2.8vw,2rem);margin-bottom:10px}
+.panel h3{font-size:1.2rem;margin:18px 0 10px}
+.amt{display:inline-block;font-weight:800;font-size:1.15rem;background:light-dark(#fff1e9,#3a2216);color:light-dark(#9a3a0c,#ffb08a);border-radius:8px;padding:2px 10px;margin-top:6px}
+.accgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:560px){.accgrid{grid-template-columns:minmax(0,1fr)}}
+.accgrid fieldset{border:0;margin:0;padding:0;display:grid;gap:8px;align-content:start}
+.accgrid legend{font-weight:800;margin-bottom:6px;padding:0}
+.ca legend{color:var(--ca)}.kf legend{color:var(--kfa)}
+.ac,.sg{text-align:left;min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:transparent;font-weight:700;line-height:1.2}
+.ac small,.sg small{display:block;font-weight:500;color:var(--soft);font-size:.85rem;margin-top:2px}
+.ac:hover:not(:disabled),.sg:hover:not(:disabled),.wy:hover:not(:disabled){border-color:var(--sea2)}
+.ac[aria-pressed=true],.sg[aria-pressed=true],.wy[aria-pressed=true]{border-color:var(--sea2);box-shadow:inset 0 0 0 2px var(--sea2)}
+.ac:disabled,.sg:disabled,.wy:disabled{cursor:default}
+.signs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.best{border-color:var(--ok)!important;background:var(--okbg)!important}
+.part{border-color:var(--mid)!important;background:var(--midbg)!important}
+.wrong{border-color:var(--bad)!important;background:var(--badbg)!important}
+.why{display:grid;gap:8px}
+.wy{text-align:left;min-height:50px;padding:10px 14px;border-radius:10px;border:2px solid var(--line);background:transparent}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+.fb{margin-top:14px;border-radius:12px;padding:12px 16px;border-left:6px solid var(--ok);background:var(--okbg)}
+.fb.mid{border-color:var(--mid);background:var(--midbg)}
+.fb.bad{border-color:var(--bad);background:var(--badbg)}
+.fb.info{border-color:var(--sea2);background:light-dark(#e3f2f6,#10313c)}
+.fb p{margin:.35em 0}
+.pts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.pts span{padding:6px 12px;border-radius:999px;background:light-dark(#e6f0f2,#143a46);font-weight:700}
+.chain{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;padding:0;list-style:none}
+.chain li{background:light-dark(#e6f0f2,#143a46);border-radius:8px;padding:5px 10px;font-weight:600;font-size:.95rem}
+.chain li+li::before{content:"→";margin-right:6px;color:var(--org)}
+details.mech{margin-top:16px;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+details.mech summary{cursor:pointer;font-weight:700;min-height:28px}
+.ledger table{font-size:.95rem}
+.ledger td.n,.ledger th.n{text-align:right;white-space:nowrap}
+.ledger tr.h td{font-weight:800;padding-top:12px}
+.ledger tr.h.ca td{color:var(--ca)}.ledger tr.h.kf td{color:var(--kfa)}
+.ledger tr.new td{background:light-dark(#fff1e9,#3a2216)}
+.ident{display:grid;gap:8px;margin:12px 0}
+.ib{display:grid;grid-template-columns:8.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-weight:600;font-size:.95rem}
+.ib .tr{height:18px;position:relative;background:light-dark(#e6f0f2,#143a46);border-radius:9px}
+.ib .tr i{position:absolute;top:0;bottom:0;border-radius:9px}
+.ib .tr::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.5}
+.charts{display:grid;gap:14px}
+.ch{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px 6px}
+.ch h3{font-size:1.05rem;margin:0 0 2px}
+.ch p{margin:0;font-size:.88rem;color:var(--soft)}
+.ch svg{display:block;width:100%;height:180px}
+.ch svg text{font:12px Archivo,sans-serif;fill:var(--soft)}
+.ch svg .lab{font-weight:700;font-size:13px}
+.key{display:flex;flex-wrap:wrap;gap:12px;font-size:.88rem;color:var(--soft);margin-top:2px}
+.key i{display:inline-block;width:14px;height:8px;border-radius:2px;vertical-align:middle;margin-right:5px}
+.endtop{background:var(--sea);color:#eef9fb}
+.endtop .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);padding-block:clamp(26px,4vw,52px);align-items:center}
+@media(max-width:860px){.endtop .wrap{grid-template-columns:minmax(0,1fr)}}
+.score{font:800 clamp(3.4rem,9vw,5.4rem)/1 Archivo,sans-serif;color:var(--org)}
+.endtop h2{font-size:clamp(1.8rem,3.6vw,2.5rem);margin:8px 0}
+.endtop p{color:#d5eef3}
+.rbars{display:grid;gap:8px}
+.rb{display:grid;grid-template-columns:6.5em minmax(0,1fr) 3em;gap:10px;align-items:center;font-weight:600}
+.rb .tr{height:16px;border-radius:8px;background:#ffffff26;overflow:hidden;display:flex}
+.rb .tr i{display:block;height:100%}
+.legend2{display:flex;flex-wrap:wrap;gap:14px;font-size:.9rem;color:#d5eef3;margin-top:8px}
+.legend2 i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:700}
+.qs{display:grid;gap:10px;margin:12px 0}
+.q{text-align:left;padding:14px 16px;border-radius:12px;border:2px solid var(--line);background:var(--paper);min-height:52px}
+.q[aria-pressed=true]{border-color:var(--org);box-shadow:inset 0 0 0 2px var(--org)}
+textarea{width:100%;min-height:200px;font:1rem/1.5 Archivo,sans-serif;padding:12px;border-radius:10px;border:2px solid var(--line);background:var(--paper);color:inherit}
+.cols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(18px,3vw,36px)}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.guide li{margin:5px 0}
+footer{border-top:1px solid var(--line)}
+footer details{padding:18px 0}
+footer summary{font-weight:700;cursor:pointer;min-height:28px}
+footer li{margin:4px 0}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.fb,.panel.res{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div class="wrap">
+  <button class="brand" id="home" aria-label="Balancing act, back to start"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5v20" stroke="#e9f6f8" stroke-width="2.5" stroke-linecap="round"/><path d="M5 10h22" stroke="#e9f6f8" stroke-width="2.5" stroke-linecap="round"/><path d="M5 10l-3 8h6z" fill="#ff6b2c"/><path d="M27 10l-3 8h6z" fill="#3fc1e0"/><rect x="10" y="25" width="12" height="3" rx="1.5" fill="#e9f6f8"/></svg>Balancing act</button>
+  <div class="hud"><span id="hudround"></span><span>Score <b id="hudscore">0</b></span><button id="bigtxt" aria-pressed="false">Large text</button></div>
+</div></header>
+<main id="app"><div class="wrap band"><p>Loading the ledger…</p></div></main>
+<footer><div class="wrap"><details><summary>Teacher notes: data, model and syllabus links</summary>
+<p>Built for HSC Economics: Topic 2 Australia's Place in the Global Economy in the 2009 syllabus (the structure of the balance of payments, trends in the current account and the capital and financial account, net foreign liabilities, net foreign debt and net foreign equity, the terms of trade, exchange rate movements and external stability). It also suits the external sector content in the Economics 11–12 Syllabus (2025), which Year 12 starts in Term 4, 2027.</p>
+<p><b>Starting figures are real, from the ABS release for the September quarter 2026</b> (Balance of Payments and International Investment Position, Australia, released 1–2 December 2026; seasonally adjusted, current prices):</p>
+<ul>
+<li>Current account deficit $37.7b, wider than the revised $32.8b in the June quarter. Balance on goods and services −$12.9b (goods +$3.1b, services −$16.0b). Net primary income −$24.7b, which the ABS put down to higher interest costs on foreign debt and higher profits at foreign-owned LNG producers. Net secondary income −$0.2b.</li>
+<li>Capital and financial account surplus $38.3b: capital account −$0.2b; financial account +$38.5b, made up of direct investment +$21.0b, portfolio investment −$10.2b, financial derivatives +$3.4b, other investment +$31.4b and reserve assets −$7.1b. Net errors and omissions +$7.3b.</li>
+<li>Net international investment position (net foreign liabilities) $640.0b, down $22.7b in the quarter even though Australia ran a deficit, because of price, exchange rate and other changes. Net foreign debt $1,537.1b; net foreign equity is an asset of $897.1b.</li>
+<li>Terms of trade index 101.4 (2024–25 = 100), up 2.3% in the quarter, mainly from higher LNG export prices (ABS National Accounts, 2 December 2026). Imports of computer equipment for data centres rose a record 84.2% and travel imports 16.9%.</li>
+<li>Nominal GDP for the quarter was $760.2b. The ratios in the game are my own calculations from these ABS figures: the deficit is about 5.0% of GDP, net foreign liabilities about 21½% and net foreign debt about 52% of annual GDP (about $2.98 trillion over the four quarters to September 2026). The ABS publishes official ratios in table 23 of the release.</li>
+<li>The AUD fell to a 13-month low of about 64.4 US cents on 16 December 2026 (market reports), after the US Federal Reserve raised its target to 4.00–4.25% on 9 December. The RBA cash rate target is 4.85%.</li>
+</ul>
+<p><b>Everything from the December quarter 2026 onward is a fictional scenario.</b> The commodity swings, market panic, investment boom and other shocks are invented teaching events, not forecasts.</p>
+<p><b>How the model works.</b> A small, deliberately simplified quarterly model. The balance on goods and services responds to the terms of trade (about 0.2% of GDP per 1% change), to the exchange rate with a lag and a short J-curve, to domestic demand (imports) and to world growth. Net primary income moves with interest rates on net foreign debt and with profits paid to foreign owners when commodity prices rise. The capital and financial account is always set equal and opposite to the current account (errors and omissions are left out), so the identity holds every quarter. Net foreign liabilities rise with each quarter's net inflow and change with valuation effects: a lower dollar raises the AUD value of Australia's foreign-currency assets, and rising world share prices lift the value of Australians' foreign shares, mostly held by super funds. The AUD responds to the terms of trade and the gap between Australian and US interest rates. Directions and rough sizes are realistic; the numbers are not forecasts. Financial derivatives are left out of the classification round to keep it manageable.</p>
+<p><b>Scoring.</b> Part 1: 12 transactions, 3 points for the right account and 2 for the right sign (60). Part 2: eight quarters, 4 points for the prediction and 6 for the response (80). External stability bonus up to 20, for a smaller average current account deficit and a lower net foreign debt ratio by the end. Total 160.</p>
+<p><b>Ideas for class.</b> Run Part 1 as a whole-class vote on a projector with Large text on, then let pairs play Part 2 and defend each response aloud. Turn on Shuffle so groups can't copy each other's order. Scores stay in this browser only.</p>
+</details></div></footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const f1=v=>(Math.round(v*10)/10).toFixed(1).replace(/^-(?=.*[1-9])/,"−").replace(/^-/,""),f0=v=>Math.round(v).toLocaleString("en-AU");
+const sb=v=>(v<0?"−$":"+$")+f1(Math.abs(v))+"b";
+const app=$("app");
+
+/* ---------- Part 1 data ---------- */
+const ACC={goods:["Goods","Exports and imports of physical goods","ca"],services:["Services","Travel, education, transport, digital","ca"],primary:["Primary income","Interest, dividends, profits, wages","ca"],secondary:["Secondary income","Gifts, aid and transfers for consumption","ca"],capital:["Capital account","Capital transfers, non-produced assets","kf"],direct:["Direct investment","10% or more of a business: lasting control","kf"],portfolio:["Portfolio investment","Shares under 10%, bonds","kf"],other:["Other investment","Loans, deposits, trade credit","kf"],reserves:["Reserve assets","RBA's foreign currency and gold","kf"]};
+const ITEMS=[
+{t:"Iron ore to China",d:"BHP ships iron ore to a steel mill in China.",amt:1800,acc:"goods",s:1,f:"Exports of goods are credits in the goods balance. Iron ore is one of Australia's largest exports, so swings in its price move the whole current account."},
+{t:"A holiday in Bali",d:"A Sydney family spends on hotels, meals and tours during a holiday in Bali.",amt:0.006,acc:"services",s:-1,f:"Spending by Australians overseas is an import of travel services, so it's a debit. Travel imports rose 16.9% in the September quarter 2026, one reason the services deficit widened to $16.0b."},
+{t:"International student",d:"A student from India pays tuition and living costs to study at a Sydney university.",amt:0.048,acc:"services",s:1,f:"Spending in Australia by international students counts as an export of travel services (education-related travel). Education is one of Australia's largest services exports, even though the student never leaves Sydney."},
+{t:"LNG profits sent home",d:"A foreign-owned LNG producer in Western Australia pays dividends to its overseas parent company.",amt:900,acc:"primary",s:-1,f:"Returns paid to foreign owners of Australian assets (dividends, profits and interest) are primary income debits. The ABS linked the wider primary income deficit in the September quarter 2026 partly to higher profits at foreign-owned LNG producers."},
+{t:"Interest to Japan",d:"An Australian bank pays interest on its bonds held by investors in Japan.",amt:400,acc:"primary",s:-1,f:"Interest on foreign debt is a primary income debit: it's the cost of servicing net foreign debt. The bond itself went into the financial account when it was sold; only the interest goes in the current account."},
+{t:"Cyclone relief",d:"The Australian Government sends emergency cash and food aid to a Pacific nation after a cyclone.",amt:50,acc:"secondary",s:-1,f:"Gifts for current use, with nothing given back, are secondary income (current transfers). Aid to build a long-lasting asset, like a hospital, goes in the capital account instead."},
+{t:"A new hospital",d:"Australia gives a grant to build a hospital in Papua New Guinea.",amt:120,acc:"capital",s:-1,f:"A grant to pay for a long-lived asset is a capital transfer, recorded in the capital account, not secondary income. Australia's capital account is tiny: about −$0.2b in the September quarter 2026."},
+{t:"Data centre takeover",d:"A Japanese company buys all of a Sydney data centre operator.",amt:2500,acc:"direct",s:1,f:"Owning 10% or more of a business gives lasting influence, so this is direct investment. Foreign money coming in to buy Australian assets is an inflow, a credit (+) in the financial account. Net direct investment brought in $21.0b in the September quarter 2026."},
+{t:"Super goes to Wall Street",d:"An Australian super fund buys shares in US tech companies, well under 10% of each.",amt:3000,acc:"portfolio",s:-1,f:"Shares bought without lasting control are portfolio investment. Australians buying foreign assets is an outflow (−). Super funds are the main reason Australia owns more foreign shares than foreigners own of Australian ones: net foreign equity is an asset of $897.1b."},
+{t:"Bonds for a pension fund",d:"A US pension fund buys Australian Government bonds.",amt:1500,acc:"portfolio",s:1,f:"Bonds are portfolio investment whatever the amount. A foreigner lending to the Australian Government is an inflow (+), and it adds to Australia's net foreign debt."},
+{t:"A loan from Singapore",d:"An Australian bank borrows short term from a bank in Singapore.",amt:1000,acc:"other",s:1,f:"Loans, deposits and trade credit go in other investment. Borrowing from overseas is an inflow (+) and adds to net foreign debt. Other investment was the biggest inflow in the September quarter 2026, at $31.4b."},
+{t:"The RBA steps in",d:"During a sudden slide in the dollar, the RBA sells some of its US dollar reserves to buy Australian dollars.",amt:2000,acc:"reserves",s:1,f:"Changes in the RBA's foreign currency and gold holdings are reserve assets. Running down reserves reduces Australia's foreign assets, which the ABS records as a credit (+), like money coming home. In the September quarter 2026 reserve assets were −$7.1b, meaning the RBA added to its reserves."}];
+const amtTxt=a=>a<1?"$"+f0(a*1e6):a>=1000?"$"+(a/1000).toFixed(a%1000?1:0)+"b":"$"+f0(a)+"m";
+
+/* ---------- Part 2 data ---------- */
+const QL=["Sep 2026","Dec 2026","Mar 2027","Jun 2027","Sep 2027","Dec 2027","Mar 2028","Jun 2028","Sep 2028"];
+const QS2=["Sep 26","Dec 26","Mar 27","Jun 27","Sep 27","Dec 27","Mar 28","Jun 28","Sep 28"];
+const BASE={tot:101.4,aud:64.4,iAU:4.85,iUS:4.125,gsP:-12.9/760.2*100,npiP:-24.7/760.2*100,nsiP:-0.169/760.2*100};
+const SC=[
+{key:"boom",title:"Commodity windfall",news:"A supply crunch in the Middle East keeps LNG prices high, and a Chinese steel stimulus lifts iron ore. Export prices jump and the terms of trade rise about 7% in the quarter.",sh:{tot:7},
+ chain:["Export prices rise","Terms of trade up","Export earnings jump","Balance on goods and services improves","More profit to foreign-owned miners","Primary income debits rise","Deficit narrows, by less than the trade gain"],
+ pred:[{t:"The deficit narrows, as export earnings jump, though some of the gain flows out as profits to foreign-owned miners",p:4,f:"Right. A terms of trade rise boosts the balance on goods and services, but Australia's resource sector is heavily foreign-owned, so primary income debits rise too. That partly offsets the trade gain."},
+  {t:"The deficit narrows by the full amount of the extra export earnings",p:2,f:"The direction is right, but it misses the leak: higher mining profits flow overseas as dividends, which are primary income debits. The current account improves by less than the trade balance."},
+  {t:"No change: commodity prices affect the terms of trade, not the current account",p:0,f:"The terms of trade feed straight into the value of exports, which is a credit in the goods balance. A big rise in export prices is one of the strongest forces on the current account."}],
+ resp:[{t:"Bank the windfall: run a bigger budget surplus and let the dollar rise",p:6,e:{dem:-0.3,sav:0.6},f:"The best use of a temporary windfall. Saving it lifts national saving, which narrows the savings and investment gap behind the current account deficit, and a rising floating dollar spreads the gains through the economy while keeping inflation in check."},
+  {t:"Hand the windfall back as tax cuts",p:0,e:{dem:0.6,sav:-0.6},f:"Spending a temporary windfall lifts consumption and imports and lowers national saving, so the deficit widens again when commodity prices fall. Many economists argue that spending much of the 2000s mining boom revenue this way left the budget exposed when commodity prices fell."},
+  {t:"Ask the RBA to cut rates to stop the dollar rising",p:0,e:{rate:-0.5,dem:0.3},f:"The RBA doesn't target the exchange rate, and cutting rates during a boom with inflation above target would add fuel to demand and imports. The floating dollar is meant to rise in a boom."},
+  {t:"Change nothing and let the floating dollar and automatic stabilisers work",p:3,e:{sav:0.2},f:"Reasonable: higher tax revenue from mining profits saves part of the windfall automatically, and the dollar rises. But actively saving more of it would leave the budget and the external accounts in better shape for the next downturn."}]},
+{key:"rates",title:"Global interest rates climb",news:"US inflation flares again and the Federal Reserve lifts its target by another 0.75 percentage points. Bond yields rise around the world, including on the debt Australian banks and governments have sold to foreign investors.",sh:{us:0.75},
+ chain:["World interest rates rise","Interest on foreign debt rises as it is refinanced","Primary income debits rise","Deficit widens","Rate gap moves against Australia","AUD eases"],
+ pred:[{t:"The deficit widens through net primary income, as the interest Australia pays on its foreign debt rises",p:4,f:"Correct. With net foreign debt above $1.5 trillion, each percentage point on the interest rate adds billions a year in primary income debits once the debt is refinanced. Net primary income is the main reason Australia runs persistent deficits."},
+  {t:"The deficit narrows, as the AUD falls and exports get cheaper",p:2,f:"The AUD does ease when the US rate gap widens, and that helps the trade balance over time. But the bigger and faster effect is on interest payments, which push the deficit wider."},
+  {t:"Nothing changes: interest payments go in the financial account",p:0,f:"Borrowing and repaying go in the financial account, but interest is income. It's recorded as a primary income debit in the current account."}],
+ resp:[{t:"Tighten the budget over time to lift national saving and reduce reliance on foreign borrowing",p:6,e:{dem:-0.3,sav:0.5},f:"The structural answer. The current account deficit equals the gap between investment and national saving, so higher public saving means less foreign borrowing and, over time, smaller debt servicing costs."},
+  {t:"Cap how much banks can borrow offshore",p:0,e:{dem:-0.2},f:"A capital control like this would raise banks' funding costs and lending rates, scare off investors and cut against Australia's open capital account. It treats the symptom, not the saving gap."},
+  {t:"Match the Fed: the RBA raises rates by 0.5%",p:3,e:{rate:0.5,dem:-0.3},f:"Higher Australian rates would support the dollar and slow imports, but the RBA sets rates for inflation and employment, not for the external accounts. It also raises the interest paid on AUD debt held by foreigners."}]},
+{key:"panic",title:"Flight to safety",news:"A global sharemarket scare sends investors rushing into US dollars. The AUD slides about six US cents in a few weeks, though nothing about Australia's economy has changed.",sh:{audS:-6},
+ chain:["Investors sell AUD","Dollar depreciates","Imports cost more at once","Export volumes adjust slowly (J-curve)","Foreign-currency assets worth more in AUD","Net foreign liabilities fall"],
+ pred:[{t:"The deficit may widen a little at first as import bills rise, then narrow as exports become more competitive. Net foreign liabilities fall, because foreign-currency assets are worth more in AUD",p:4,f:"Spot on. This is the J-curve: import bills rise straight away while volumes take a few quarters to respond. Meanwhile most of Australia's foreign debt is in AUD or hedged, while its foreign assets are in foreign currency, so a depreciation shrinks net foreign liabilities."},
+  {t:"The deficit narrows straight away because exports are cheaper overseas",p:2,f:"It narrows eventually, but not at once. Contracts, habits and capacity mean export and import volumes respond with a lag, so the trade balance can even worsen first: the J-curve."},
+  {t:"Net foreign liabilities soar because Australia's foreign debt is mostly in US dollars",p:0,f:"A common misconception. Most of Australia's foreign debt is in Australian dollars or hedged back into them, while Australians' foreign assets, like super funds' overseas shares, are in foreign currency. A lower dollar actually reduces net foreign liabilities."}],
+ resp:[{t:"Let the dollar float: it's acting as a shock absorber",p:6,e:{},f:"Exactly why Australia floated in 1983. A lower dollar makes exports more competitive and cushions the economy, and the RBA doesn't target a level."},
+  {t:"The RBA sells some reserves to calm a disorderly market, without targeting a level",p:3,e:{fx:8},f:"The RBA does intervene when a market becomes disorderly, as it did during the 2008 global financial crisis, but only to smooth trading, not to set a rate. Here the fall is large but orderly, so it isn't really needed. The sale shows up as a credit in reserve assets."},
+  {t:"Raise the cash rate by 0.5% to defend the dollar",p:0,e:{rate:0.5,dem:-0.25},f:"Using interest rates to prop up the dollar would slow the whole economy and lift unemployment, and it isn't the RBA's job under a floating exchange rate."}]},
+{key:"fdi",title:"Data centre and critical minerals boom",news:"Overseas tech giants and miners commit billions to new data centres and critical mineral processing plants. Imports of servers, chips and plant equipment surge.",sh:{fdi:12,inv:0.7,eq:0.6,comp:0.12},
+ chain:["Foreign firms invest","Direct investment inflows (financial account)","Capital equipment imported","Balance on goods and services worsens","Deficit widens now","New capacity lifts exports later"],
+ pred:[{t:"The deficit widens as equipment imports surge, and direct investment inflows in the financial account rise to match",p:4,f:"Right, and it shows the identity at work: the investment is paid for with foreign capital (a financial account inflow) and much of it is spent on imported equipment (a current account debit). A deficit that funds productive investment is far less worrying than one funding consumption."},
+  {t:"The financial account surplus rises but the current account is unaffected",p:2,f:"Half right. The inflow shows up in direct investment, but the imported servers and equipment are goods debits in the current account. The ABS saw exactly this in 2026: computer equipment imports rose 84.2% in one quarter."},
+  {t:"The deficit narrows because foreign money is flowing in",p:0,f:"Capital inflows don't reduce the current account deficit. They are the other side of it: a current account deficit must be matched by a capital and financial account surplus."}],
+ resp:[{t:"Welcome it with national interest screening: deficits that fund productive investment build future export capacity",p:6,e:{comp:0.1},f:"Sound. FIRB screens sensitive deals, but investment that adds productive capacity can lift exports and incomes later, which helps service the liabilities it creates."},
+  {t:"Block foreign takeovers to cut the deficit",p:0,e:{fdi:-6,inv:-0.35,dem:-0.1},f:"Blocking investment would shrink the measured deficit only by losing the projects, the jobs and future export income. Australia has always relied on foreign capital because domestic saving falls short of investment."},
+  {t:"Offer extra subsidies to attract even more",p:3,e:{dem:0.2,sav:-0.2},f:"It might bring more investment, but subsidies cost the budget and lower public saving. The case for the investment rests on its returns, not on taxpayer support."}]},
+{key:"slump",title:"China slows and iron ore slumps",news:"China's property slump deepens and steel output is cut. Iron ore falls by a quarter and coal follows; the terms of trade drop about 9%.",sh:{tot:-9,world:-0.8},
+ chain:["Export prices fall","Terms of trade down","Export earnings fall","Lower profits for foreign-owned miners","AUD falls","Deficit widens, but cushioned"],
+ pred:[{t:"The deficit widens as export earnings fall, cushioned by lower profits paid to foreign miners and a falling dollar",p:4,f:"Correct. The terms of trade fall hits the goods balance hard, but primary income debits shrink as foreign-owned miners earn less, and the depreciation helps exports in AUD terms. That's why a floating dollar and foreign ownership act as shock absorbers."},
+  {t:"The deficit widens by the full amount of lost export earnings",p:2,f:"The direction is right, but the hit is softened: lower mining profits mean smaller dividend payments to foreign owners, and a lower dollar supports export earnings in AUD terms."},
+  {t:"Nothing much happens: Australia exports to many countries",p:0,f:"China buys about a third of Australia's exports and most of its iron ore. A slump there is one of the biggest risks to Australia's external accounts."}],
+ resp:[{t:"Let the dollar fall and let automatic stabilisers support incomes",p:6,e:{},f:"The textbook response. The depreciation boosts competitiveness and cushions export incomes in AUD terms, while lower tax revenue and higher welfare payments support demand."},
+  {t:"The RBA uses reserves to hold the dollar at 64 US cents",p:0,e:{fx:15},f:"Defending a level against a lasting terms of trade fall would burn through reserves and only delay the adjustment. Under a float, the RBA doesn't target a rate."},
+  {t:"Pursue new trade agreements to diversify export markets",p:3,e:{comp:0.08},f:"Good for the long run, as Australia's recent agreements with India and the UK aim to do, but it won't offset this quarter's price fall. Pair it with letting the dollar adjust."}]},
+{key:"spend",title:"A household spending boom",news:"House prices rebound, income tax cuts arrive and households save less. Spending on cars, electronics and overseas holidays jumps.",sh:{dem:1.2},
+ chain:["Household saving falls","Spending rises","Imports of goods and travel rise","Balance on goods and services worsens","Saving falls short of investment","Deficit widens"],
+ pred:[{t:"The deficit widens: imports rise with spending, and national saving falls further below investment",p:4,f:"Exactly. Australians have a high propensity to import, and the current account is the savings and investment gap in another form. Less saving means more foreign borrowing."},
+  {t:"The deficit widens only if the dollar rises",p:2,f:"A higher dollar would make it worse, but spending alone widens the deficit, because a large share of extra spending goes on imports like cars, phones and holidays."},
+  {t:"No effect: household spending is domestic",p:0,f:"Much of it isn't. Australia imports nearly all its cars, electronics and fuel, and overseas holidays are imported travel services."}],
+ resp:[{t:"Tighten fiscal policy so public saving offsets the fall in household saving",p:6,e:{dem:-0.5,sav:0.6},f:"This lifts national saving and slows demand, narrowing the gap behind the deficit. It also takes pressure off the RBA."},
+  {t:"Put a 10% tariff on imported consumer goods",p:0,e:{dem:-0.1,comp:-0.1},f:"Tariffs raise prices, protect inefficient firms and invite retaliation, and they don't fix the saving gap. A tariff like this would also breach many of Australia's trade agreements."},
+  {t:"Leave it to the RBA to lift rates",p:3,e:{rate:0.25,dem:-0.3},f:"Higher rates would slow spending, but they also lift the dollar, which works against the trade balance, and the RBA sets rates for inflation, not the deficit."}]},
+{key:"super",title:"Super funds go global",news:"World sharemarkets rally about 12%. Australian super funds, already big overseas investors, send billions more offshore into foreign shares.",sh:{eqv:12,port:-15,eq:-0.4,npiB:0.05},
+ chain:["Super funds buy foreign shares","Portfolio outflows","Matched by inflows elsewhere","World share prices rise","Australians' foreign assets worth more","Net foreign liabilities fall"],
+ pred:[{t:"Little change to the current account, but net foreign liabilities fall as Australians' overseas shares rise in value",p:4,f:"Right. This is a valuation effect, not a transaction: net foreign liabilities can fall even while Australia runs a deficit. That's what happened in the September quarter 2026, when the net liability fell $22.7b."},
+  {t:"The current account narrows because Australians earn more dividends from overseas",p:2,f:"Dividends from foreign shares are primary income credits, so they help a little over time, but the big effect is on the value of the assets, not on this quarter's current account."},
+  {t:"Net foreign liabilities rise because money is flowing out of Australia",p:0,f:"Buying foreign shares adds an asset, and it's matched by an inflow elsewhere in the financial account, so the transaction itself doesn't raise net foreign liabilities. Rising share prices then lower them."}],
+ resp:[{t:"Explain that the net liability fell mainly through valuation effects, while net foreign debt is still rising, so saving remains the long-run issue",p:6,e:{},f:"A sharp reading. Australia is a net equity creditor thanks to super, but it is still a large net debtor, and the debt is what drives interest payments in the current account."},
+  {t:"Announce that Australia is borrowing less from overseas",p:3,e:{},f:"Half true at best. The stock of net foreign liabilities fell, but that came from asset prices, not from less borrowing: the flow of new borrowing each quarter is still the current account deficit."},
+  {t:"Require super funds to invest more at home to stop capital leaving",p:0,e:{dem:0.1},f:"Forcing funds home would lower members' returns and diversification, and the outflow is already matched by inflows. Foreign assets also help: they rise in AUD value when the dollar falls."}]},
+{key:"exports",title:"Services and green metals take off",news:"International student and tourist numbers recover strongly, and new lithium and rare earth processing plants start exporting.",sh:{svc:0.45,tot:2},
+ chain:["More students and tourists","Services exports rise","Processed minerals exported","Balance on goods and services improves","Deficit narrows","Smaller financial account surplus needed"],
+ pred:[{t:"The deficit narrows as services and minerals export credits rise",p:4,f:"Correct. Education and tourism are services credits, and new processed mineral exports add to goods credits."},
+  {t:"The deficit narrows, and the financial account surplus must rise to match",p:2,f:"The first half is right, but the identity runs the other way: a smaller current account deficit means a smaller capital and financial account surplus. Australia needs less net foreign funding."},
+  {t:"No effect, because education is a service, not an export",p:0,f:"Services are exports when foreigners pay for them, even if they consume them in Australia. Education is one of Australia's largest exports."}],
+ resp:[{t:"Invest in skills, infrastructure and processing to lock in export competitiveness",p:6,e:{comp:0.15,dem:0.1},f:"Microeconomic reform raises productivity and international competitiveness, the lasting way to improve the balance on goods and services."},
+  {t:"Sign new trade agreements in Asia",p:3,e:{comp:0.05},f:"Helpful for market access, but on its own it doesn't raise productivity. Agreements work best alongside domestic reform."},
+  {t:"Spend the extra tax revenue on a consumption boost",p:0,e:{dem:0.5,sav:-0.5},f:"This throws away the gain: extra spending pulls in imports and lowers national saving, widening the deficit again."}]}];
+
+/* ---------- model ---------- */
+function init(){const g=[731.5,741.0,744.5,760.2];
+ return{q:0,gdpQ:760.2,gq:g,gdpA:g.reduce((a,b)=>a+b),tot:BASE.tot,aud:BASE.aud,iAU:BASE.iAU,iUS:BASE.iUS,dem:0,world:0,comp:0,compT:0,inv:0,svc:0,sav:0,savT:0,fdiX:0,audS:0,fxS:0,
+  gsP:BASE.gsP,npiP:BASE.npiP,nsiP:BASE.nsiP,caP:BASE.gsP+BASE.npiP+BASE.nsiP,ca:-37.7,gs:-12.9,npi:-24.7,
+  kfa:38.3,cap:-0.2,di:21.0,po:-10.2,ot:31.4+3.4,ra:-7.1,eo:7.3,nfl:640.0,nfd:1537.1,grow:1.9,audH:[64.4,64.4,64.4],rateEff:0}}
+const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+function step(s0,sh,re){const s=JSON.parse(JSON.stringify(s0));sh=sh||{};re=re||{};s.q++;
+ const tot0=s.tot,aud0=s.aud;
+ // persistent shocks
+ s.tot=100+(s.tot-100)*0.97;s.tot*=1+((sh.tot||0))/100;
+ s.iUS+=sh.us||0;s.iAU=Math.max(0.1,s.iAU+(re.rate||0));
+ s.dem=s.dem*0.7+(sh.dem||0)+(re.dem||0);
+ s.world=s.world*0.7+(sh.world||0);
+ s.compT+=(sh.comp||0)+(re.comp||0);s.comp+=(s.compT-s.comp)*0.3;
+ s.inv=s.inv*0.6+(sh.inv||0)+(re.inv||0);
+ s.svc=s.svc*0.9+(sh.svc||0);
+ s.savT=s.savT*0.97+(re.sav||0);s.sav+=(s.savT-s.sav)*0.25;
+ s.fdiX=s.fdiX*0.5+(sh.fdi||0)+(re.fdi||0);
+ s.audS=s.audS*0.75+(sh.audS||0);
+ s.fxS=s.fxS*0.4+(re.fx?re.fx*0.12:0);
+ // exchange rate
+ const tgt=BASE.aud*Math.pow(s.tot/BASE.tot,0.8)+2*((s.iAU-s.iUS)-(BASE.iAU-BASE.iUS))+s.audS+s.fxS;
+ s.aud=aud0+(tgt-aud0)*0.75;
+ s.audH.push(s.aud);
+ const H=s.audH,n=H.length,depNow=(H[n-2]-H[n-1])/H[n-2]*100,lagAud=(H[n-3]+H[n-4<0?0:n-4])/2,depLag=(BASE.aud-lagAud)/BASE.aud*100;
+ // goods and services, % of GDP
+ const totGap=(s.tot/BASE.tot-1)*100;
+ const gsT=BASE.gsP+0.22*totGap+0.08*depLag-0.04*depNow-0.35*s.dem+0.25*s.world+s.comp-s.inv+s.svc+0.5*s.sav;
+ s.gsP+=(gsT-s.gsP)*0.9;
+ // net primary income
+ const r=0.5*s.iUS+0.5*s.iAU,r0=0.5*BASE.iUS+0.5*BASE.iAU;
+ s.rateEff+=((r-r0)-s.rateEff)*0.6;
+ const nfdP=s.nfd/s.gdpA*100;
+ const npiT=BASE.npiP-0.7*s.rateEff-(nfdP-51.6)*0.045-0.06*totGap+(sh.npiB||0);
+ s.npiP+=(npiT-s.npiP)*0.7;
+ s.caP=s.gsP+s.npiP+s.nsiP;
+ // GDP
+ s.grow=cl(1.9+0.9*s.dem+0.5*s.world+0.05*totGap,-1,5);
+ s.gdpQ*=1+(0.013+0.0025*s.dem+0.0008*((s.tot-tot0)/tot0*100));
+ s.gq.push(s.gdpQ);s.gq.shift();s.gdpA=s.gq.reduce((a,b)=>a+b);
+ s.gs=s.gsP*s.gdpQ/100;s.npi=s.npiP*s.gdpQ/100;s.ca=s.caP*s.gdpQ/100;
+ // capital and financial account: equal and opposite (errors and omissions set to zero)
+ s.kfa=-s.ca;s.eo=0;s.cap=-0.2;s.ra=re.fx?re.fx:-1.0;s.di=12+s.fdiX;s.po=-6+(sh.port||0);s.ot=s.kfa-s.cap-s.ra-s.di-s.po;
+ // stocks
+ const appr=(s.aud-aud0)/aud0*100;
+ const nfe=s.nfd-s.nfl;
+ const val=0.3*s.gdpA*appr/100-0.5*nfe*(sh.eqv||0)/100;
+ s.nfl+=s.kfa+val;
+ s.nfd+=s.kfa*(1-(sh.eq||0));
+ return s}
+const P=s=>({ca:s.caP,nfl:s.nfl/s.gdpA*100,nfd:s.nfd/s.gdpA*100});
+
+/* ---------- state ---------- */
+let G;
+function fresh(k){k=k||{};return{scr:"intro",big:!!k.big,shuffle:!!k.shuffle,ai:0,aOrder:ITEMS.map((_,i)=>i),aPick:{acc:null,s:null},aChk:false,aRes:[],skipA:false,
+ hist:[init()],dec:[],pick:{p:null,r:null},omap:[],qi:0,answer:""}}
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const scoreA=()=>G.aRes.reduce((a,r)=>a+r.pts,0);
+const scoreB=()=>G.dec.reduce((a,d)=>a+d.pp+d.pr,0);
+function bonus(){if(G.dec.length<8)return 0;const st=G.hist.slice(1),avg=st.reduce((a,s)=>a+P(s).ca,0)/st.length,b1=cl(10-6*(-avg-4.4),0,10),d=P(st[st.length-1]).nfd-P(G.hist[0]).nfd,b2=cl(10-5*(d-3.6),0,10);return Math.round(b1+b2)}
+const total=()=>scoreA()+scoreB()+bonus();
+const cur=()=>G.hist[G.hist.length-1];
+const round=()=>G.dec.length;
+
+/* ---------- render ---------- */
+function hud(){$("hudscore").textContent=total();document.documentElement.classList.toggle("big",G.big);$("bigtxt").setAttribute("aria-pressed",G.big);
+ const r=G.scr==="sort"?`Part 1 · ${Math.min(G.ai+1,12)} of 12`:["brief","result"].includes(G.scr)?`Part 2 · Quarter ${Math.min(round()+(G.scr==="brief"?1:0),8)} of 8`:G.scr==="end"?"Debrief":"";$("hudround").textContent=r}
+function render(){hud();({intro:introView,sort:sortView,mid:midView,brief:gameView,result:gameView,end:endView})[G.scr]()}
+
+function heroArt(){return`<svg viewBox="0 0 520 360" role="img" aria-label="A container ship between two arrows: the current account deficit of 37.7 billion dollars flowing out, matched by a capital and financial account surplus of 38.3 billion flowing in">
+<rect x="0" y="250" width="520" height="110" fill="#07475a"/>
+<path d="M0 262q30-10 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" fill="none" stroke="#3fc1e0" stroke-width="3" opacity=".6"/>
+<path d="M0 300q30-10 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" fill="none" stroke="#3fc1e0" stroke-width="2" opacity=".35"/>
+<path d="M70 210h360l-30 52H110z" fill="#0f242b"/><path d="M70 210h360l-6 10H76z" fill="#ff6b2c"/>
+<rect x="360" y="150" width="46" height="60" fill="#e9f6f8"/><rect x="368" y="160" width="30" height="10" fill="#0b5a6e"/><rect x="384" y="137" width="12" height="13" fill="#0f242b"/>
+${[["#ff6b2c","Goods",100,180],["#f6d7a7","Services",160,180],["#3fc1e0","Income",220,180],["#e9f6f8","Loans",280,180],["#f6d7a7","Shares",130,150],["#ff6b2c","Bonds",190,150],["#3fc1e0","FDI",250,150],["#ff6b2c","Aid",310,180]].map(([c,t,x,y])=>`<g><rect x="${x}" y="${y}" width="56" height="28" rx="2" fill="${c}"/><path d="M${x+8} ${y+4}v20M${x+16} ${y+4}v20M${x+40} ${y+4}v20M${x+48} ${y+4}v20" stroke="#0f242b" opacity=".18"/><text x="${x+28}" y="${y+19}" text-anchor="middle" font-size="12" font-weight="700" fill="#0f242b">${t}</text></g>`).join("")}
+<g><path d="M40 52h300" stroke="#ff6b2c" stroke-width="10" stroke-linecap="round"/><path d="M354 52l-20-14v28z" fill="#ff6b2c"/>
+<text x="40" y="32" fill="#fff" font-size="15" font-weight="800">Current account</text><text x="40" y="82" fill="#ffd2bd" font-size="14" font-weight="700">−$37.7b out</text></g>
+<g><path d="M480 104H180" stroke="#3fc1e0" stroke-width="10" stroke-linecap="round"/><path d="M166 104l20-14v28z" fill="#3fc1e0"/>
+<text x="480" y="132" text-anchor="end" fill="#fff" font-size="15" font-weight="800">+$38.3b in: capital and financial</text></g>
+<text x="260" y="300" text-anchor="middle" fill="#e9f6f8" font-size="14" font-weight="700">September quarter 2026, ABS</text>
+<text x="260" y="330" text-anchor="middle" fill="#bdeaf5" font-size="14" font-weight="700">The two sides offset, apart from errors and omissions</text>
+</svg>`}
+
+function introView(){const s=G.hist[0];
+ app.innerHTML=`<section class="hero"><div class="wrap"><div>
+ <h1>Balancing act</h1>
+ <p class="lead">Every dollar Australia earns from or pays to the world lands somewhere in the balance of payments. First sort real transactions into the right account. Then steer Australia's external accounts through eight quarters of booms, slumps and market panics.</p>
+ <div class="opts2"><button class="tog" id="tShuf" aria-pressed="${G.shuffle}"><i></i>Shuffle the order</button><button class="tog" id="tBig" aria-pressed="${G.big}"><i></i>Large text for a projector</button></div>
+ <div class="actions"><button class="btn" id="go">Start Part 1: sort the ledger</button><button class="btn ghost" id="go2" style="color:#fff">Skip to Part 2</button></div>
+ </div>${heroArt()}</div></section>
+ <section class="now"><div class="wrap"><h2>Where Australia stands: September quarter 2026</h2>
+ <p class="small">Real figures from the ABS balance of payments release of 1–2 December 2026. Ratios to GDP are calculated from ABS figures.</p>
+ <div class="figs">
+ <div class="fig"><b>−$37.7b</b><span>Current account</span><small>About 5.0% of GDP, wider than June's $32.8b</small></div>
+ <div class="fig"><b>−$24.7b</b><span>Net primary income</span><small>Interest on foreign debt and profits to foreign owners</small></div>
+ <div class="fig"><b>−$12.9b</b><span>Goods and services</span><small>Goods +$3.1b, services −$16.0b</small></div>
+ <div class="fig"><b>$640.0b</b><span>Net foreign liabilities</span><small>About 21½% of GDP; net foreign debt $1,537.1b</small></div>
+ <div class="fig"><b>101.4</b><span>Terms of trade</span><small>Up 2.3% in the quarter on LNG prices</small></div>
+ <div class="fig"><b>64.4c</b><span>AUD in US cents</span><small>A 13-month low on 16 December</small></div>
+ </div></div></section>
+ <section class="band"><div class="wrap"><div class="how">
+ <div><h3>Part 1: sort the ledger</h3><p>Twelve transactions, from iron ore to a super fund's US shares. Pick the account, then decide whether it's a credit or a debit. 5 points each.</p></div>
+ <div><h3>Part 2: steer the accounts</h3><p>Eight quarters of fictional shocks. Predict what each does to the current account, then choose the best response. 10 points a quarter.</p></div>
+ <div><h3>Watch the identity</h3><p>Every quarter the capital and financial account mirrors the current account. Track the deficit, net foreign liabilities, net foreign debt, the terms of trade and the dollar.</p></div>
+ <div><h3>Debrief</h3><p>Earn up to 20 bonus points for external stability, then plan an HSC extended response using your own game as evidence.</p></div>
+ </div></div></section>`;
+ $("tShuf").onclick=()=>{G.shuffle=!G.shuffle;render()};$("tBig").onclick=()=>{G.big=!G.big;render()};
+ $("go").onclick=()=>startA();$("go2").onclick=()=>{G.skipA=true;G.scr="mid";render();scrollTo(0,0)};}
+
+function startA(){const k={big:G.big,shuffle:G.shuffle};G=fresh(k);G.aOrder=G.shuffle?shuf(G.aOrder):G.aOrder;G.scr="sort";render();scrollTo(0,0)}
+
+function ledgerTable(newIdx){const rows=G.aRes.map((r,k)=>({...r,it:ITEMS[G.aOrder[k]],k}));
+ const grp=(keys)=>keys.map(key=>{const rs=rows.filter(r=>r.it.acc===key);const tot=rs.reduce((a,r)=>a+r.it.s*r.it.amt,0);
+  return`<tr${rs.some(r=>r.k===newIdx)?' class="new"':""}><td>${ACC[key][0]}<br><span class="small">${rs.length?rs.map(r=>esc(r.it.t)).join(", "):"—"}</span></td><td class="n">${rs.length?(tot<0?"−":"+")+amtTxt(Math.abs(tot)):""}</td></tr>`}).join("");
+ return`<div class="panel ledger"><h3 style="margin-top:0">Your ledger so far</h3><p class="small" style="margin-top:0">Each transaction you've sorted, placed where it belongs in Australia's balance of payments.</p>
+ <div class="scroll"><table><tbody><tr class="h ca"><td>Current account</td><td></td></tr>${grp(["goods","services","primary","secondary"])}
+ <tr class="h kf"><td>Capital and financial account</td><td></td></tr>${grp(["capital","direct","portfolio","other","reserves"])}</tbody></table></div></div>`}
+
+function sortView(){const k=G.ai;if(k>=12){G.scr="mid";return render()}
+ const it=ITEMS[G.aOrder[k]],pk=G.aPick,chk=G.aChk,res=chk?G.aRes[k]:null,fin=ACC[it.acc][2]==="kf";
+ const accBtn=key=>{let c="";if(chk){if(key===it.acc)c="best";else if(key===pk.acc)c="wrong"}return`<button class="ac ${c}" data-a="${key}" aria-pressed="${pk.acc===key}" ${chk?"disabled":""}>${ACC[key][0]}<small>${ACC[key][1]}</small></button>`};
+ const sgBtn=v=>{let c="";if(chk){if(v===it.s)c="best";else if(v===pk.s)c="wrong"}return`<button class="sg ${c}" data-s="${v}" aria-pressed="${pk.s===v}" ${chk?"disabled":""}>${v>0?"Credit (+)":"Debit (−)"}<small>${v>0?"Money or claims coming into Australia: exports, income earned, inflows of investment or borrowing":"Money or claims going out: imports, income paid, Australians investing or lending overseas"}</small></button>`};
+ const track=`<ol class="track" aria-label="Progress">${G.aOrder.map((_,j)=>`<li class="${j<k||(j===k&&chk)?(G.aRes[j].pts===5?"done":"miss"):j===k?"on":""}">${j+1}</li>`).join("")}</ol>`;
+ let fbk="";if(chk){const okA=pk.acc===it.acc,okS=pk.s===it.s,cls=okA&&okS?"":okA||okS?"mid":"bad";
+  fbk=`<div class="fb ${cls}"><p><b>${okA&&okS?"Spot on.":okA?"Right account, wrong sign.":okS?"Right sign, wrong account.":"Not this time."}</b> It's <b>${ACC[it.acc][0]}</b>, ${it.s>0?"a credit (+)":"a debit (−)"}${fin?(it.s>0?", an inflow to the financial account":", an outflow from the financial account"):""}.</p><p>${esc(it.f)}</p></div>
+  <div class="pts"><span>Account ${okA?3:0}/3</span><span>Sign ${okS?2:0}/2</span></div>
+  <div class="actions"><button class="btn" id="nextA">${k===11?"Finish Part 1":"Next transaction"}</button></div>`}
+ app.innerHTML=`<div class="wrap">${track}
+ <div class="game" style="padding-top:16px"><div><div class="panel news"><span class="kick">Transaction ${k+1} of 12</span><h2>${esc(it.t)}</h2><p style="margin:0">${esc(it.d)}</p><span class="amt">${amtTxt(it.amt)}</span></div>
+ <div class="panel"><h3 style="margin-top:0">1. Which account?</h3><div class="accgrid"><fieldset class="ca"><legend>Current account</legend>${["goods","services","primary","secondary"].map(accBtn).join("")}</fieldset><fieldset class="kf"><legend>Capital and financial account</legend>${["capital","direct","portfolio","other","reserves"].map(accBtn).join("")}</fieldset></div>
+ <h3>2. Credit or debit?</h3><div class="signs">${[1,-1].map(sgBtn).join("")}</div>
+ ${chk?fbk:`<div class="actions"><button class="btn" id="check" ${pk.acc&&pk.s?"":"disabled"}>Record it</button><span class="small">${pk.acc&&pk.s?"":"Pick an account and a sign."}</span></div>`}
+ </div></div><div>${ledgerTable(chk?k:-1)}</div></div></div>`;
+ if(!chk){app.querySelectorAll(".ac").forEach(b=>b.onclick=()=>{G.aPick.acc=b.dataset.a;render()});app.querySelectorAll(".sg").forEach(b=>b.onclick=()=>{G.aPick.s=+b.dataset.s;render()});
+  $("check").onclick=()=>{const pts=(pk.acc===it.acc?3:0)+(pk.s===it.s?2:0);G.aRes[k]={acc:pk.acc,s:pk.s,pts};G.aChk=true;render()}}
+ else $("nextA").onclick=()=>{G.ai++;G.aPick={acc:null,s:null};G.aChk=false;if(G.ai>=12)G.scr="mid";render();scrollTo(0,0)}}
+
+function midView(){const a=scoreA(),s=G.hist[0];
+ app.innerHTML=`<section class="endtop"><div class="wrap"><div>${G.skipA?`<h2>Part 2: steer the accounts</h2><p>You've skipped Part 1, so your score starts at 0.</p>`:`<div class="score">${a}<span style="font-size:.4em;color:#d5eef3"> / 60</span></div><h2>Part 1 done: ${a>=50?"you know your ledger":a>=35?"a solid sort":"worth another look at the structure"}</h2><p>${G.aRes.filter(r=>r.pts===5).length} of 12 fully right.</p>`}
+ <p><b>Why the real ledger always balances.</b> Each transaction has two sides. When BHP sells iron ore to China, the export is a goods credit, and the US dollars BHP receives are a new foreign asset, an outflow in the financial account. When a family pays for a Bali hotel, the import is a services debit, matched by a fall in Australians' foreign assets or a rise in foreigners' claims on Australia, an inflow in the financial account. So the current account and the capital and financial account always offset; any gap in the published figures is errors and omissions ($7.3b in the September quarter 2026). Your twelve sorted items are one side of each transaction only, so they don't add to zero.</p>
+ <div class="actions"><button class="btn" id="goB">Start Part 2</button></div></div>
+ <div><div class="panel" style="color:var(--ink)"><h3 style="margin-top:0">Your starting point, September quarter 2026 (real)</h3>${identityBars(s)}
+ <p class="small">From here, each quarter is a fictional shock. Your goal is external stability: keep the current account deficit and net foreign debt from blowing out, without wrecking the domestic economy.</p></div></div></div></section>`;
+ $("goB").onclick=()=>{G.scr="brief";G.pick={p:null,r:null};render();scrollTo(0,0)}}
+
+function identityBars(s,showEO){const m=Math.max(45,Math.abs(s.ca),Math.abs(s.kfa))*1.1,w=v=>Math.abs(v)/m*50;
+ const bar=(lab,v,col)=>`<div class="ib"><span>${lab}</span><span class="tr"><i style="${v<0?`right:50%`:`left:50%`};width:${w(v)}%;background:${col}"></i></span><span style="text-align:right">${sb(v)}</span></div>`;
+ return`<div class="ident" aria-label="Current account and capital and financial account">${bar("Current account",s.ca,"var(--ca)")}${bar("Capital and financial",s.kfa,"var(--kfa)")}${s.eo?bar("Errors and omissions",s.eo,"var(--soft)"):""}</div>`}
+
+function deltaTxt(v,p,goodUp,unit,dp){const d=v-p;if(Math.abs(d)<(dp===0?0.5:0.05))return`<span class="d flat">steady</span>`;const good=goodUp?d>0:d<0;return`<span class="d ${good?"better":"worse"}">${d>0?"▲":"▼"} ${dp===0?f0(Math.abs(d)):f1(Math.abs(d))}${unit}</span>`}
+function tiles(s,p){const a=P(s),b=p?P(p):null,dt=(v,pv,up,u,dp)=>b?deltaTxt(v,pv,up,u,dp):"";
+ return`<div class="tiles">
+ <div class="tile"><span>Current account</span><b>${f1(a.ca)}%</b>${dt(a.ca,b&&b.ca,true,"",1)}<small>of GDP · ${sb(s.ca)}</small></div>
+ <div class="tile"><span>Goods and services</span><b>${sb(s.gs)}</b>${dt(s.gs,p&&p.gs,true,"b",1)}<small>${f1(s.gsP)}% of GDP</small></div>
+ <div class="tile"><span>Net primary income</span><b>${sb(s.npi)}</b>${dt(s.npi,p&&p.npi,true,"b",1)}<small>${f1(s.npiP)}% of GDP</small></div>
+ <div class="tile"><span>Net foreign liabilities</span><b>${f1(a.nfl)}%</b>${dt(a.nfl,b&&b.nfl,false,"",1)}<small>of GDP · $${f0(s.nfl)}b</small></div>
+ <div class="tile"><span>Net foreign debt</span><b>${f1(a.nfd)}%</b>${dt(a.nfd,b&&b.nfd,false,"",1)}<small>of GDP · $${f0(s.nfd)}b</small></div>
+ <div class="tile"><span>Terms of trade</span><b>${f1(s.tot)}</b>${p?deltaTxt(s.tot,p.tot,true,"",1):""}<small>index, 2024–25 = 100</small></div>
+ <div class="tile"><span>AUD</span><b>${f1(s.aud)}c</b>${p?`<span class="d flat">${s.aud>p.aud+0.05?"▲":s.aud<p.aud-0.05?"▼":""} ${Math.abs(s.aud-p.aud)<0.05?"steady":f1(Math.abs(s.aud-p.aud))}</span>`:""}<small>US cents</small></div>
+ <div class="tile"><span>GDP growth</span><b>${f1(s.grow)}%</b>${dt(s.grow,p&&p.grow,true,"",1)}<small>over the year</small></div></div>`}
+
+function gameView(){const r=round(),res=G.scr==="result",s=cur(),p=res?G.hist[G.hist.length-2]:null;
+ if(!res&&r>=8){G.scr="end";return render()}
+ const track=`<ol class="track" aria-label="Quarters">${SC.map((x,j)=>`<li class="${j<r?"done":(!res&&j===r)?"on":""}">${QS2[j+1]}</li>`).join("")}</ol>`;
+ let left;
+ if(!res){const sc=SC[r];if(!G.omap[r])G.omap[r]={p:shuf(sc.pred.map((_,i)=>i)),r:shuf(sc.resp.map((_,i)=>i))};const om=G.omap[r];
+  left=`<div class="panel news"><span class="kick">${QL[r+1]} quarter · scenario</span><h2>${esc(sc.title)}</h2><p style="margin:0">${esc(sc.news)}</p></div>
+  <div class="panel"><h3 style="margin-top:0">1. Predict: what does this do to the current account?</h3><div class="why">${om.p.map(i=>`<button class="wy" data-p="${i}" aria-pressed="${G.pick.p===i}">${esc(sc.pred[i].t)}</button>`).join("")}</div>
+  <h3>2. Respond: what should Australia's policymakers do?</h3><div class="why">${om.r.map(i=>`<button class="wy" data-r="${i}" aria-pressed="${G.pick.r===i}">${esc(sc.resp[i].t)}</button>`).join("")}</div>
+  <div class="actions"><button class="btn" id="go" ${G.pick.p!==null&&G.pick.r!==null?"":"disabled"}>Run the quarter</button><span class="small">${G.pick.p!==null&&G.pick.r!==null?"":"Make a prediction and pick a response."}</span></div></div>`}
+ else left=resultPanel(G.dec[r-1],r);
+ app.innerHTML=`<div class="wrap">${track}
+ <p class="small" style="margin:12px 0 0">${res?`Figures for the ${QL[r]} quarter, after the shock and your response`:`Latest figures, ${QL[r]} quarter${r===0?" (real, ABS)":""}`}</p>
+ ${tiles(s,p)}
+ <div class="game"><div>${left}</div><div class="charts" id="charts">${chartShells()}</div></div></div>`;
+ drawCharts();
+ if(!res){app.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{G.pick.p=+b.dataset.p;render()});app.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{G.pick.r=+b.dataset.r;render()});$("go").onclick=runQ}
+ else $("next").onclick=()=>{if(round()>=8)G.scr="end";else{G.scr="brief";G.pick={p:null,r:null}}render();scrollTo(0,0)}}
+
+function runQ(){const r=round(),sc=SC[r],s=cur(),rp=sc.resp[G.pick.r],pp=sc.pred[G.pick.p];
+ const n=step(s,sc.sh,rp.e),cf=step(s,{},rp.e),nr=step(s,sc.sh,{});G.hist.push(n);
+ G.dec.push({k:r,pi:G.pick.p,ri:G.pick.r,pp:pp.p,pr:rp.p,sCA:P(n).ca-P(cf).ca,sNFL:P(n).nfl-P(cf).nfl,rCA:P(n).ca-P(nr).ca});G.scr="result";render();scrollTo(0,0)}
+
+function resultPanel(d,r){const sc=SC[d.k],s=cur(),p=G.hist[G.hist.length-2],a=P(s),b=P(p),pp=sc.pred[d.pi],rp=sc.resp[d.ri],om=G.omap[d.k];
+ const caTxt=Math.abs(a.ca-b.ca)<0.05?`The current account deficit held at about ${f1(-a.ca)}% of GDP (${sb(s.ca)}).`:`The current account deficit ${a.ca<b.ca?"widened":"narrowed"} from ${f1(-b.ca)}% to ${f1(-a.ca)}% of GDP (${sb(s.ca)}).`;
+ const parts=[];if(Math.abs(s.gs-p.gs)>=0.3)parts.push(`the balance on goods and services ${s.gs>p.gs?"improved":"worsened"} by $${f1(Math.abs(s.gs-p.gs))}b`);if(Math.abs(s.npi-p.npi)>=0.3)parts.push(`net primary income ${s.npi>p.npi?"improved":"worsened"} by $${f1(Math.abs(s.npi-p.npi))}b`);
+ const eff=(v,what)=>Math.abs(v)<0.05?`${what} made little difference this quarter`:`${what} ${v<0?"widened":"narrowed"} it by ${f1(Math.abs(v))} percentage points`;
+ const rest=(a.ca-b.ca)-d.sCA-d.rCA;
+ const split=`Taken on its own, ${eff(d.sCA,"this quarter's shock")}; ${eff(d.rCA,"your response")}${Math.abs(rest)>=0.1?`; the remaining ${rest<0?"widening":"narrowing"} of ${f1(Math.abs(rest))} points came from earlier shocks and exchange rate moves still working through`:""}.`;
+ const nflTxt=Math.abs(a.nfl-b.nfl)<0.05?"Net foreign liabilities were steady as a share of GDP.":`Net foreign liabilities ${a.nfl>b.nfl?"rose":"fell"} from ${f1(b.nfl)}% to ${f1(a.nfl)}% of GDP.`;
+ const app2=(s.aud-p.aud)/p.aud;
+ const valTxt=Math.abs(app2)>0.015?(app2<0?" The lower dollar raised the AUD value of Australians' foreign-currency assets, a valuation effect that pulls net foreign liabilities down.":" The higher dollar cut the AUD value of Australians' foreign-currency assets, a valuation effect that pushes net foreign liabilities up."):"";
+ const eqTxt=sc.sh.eqv?" Rising world share prices lifted the value of Australians' overseas shares, cutting net foreign liabilities without any change in borrowing.":"";
+ const audTxt=Math.abs(s.aud-p.aud)<0.1?"":` The AUD ${s.aud>p.aud?"rose":"fell"} to ${f1(s.aud)} US cents.`;
+ const cls=x=>x===6||x===4?"best":x>0?"part":"wrong";
+ return`<div class="panel res"><span class="kick">${QL[r]} quarter result</span><h2>${esc(sc.title)}</h2>
+ <div class="pts"><span>Prediction ${d.pp}/4</span><span>Response ${d.pr}/6</span></div>
+ <div class="fb info"><p><b>What happened.</b> ${caTxt}${parts.length?" Within it, "+parts.join(" and ")+".":""} ${split}</p><p>${nflTxt}${audTxt}${valTxt}${eqTxt}</p>
+ <p><b>The identity held:</b> the capital and financial account recorded a ${sb(s.kfa)} ${s.kfa>=0?"surplus":"deficit"}, matching the current account${s.ra>0?`, including a $${f1(s.ra)}b run-down of RBA reserves`:""}.</p>${identityBars(s)}</div>
+ <ol class="chain" aria-label="Cause and effect">${sc.chain.map(c=>`<li>${esc(c)}</li>`).join("")}</ol>
+ <h3>Your prediction</h3><div class="why">${om.p.map(i=>{const o=sc.pred[i];return`<button class="wy ${i===d.pi||o.p===4?cls(o.p):""}" disabled aria-pressed="${i===d.pi}">${esc(o.t)}${i===d.pi?" <b>(your pick)</b>":""}</button>`}).join("")}</div>
+ <div class="fb ${pp.p===4?"":pp.p>0?"mid":"bad"}"><p>${esc(pp.f)}</p></div>
+ <h3>Your response</h3><div class="why">${om.r.map(i=>{const o=sc.resp[i];return`<button class="wy ${i===d.ri||o.p===6?cls(o.p):""}" disabled aria-pressed="${i===d.ri}">${esc(o.t)}${i===d.ri?" <b>(your pick)</b>":""}</button>`}).join("")}</div>
+ <div class="fb ${rp.p===6?"":rp.p>0?"mid":"bad"}"><p>${esc(rp.f)}</p>${rp.p<6?`<p><b>Best response:</b> ${esc(sc.resp.find(o=>o.p===6).f)}</p>`:""}</div>
+ <div class="actions"><button class="btn" id="next">${round()>=8?"See your debrief":"Go to the "+QL[r+1]+" quarter"}</button></div></div>`}
+
+/* ---------- charts ---------- */
+const CH=[{id:"cCA",t:"Current account",n:"% of GDP: bars show the two main parts, the line the total",type:"ca"},
+ {id:"cNF",t:"Net foreign liabilities and debt",n:"% of GDP",type:"nf"},
+ {id:"cTA",t:"Terms of trade and the dollar",n:"Terms of trade index (line) and AUD in US cents (labels)",type:"ta"}];
+const KEYS={ca:[["Goods and services","var(--gs)"],["Net primary income","var(--pi)"],["Current account","var(--ca)"]],nf:[["Net foreign debt","var(--kfa)"],["Net foreign liabilities","var(--ca)"]],ta:[["Terms of trade","var(--sea2)"],["AUD","var(--org)"]]};
+function chartShells(){return CH.map(c=>`<div class="ch"><h3>${c.t}</h3><p>${c.n}</p><svg id="${c.id}" role="img" aria-label="${c.t} chart"></svg><div class="key">${KEYS[c.type].map(x=>`<span><i style="background:${x[1]}"></i>${x[0]}</span>`).join("")}</div></div>`).join("")}
+let chRO;
+function drawCharts(){if(chRO)chRO.disconnect();chRO=new ResizeObserver(()=>CH.forEach(drawOne));CH.forEach(c=>{const el=$(c.id);if(el)chRO.observe(el)})}
+function axis(W,H,L,R,T,B,lo,hi,stp,X,Y,lab){let o="";for(let v=Math.ceil(lo/stp)*stp;v<=hi+1e-9;v+=stp)o+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"${Math.abs(v)<1e-9?' stroke-width="2"':""}/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${lab(v)}</text>`;
+ [0,2,4,6,8].forEach(k=>o+=`<text x="${X(k)}" y="${H-6}" text-anchor="middle">${QS2[k]}</text>`);return o}
+function line(pts,col,txt,W){let o=`<path d="${pts.map((p,j)=>(j?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join("")}" fill="none" stroke="${col}" stroke-width="3" stroke-linejoin="round"/>`;const l=pts[pts.length-1];o+=`<circle cx="${l[0]}" cy="${l[1]}" r="4" fill="${col}"/>`;if(txt)o+=`<text class="lab" x="${Math.min(l[0]+7,W-4)}" y="${l[1]+4}" ${l[0]+40>W?'text-anchor="end"':""} style="fill:${col}">${txt}</text>`;return o}
+function drawOne(c){const svg=$(c.id);if(!svg)return;const W=svg.clientWidth||320,H=180,L=36,R=46,T=14,B=24,N=9,hs=G.hist;
+ const X=k=>L+(W-L-R)*k/(N-1);let o="";
+ if(c.type==="ca"){const vs=hs.flatMap(s=>[s.gsP,s.npiP,s.caP,0]);let lo=Math.floor(Math.min(...vs))-0.5,hi=Math.max(1,Math.ceil(Math.max(...vs))+0.5);const Y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));
+  o+=axis(W,H,L,R,T,B,lo,hi,hi-lo>8?2:1,X,Y,v=>v);const bw=Math.max(4,(W-L-R)/(N-1)*0.28);
+  hs.forEach((s,j)=>{const x=X(j);o+=`<rect x="${x-bw}" width="${bw}" y="${Math.min(Y(0),Y(s.gsP))}" height="${Math.abs(Y(s.gsP)-Y(0))}" fill="var(--gs)"/><rect x="${x}" width="${bw}" y="${Math.min(Y(0),Y(s.npiP))}" height="${Math.abs(Y(s.npiP)-Y(0))}" fill="var(--pi)"/>`});
+  o+=line(hs.map((s,j)=>[X(j),Y(s.caP)]),"var(--ca)",f1(hs[hs.length-1].caP),W)}
+ if(c.type==="nf"){const ps=hs.map(P),vs=ps.flatMap(p=>[p.nfl,p.nfd]);let lo=Math.floor(Math.min(...vs)/5)*5-5,hi=Math.ceil(Math.max(...vs)/5)*5+5;const Y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));
+  o+=axis(W,H,L,R,T,B,lo,hi,10,X,Y,v=>v);o+=line(ps.map((p,j)=>[X(j),Y(p.nfd)]),"var(--kfa)",f1(ps[ps.length-1].nfd),W);o+=line(ps.map((p,j)=>[X(j),Y(p.nfl)]),"var(--ca)",f1(ps[ps.length-1].nfl),W)}
+ if(c.type==="ta"){const vs=hs.map(s=>s.tot);let lo=Math.floor(Math.min(...vs)/5)*5-5,hi=Math.ceil(Math.max(...vs)/5)*5+5;const Y=v=>T+12+(H-T-12-B)*(1-(v-lo)/(hi-lo));
+  o+=axis(W,H,L,R,T,B,lo,hi,5,X,Y,v=>v);o+=line(hs.map((s,j)=>[X(j),Y(s.tot)]),"var(--sea2)",f1(hs[hs.length-1].tot),W);
+  hs.forEach((s,j)=>{if(j%2===0||j===hs.length-1)o+=`<text x="${X(j)}" y="${T+4}" text-anchor="middle" style="fill:var(--org);font-weight:700">${f1(s.aud)}c</text>`})}
+ svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=o}
+
+/* ---------- end ---------- */
+const QS=[
+ {q:"Analyse the impact of changes in the terms of trade on Australia's balance of payments and external stability.",m:"20 marks"},
+ {q:"Discuss the causes of Australia's persistent current account deficit and assess its significance for the Australian economy.",m:"20 marks"},
+ {q:"Explain the relationship between the current account and the capital and financial account, and analyse why Australia's net foreign liabilities change over time.",m:"20 marks"},
+ {q:"Assess the effects of a depreciation of the Australian dollar on Australia's balance of payments and net foreign liabilities.",m:"20 marks"}];
+function rank(t){return t>=140?["External sector expert","You read every shock correctly and kept Australia's external position stable."]:t>=120?["Sound on the external accounts","You understood the ledger and most of the cause and effect, with a few costly calls."]:t>=95?["Getting the ledger straight","You have the structure, but some links between shocks and the accounts caught you out."]:["Back to the balance of payments table","Revisit the structure of the accounts and how the terms of trade, the dollar and saving drive them."]}
+function endView(){const t=total(),[title,sub]=rank(t),s=cur(),a=P(s),a0=P(G.hist[0]),bo=bonus();
+ const pp=G.dec.reduce((x,d)=>x+d.pp,0),pr=G.dec.reduce((x,d)=>x+d.pr,0);
+ app.innerHTML=`<section class="endtop"><div class="wrap"><div><div class="score">${t}<span style="font-size:.4em;color:#d5eef3"> / 160</span></div><h2>${title}</h2><p>${sub}</p>
+ <p>Part 1 ${G.skipA?"skipped":scoreA()+"/60"}. Predictions ${pp}/32, responses ${pr}/48, external stability bonus ${bo}/20. You finished with the current account at <b>${f1(a.ca)}%</b> of GDP (from ${f1(a0.ca)}%), net foreign liabilities at <b>${f1(a.nfl)}%</b> and net foreign debt at <b>${f1(a.nfd)}%</b> of GDP.</p>
+ <div class="actions"><button class="btn" id="again">Play again</button><button class="btn ghost" id="again2" style="color:#fff">Replay Part 2 only</button></div></div>
+ <div><div class="rbars">${G.dec.map((d,k)=>`<div class="rb"><span>${QS2[k+1]}</span><span class="tr" title="Prediction ${d.pp}, response ${d.pr}"><i style="width:${d.pp*10}%;background:#ff6b2c"></i><i style="width:${d.pr*10}%;background:#3fc1e0"></i></span><span>${d.pp+d.pr}</span></div>`).join("")}</div>
+ <div class="legend2"><span><i style="background:#ff6b2c"></i>Prediction</span><span><i style="background:#3fc1e0"></i>Response</span></div></div></div></section>
+ <section class="band"><div class="wrap"><div class="charts" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));display:grid" id="charts">${chartShells()}</div>
+ <h2 class="sec" style="margin-top:30px">Your quarters, one by one</h2>
+ <div class="scroll"><table class="stack"><thead><tr><th>Quarter</th><th>Shock</th><th>Your response</th><th>Points</th><th>After</th></tr></thead><tbody>
+ ${G.dec.map((d,k)=>{const n=G.hist[k+1],q=P(n);return`<tr><td>${QL[k+1]}</td><td>${esc(SC[d.k].title)}</td><td>${esc(SC[d.k].resp[d.ri].t)}</td><td>${d.pp+d.pr}/10</td><td>Current account ${f1(q.ca)}%, net foreign liabilities ${f1(q.nfl)}% of GDP</td></tr>`}).join("")}
+ </tbody></table></div>
+ <div class="cols" style="margin-top:34px"><div><h2 class="sec">Debrief: write like it's the HSC</h2>
+ <p>Pick a question and plan or write your response. Use your own game as one piece of evidence, alongside the real September quarter 2026 figures.</p>
+ <div class="qs" role="group" aria-label="Questions">${QS.map((x,k)=>`<button class="q" data-q="${k}" aria-pressed="${G.qi===k}"><b>${esc(x.q)}</b> <span class="small">(${x.m})</span></button>`).join("")}</div>
+ <label for="ans" class="small">Your plan or response</label><textarea id="ans" placeholder="Start with a clear judgement, then support it with the structure of the balance of payments, cause and effect, current statistics and your game decisions.">${esc(G.answer)}</textarea>
+ <div class="actions"><button class="btn ghost" id="copy">Copy my response and game log</button><span class="small" id="copied" aria-live="polite"></span></div></div>
+ <div><h3 style="font-size:1.3rem;margin-bottom:8px">What markers look for</h3><ul class="guide">
+ <li>A clear judgement that answers the verb (analyse, discuss, explain or assess) and is sustained throughout.</li>
+ <li>The structure: current account (goods, services, primary and secondary income) and capital and financial account (capital account; direct, portfolio and other investment, financial derivatives and reserve assets), and why the two offset apart from errors and omissions.</li>
+ <li>Causes of the deficit: the savings and investment gap, net primary income from Australia's reliance on foreign capital, the terms of trade and commodity cycle, and the exchange rate.</li>
+ <li>Stocks and flows: net foreign liabilities equal net foreign debt minus net foreign equity, and they change with each quarter's flows and with valuation effects from the dollar and asset prices.</li>
+ <li>Current statistics: a September quarter 2026 deficit of $37.7b (about 5% of GDP), net primary income −$24.7b, net foreign liabilities $640.0b, net foreign debt $1,537.1b, terms of trade 101.4, AUD near 64 US cents.</li>
+ <li>External stability: whether the deficit funds investment or consumption, debt servicing costs, the risk of a sudden shift in investor sentiment, and the role of a floating dollar.</li>
+ <li>Your own game evidence: a quarter where a shock or your response changed the outcome.</li></ul></div></div>
+ </div></section>`;
+ drawCharts();
+ $("again").onclick=()=>startA();
+ $("again2").onclick=()=>{const k={big:G.big,shuffle:G.shuffle},ares=G.aRes,ord=G.aOrder,sk=G.skipA;G=fresh(k);G.aRes=ares;G.aOrder=ord;G.ai=12;G.skipA=sk;G.scr="brief";render();scrollTo(0,0)};
+ app.querySelectorAll(".q").forEach(b=>b.onclick=()=>{G.qi=+b.dataset.q;app.querySelectorAll(".q").forEach(x=>x.setAttribute("aria-pressed",x===b))});
+ $("ans").addEventListener("input",e=>{G.answer=e.target.value});
+ $("copy").onclick=async()=>{const log=G.dec.map((d,k)=>{const q=P(G.hist[k+1]);return`${QL[k+1]} quarter: ${SC[d.k].title}. Prediction: ${SC[d.k].pred[d.pi].t} (${d.pp}/4). Response: ${SC[d.k].resp[d.ri].t} (${d.pr}/6). After: current account ${f1(q.ca)}% of GDP, net foreign liabilities ${f1(q.nfl)}% of GDP.`}).join("\n");
+  const txt=`Balancing act score: ${t}/160 (${title})\n\nQuestion: ${QS[G.qi].q}\n\n${G.answer}\n\nGame log\n${log}`;
+  try{await navigator.clipboard.writeText(txt);$("copied").textContent="Copied."}catch(e){$("copied").textContent="Copying isn't allowed here. Select the text box and copy it instead."}};
+}
+
+/* ---------- boot ---------- */
+$("home").onclick=()=>{const k={big:G.big,shuffle:G.shuffle};G=fresh(k);render();scrollTo(0,0)};
+$("bigtxt").onclick=()=>{G.big=!G.big;render()};
+window.__bop={step,init,P,SC};
+function start(d){G=d&&d.scr&&d.hist?d:fresh();render();window.claude?.hot?.snapshot?.(()=>G)}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
