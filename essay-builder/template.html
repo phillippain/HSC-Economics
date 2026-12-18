@@ -1102,7 +1102,8 @@ function renderSup() { const pl = P(); if (!pl) { $('#supbar').innerHTML = ''; r
     ${S.supOpen ? `<div class="seg" role="group" aria-label="Level of support">${SUPL.map((l, i) => `<button data-sup="${i}" aria-pressed="${S.sup === i}" title="${esc(l[1])}">${ic('s' + i)}${l[0]}</button>`).join('')}</div>` : ''}`; }
 /* suggestions (level 3) */
 const rr = lists => { const out = []; for (let i = 0; lists.some(l => i < l.length); i++) lists.forEach(l => { if (i < l.length && !out.includes(l[i])) out.push(l[i]); }); return out; };
-const sugPoints = (codes, n) => rr([...new Set(codes.map(secOf))].map(s => DATA.sup.points[s] || [])).slice(0, n);
+/* points listed in support.json's hide for this question are left out: they are on the syllabus section but do not fit the question */
+const sugPoints = (codes, n) => { const h = new Set((DATA.sup.hide || {})[S.q] || []); return rr([...new Set(codes.map(secOf))].map(s => DATA.sup.points[s] || [])).filter(t => !h.has(t)).slice(0, n); };
 function chainsFor(codes) { const secs = new Set(codes.map(secOf));
   return DATA.ch.map(c => { let s = 0; c.codes.forEach((x, i) => { if (codes.includes(x)) s += 6 - Math.min(i, 3); else if (secs.has(secOf(x))) s += 2; }); return { c, s }; }).filter(x => x.s > 0).sort((a, b) => b.s - a.s).map(x => x.c); }
 function bestEv(codes, n) { const sc = scorer(codes), rows = [], seen = new Set();

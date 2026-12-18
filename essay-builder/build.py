@@ -86,6 +86,7 @@ def build():
     }
     sup = json.loads(SUPPORT.read_text(encoding="utf8"))
     out["sup"] = {k: sup[k] for k in ("asAt", "points", "models", "s2")}
+    out["sup"]["hide"] = sup.get("hide", {})
     out["ch"] = chain_lines() if CHAINS.exists() else []
     html = (HERE / "template.html").read_text(encoding="utf8")
     html = html.replace("/*__FONTS__*/", FONTS.read_text(encoding="utf8") if FONTS.exists() else "")
