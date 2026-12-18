@@ -475,6 +475,11 @@ body.embed .mast{padding-top:8px}
 .sv-card h2{font:800 1.6rem/1.25 var(--head);margin:0}
 .sv-card textarea{font-size:1.08rem;padding:.8rem .9rem;border-width:2px;border-radius:10px;margin-top:4px}
 .sv-card textarea:focus,.sv-f textarea:focus{outline:0;border-color:var(--acc)}
+.sv-pt{margin:0;padding:.6rem .8rem;background:var(--card2);border-left:4px solid var(--mP);border-radius:6px;line-height:1.45}.sv-pt.none{border-left-color:var(--rule2);color:var(--mut)}
+.sv-mi{display:flex;flex-direction:column;gap:4px}.sv-mi span{font-weight:700;font-size:.9rem}.sv-mi textarea{margin-top:0}
+.sv-ideas{display:flex;flex-direction:column;gap:6px;align-items:stretch;width:100%}.sv-ideas small{color:var(--mut);font-size:.88rem}
+.sv-ideas button[data-svidea]{text-align:left;border:1px dashed var(--rule2);background:var(--card);border-radius:8px;padding:.55rem .75rem;line-height:1.4;cursor:pointer}.sv-ideas button[data-svidea]:hover{border-color:var(--acc)}.sv-ideas button[disabled]{opacity:.6;cursor:default}
+.sv-ideas .sv-link{align-self:flex-start;margin-top:2px}.sv-bi{margin-bottom:14px}
 .sv-also{margin:0;color:var(--mut);font-size:.85rem}
 .sv-hint{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
 .sv-hb{border:0;background:var(--acc-soft);color:var(--acc);font-weight:700;border-radius:8px;padding:.6rem 1rem;min-height:44px;cursor:pointer}
@@ -1025,7 +1030,7 @@ function importBank(file) { const r = new FileReader(); r.onload = () => { try {
 
 /* ---------- state ---------- */
 const KEY = 'econ-er-builder-v1';
-let S = { fw: 'h09', q: null, mode: null, hint: 0, bh: false, step: 1, un: 'q', walk: false, help: 'q', fullModel: false, supOpen: false, hc: [null, null], lastSup: null, lab: '12', sup: 0, bank: [], eco: 'China', plans: {}, qf: { s: 'IV', top: '', sec: '', verb: '', text: '', n: 40 }, sf: { tab: 'fig', text: '', issue: '', match: true, form: false, draft: null } };
+let S = { fw: 'h09', q: null, mode: null, hint: 0, bh: false, ideas: false, step: 1, un: 'q', walk: false, help: 'q', fullModel: false, supOpen: false, hc: [null, null], lastSup: null, lab: '12', sup: 0, bank: [], eco: 'China', plans: {}, qf: { s: 'IV', top: '', sec: '', verb: '', text: '', n: 40 }, sf: { tab: 'fig', text: '', issue: '', match: true, form: false, draft: null } };
 try { const d = JSON.parse(localStorage.getItem(KEY) || 'null'); if (d && typeof d === 'object') { if (FW[d.fw]) S.fw = d.fw; if (['a', 'b', 'full'].includes(d.mode)) S.mode = d.mode; if (d.lab === '01') S.lab = '01'; if ([2, 3, 4].includes(d.step)) S.step = d.step; if ([0, 1, 2, 3, 4].includes(d.lastSup)) S.lastSup = d.lastSup; if ([1, 2, 3, 4].includes(d.sup)) S.sup = d.sup; S.bank = cleanBank(d.bank); if (str(d.eco).trim()) S.eco = str(d.eco).trim(); if (d.plans && typeof d.plans === 'object') S.plans = d.plans; if (d.q && EK[d.q] && S.plans[d.q]) S.q = d.q; } } catch (e) {}
 if (FW[params.get('fw')]) S.fw = params.get('fw');
 /* deep link: ?s=IV&sec=1E opens the picker on one section of the syllabus (e.g. Topic 1 case study) */
@@ -1451,8 +1456,8 @@ const svGet = (pl, path) => { if (path.startsWith('@ev.')) { const x = svEv(pl, 
 function svSet(pl, path, v) { if (!path.startsWith('@ev.')) { setP(pl, path, v); return; }
   const ev = svEv(pl, +path.slice(4)), i = ev.findIndex(x => x.sm);
   if (!v.trim()) { if (i >= 0) ev.splice(i, 1); } else if (i >= 0) ev[i].label = v; else ev.push({ t: 'own', kind: 'ex', value: '', label: v, source: '', asAt: '', eco: '', sm: 1 }); }
-const svDone = (pl, f) => !!svGet(pl, f.path).trim() || (f.path.startsWith('@ev.') && svEv(pl, +f.path.slice(4)).length > 0);
-function smGroups(e, pl) { const g = [];
+const svDone = (pl, f) => f.multi ? f.multi.filter(p => svGet(pl, p).trim()).length >= Math.min(3, f.multi.length) : !!svGet(pl, f.path).trim() || (f.path.startsWith('@ev.') && svEv(pl, +f.path.slice(4)).length > 0);
+function smGroups(e, pl, a) { const g = [];
   if (pl.kind === 'S') { const m = DATA.sup.s2;
     e.parts.forEach(p => { const k = scaf(p), b = 'parts.' + p.l + '.', pp = pl.parts[p.l], f = [], ex = k === 'explain';
       if (k === 'calc') f.push({ k: 'O', lab: 'Formula', title: 'Which formula do you need?', sub: 'Write the formula in words.', path: b + 'formula', ph: 'The formula is …', rows: 2 },
@@ -1468,13 +1473,15 @@ function smGroups(e, pl) { const g = [];
     return g; }
   const m = modelFor(e.c), judge = isJudge(e.verbs), vs = e.verbs;
   g.push({ name: 'Introduction', vs, exq: m.q, f: [{ k: 'T', lab: 'My answer', title: 'What is your answer to the question?', sub: 'Write it in one sentence. This is your thesis: every paragraph will support it.', path: 'thesis', ph: 'My answer is …', kind: 'thesis', ex: m.thesis, rows: 3 }] });
-  pl.paras.forEach((p, i) => { const b = 'paras.' + i + '.', f = [
+  if (a) g.push({ name: 'My main ideas', vs, exq: m.q, f: [{ k: 'P', lab: 'Main ideas', title: 'What are three or four reasons for your answer?', sub: 'Each reason becomes the main point of one paragraph. Write one in each box.', path: 'paras.0.point', multi: pl.paras.map((p, i) => 'paras.' + i + '.point'), kind: 'point', ex: '', rows: 2 }] });
+  const used = p => !!(p.point.trim() || p.link.trim() || p.stim.trim() || p.cycles[0].explain.trim() || p.cycles[0].ev.length), some = pl.paras.some(used);
+  pl.paras.forEach((p, i) => { if (a && (some ? !used(p) : i > 0)) return; const b = 'paras.' + i + '.', f = [
       { k: 'P', lab: 'Point', title: 'What is your main idea for this paragraph?', sub: 'One idea that helps to answer the question.', path: b + 'point', ph: 'My main idea is …', kind: 'point', ex: m.plan.point, rows: 2 },
       { k: 'E', lab: 'Explain', title: 'Explain your point: what causes what?', sub: 'Write the cause and effect, one step leading to the next. You can use arrows.', path: b + 'cycles.0.explain', ph: 'For example: cash rate ↑ → repayments ↑ → spending ↓', kind: 'explain', ex: m.plan.chain, rows: 4 },
       { k: 'V', lab: 'Evidence', title: 'What evidence backs it up?', sub: 'A statistic or an example, with its source and date.', path: '@ev.' + i, ph: 'For example, …', kind: 'ev', ex: m.plan.ev, rows: 2 }];
     if (e.st) f.push({ k: 'S', lab: 'Stimulus', title: 'What in the stimulus supports this?', sub: 'Name the source and say what it shows.', path: b + 'stim', ph: 'As shown in …', kind: 'stim', ex: '', rows: 2 });
     f.push({ k: 'L', lab: 'Link', title: 'How does this answer the question?', sub: 'Link back to the question' + (judge ? ' and make a judgement.' : '.'), path: b + 'link', ph: 'Therefore, …', kind: 'link', ex: m.plan.link, rows: 2 });
-    g.push({ name: 'Paragraph ' + (i + 1), of: pl.paras.length, vs, exq: m.q, f }); });
+    if (a) f.shift(); g.push({ name: 'Paragraph ' + (i + 1), pi: i, vs, exq: m.q, f }); });
   return g; }
 const svStarters = (f, vs) => f.kind === 'ev' ? ['For example, …', 'According to …, …', 'In [year], … was …'] : f.kind ? starters(f.kind, vs).filter(s => s !== '→') : [];
 const svBadge = k => `<i class="sv-bd" style="background:${SVB[k][1]}" aria-hidden="true">${SVB[k][0]}</i>`;
@@ -1485,25 +1492,29 @@ const smChooser = () => `<div class="card sv-choose"><h2>How do you want to plan
   <p class="sv-alt"><button type="button" class="sv-link" data-smode="full">Use the full builder instead</button> It adds diagrams, the Evidence Finder, your own evidence bank and levels of support.</p></div>`;
 const svSwitch = () => `<div class="seg" role="group" aria-label="How to plan"><button type="button" data-smode="a" aria-pressed="${S.mode === 'a'}">One step at a time</button><button type="button" data-smode="b" aria-pressed="${S.mode === 'b'}">Whole plan</button></div>`;
 const svMore = has => `<details class="sv-more"><summary class="btn ghost">More options</summary><div>${has ? '<button type="button" data-smact="change">Choose a different question</button>' : ''}<button type="button" data-smact="full">Open the full builder<small>Diagrams, the Evidence Finder, your own evidence bank and levels of support</small></button>${has ? '<button type="button" data-smact="clear">Clear this plan</button>' : ''}</div></details>`;
+function svIdeas() { const pts = sugPoints(E().c, 8), have = new Set(P().paras.map(p => p.point.trim())); if (!pts.length) return '';
+  if (!S.ideas) return '<button type="button" class="sv-hb" data-svideas>Not sure? Show me some ideas</button>';
+  return `<div class="sv-ideas"><small>Possible main ideas for this part of the course. Click one to put it in the next empty box, then reword it so it answers your question.</small>${pts.map(t => `<button type="button" data-svidea="${esc(t)}" ${have.has(t) ? 'disabled' : ''}>${esc(t)}${have.has(t) ? ' ✓' : ''}</button>`).join('')}<button type="button" class="sv-link" data-svideas>Hide the ideas</button></div>`; }
 function svPos(pl, g) { let a = Array.isArray(pl.sv) ? pl.sv : [0, 0]; let gi = Math.max(0, Math.min(g.length - 1, a[0] | 0)), fi = Math.max(0, Math.min(g[gi].f.length - 1, a[1] | 0)); pl.sv = [gi, fi]; return pl.sv; }
 const svPills = (pl, g, gi, fi) => g[gi].f.map((f, j) => `<button type="button" data-svgo="${j}" class="${j === fi ? 'cur' : ''}${svDone(pl, f) ? ' done' : ''}" ${j === fi ? 'aria-current="step"' : ''}>${esc(f.lab)}${svDone(pl, f) ? ' ✓' : ''}</button>`).join('');
 function svHint(f, grp) { const st = svStarters(f, grp.vs), chips = st.length ? `<div class="sv-st"><small>Start your sentence with one of these. Click to use it.</small>${st.map(s => `<button type="button" data-svst="${esc(s)}">${esc(s)}</button>`).join('')}</div>` : '';
   if (!S.hint) return st.length || f.ex ? '<button type="button" class="sv-hb" data-svhint>Stuck? Show me a hint</button>' : '';
   if (S.hint === 1 && st.length) return chips + (f.ex ? '<button type="button" class="sv-hb" data-svhint>Show me an example</button>' : '');
   return chips + (f.ex ? `<div class="sv-ex"><small>An example for a different question${grp.exq ? ': ' + esc(grp.exq) : ''}</small><p>${esc(f.ex)}</p><em>Copy the pattern, not the words.</em></div>` : ''); }
-function svA(e, pl, g) { const [gi, fi] = svPos(pl, g), grp = g[gi], f = grp.f[fi], last = gi === g.length - 1 && fi === grp.f.length - 1, nx = fi < grp.f.length - 1 ? grp.f[fi + 1].lab : last ? '' : g[gi + 1].name, other = f.path.startsWith('@ev.') ? svEv(pl, +f.path.slice(4)).filter(x => !x.sm) : [];
-  return `<div class="sv-a"><div class="sv-prog"><b>${esc(grp.name)}${grp.of ? ' of ' + grp.of : ''}</b><div class="sv-pills" id="svpills">${svPills(pl, g, gi, fi)}</div></div>
+function svA(e, pl, g) { const [gi, fi] = svPos(pl, g), grp = g[gi], f = grp.f[fi], last = gi === g.length - 1 && fi === grp.f.length - 1, nx = fi < grp.f.length - 1 ? grp.f[fi + 1].lab : last ? '' : g[gi + 1].name, other = !f.multi && f.path.startsWith('@ev.') ? svEv(pl, +f.path.slice(4)).filter(x => !x.sm) : [];
+  return `<div class="sv-a"><div class="sv-prog"><b>${esc(grp.name)}</b><div class="sv-pills" id="svpills">${svPills(pl, g, gi, fi)}</div></div>
     ${grp.q ? `<p class="sv-part">${esc(grp.q)}</p>` : ''}
     <div class="card sv-card" style="--mc:${SVB[f.k][1]}"><small class="sv-k">${esc(f.lab)}</small><h2><label for="svin">${esc(f.title)}</label></h2><p class="sv-sub">${esc(f.sub)}</p>
-      <textarea id="svin" data-svf="${esc(f.path)}" rows="${f.rows + 2}" placeholder="${esc(f.ph)}">${esc(svGet(pl, f.path))}</textarea>
+      ${grp.pi != null ? (pl.paras[grp.pi].point.trim() ? `<p class="sv-pt"><b>Your point:</b> ${esc(pl.paras[grp.pi].point)}</p>` : `<p class="sv-pt none">You have not written a main idea for this paragraph yet. <button type="button" class="sv-link" data-svjump>Write it now</button></p>`) : ''}
+      ${f.multi ? f.multi.map((p, j) => `<label class="sv-mi"><span>Paragraph ${j + 1}</span><textarea ${j ? '' : 'id="svin"'} data-svf="${p}" rows="2" placeholder="${j ? '' : 'One reason is …'}">${esc(svGet(pl, p))}</textarea></label>`).join('') + `<div class="sv-hint" id="svideas">${svIdeas()}</div>` : `<textarea id="svin" data-svf="${esc(f.path)}" rows="${f.rows + 2}" placeholder="${esc(f.ph)}">${esc(svGet(pl, f.path))}</textarea>`}
       ${other.length ? `<p class="sv-also">Also chosen in the full builder: ${other.map(x => esc(evLine(x))).join('; ')}</p>` : ''}
-      <div class="sv-hint">${svHint(f, grp)}</div></div>
+      ${f.multi ? '' : `<div class="sv-hint">${svHint(f, grp)}</div>`}</div>
     <div class="sv-nav">${gi || fi ? '<button type="button" class="btn ghost" data-svstep="-1">← Back</button>' : '<span></span>'}<button type="button" class="btn" data-svstep="1">${last ? 'See my whole plan →' : 'Next: ' + esc(nx) + ' →'}</button></div></div>`; }
 function svField(pl, f, grp) { const st = S.bh ? svStarters(f, grp.vs).slice(0, 2) : [];
   return `<div class="sv-f"><label><span class="sv-l">${svBadge(f.k)}${esc(f.lab)}</span><textarea data-svf="${esc(f.path)}" rows="${f.rows}" placeholder="${esc(f.ph)}">${esc(svGet(pl, f.path))}</textarea></label>${st.length ? `<div class="sv-st sm">${st.map(s => `<button type="button" data-svst="${esc(s)}">${esc(s)}</button>`).join('')}</div>` : ''}</div>`; }
 function svB(e, pl, g) { const essay = pl.kind === 'E', cards = (essay ? g.slice(1) : g).map(grp => `<section class="card sv-col"><h3>${esc(grp.name)}</h3>${grp.q ? `<p class="sv-part">${esc(grp.q)}</p>` : ''}${grp.f.map(f => svField(pl, f, grp)).join('')}</section>`).join('');
   return `<div class="sv-b"><div class="sv-bbar"><button type="button" class="sv-hb" data-svbh aria-pressed="${!!S.bh}">${S.bh ? 'Hide hints' : 'Show hints'}</button><span>${S.bh ? 'Click a sentence starter to drop it into the box above it.' : 'Hints are off. Turn them on to see sentence starters under each box.'}</span><span class="sp"></span>${framed ? '' : '<button type="button" class="btn" data-smact="print">Print my plan</button>'}<button type="button" class="btn ghost" data-smact="copy" id="svcopy">Copy my plan</button></div>
-    ${essay ? `<section class="card sv-intro">${svField(pl, g[0].f[0], g[0])}</section>` : ''}<div class="sv-grid${essay ? '' : ' one'}">${cards}</div>
+    ${essay ? `<section class="card sv-intro">${svField(pl, g[0].f[0], g[0])}</section><div class="sv-hint sv-bi" id="svideas">${svIdeas()}</div>` : ''}<div class="sv-grid${essay ? '' : ' one'}">${cards}</div>
     ${essay && pl.paras.length < 6 ? '<p class="sv-add"><button type="button" class="btn ghost" data-smact="addp">+ Add a paragraph</button></p>' : ''}
     <p class="sv-end">When the plan is finished, write the response by hand${essay ? ' in about 35 minutes' : ', about two minutes a mark'}.</p></div>`; }
 function renderSimple() { const el = $('#simple'), vb = $('#v-build'), has = !!S.q, sm = S.mode === 'a' || S.mode === 'b';
@@ -1511,11 +1522,11 @@ function renderSimple() { const el = $('#simple'), vb = $('#v-build'), has = !!S
   if (!S.mode) { el.innerHTML = smChooser(); return; } if (!sm) { el.innerHTML = ''; return; }
   if (!has) { el.innerHTML = `<div class="sv-head"><div class="sv-quest"><b>First, choose a question.</b><span>Pick a section of the paper, then a topic, then click a question in the list.</span></div><div class="sv-btns">${svSwitch()}${svMore(false)}</div></div>`; return; }
   const e = E(), pl = P(); if (pl.kind === 'E') while (pl.paras.length < 4) pl.paras.push(newPara());
-  const g = smGroups(e, pl);
+  const g = smGroups(e, pl, S.mode === 'a');
   el.innerHTML = `<div class="sv-head"><div class="sv-quest"><small>HSC ${e.y} · ${SECN[e.s]} · Question ${e.q} · ${e.m} marks</small>${pl.kind === 'E' ? `<b>${esc(e.parts[0].t)}</b>` : `<b>${e.parts.length} part${e.parts.length === 1 ? '' : 's'} to answer</b>`}${e.st ? `<details><summary>About the stimulus</summary><p>${esc(e.st)}</p></details>` : ''}</div><div class="sv-btns">${svSwitch()}${svMore(true)}</div></div>` + (S.mode === 'a' ? svA(e, pl, g) : svB(e, pl, g)); }
 function svUsed(n) { const pl = P(); if (pl && (pl.supMax || 0) < n) { pl.supMax = n; save(); } }
 $('#simple').addEventListener('input', ev => { const p = ev.target.dataset && ev.target.dataset.svf; if (!p || !S.q) return; const pl = P(); svSet(pl, p, ev.target.value); save();
-  const pills = $('#svpills'); if (pills) { const g = smGroups(E(), pl), [gi, fi] = svPos(pl, g); pills.innerHTML = svPills(pl, g, gi, fi); } });
+  const pills = $('#svpills'); if (pills) { const g = smGroups(E(), pl, true), [gi, fi] = svPos(pl, g); pills.innerHTML = svPills(pl, g, gi, fi); } });
 $('#simple').addEventListener('click', ev => { const q = sel => ev.target.closest(sel); let b;
   if (b = q('[data-smode]')) { S.mode = b.dataset.smode; S.hint = 0; save(); renderAll(); scrollTo(0, 0); return; }
   if (b = q('[data-smact]')) { const a = b.dataset.smact, pl = P();
@@ -1526,9 +1537,13 @@ $('#simple').addEventListener('click', ev => { const q = sel => ev.target.closes
     else if (a === 'print' && pl) { pl.out = true; save(); $('#printdoc').innerHTML = printHTML(); try { window.print(); } catch (err) {} }
     else if (a === 'copy' && pl) { pl.out = true; save(); const done = ok => { $('#svcopy').textContent = ok ? 'Copied' : 'Could not copy'; }; try { navigator.clipboard.writeText(planText()).then(() => done(true), () => done(false)); } catch (err) { done(false); } }
     return; }
-  if (!S.q) return; const pl = P(), g = smGroups(E(), pl);
+  if (!S.q) return; const pl = P(); let g = smGroups(E(), pl, S.mode === 'a');
+  if (q('[data-svideas]')) { S.ideas = !S.ideas; if (S.ideas) svUsed(3); $('#svideas').innerHTML = svIdeas(); return; }
+  if (b = q('[data-svidea]')) { if (pl.paras.length < 6 && pl.paras.every(p => p.point.trim())) pl.paras.push(newPara()); const p = pl.paras.find(p => !p.point.trim()); if (!p) { toast('Every paragraph already has a main idea.'); return; } p.point = b.dataset.svidea; save(); renderSimple(); return; }
+  if (q('[data-svjump]')) { pl.sv = [1, 0]; S.hint = 0; save(); renderSimple(); const t = $('#svin'); if (t) t.focus(); return; }
   if (b = q('[data-svstep]')) { let [gi, fi] = svPos(pl, g); const d = +b.dataset.svstep;
     if (d > 0 && gi === g.length - 1 && fi === g[gi].f.length - 1) { S.mode = 'b'; S.hint = 0; save(); renderAll(); scrollTo(0, 0); return; }
+    if (g[gi].f[fi].multi) g = smGroups(E(), pl, true);
     fi += d; if (fi < 0) { gi--; fi = g[gi].f.length - 1; } else if (fi >= g[gi].f.length) { gi++; fi = 0; }
     pl.sv = [gi, fi]; S.hint = 0; save(); renderSimple(); const t = $('#svin'); if (t) t.focus(); return; }
   if (b = q('[data-svgo]')) { pl.sv = [svPos(pl, g)[0], +b.dataset.svgo]; S.hint = 0; save(); renderSimple(); const t = $('#svin'); if (t) t.focus(); return; }
