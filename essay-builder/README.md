@@ -99,3 +99,15 @@ All in `template.html`:
 - `scaf()` and `nPts()`: how a short-answer part is given its scaffold and number of points.
 
 Plans are kept in the browser (`localStorage`, key `econ-er-builder-v1`), one per question.
+
+## Simple views (18 December 2026)
+
+Students said the builder was too difficult to use and had too much on the page. The page now opens on one question, "How do you want to plan?", with two simple views and a link to the full builder:
+
+- **One step at a time** (`S.mode = 'a'`): one question, one box, Back and Next. "Stuck? Show me a hint" shows sentence starters first, then an example from the worked model.
+- **Whole plan on one page** (`S.mode = 'b'`): the thesis and every paragraph's Point, Explain, Evidence and Link boxes at once (Stimulus too in Section III; the scaffold boxes for each part in Section II), with Show hints, Print my plan and Copy my plan.
+- **Full builder** (`S.mode = 'full'`): the four-step builder exactly as before, reached from "More options", with a "Simpler view" button to come back.
+
+All three read and write the same plan, so a student can switch at any time. Diagram planning, the Evidence Finder list, My evidence, the checklist and the levels of support are only in the full builder. Evidence typed in a simple view is stored as one "your own example" item on the paragraph's first cycle (marked `sm: 1`). Simple views make sure an essay plan has four paragraphs. Using starters records support level 1 on the plan and using an example records level 4.
+
+Where to edit in `template.html`: `smGroups()` (the wording of every box), `smChooser()` (the first screen), `svA()` and `svB()` (the two layouts), `svHint()`, `renderSimple()`; styles start at the comment "simple views".
