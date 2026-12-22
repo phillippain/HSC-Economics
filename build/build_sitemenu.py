@@ -35,6 +35,9 @@ SITES = [
     #  '<path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7zM10 17.5h4"/>'),
     ("Writing and skills", "essay", "Extended Response Builder", "Plan a Section II, III or IV answer", "essay-builder/",
      '<path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/>'),
+    # The Judgement Trainer is being trialled by the teacher first (22 Dec 2026), so it is not listed. To list it, uncomment:
+    # ("Writing and skills", "judge", "Judgement Trainer", "Turn describing into judging, and write conclusions", "judgement-trainer/",
+    #  '<path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5l2.5 2.5 4.5-5"/>'),
     ("Writing and skills", "chain", "Chain Builder", "Cause and effect, one link at a time", "chain-builder/",
      '<circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="12" r="2.5"/><path d="M7.5 12h9M13.5 9l3 3-3 3"/>'),
     ("Writing and skills", "macro", "Macro Diagram Lab", "AD–AS, the dollar, labour, Lorenz, externalities", "macro-diagram-lab/",
@@ -67,6 +70,7 @@ PAGES = {
     "ef":      ["evidence-finder/build/template.html", "evidence-finder/index.html"],
     "ws":      ["worksheet-maker/template.html", "worksheet-maker/index.html"],   # carries the menu; not listed in it (teacher tool)
     "essay":   ["essay-builder/template.html", "essay-builder/index.html"],
+    "judge":   ["judgement-trainer/template.html", "judgement-trainer/index.html"],   # carries the menu; not listed in it yet (trial)
     "chain":   ["chain-builder/template.html", "chain-builder/index.html"],
     "macro":   ["macro-diagram-lab/template.html", "macro-diagram-lab/index.html"],
     "policy":  ["policy-simulator/template.html", "policy-simulator/index.html"],

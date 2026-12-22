@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Build judgement-trainer/index.html from template.html and data/items.json.
+
+    python3 judgement-trainer/build.py           # write index.html
+    python3 judgement-trainer/build.py --check   # change nothing; fail if index.html is out of date
+
+The rounds, conclusions and model answers are in data/items.json (edit there, then run this).
+This script:
+  - reads each question's wording and marks from the Question Finder, so they are never retyped;
+  - checks every figure against its Evidence Finder record (the "has" text must still be in the
+    record), and stops with a message if a figure has been edited or removed;
+  - inlines the shared fonts.
+"""
+import json, sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parent
+QF = REPO / "hsc-question-finder-site" / "index.html"
+EV = REPO / "evidence-finder" / "data" / "evidence.json"
+FONTS = REPO / "evidence-finder" / "build" / "fonts.css"
+
+items = json.loads((HERE / "data" / "items.json").read_text(encoding="utf8"))
+
+s = QF.read_text(encoding="utf8")
+i = s.index("const DATA =")
+bank = {(q["s"], q["y"], q["l"]): q for q in json.JSONDecoder().raw_decode(s[s.index("{", i):])[0]["items"]}
+evidence = {e["id"]: e for e in json.loads(EV.read_text(encoding="utf8"))}
+problems = []
+
+
+def question(ref, where):
+    q = bank.get((ref["s"], ref["y"], ref["l"]))
+    if not q:
+        problems.append(f'{where}: no {ref["y"]} Section {ref["s"]} {ref["l"]} in the Question Finder')
+        return dict(ref, t="", m=0)
+    return {"s": q["s"], "y": q["y"], "l": q["l"], "m": q["m"], "t": q["t"]}
+
+
+def figures(lst, where):
+    out = []
+    for f in lst:
+        rec = evidence.get(f["ev"])
+        if not rec:
+            problems.append(f'{where}: no Evidence Finder record "{f["ev"]}"')
+        else:
+            text = " ".join([rec.get("title", ""), rec.get("lede", "")] + [f'{g["label"]} {g["value"]}' for g in rec.get("figures", [])])
+            for h in f.get("has", []):
+                if h not in text:
+                    problems.append(f'{where}: "{h}" is no longer in Evidence Finder record {f["ev"]}; check the figure "{f["t"]}"')
+        out.append({"t": f["t"], "ev": f["ev"]})
+    return out
+
+
+topic = items["topics"][0]
+rounds, concl = [], []
+for r in items["rounds"]:
+    w = f'round {r["id"]}'
+    if r["sec"] not in topic["secs"]:
+        problems.append(f'{w}: unknown section {r["sec"]}')
+    if [m[0] for m in r["model"]] != ["V", "R", "E", "L"]:
+        problems.append(f"{w}: the model needs four parts in the order V, R, E, L")
+    rounds.append({"id": r["id"], "sec": r["sec"], "q": question(r["q"], w), "describe": r["describe"], "why": r["why"],
+                   "against": r["against"], "evidence": figures(r["evidence"], w), "verdicts": r["verdicts"], "model": r["model"]})
+for c in items["conclusions"]:
+    w = f'conclusion {c["id"]}'
+    if len(c["model"]) != 4:
+        problems.append(f"{w}: the model needs four sentences")
+    concl.append({"id": c["id"], "sec": c["sec"], "q": question(c["q"], w), "argued": c["argued"],
+                  "evidence": figures(c["evidence"], w), "model": c["model"]})
+if problems:
+    print("judgement-trainer: NOT built. Fix these in data/items.json:\n  - " + "\n  - ".join(problems))
+    sys.exit(1)
+
+data = {"asAt": items["asAt"], "secs": topic["secs"], "rounds": rounds, "conclusions": concl}
+html = (HERE / "template.html").read_text(encoding="utf8")
+html = html.replace("/*__FONTS__*/", FONTS.read_text(encoding="utf8") if FONTS.exists() else "")
+html = html.replace("__ASAT__", items["asAt"])
+html = html.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
+target = HERE / "index.html"
+if "--check" in sys.argv:
+    ok = target.exists() and target.read_text(encoding="utf8") == html
+    print("judgement-trainer/index.html is up to date" if ok else "judgement-trainer/index.html is OUT OF DATE: run judgement-trainer/build.py")
+    sys.exit(0 if ok else 1)
+target.write_text(html, encoding="utf8")
+print(f"Wrote {target} ({len(html)//1024} KB): {len(rounds)} rounds, {len(concl)} conclusions, {sum(len(r['evidence']) for r in rounds + concl)} figures checked against the Evidence Finder.")

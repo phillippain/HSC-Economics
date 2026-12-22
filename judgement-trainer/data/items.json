@@ -1,0 +1,226 @@
+{
+ "_how_to": "Rounds and conclusions for the Judgement Trainer. Each round has: q (year y, label l and paper section s of an HSC question; build.py reads the wording and marks from the Question Finder), describe (a sentence that only describes), why (what it is missing), against (what the judgement can be made against), evidence (figures; ev is the Evidence Finder record id and has lists text that must still be in that record, so build.py fails if a figure is edited or removed), verdicts (words to choose from) and model (the judged version: V verdict, R reason, E evidence, L limit). Models are teaching aids written by Claude: edit freely, then run python3 judgement-trainer/build.py.",
+ "asAt": "December 2026",
+ "topics": [
+  {"id": "T2", "name": "Topic 2: Australia's place in the global economy", "secs": {"2A": "Trade and financial flows", "2B": "Balance of payments", "2C": "Exchange rates", "2D": "Free trade and protection"}}
+ ],
+ "rounds": [
+  {
+   "id": "dep-jobs", "top": "T2", "sec": "2C",
+   "q": {"s": "II", "y": 2016, "l": "Q23(d)"},
+   "describe": "When the Australian dollar depreciates, exports become cheaper for overseas buyers and imports become dearer for Australians.",
+   "why": "This is true, but it stops before the question. It does not say what happens to employment, or how large the impact is.",
+   "against": ["Jobs in export industries", "Jobs in import-competing industries", "Jobs in firms that use imported inputs"],
+   "evidence": [
+    {"t": "The dollar fell from about US70 cents in late October to about US66.5 cents, an 11-month low (November 2026)", "ev": "2026-11-22-miners-slump-aud-11-month-low", "has": ["US66.5c", "US70c", "11-month low"]},
+    {"t": "Trade-weighted index: 61.6 (RBA, 9 December 2026)", "ev": "2026-12-10-aud-slips-after-fed-rise", "has": ["61.6"]}
+   ],
+   "verdicts": ["positive overall", "positive, but slow", "mixed"],
+   "model": [
+    ["V", "Overall, a depreciation has a positive impact on employment, although it takes time to show."],
+    ["R", "This is because cheaper exports and dearer imports raise demand for what Australian exporters and import-competing firms produce, so they hire more workers."],
+    ["E", "The fall in the dollar from about US70 cents in late October 2026 to about US66.5 cents in November makes Australian farm goods, tourism and education cheaper for overseas buyers."],
+    ["L", "However, the gain is smaller in firms that rely on imported inputs, because their costs rise, and export volumes respond slowly, so the jobs come later."]
+   ]
+  },
+  {
+   "id": "xr-stability", "top": "T2", "sec": "2C",
+   "q": {"s": "III", "y": 2020, "l": "Q25"},
+   "describe": "When the Australian dollar falls, exports rise, imports fall and the value of foreign debt changes.",
+   "why": "Three effects are listed, but none is weighed. The reader cannot tell whether external stability gets better or worse, or by how much.",
+   "against": ["The balance on goods and services", "The net primary income deficit", "Net foreign debt"],
+   "evidence": [
+    {"t": "Current account deficit: $37.7 billion, the largest since 2011 (ABS, September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["–$37.7b", "largest since 2011"]},
+    {"t": "Net primary income deficit: $24.7 billion (ABS, September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["–$24.7b"]},
+    {"t": "Net foreign debt: $1,537.1 billion (ABS, end of September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["$1,537.1b"]}
+   ],
+   "verdicts": ["a large impact", "a moderate impact", "a small impact"],
+   "model": [
+    ["V", "Exchange rate fluctuations have only a moderate impact on external stability, and a floating dollar helps more than it harms."],
+    ["R", "A depreciation makes exports more competitive and imports dearer, which works to narrow the deficit on goods and services over time."],
+    ["E", "It cannot change the largest part of the current account deficit, though: net primary income was $24.7 billion of the $37.7 billion deficit in the September quarter 2026 (ABS)."],
+    ["L", "A lower dollar also raises the Australian-dollar value of debt owed in foreign currencies, so the benefit depends on how much of the $1,537 billion of net foreign debt is hedged or owed in Australian dollars."]
+   ]
+  },
+  {
+   "id": "cad-factors", "top": "T2", "sec": "2B",
+   "q": {"s": "IV", "y": 2018, "l": "Q28"},
+   "describe": "The size of Australia's current account is affected by commodity prices, the exchange rate and the income paid to overseas investors.",
+   "why": "This lists three factors as if they matter equally. “Assess the importance” asks which matters most, and why.",
+   "against": ["The size of the deficit", "Why the deficit persists", "Changes from quarter to quarter"],
+   "evidence": [
+    {"t": "Net primary income deficit: $24.7 billion of a $37.7 billion current account deficit (ABS, September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["–$24.7b", "–$37.7b"]},
+    {"t": "The current account deficit widened from $32.8 billion to $37.7 billion in one quarter (ABS, September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["–$32.8b"]},
+    {"t": "Terms of trade: up 2.3% (ABS, September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["+2.3%"]}
+   ],
+   "verdicts": ["the most important factor", "more important than", "less important than"],
+   "model": [
+    ["V", "Net primary income is the most important factor in the size of Australia's current account deficit."],
+    ["R", "This is because Australia has relied on foreign savings for decades and pays interest and dividends on them every quarter, whatever happens to trade."],
+    ["E", "In the September quarter 2026 the net primary income deficit was $24.7 billion, about two-thirds of the $37.7 billion current account deficit (ABS)."],
+    ["L", "Commodity prices matter more for the changes from one quarter to the next, because they move the balance on goods quickly, but they do not explain why the deficit persists."]
+   ]
+  },
+  {
+   "id": "china-trade", "top": "T2", "sec": "2A",
+   "q": {"s": "IV", "y": 2021, "l": "Q28"},
+   "describe": "China buys most of Australia's iron ore, and the price of iron ore has fallen.",
+   "why": "Two facts, no judgement. How much does this matter for Australia's trade, and what softens it?",
+   "against": ["Export income", "The balance on goods", "Reliance on one market"],
+   "evidence": [
+    {"t": "About 85% of Australia's iron ore exports go to China (AFR, November 2026)", "ev": "2026-11-18-china-iron-ore-price-haggle-cmrg", "has": ["About 85%"]},
+    {"t": "Iron ore: US$88.30 a tonne, below US$90 for the first time in four years (26 November 2026)", "ev": "2026-11-27-iron-ore-below-us90-china-buying-bloc", "has": ["US$88.30", "first time in four years"]},
+    {"t": "Iron ore exports: about A$107 billion in 2026–27 (estimate)", "ev": "2026-11-27-iron-ore-below-us90-china-buying-bloc", "has": ["A$107 billion"]}
+   ],
+   "verdicts": ["a significant effect", "a moderate effect", "a limited effect"],
+   "model": [
+    ["V", "The slowdown in China has had a significant negative effect on Australia's trade flows."],
+    ["R", "This is because so much export income depends on one market and one commodity, so weaker Chinese demand for steel cuts both the price and the value of Australia's largest export."],
+    ["E", "About 85% of Australia's iron ore exports go to China, and the price fell below US$90 a tonne in November 2026 for the first time in four years."],
+    ["L", "However, the floating dollar fell at the same time, which raises miners' income in Australian dollars and softens the effect."]
+   ]
+  },
+  {
+   "id": "fdi", "top": "T2", "sec": "2A",
+   "q": {"s": "II", "y": 2017, "l": "Q22(c)"},
+   "describe": "Foreign direct investment brings money into Australia, and it means foreign companies own part of Australian businesses.",
+   "why": "One benefit and one cost are named, but they are not weighed. “Discuss” asks for points for and against; a strong answer also says which side is stronger.",
+   "against": ["Investment and jobs", "The net primary income deficit", "The national interest"],
+   "evidence": [
+    {"t": "MidOcean Energy took a 13.05% interest in Santos for about A$4.4 billion (December 2026)", "ev": "2026-12-02-midocean-santos-stake", "has": ["13.05%", "A$4.4bn"]},
+    {"t": "Net primary income deficit: $24.7 billion (ABS, September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["–$24.7b"]}
+   ],
+   "verdicts": ["benefits greater than costs", "benefits and costs about equal", "costs greater than benefits"],
+   "model": [
+    ["V", "On balance, the benefits of foreign direct investment for Australia are greater than the costs."],
+    ["R", "This is because Australia's own savings are too small to fund all of its investment, so foreign capital allows more projects, jobs and exports than would otherwise exist."],
+    ["E", "MidOcean Energy's purchase of a 13% interest in Santos for about A$4.4 billion in December 2026 shows the scale of these inflows."],
+    ["L", "However, the profits are later paid to owners overseas, which adds to a net primary income deficit that was already $24.7 billion in the September quarter 2026, so the benefit is larger when the investment builds new capacity."]
+   ]
+  },
+  {
+   "id": "eu-fta", "top": "T2", "sec": "2D",
+   "q": {"s": "II", "y": 2020, "l": "Q23(c)"},
+   "describe": "Australia has negotiated a free trade agreement with the European Union, which will remove tariffs on trade between them.",
+   "why": "It says what the agreement is, not what it is worth to Australia or what holds it back.",
+   "against": ["Export income", "Diversifying export markets", "Access for farm exports"],
+   "evidence": [
+    {"t": "Expected to add about $10 billion a year to the economy (ABC News, 1 December 2026)", "ev": "2026-12-01-greens-back-australia-eu-fta", "has": ["$10b"]},
+    {"t": "83% of 164 surveyed firms want the agreement in force (ABC News, 1 December 2026)", "ev": "2026-12-01-greens-back-australia-eu-fta", "has": ["83%", "164"]},
+    {"t": "About 85% of Australia's iron ore exports go to China (AFR, November 2026)", "ev": "2026-11-18-china-iron-ore-price-haggle-cmrg", "has": ["About 85%"]}
+   ],
+   "verdicts": ["a large benefit", "a real but modest benefit", "little benefit"],
+   "model": [
+    ["V", "The agreement with the European Union is likely to bring a real but modest benefit to Australia."],
+    ["R", "Removing tariffs lowers the price of Australian exports in Europe and gives exporters another large market, which reduces reliance on China and the United States."],
+    ["E", "The agreement is expected to add about $10 billion a year to the economy (ABC News, December 2026)."],
+    ["L", "However, the gain is limited by quotas that still restrict beef and lamb, and it will arrive only after the agreement is ratified, which is expected in 2027."]
+   ]
+  },
+  {
+   "id": "subsidy", "top": "T2", "sec": "2D",
+   "q": {"s": "IV", "y": 2025, "l": "Q28"},
+   "describe": "The government gives subsidies to some firms, such as metal smelters, to help them keep operating.",
+   "why": "It says what a subsidy is, but not what it does to firms and to government. “Analyse” asks you to draw out the implications: who gains, who pays, and for how long.",
+   "against": ["Jobs in the protected firm", "The cost to government", "Efficient use of resources"],
+   "evidence": [
+    {"t": "Governments paid $240 million over 18 months to keep the Port Pirie and Hobart smelters open (ABC News, 30 November 2026)", "ev": "2026-11-30-nyrstar-trafigura-seeks-billions-smelters", "has": ["$240m", "over 18 months"]},
+    {"t": "1,350 direct jobs at Port Pirie and Hobart (ABC News, 30 November 2026)", "ev": "2026-11-30-nyrstar-trafigura-seeks-billions-smelters", "has": ["1,350"]},
+    {"t": "The owner has asked governments for billions of dollars more (ABC News, 30 November 2026)", "ev": "2026-11-30-nyrstar-trafigura-seeks-billions-smelters", "has": ["billions of dollars"]}
+   ],
+   "verdicts": ["helps the firm at a high cost to government", "helps the firm at a low cost to government", "does little for the firm"],
+   "model": [
+    ["V", "A subsidy helps the protected firm in the short term, but at a high and growing cost to government."],
+    ["R", "The payment lowers the firm's costs, so it can keep producing and employing workers even when its costs are above the world price."],
+    ["E", "Governments paid $240 million over 18 months to keep the Port Pirie and Hobart smelters open, which is about $178,000 for each of the 1,350 direct jobs (ABC News, November 2026)."],
+    ["L", "However, a subsidy does not by itself make the firm more efficient, so the cost continues: the owner has since asked for billions more, and that money cannot be spent elsewhere."]
+   ]
+  },
+  {
+   "id": "dep-business", "top": "T2", "sec": "2C",
+   "q": {"s": "II", "y": 2025, "l": "Q22(c)"},
+   "describe": "A depreciation changes the prices that domestic businesses receive for exports and pay for imports.",
+   "why": "It treats all businesses as the same. The effect is different for exporters, import-competing firms and firms that buy imported inputs, and a strong answer says who gains most.",
+   "against": ["Exporters", "Import-competing firms", "Firms that use imported inputs"],
+   "evidence": [
+    {"t": "The dollar fell from about US70 cents in late October to about US66.5 cents, an 11-month low (November 2026)", "ev": "2026-11-22-miners-slump-aud-11-month-low", "has": ["US66.5c", "US70c"]},
+    {"t": "Diesel: A$2.79 a litre, almost $1 higher than a year ago (November 2026)", "ev": "2026-11-05-diesel-import-dependence", "has": ["A$2.79", "almost $1 higher"]},
+    {"t": "Fuel imports: up 30.8% to $7,994 million (ABS, October 2026)", "ev": "2026-12-03-goods-surplus-narrows-october", "has": ["$7,994m", "30.8%"]}
+   ],
+   "verdicts": ["helps most businesses", "helps some and hurts others", "hurts most businesses"],
+   "model": [
+    ["V", "A depreciation helps some domestic businesses and hurts others, so the overall effect depends on how a business trades."],
+    ["R", "Exporters and import-competing firms gain, because their goods become cheaper relative to foreign goods, while firms that rely on imported inputs face higher costs."],
+    ["E", "For example, fuel is priced in US dollars, so the fall in the Australian dollar from about US70 cents to about US66.5 cents in late 2026 adds to a diesel price that was already A$2.79 a litre."],
+    ["L", "The gain to exporters is therefore largest where few inputs are imported, and it is reduced if the depreciation feeds into higher inflation and wages."]
+   ]
+  },
+  {
+   "id": "composition", "top": "T2", "sec": "2A",
+   "q": {"s": "III", "y": 2023, "l": "Q25"},
+   "describe": "Mining makes up most of Australia's exports.",
+   "why": "A fact about composition, with nothing about economic performance. Has this been good or bad for Australia, and in what way?",
+   "against": ["National income", "Stability of export income", "The value of the dollar"],
+   "evidence": [
+    {"t": "Mining earns almost 60% of export income (Minerals Council, 2026)", "ev": "2026-12-04-critical-minerals-deal-one-year-on", "has": ["almost 60%"]},
+    {"t": "Metal ore and mineral exports fell $504 million in October 2026 (ABS)", "ev": "2026-12-03-goods-surplus-narrows-october", "has": ["Down $504m"]},
+    {"t": "Goods surplus: $1,538 million in October, down from $2,775 million in September 2026 (ABS)", "ev": "2026-12-03-goods-surplus-narrows-october", "has": ["$1,538m", "$2,775m"]}
+   ],
+   "verdicts": ["mostly good for performance", "good for income but less stable", "mostly bad for performance"],
+   "model": [
+    ["V", "The narrow composition of Australia's exports has raised national income, but it has made economic performance less stable."],
+    ["R", "When commodity prices are high, mining lifts export income, company profits and tax revenue; when they fall, all three fall together."],
+    ["E", "Mining earns almost 60% of Australia's export income (Minerals Council, 2026), so a $504 million fall in metal ore exports in October 2026 helped to cut the goods surplus from $2,775 million to $1,538 million (ABS)."],
+    ["L", "However, the floating dollar usually falls with commodity prices, which cushions exporters, so the instability is smaller than the export figures suggest."]
+   ]
+  }
+ ],
+ "conclusions": [
+  {
+   "id": "c-xr", "top": "T2", "sec": "2C",
+   "q": {"s": "III", "y": 2020, "l": "Q25"},
+   "argued": ["A depreciation makes exports more competitive, which narrows the deficit on goods and services.", "Net primary income is the largest part of the current account deficit, and the exchange rate does not reduce it.", "A lower dollar raises the value of debt owed in foreign currencies."],
+   "evidence": [
+    {"t": "The dollar fell to about US66.5 cents, an 11-month low (November 2026)", "ev": "2026-11-22-miners-slump-aud-11-month-low", "has": ["US66.5c"]},
+    {"t": "Net primary income deficit: $24.7 billion of a $37.7 billion current account deficit (ABS, September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["–$24.7b", "–$37.7b"]}
+   ],
+   "model": [
+    "Overall, exchange rate fluctuations have a moderate impact on Australia's external stability.",
+    "The floating dollar acts as a shock absorber: its fall to about US66.5 cents in November 2026 made exports more competitive just as commodity prices fell.",
+    "However, it cannot reduce the net primary income deficit, which was $24.7 billion of the $37.7 billion current account deficit in the September quarter 2026.",
+    "External stability therefore depends less on the exchange rate than on whether foreign borrowing funds investment that earns enough to service it."
+   ]
+  },
+  {
+   "id": "c-cad", "top": "T2", "sec": "2B",
+   "q": {"s": "IV", "y": 2018, "l": "Q28"},
+   "argued": ["Net primary income is a structural cause of the deficit: Australia pays interest and dividends on decades of foreign investment.", "Commodity prices and the terms of trade are cyclical: they move the balance on goods from quarter to quarter.", "The exchange rate changes how competitive exports and imports are."],
+   "evidence": [
+    {"t": "Net primary income deficit: $24.7 billion of a $37.7 billion current account deficit (ABS, September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["–$24.7b", "–$37.7b"]},
+    {"t": "Terms of trade: up 2.3% (ABS, September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["+2.3%"]}
+   ],
+   "model": [
+    "Overall, structural factors are more important than cyclical factors in determining the size of Australia's current account.",
+    "The net primary income deficit, at $24.7 billion in the September quarter 2026, was about two-thirds of the whole deficit, and it reflects decades of reliance on foreign savings.",
+    "However, cyclical factors such as commodity prices decide its composition from quarter to quarter, because they move the balance on goods quickly.",
+    "The deficit will therefore narrow for long only if national saving rises, not simply when export prices are high."
+   ]
+  },
+  {
+   "id": "c-trade", "top": "T2", "sec": "2D",
+   "q": {"s": "IV", "y": 2013, "l": "Q27"},
+   "argued": ["Free trade agreements open markets for exporters and lower prices for consumers.", "Domestic protection, such as subsidies, saves jobs for a time but costs taxpayers.", "Protection by other countries reduces demand for Australian exports."],
+   "evidence": [
+    {"t": "The European Union agreement is expected to add about $10 billion a year (ABC News, 1 December 2026)", "ev": "2026-12-01-greens-back-australia-eu-fta", "has": ["$10b"]},
+    {"t": "Governments paid $240 million over 18 months to keep two smelters open (ABC News, 30 November 2026)", "ev": "2026-11-30-nyrstar-trafigura-seeks-billions-smelters", "has": ["$240m"]},
+    {"t": "The United States applies a 12.5% tariff to Australian goods (AFR, 5 November 2026)", "ev": "2026-11-05-farrell-midterms-vindicate-anti-tariff-stance", "has": ["12.5%"]}
+   ],
+   "model": [
+    "Overall, free trade policies have benefited the Australian economy more than protection, at home or overseas, has harmed it.",
+    "Agreements such as the one with the European Union, which is expected to add about $10 billion a year, open markets for exporters and lower prices for consumers.",
+    "However, protection still imposes costs: the United States applies a 12.5% tariff to Australian goods, and subsidies of $240 million over 18 months kept two smelters open without making them competitive.",
+    "The balance therefore depends on whether Australia's trading partners keep their markets open, which Australia cannot control."
+   ]
+  }
+ ]
+}
