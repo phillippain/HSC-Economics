@@ -1,0 +1,149 @@
+{
+ "_how_to": "Rounds for the Paragraph Upgrader. Each round has: q (year y, label l and paper section s of an HSC question; build.py reads the wording and marks from the Question Finder), terms (economic terms to use), chain (cause and effect with arrows, shown as a hint), dia (optional: the diagram to refer to at Level 3), evidence (figures; ev is the Evidence Finder record id and has lists text that must still be in that record), l1 (the starting paragraph, plain text), and l2 and l3 (the model paragraphs, as parts). Each part is [move, text]: P point, X explain, D diagram, E evidence, L link and judge. Add + to the move (for example X+) when the part is new or changed at that level, so it is highlighted. Models are teaching aids written by Claude: edit freely, then run python3 paragraph-upgrader/build.py.",
+ "asAt": "December 2026",
+ "topics": [
+  {"id": "T2", "name": "Topic 2: Australia's place in the global economy", "secs": {"2A": "Trade and financial flows", "2B": "Balance of payments", "2C": "Exchange rates", "2D": "Free trade and protection"}}
+ ],
+ "rounds": [
+  {
+   "id": "xr-causes", "top": "T2", "sec": "2C",
+   "q": {"s": "IV", "y": 2011, "l": "Q28"},
+   "terms": ["interest rate differential", "capital inflow", "demand for Australian dollars", "depreciation"],
+   "chain": "US interest rates ↑ → interest rate differential ↓ → capital inflow ↓ → demand for A$ ↓ → A$ ↓",
+   "dia": "Market for the Australian dollar: demand shifts left from D₁ to D₂, and the exchange rate falls from e₁ to e₂.",
+   "evidence": [
+    {"t": "The US Federal Reserve lifted its policy rate to 4.00–4.25%; Australia's cash rate was 4.85% (December 2026)", "ev": "2026-12-10-aud-slips-after-fed-rise", "has": ["4.00–4.25%", "4.85%"]},
+    {"t": "The dollar eased to about US65.7 cents (10 December 2026)", "ev": "2026-12-10-aud-slips-after-fed-rise", "has": ["US65.70c"]},
+    {"t": "Iron ore: about US$91 a tonne (10 December 2026)", "ev": "2026-12-10-aud-slips-after-fed-rise", "has": ["US$91.30"]}
+   ],
+   "l1": "Interest rates affect the Australian dollar. When interest rates in other countries go up, investors move their money and the dollar falls. The United States has raised its interest rates, and the Australian dollar has gone down.",
+   "l2": [
+    ["P", "A rise in overseas interest rates causes the Australian dollar to depreciate."],
+    ["X+", "When rates rise in the United States, the interest rate differential between Australia and the United States narrows, so Australian assets earn a smaller extra return. Investors buy fewer Australian assets, which reduces capital inflow and so reduces the demand for Australian dollars."],
+    ["E+", "After the US Federal Reserve lifted its policy rate to 4.00–4.25% in December 2026, against a cash rate of 4.85% in Australia, the dollar eased to about US65.7 cents."]
+   ],
+   "l3": [
+    ["P+", "A rise in overseas interest rates is a major cause of depreciation of the Australian dollar in the short term."],
+    ["X", "When rates rise in the United States, the interest rate differential between Australia and the United States narrows, so Australian assets earn a smaller extra return. Investors buy fewer Australian assets, which reduces capital inflow and so reduces the demand for Australian dollars."],
+    ["D+", "As Figure 1 shows, the demand for Australian dollars shifts left from D₁ to D₂, and the exchange rate falls from e₁ to e₂."],
+    ["E", "This happened in December 2026: when the US Federal Reserve lifted its policy rate to 4.00–4.25%, narrowing the gap with Australia's cash rate of 4.85%, the dollar eased to about US65.7 cents."],
+    ["L+", "Interest rates were not the only cause, however, because iron ore was trading at about US$91 a tonne, near a four-year low, which reduced demand for the dollar from the trade side. Changes in global interest rates therefore have a strong but mainly short-term impact on the exchange rate, while commodity prices do more to set its level over time."]
+   ]
+  },
+  {
+   "id": "cad-investment", "top": "T2", "sec": "2B",
+   "q": {"s": "IV", "y": 2010, "l": "Q27"},
+   "terms": ["capital goods", "import debits", "balance on goods and services", "net foreign debt"],
+   "chain": "investment in imported equipment ↑ → import debits ↑ → balance on goods and services ↓ → current account deficit ↑ → foreign liabilities ↑",
+   "evidence": [
+    {"t": "Imports of data-processing equipment were up 84.2% to a record high (ABS, September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["+84.2%", "record high"]},
+    {"t": "The current account deficit widened from $32.8 billion to $37.7 billion, the largest since 2011 (ABS, September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["–$32.8b", "–$37.7b", "largest since 2011"]},
+    {"t": "Net foreign debt rose from $1,492.9 billion to $1,537.1 billion over the quarter (ABS, September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["$1,492.9b", "$1,537.1b"]}
+   ],
+   "l1": "Australia's current account deficit has got bigger because Australia is importing more. Businesses are buying a lot of computer equipment from overseas. A bigger deficit is bad for external stability.",
+   "l2": [
+    ["P", "A rise in imports of capital goods has widened Australia's current account deficit."],
+    ["X+", "When firms invest in new equipment that is not made in Australia, import payments rise. Higher import debits reduce the balance on goods and services, so the current account deficit grows."],
+    ["E+", "In the September quarter 2026 imports of data-processing equipment were up 84.2% to a record high, and the current account deficit widened from $32.8 billion to $37.7 billion (ABS)."]
+   ],
+   "l3": [
+    ["P+", "A surge in imports of capital goods has widened Australia's current account deficit, but it is a smaller threat to external stability than the size of the deficit suggests."],
+    ["X", "When firms invest in new equipment that is not made in Australia, import payments rise. Higher import debits reduce the balance on goods and services, so the current account deficit grows."],
+    ["E", "In the September quarter 2026 imports of data-processing equipment were up 84.2% to a record high, and the current account deficit widened from $32.8 billion to $37.7 billion, the largest since 2011 (ABS)."],
+    ["X+", "A deficit of this size must be matched by a surplus on the capital and financial account, which adds to foreign liabilities: net foreign debt rose from $1,492.9 billion to $1,537.1 billion over the quarter."],
+    ["L+", "However, the effect on external stability depends on what the borrowing pays for. Equipment that raises productivity and future output helps Australia to service the debt, so a deficit caused by investment is more sustainable than one caused by consumption."]
+   ]
+  },
+  {
+   "id": "china-direction", "top": "T2", "sec": "2A",
+   "q": {"s": "IV", "y": 2016, "l": "Q28"},
+   "terms": ["comparative advantage", "direction of trade", "resource exports", "diversify"],
+   "chain": "China's growth ↑ → demand for steel ↑ → demand for iron ore ↑ → exports to China ↑ → trade more concentrated on one market",
+   "evidence": [
+    {"t": "About 85% of Australia's iron ore exports go to China (AFR, November 2026)", "ev": "2026-11-18-china-iron-ore-price-haggle-cmrg", "has": ["About 85%"]},
+    {"t": "Import categories in which Australia depends on China: 982 in 2025, up from 723 in 2015 (Sydney Morning Herald)", "ev": "2026-12-10-china-import-dependence-report", "has": ["982", "723 in 2015"]}
+   ],
+   "l1": "China is Australia's biggest trading partner. Australia sells a lot of iron ore to China and buys a lot of goods from China. This means China is important for Australia's trade.",
+   "l2": [
+    ["P", "The growth of China's economy has made Australia's trade flows more concentrated on one country."],
+    ["X+", "China's industrialisation raised its demand for steel, and Australia has a comparative advantage in iron ore, so resource exports to China grew. At the same time China became a low-cost producer of manufactured goods, so the direction of Australia's imports shifted towards China as well."],
+    ["E+", "About 85% of Australia's iron ore exports go to China (AFR, November 2026)."]
+   ],
+   "l3": [
+    ["P+", "The growth of China's economy is the strongest single influence on the direction of Australia's trade flows, for exports and for imports."],
+    ["X", "China's industrialisation raised its demand for steel, and Australia has a comparative advantage in iron ore, so resource exports to China grew. At the same time China became a low-cost producer of manufactured goods, so the direction of Australia's imports shifted towards China as well."],
+    ["E+", "About 85% of Australia's iron ore exports now go to China (AFR, November 2026), and the number of import categories in which Australia depends on China rose from 723 in 2015 to 982 in 2025 (Sydney Morning Herald)."],
+    ["L+", "This concentration has lifted export income, but it also means that a slowdown in one economy cuts both the price and the volume of Australia's main export. China's influence is therefore larger than that of any other factor, which is why trade policy now aims to diversify markets through agreements such as the one with the European Union."]
+   ]
+  },
+  {
+   "id": "global-protection", "top": "T2", "sec": "2D",
+   "q": {"s": "IV", "y": 2019, "l": "Q28"},
+   "terms": ["tariff", "world price", "domestic production", "export income"],
+   "chain": "tariff ↑ → price in the importing country ↑ → quantity of imports demanded ↓ → Australian export income ↓",
+   "dia": "Tariff diagram for the importing country: the price rises from the world price Pw to Pw+t, domestic production expands and imports contract.",
+   "evidence": [
+    {"t": "The United States applies a 12.5% tariff to imports from Australia (AFR, November 2026)", "ev": "2026-11-05-farrell-midterms-vindicate-anti-tariff-stance", "has": ["12.5%"]},
+    {"t": "The United States proposed an extra 20% tariff on Chinese goods, on top of about 25% (25 November 2026)", "ev": "2026-11-27-us-excess-capacity-tariffs-14-economies", "has": ["An extra 20% on top of about 25%"]}
+   ],
+   "l1": "Tariffs are taxes on imports. The United States has put tariffs on goods from many countries, including Australia. This makes it harder for Australian businesses to sell their products there.",
+   "l2": [
+    ["P", "Tariffs imposed by other countries reduce Australia's exports."],
+    ["X+", "A tariff raises the price of an imported good in the country that imposes it, so consumers there buy less of it and more of the locally made substitute. Australian exporters sell a smaller quantity or accept a lower price, so export income falls."],
+    ["E+", "The United States applies a 12.5% tariff to imports from Australia (AFR, November 2026)."]
+   ],
+   "l3": [
+    ["P+", "Tariffs imposed by other countries reduce Australia's exports, and the indirect effect through Australia's trading partners is larger than the direct effect."],
+    ["X", "A tariff raises the price of an imported good in the country that imposes it, so consumers there buy less of it and more of the locally made substitute. Australian exporters sell a smaller quantity or accept a lower price, so export income falls."],
+    ["D+", "In the tariff diagram for the importing country (Figure 1), the price rises from the world price Pw to Pw+t, domestic production expands and imports contract."],
+    ["E", "The United States applies a 12.5% tariff to imports from Australia (AFR, November 2026), which directly reduces sales in that market."],
+    ["L+", "The larger effect is indirect: in November 2026 the United States proposed an extra 20% tariff on Chinese goods, on top of about 25% already in place, and slower growth in China reduces its demand for Australian resources. Protection overseas therefore harms the Australian economy mainly by slowing its largest trading partner, and it lowers global output because resources move away from the most efficient producers."]
+   ]
+  },
+  {
+   "id": "fta", "top": "T2", "sec": "2D",
+   "q": {"s": "IV", "y": 2013, "l": "Q27"},
+   "terms": ["bilateral agreement", "tariff", "export income", "import-competing firms", "comparative advantage"],
+   "chain": "partner's tariff ↓ → price of Australian goods in that market ↓ → quantity demanded ↑ → export income ↑",
+   "evidence": [
+    {"t": "The agreement with the European Union is expected to add about $10 billion a year to the economy (ABC News, 1 December 2026)", "ev": "2026-12-01-greens-back-australia-eu-fta", "has": ["$10b"]},
+    {"t": "71% of 164 surveyed firms are exploring new trade markets (ABC News, 1 December 2026)", "ev": "2026-12-01-greens-back-australia-eu-fta", "has": ["71%", "164"]}
+   ],
+   "l1": "Australia has free trade agreements with many countries. The new agreement with the European Union will get rid of tariffs. This is good for Australian exporters and consumers.",
+   "l2": [
+    ["P", "Bilateral free trade agreements increase Australia's exports and lower prices for consumers."],
+    ["X+", "When a trading partner removes its tariffs, Australian goods become cheaper in that market, so the quantity demanded rises and export income grows. When Australia removes its own tariffs, imports become cheaper, which lowers prices for households and input costs for firms."],
+    ["E+", "The agreement with the European Union is expected to add about $10 billion a year to the economy (ABC News, December 2026)."]
+   ],
+   "l3": [
+    ["P+", "Bilateral free trade agreements increase Australia's exports and lower prices for consumers, although the gains are uneven across industries."],
+    ["X", "When a trading partner removes its tariffs, Australian goods become cheaper in that market, so the quantity demanded rises and export income grows. When Australia removes its own tariffs, imports become cheaper, which lowers prices for households and input costs for firms."],
+    ["E+", "The agreement with the European Union is expected to add about $10 billion a year to the economy, and 71% of firms surveyed were already exploring new trade markets (ABC News, December 2026)."],
+    ["L+", "The gain is limited, however, because quotas still restrict Australian beef and lamb, and import-competing firms face stronger competition and must restructure or close. Free trade agreements therefore raise national income overall, but the benefit depends on how much access is won for the industries in which Australia has a comparative advantage."]
+   ]
+  },
+  {
+   "id": "debt-servicing", "top": "T2", "sec": "2B",
+   "q": {"s": "IV", "y": 2002, "l": "Q27"},
+   "terms": ["primary income account", "debits", "net primary income deficit", "net foreign debt"],
+   "chain": "global interest rates ↑ → interest paid overseas ↑ → primary income debits ↑ → current account deficit ↑ → net foreign debt ↑",
+   "evidence": [
+    {"t": "The net primary income deficit grew from $21.8 billion in the June quarter to $24.7 billion in the September quarter 2026 (ABS)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["–$21.8b", "–$24.7b"]},
+    {"t": "Net foreign debt: $1,537.1 billion, up from $1,492.9 billion three months earlier (ABS, end of September quarter 2026)", "ev": "2026-12-01-current-account-deficit-37-7b", "has": ["$1,537.1b", "$1,492.9b"]}
+   ],
+   "l1": "Australia owes a lot of money to other countries. When interest rates overseas go up, Australia has to pay more interest. This makes the current account deficit worse.",
+   "l2": [
+    ["P", "Higher global interest rates widen Australia's current account deficit by raising the cost of servicing foreign debt."],
+    ["X+", "Much of Australia's foreign debt is borrowed in global markets, so when world interest rates rise, interest payments to overseas lenders increase. These payments are debits on the primary income account, so the net primary income deficit grows and the current account deficit widens."],
+    ["E+", "As global rates rose in 2026, the net primary income deficit grew from $21.8 billion in the June quarter to $24.7 billion in the September quarter (ABS)."]
+   ],
+   "l3": [
+    ["P", "Higher global interest rates widen Australia's current account deficit by raising the cost of servicing foreign debt."],
+    ["X", "Much of Australia's foreign debt is borrowed in global markets, so when world interest rates rise, interest payments to overseas lenders increase. These payments are debits on the primary income account, so the net primary income deficit grows and the current account deficit widens."],
+    ["E", "As global rates rose in 2026, the net primary income deficit grew from $21.8 billion in the June quarter to $24.7 billion in the September quarter (ABS)."],
+    ["X+", "Because the deficit must be financed by more borrowing or by selling assets, net foreign debt also grows: it reached $1,537.1 billion at the end of the September quarter 2026, up from $1,492.9 billion three months earlier."],
+    ["L+", "The size of the impact depends on how much of the debt is at fixed rates or hedged, and on the exchange rate, since a lower dollar raises the Australian-dollar value of debt owed in foreign currencies. Global interest rates are therefore a significant influence that Australia cannot control, which makes the level of national saving the more important factor in the long term."]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "_how_to": "Rounds for Chain to Prose. The chains themselves are NOT stored here: build.py reads them from chain-builder/data/chains.json. A round names a chain (its id) and one strand (its name); the links are the chain's stem followed by that strand. A round has: q (year y, label l and paper section s of an HSC question; wording and marks come from the Question Finder), end (where the chain should arrive, in the words of the question), model (the chain written as sentences: the first sentence is the trigger, then exactly one sentence for each link, in order), keys (for each link, lower-case words or parts of words; if any appears in the student's writing the step is counted as found, so keep them distinctive) and gap (which link, counting from 0, is left out in Find the gap). If a chain is edited in the Chain Builder so that the number of links changes, build.py stops and names the round. Models are teaching aids written by Claude: edit freely, then run python3 chain-to-prose/build.py.",
+ "topics": [
+  {"id": "T2", "name": "Topic 2: Australia's place in the global economy", "secs": {"2A": "Trade and financial flows", "2B": "Balance of payments", "2C": "Exchange rates", "2D": "Free trade and protection"}}
+ ],
+ "rounds": [
+  {
+   "id": "dep-exports", "sec": "2C", "chain": "depreciation", "strand": "Exports",
+   "q": {"s": "II", "y": 2016, "l": "Q23(d)"},
+   "end": "employment",
+   "model": [
+    "When the Australian dollar depreciates, each unit of foreign currency buys more Australian dollars.",
+    "This means the price of Australian exports falls in foreign currency, because overseas buyers need less of their own money to pay for them.",
+    "As a result, Australian goods and services become more internationally competitive against rival products.",
+    "Overseas buyers therefore purchase more, so export volumes rise.",
+    "Because exports are an injection, net exports and aggregate demand increase, which lifts output and so employment."
+   ],
+   "keys": [["cheaper", "price of", "foreign currency"], ["competitive"], ["volume", "purchase more", "buy more", "more exports", "quantity"], ["aggregate demand", "net exports"]],
+   "gap": 2
+  },
+  {
+   "id": "dep-inflation", "sec": "2C", "chain": "depreciation", "strand": "Inflation",
+   "q": {"s": "III", "y": 2013, "l": "Q25"},
+   "end": "inflation and real incomes",
+   "model": [
+    "When the Australian dollar depreciates, each dollar buys less foreign currency.",
+    "Goods and inputs that are priced in foreign currency, such as fuel and machinery, therefore cost more in Australian dollars.",
+    "Firms pass these higher costs on to consumers, which raises the CPI: this is imported inflation.",
+    "Because prices then rise faster than wages, real incomes fall, so households can buy less."
+   ],
+   "keys": [["cost more", "dearer", "more expensive", "cost of import", "price of import", "import price"], ["inflation", "cpi"], ["real income", "real wage", "purchasing power"]],
+   "gap": 1
+  },
+  {
+   "id": "dep-debt", "sec": "2C", "chain": "depreciation", "strand": "Foreign debt",
+   "q": {"s": "III", "y": 2020, "l": "Q25"},
+   "end": "the current account and external stability",
+   "model": [
+    "When the Australian dollar depreciates, more Australian dollars are needed to buy each unit of foreign currency.",
+    "Debt that is owed in foreign currencies therefore converts into a larger amount in Australian dollars, which is the valuation effect.",
+    "Interest on that debt is also paid in foreign currency, so the cost of servicing it rises in Australian dollars.",
+    "These interest payments are debits on the primary income account, so the net primary income deficit widens and the current account deficit grows."
+   ],
+   "keys": [["valuation", "foreign currenc"], ["servic", "interest on", "cost"], ["primary income"]],
+   "gap": 1
+  },
+  {
+   "id": "tot-bop", "sec": "2B", "chain": "terms-of-trade-fall", "strand": "Balance of payments",
+   "q": {"s": "IV", "y": 2018, "l": "Q28"},
+   "end": "the current account",
+   "model": [
+    "When world prices for Australia's main exports fall, such as iron ore, coal and gas, export prices fall relative to import prices.",
+    "This is a fall in the terms of trade.",
+    "The same volume of exports now earns less, so export income falls.",
+    "Because export credits fall while import debits are unchanged, the balance on goods and services deteriorates.",
+    "A weaker balance on goods and services in turn moves the current account further towards deficit."
+   ],
+   "keys": [["terms of trade"], ["export income", "export revenue", "export earnings", "earns less", "earn less"], ["goods and services", "bogs", "trade balance"], ["current account", "cad"]],
+   "gap": 2
+  },
+  {
+   "id": "tot-xr", "sec": "2C", "chain": "terms-of-trade-fall", "strand": "Exchange rate",
+   "q": {"s": "IV", "y": 2011, "l": "Q28"},
+   "end": "the exchange rate",
+   "model": [
+    "When world prices for Australia's main exports fall, such as iron ore, coal and gas, export prices fall relative to import prices.",
+    "This is a fall in the terms of trade.",
+    "Overseas buyers now need fewer Australian dollars to pay for the same exports, so the demand for Australian dollars falls.",
+    "Lower demand for the currency causes the Australian dollar to depreciate.",
+    "The lower dollar then makes other exports, such as farm goods, tourism and education, more competitive, which is why the floating exchange rate is called a shock absorber."
+   ],
+   "keys": [["terms of trade"], ["demand for"], ["depreciat", "dollar falls", "lower dollar", "value of the"], ["competitive", "shock absorber"]],
+   "gap": 1
+  },
+  {
+   "id": "tot-budget", "sec": "2A", "chain": "terms-of-trade-fall", "strand": "Income and the budget",
+   "q": {"s": "III", "y": 2017, "l": "Q25"},
+   "end": "the budget, and so fiscal policy",
+   "model": [
+    "When world prices for Australia's main exports fall, such as iron ore, coal and gas, export prices fall relative to import prices.",
+    "This is a fall in the terms of trade.",
+    "Resource companies earn less for each tonne they sell, so mining profits and national income fall.",
+    "Lower prices make new projects less profitable, so mining investment and jobs decline.",
+    "Because profits are lower, the government collects less company tax.",
+    "Revenue then falls short of the budget forecasts, so the deficit widens, which limits what fiscal policy can do."
+   ],
+   "keys": [["terms of trade"], ["profit", "national income"], ["investment", "jobs", "employment"], ["tax"], ["budget", "deficit", "surplus"]],
+   "gap": 3
+  },
+  {
+   "id": "tariff-protected", "sec": "2D", "chain": "tariff-cut", "strand": "Protected industries",
+   "q": {"s": "IV", "y": 2013, "l": "Q27"},
+   "end": "firms and workers in protected industries",
+   "model": [
+    "When the Australian Government lowers or removes a tariff, the tax added to the price of an imported good falls.",
+    "The price of imports in Australia therefore falls.",
+    "Local producers lose the price advantage the tariff gave them, so they face more competition from imports.",
+    "Firms that cannot match the world price lose sales, so the output of less efficient local firms falls and some close.",
+    "Workers in those industries lose their jobs, and because their skills may not match the jobs available elsewhere, structural unemployment rises."
+   ],
+   "keys": [["price of import", "import price", "cheaper", "imports fall"], ["competition", "compete"], ["output", "lose sales", "close", "production"], ["structural", "unemploy"]],
+   "gap": 2
+  },
+  {
+   "id": "tariff-efficiency", "sec": "2D", "chain": "tariff-cut", "strand": "Resources and efficiency",
+   "q": {"s": "IV", "y": 2013, "l": "Q27"},
+   "end": "efficiency and exports",
+   "model": [
+    "When the Australian Government lowers or removes a tariff, the tax added to the price of an imported good falls.",
+    "The price of imports in Australia therefore falls.",
+    "As less efficient firms contract, labour and capital move to industries in which Australia has a comparative advantage.",
+    "Competition also forces the remaining firms to cut costs and innovate, so productivity and international competitiveness improve.",
+    "More efficient firms with cheaper imported inputs can then sell more overseas, so exports rise."
+   ],
+   "keys": [["price of import", "import price", "cheaper", "imports fall"], ["comparative advantage", "resources", "labour and capital", "reallocat"], ["productiv", "competitive"], ["export"]],
+   "gap": 1
+  },
+  {
+   "id": "cad-debt", "sec": "2B", "chain": "sustained-cad", "strand": "Debt",
+   "q": {"s": "IV", "y": 2010, "l": "Q27"},
+   "end": "external stability",
+   "model": [
+    "When Australia runs a current account deficit year after year, the gap must be financed from overseas.",
+    "The financial account is therefore in surplus, as foreign funds flow in.",
+    "Where those funds are borrowed, each year's borrowing adds to net foreign debt.",
+    "A larger debt costs more to service, so interest payments to overseas lenders rise.",
+    "Interest payments are debits on the primary income account, so the net primary income deficit widens.",
+    "A wider primary income deficit adds to the current account deficit itself, so the deficit feeds on itself: this is the debt trap."
+   ],
+   "keys": [["financial account", "capital inflow", "capital and financial"], ["foreign debt", "net foreign"], ["interest", "servic"], ["primary income"], ["debt trap", "feeds", "adds to the", "widens the c"]],
+   "gap": 2
+  }
+ ]
+}

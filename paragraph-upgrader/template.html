@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<!-- GA:START (Google Analytics; written by build/build_analytics.py, do not edit here) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-11YGV11ZES"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-11YGV11ZES');</script>
+<!-- GA:END -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HSC Economics Paragraph Upgrader</title>
+<meta name="description" content="Practise lifting an HSC Economics paragraph from describing, to explaining, to analysing and judging, on past HSC questions, then rank three versions of the same paragraph.">
+<style>
+/*__FONTS__*/
+:root{
+  --bg:#f3f5fa; --card:#ffffff; --card2:#e9eef8; --ink:#0b1330; --mut:#3b4663; --rule:#c9d2e4; --rule2:#a7b3cd;
+  --acc:#1c3fb0; --acc-ink:#ffffff; --acc-soft:#e3eafb; --gap:#c93a22; --ok:#1c7d52;
+  --mv:#6d3fc4; --mr:#1c63b0; --me:#b85c00; --ml:#0f7b7b;
+  --shadow:0 1px 0 rgba(14,21,38,.06),0 8px 24px -14px rgba(14,21,38,.25);
+  --head:'Manrope','Avenir Next','Segoe UI',system-ui,sans-serif;
+  --body:'Manrope','Segoe UI',system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#0c1120; --card:#151c30; --card2:#1b2339; --ink:#e9eefb; --mut:#a2aec9; --rule:#27304b; --rule2:#3a4566;
+  --acc:#8fa6ff; --acc-ink:#0c1120; --acc-soft:#212c52; --gap:#ff8b72; --ok:#59d39b;
+  --mv:#b79bff; --mr:#7fb6ff; --me:#ffb066; --ml:#5fd6d0;
+  --shadow:0 1px 0 rgba(0,0,0,.4),0 8px 24px -14px rgba(0,0,0,.6);
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0c1120; --card:#151c30; --card2:#1b2339; --ink:#e9eefb; --mut:#a2aec9; --rule:#27304b; --rule2:#3a4566;
+    --acc:#8fa6ff; --acc-ink:#0c1120; --acc-soft:#212c52; --gap:#ff8b72; --ok:#59d39b;
+    --mv:#b79bff; --mr:#7fb6ff; --me:#ffb066; --ml:#5fd6d0;
+    --shadow:0 1px 0 rgba(0,0,0,.4),0 8px 24px -14px rgba(0,0,0,.6);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:500 1rem/1.5 var(--body);color:var(--ink);background:var(--bg)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 60px}
+h1,h2,h3{font-family:var(--head);letter-spacing:-.015em;margin:0}
+p{margin:0}
+.mast{padding:18px 0 14px;border-bottom:2px solid var(--acc);margin-bottom:16px}
+.school{font-size:.78rem;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.mast h1{font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.1;font-weight:800}
+.mast .tag{color:var(--mut);font-size:.95rem;margin-top:2px}
+body.embed .school{display:none}
+.tabs{display:flex;gap:4px;border-bottom:2px solid var(--rule2);margin:6px 0 16px;flex-wrap:wrap}
+.tab{border:0;background:none;padding:.55rem .9rem;font-family:var(--head);font-weight:700;font-size:1rem;color:var(--mut);border-bottom:3px solid transparent;margin-bottom:-2px}
+.tab[aria-selected="true"]{color:var(--acc);border-color:var(--acc)}
+.view{display:none}.view.on{display:block}
+.btn{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--acc);background:var(--acc);color:var(--acc-ink);border-radius:8px;padding:.55rem 1rem;font-weight:700;font-size:.95rem;text-decoration:none}
+.btn.ghost{background:var(--card);color:var(--ink);border-color:var(--rule2);font-weight:600}
+.btn.ghost:hover{border-color:var(--acc);color:var(--acc)}
+.btn:disabled{opacity:.45;cursor:default}
+.sub{color:var(--mut);font-size:.93rem}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nav{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.dots{display:flex;flex-wrap:wrap;gap:6px}
+.dot{width:2.1rem;height:2.1rem;border-radius:50%;border:2px solid var(--rule2);background:var(--card);font-weight:700;font-size:.9rem;display:grid;place-items:center;padding:0}
+.dot.done{border-color:var(--ok);color:var(--ok)}
+.dot[aria-current="true"]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.secs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chip{border:1.5px solid var(--rule2);background:var(--card);border-radius:999px;padding:.35rem .8rem;font-size:.9rem;font-weight:600;text-align:left}
+.chip:hover{border-color:var(--acc)}
+.chip[aria-pressed="true"]{background:var(--acc-soft);border-color:var(--acc);color:var(--acc)}
+.chip.ev{border-radius:10px;font-weight:500}
+.step{margin-top:18px}
+.step>h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);font-family:var(--body);font-weight:700;display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.step>h3 b{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--acc);color:var(--acc-ink);font-size:.8rem;letter-spacing:0}
+.q{border-left:6px solid var(--acc);background:var(--card2);border-radius:10px;padding:12px 14px}
+.q .ref{font-size:.8rem;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.q .txt{font-size:1.08rem;font-weight:600;margin-top:2px}
+.desc{border:2px dashed var(--rule2);border-radius:10px;padding:10px 14px;font-size:1.05rem}
+.why{margin-top:6px;font-size:.93rem;color:var(--mut)}
+.why b{color:var(--gap)}
+.pick{display:grid;gap:10px}
+.pick label,.lab{font-weight:700;font-size:.93rem;display:block;margin-bottom:4px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+textarea{width:100%;min-height:9.5rem;border:2px solid var(--rule2);border-radius:10px;background:var(--card);padding:.6rem .75rem;font-size:1.02rem;line-height:1.5;resize:vertical}
+textarea:focus{border-color:var(--acc);outline:none}
+.plan{font-size:.9rem;color:var(--mut);margin-bottom:6px}
+.plan span{color:var(--ink);font-weight:600}
+.starters{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.starters .chip{font-size:.82rem;padding:.2rem .65rem}
+.count{font-size:.82rem;color:var(--mut);margin-top:2px}
+.checks{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.checks label{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--rule);border-radius:10px;padding:.5rem .7rem;cursor:pointer}
+.checks input{width:1.2rem;height:1.2rem;margin-top:.15rem;flex:none;accent-color:var(--ok)}
+.checks label:has(input:checked){border-color:var(--ok)}
+.checks small{display:block;color:var(--mut);font-size:.84rem}
+.tally{margin-top:8px;font-weight:700}
+.tally.all{color:var(--ok)}
+.model{border-radius:10px;border:1px solid var(--rule);padding:12px 14px;font-size:1.03rem;line-height:1.65}
+.mv,.mr,.me,.ml{padding:.08em .25em;border-radius:4px;border-bottom:3px solid var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.mv{--c:var(--mv)}.mr{--c:var(--mr)}.me{--c:var(--me)}.ml{--c:var(--ml)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.84rem;margin-bottom:8px}
+.legend i{display:inline-block;width:.8em;height:.8em;border-radius:3px;background:var(--c);margin-right:5px;vertical-align:-1px}
+.note{font-size:.86rem;color:var(--mut);margin-top:8px}
+.yours{border-left:4px solid var(--rule2);padding:6px 12px;margin-bottom:10px;white-space:pre-wrap;font-size:1rem}
+.four{display:grid;gap:12px}
+.four textarea{min-height:4.6rem}
+.four .n{display:flex;gap:8px;align-items:baseline;font-weight:700;font-size:.95rem;margin-bottom:4px}
+.four .n b{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:6px;background:var(--c);color:#fff;font-size:.82rem;flex:none}
+.four .n span{font-weight:500;color:var(--mut);font-size:.88rem}
+ul.plain{margin:4px 0 0;padding-left:1.15em;display:grid;gap:3px}
+.guide{display:grid;gap:14px}
+.guide h2{font-size:1.15rem;margin-bottom:6px}
+.bank{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.bank div{border:1px solid var(--rule);border-radius:10px;padding:8px 12px;background:var(--card2)}
+.bank h3{font-size:.9rem;margin-bottom:2px}
+.bank p{font-size:.9rem}
+.work .item{border-top:1px solid var(--rule);padding:12px 0}
+.work .item:first-child{border-top:0;padding-top:0}
+.work .item h3{font-size:.95rem}
+.work .meta{font-size:.84rem;color:var(--mut);margin:2px 0 6px}
+.field{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.field input{border:2px solid var(--rule2);border-radius:8px;background:var(--card);padding:.4rem .6rem;width:14em;max-width:100%}
+.wshead{display:flex;justify-content:space-between;gap:10px;align-items:flex-end;flex-wrap:wrap;margin-bottom:10px}
+.foot{color:var(--mut);font-size:.82rem;margin-top:26px;border-top:1px solid var(--rule2);padding-top:12px}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:.5rem .9rem;border-radius:8px;font-size:.9rem;z-index:20}
+#sheet{display:none}
+@media (max-width:560px){.wrap{padding:0 12px 50px}.panel{padding:14px 14px}.tab{padding:.5rem .6rem;font-size:.93rem}}
+
+/* printing: body.p-work prints "My work"; body.p-sheet prints the paper worksheet */
+@media print{
+  @page{size:A4;margin:14mm}
+  :root,:root[data-theme="dark"],:root:not([data-theme="light"]){--bg:#fff;--card:#fff;--card2:#f1f3f8;--ink:#000;--mut:#333;--rule:#999;--rule2:#777;--acc:#10253f;--mv:#6d3fc4;--mr:#1c63b0;--me:#b85c00;--ml:#0f7b7b}
+  body{background:#fff;font-size:10.5pt}
+  .smbar,.mast,.tabs,.foot,.noprint,.toast{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .view{display:none!important}
+  .panel{box-shadow:none;border:0;padding:0}
+  body.p-work #v-work{display:block!important}
+  body.p-sheet #sheet{display:block!important}
+  .work .item{break-inside:avoid}
+  .ws{break-inside:avoid;border:1px solid #777;border-radius:6px;padding:8px 12px;margin-bottom:10px}
+  .ws h3{font-size:10pt}
+  .ws .q{border-left:4px solid #10253f;padding:5px 9px;margin:4px 0}
+  .ws .q .txt{font-size:10.5pt}
+  .ws .desc{border:1px dashed #777;padding:4px 9px;font-size:10.5pt;margin:4px 0}
+  .ws .o{font-size:9.5pt;margin:2px 0}
+  .ws .o b{display:inline-block;min-width:8.2em}
+  .ws .box{display:inline-block;width:.85em;height:.85em;border:1px solid #000;border-radius:2px;margin:0 .3em 0 .7em;vertical-align:-1px}
+  .ws .lines div{border-bottom:1px solid #999;height:7.5mm}
+  .ws .ck{font-size:9pt;margin-top:5px}
+  .wshead{display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid #10253f;padding-bottom:4px;margin-bottom:8px}
+  .wshead h2{font-size:13pt}
+  .wshead p{font-size:9.5pt}
+  .wsm{break-inside:avoid;margin-bottom:9px;font-size:10pt}
+  .wsm h3{font-size:10pt}
+  .pb{break-before:page}
+}
+
+/* paragraph upgrader */
+:root{--ml:#6d3fc4;--l1:#6b7690;--l2:#1c63b0;--l3:#6d3fc4;--mp:#b3261e;--mx:#1c63b0;--md:#1c7d52}
+:root[data-theme="dark"]{--ml:#b79bff;--l1:#a2aec9;--l2:#7fb6ff;--l3:#b79bff;--mp:#ff8b72;--mx:#7fb6ff;--md:#59d39b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ml:#b79bff;--l1:#a2aec9;--l2:#7fb6ff;--l3:#b79bff;--mp:#ff8b72;--mx:#7fb6ff;--md:#59d39b}}
+.mp,.mx,.md{padding:.08em .25em;border-radius:4px;border-bottom:3px solid var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.mp{--c:var(--mp)}.mx{--c:var(--mx)}.md{--c:var(--md)}.ml{--c:var(--mv)}
+.ladder{list-style:none;display:flex;gap:6px;margin:8px 0 0;padding:0;flex-wrap:wrap}
+.ladder li{flex:1 1 9rem;display:flex;gap:8px;align-items:center;border:1.5px solid var(--rule);border-radius:10px;padding:.35rem .6rem;font-size:.88rem;font-weight:600;color:var(--mut)}
+.ladder b{display:grid;place-items:center;width:1.45rem;height:1.45rem;border-radius:50%;border:2px solid var(--rule2);font-size:.8rem;flex:none}
+.ladder li.past b,.ladder li.now b{background:var(--c);border-color:var(--c);color:var(--card)}
+.ladder li.now{border-color:var(--c);color:var(--ink);background:color-mix(in srgb,var(--c) 10%,transparent)}
+.jobs{margin:0;padding-left:1.3em;display:grid;gap:10px}
+.jobs .opts{margin-top:5px}
+.hint{margin-top:5px;border:1px dashed var(--rule2);border-radius:8px;padding:5px 10px;font-size:.92rem}
+.chain{display:flex;flex-wrap:wrap;gap:4px 2px;align-items:center;margin-top:6px}
+.chain span{border:1.5px solid var(--rule2);border-radius:8px;padding:.15rem .5rem;font-size:.86rem;font-weight:600;background:var(--card2)}
+.chain span.u{border-color:var(--ok);color:var(--ok)}.chain span.d{border-color:var(--gap);color:var(--gap)}
+.chain i{font-style:normal;color:var(--mut);padding:0 2px}
+textarea.tall{min-height:13rem}
+.fold{margin-top:14px;border:1px solid var(--rule);border-radius:10px;padding:8px 12px}
+.fold summary{cursor:pointer;font-weight:600;font-size:.93rem}
+.cards{display:grid;gap:10px}
+.rcard{border:1.5px solid var(--rule2);border-radius:12px;padding:10px 14px}
+.rcard.ok{border-color:var(--ok)}.rcard.no{border-color:var(--gap)}
+.rcard p{line-height:1.6}
+.rhead{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;margin-bottom:6px}
+.rhead .res{font-weight:700;font-size:.92rem}
+.rcard.ok .res{color:var(--ok)}.rcard.no .res{color:var(--gap)}
+.lvpick{display:flex;gap:5px;flex-wrap:wrap}
+.lvpick .chip{font-size:.84rem;padding:.25rem .7rem}
+.lv3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.lv3 div{border:1px solid var(--rule);border-top:5px solid var(--c);border-radius:10px;padding:8px 12px;background:var(--card2)}
+.lv3 h3{font-size:.95rem;margin-bottom:3px}
+.lv3 p{font-size:.9rem}
+@media print{.ws.full{border:0;padding:0;margin:0;break-inside:auto}.ws.full .lines{margin-top:8px}.ws.full .o b{min-width:0}.ws.full .o{font-size:10pt;margin:4px 0}.ws.full .box{margin-left:0}}
+</style>
+</head>
+<body>
+<!-- SITEMENU:START built by build/build_sitemenu.py; edit the list of tools there, not here -->
+<style>
+.smbar{display:flex;justify-content:flex-end;padding:10px 20px 0;font-family:'Manrope','Public Sans','Segoe UI',system-ui,-apple-system,sans-serif}
+.smw{display:inline-flex;gap:8px;align-items:center;font-size:13px;line-height:1.3}
+.sm{position:relative;display:inline-block;text-align:left}
+.smw svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sm-btn{list-style:none;cursor:pointer;display:inline-flex;gap:7px;align-items:center;background:#ffd24a;color:#1a1d2b;border:1px solid #d9ad16;border-radius:999px;padding:6px 13px;font-weight:700;white-space:nowrap;text-decoration:none;user-select:none;-webkit-user-select:none}
+.sm-btn::-webkit-details-marker{display:none}
+.sm-btn:hover{background:#ffe07a}
+.sm-btn:focus-visible{outline:3px solid #1746d1;outline-offset:2px}
+.sm[open] .sm-caret{transform:rotate(180deg)}
+.sm-list{position:fixed;top:0;left:0;z-index:1000;width:min(340px,calc(100vw - 16px));max-height:calc(100vh - 90px);overflow:auto;background:#fff;color:#1a1d2b;border:1px solid #dcdfea;border-radius:14px;box-shadow:0 12px 34px rgba(10,14,40,.3);padding:8px;display:flex;flex-direction:column;gap:1px;font-weight:400}
+.sm:not([open]) .sm-list{display:none}
+.sm-h{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:#5a6072;padding:8px 10px 3px}
+.sm-a{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center;padding:7px 10px;border-radius:9px;color:inherit;text-decoration:none}
+.sm-a svg{font-size:18px;color:#1746d1}
+.sm-a b{display:block;font-size:14px;font-weight:700;color:inherit}
+.sm-a em{display:block;font-style:normal;font-size:12px;color:#5a6072}
+a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
+.sm-cur{background:#fff3c9}
+.sm-cur em{color:#7d5f00;font-weight:700}
+.sm-ext{border-top:1px solid #dcdfea;margin-top:6px;padding-top:10px;border-radius:0 0 9px 9px}
+@media print{.smbar{display:none !important}}
+:root[data-theme="dark"] .sm-list{background:#151c30;color:#e9eefb;border-color:#27304b}
+:root[data-theme="dark"] .sm-h,:root[data-theme="dark"] .sm-a em{color:#a2aec9}
+:root[data-theme="dark"] .sm-a svg{color:#8fa6ff}
+:root[data-theme="dark"] a.sm-a:hover,:root[data-theme="dark"] a.sm-a:focus-visible{background:#212c52}
+:root[data-theme="dark"] .sm-cur{background:#3a3010}
+:root[data-theme="dark"] .sm-cur em{color:#e6bd45}
+:root[data-theme="dark"] .sm-ext{border-color:#27304b}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) .sm-list{background:#151c30;color:#e9eefb;border-color:#27304b}
+:root:not([data-theme="light"]) .sm-h,:root:not([data-theme="light"]) .sm-a em{color:#a2aec9}
+:root:not([data-theme="light"]) .sm-a svg{color:#8fa6ff}
+:root:not([data-theme="light"]) a.sm-a:hover,:root:not([data-theme="light"]) a.sm-a:focus-visible{background:#212c52}
+:root:not([data-theme="light"]) .sm-cur{background:#3a3010}
+:root:not([data-theme="light"]) .sm-cur em{color:#e6bd45}
+:root:not([data-theme="light"]) .sm-ext{border-color:#27304b}
+}
+</style>
+<div class="smbar"><span class="smw"><a class="sm-btn sm-home" href="https://sites.google.com/education.nsw.gov.au/hsceconomics-at-sscbwb/home" aria-label="Home: back to the HSC Economics website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Home</a>
+<details class="sm" id="sitemenu"><summary class="sm-btn" aria-label="Other tools: open the list of HSC Economics tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Other tools<svg class="sm-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="sm-list">
+  <span class="sm-h">Finders</span>
+  <a class="sm-a" href="../hsc-question-finder-site/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 16h6"/></svg><span><b>Question Finder</b><em>Every HSC question, 2002 to 2025</em></span></a>
+  <a class="sm-a" href="../evidence-finder/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg><span><b>Evidence Finder</b><em>News, statistics and reports by dot point</em></span></a>
+  <span class="sm-h">Writing and skills</span>
+  <a class="sm-a" href="../essay-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></svg><span><b>Extended Response Builder</b><em>Plan a Section II, III or IV answer</em></span></a>
+  <a class="sm-a" href="../chain-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="12" r="2.5"/><path d="M7.5 12h9M13.5 9l3 3-3 3"/></svg><span><b>Chain Builder</b><em>Cause and effect, one link at a time</em></span></a>
+  <a class="sm-a" href="../macro-diagram-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="M7 7l11 9M7 17l11-9"/><circle cx="12.5" cy="12" r="1.6"/></svg><span><b>Macro Diagram Lab</b><em>AD–AS, the dollar, labour, Lorenz, externalities</em></span></a>
+  <a class="sm-a" href="../policy-simulator/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V10M10 20V10M14 20V10M18 20V10M3 10l9-6 9 6z"/></svg><span><b>Policy Simulator</b><em>You set the cash rate and the budget</em></span></a>
+  <a class="sm-a" href="../calculation-trainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h0M16 12h0M8 16h2M12 16h0M16 16h0"/></svg><span><b>Calculation Trainer</b><em>Every HSC calculation, with the working</em></span></a>
+  <a class="sm-a" href="../multiple-choice-drill/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M11 7h9M11 17h9M5 17l1 1 2-2"/></svg><span><b>Multiple Choice Drill</b><em>All 340 Section I questions, 2009 to 2025</em></span></a>
+  <a class="sm-a" href="../exchange-rate-explorer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/></svg><span><b>Exchange Rate Explorer</b><em>Floating, managed, flexible peg and fixed rates</em></span></a>
+  <a class="sm-a" href="../bop-explorer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 20h12M5 8h14M5 8l-2.5 6h5zM19 8l-2.5 6h5z"/></svg><span><b>Balance of Payments Explorer</b><em>Sort transactions, trace shocks, read the record</em></span></a>
+  <a class="sm-a" href="../protection-explainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7.5 20h9M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/></svg><span><b>Who Wins from Protection</b><em>Tariffs, quotas and subsidies explained</em></span></a>
+  <a class="sm-a" href="../diagram-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="M7 8l10 9M7 17l10-9"/></svg><span><b>Protection Diagram Lab</b><em>Experiment, predict and build the diagram</em></span></a>
+  <span class="sm-h">Reference</span>
+  <a class="sm-a" href="../economy-at-a-glance/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span><b>Economy at a Glance</b><em>The latest Australian indicators</em></span></a>
+  <a class="sm-a" href="../glossary/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/></svg><span><b>Economics Glossary</b><em>Key terms, flashcards and a quiz</em></span></a>
+  <a class="sm-a" href="../mind-map/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 000-6H9a3 3 0 010-6h6.5"/></svg><span><b>Topic Map</b><em>See how the course fits together</em></span></a>
+  <a class="sm-a sm-ext" href="https://sites.google.com/education.nsw.gov.au/hsceconomics-at-sscbwb/home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><span><b>HSC Economics website</b><em>Back to the main class site</em></span></a>
+</div></details></span></div>
+<script>(function(){var d=document.getElementById('sitemenu');if(!d)return;var s=d.querySelector('summary'),l=d.querySelector('.sm-list');var framed=false;try{framed=window.self!==window.top}catch(e){framed=true}if(framed)d.parentNode.querySelectorAll('a').forEach(function(a){a.target='_blank';a.rel='noopener'});function place(){var b=s.getBoundingClientRect(),w=l.offsetWidth,x=Math.min(Math.max(8,b.right-w),window.innerWidth-w-8),y=b.bottom+8;l.style.left=x+'px';l.style.top=y+'px';l.style.maxHeight=Math.max(160,window.innerHeight-y-12)+'px'}function shut(){if(d.open)d.open=false}d.addEventListener('toggle',function(){if(d.open)place()});document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))shut()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){shut();s.focus()}});window.addEventListener('scroll',shut,{passive:true});window.addEventListener('resize',shut)})();</script>
+<!-- SITEMENU:END -->
+<div class="wrap">
+<header class="mast">
+  <p class="school">Sydney Secondary College, Blackwattle Bay Campus</p>
+  <h1>Paragraph Upgrader</h1>
+  <p class="tag">Lift one paragraph from describing, to explaining, to analysing and judging</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Views">
+  <button class="tab" role="tab" data-view="up">Upgrade it</button>
+  <button class="tab" role="tab" data-view="rank">Rank it</button>
+  <button class="tab" role="tab" data-view="work">My work</button>
+  <button class="tab" role="tab" data-view="guide">The three levels</button>
+</nav>
+<main>
+<section class="view" id="v-up"></section>
+<section class="view" id="v-rank"></section>
+<section class="view" id="v-work"></section>
+<section class="view" id="v-guide">
+ <div class="guide">
+  <div class="panel">
+   <h2>The same point at three levels</h2>
+   <div class="lv3">
+    <div style="--c:var(--l1)"><h3>Level 1 · Describes</h3><p>Makes a point and states some facts in everyday words. Steps are skipped, so the reader has to guess how one thing leads to another. Figures are missing or have no date.</p></div>
+    <div style="--c:var(--l2)"><h3>Level 2 · Explains</h3><p>Explains how, one step at a time, with “because”, “so” and “which”. Uses economic terms. Gives one figure with its date.</p></div>
+    <div style="--c:var(--l3)"><h3>Level 3 · Analyses and judges</h3><p>Does everything at Level 2, refers to a diagram where one fits, makes the figures part of the explanation, and ends by answering the question: how much it matters, what limits it, or what it depends on.</p></div>
+   </div>
+   <p class="note">The levels follow the wording of NESA's marking guidelines for 20-mark responses. The 9–12 range “describes” and “uses” terms; the 13–16 range gives “some analysis” and “applies” them; the 17–20 range “integrates” terms, concepts, relationships and theories in a sustained response. One paragraph does not earn a mark range by itself, but a response built from Level 3 paragraphs reads like the top range.</p>
+  </div>
+  <div class="panel">
+   <h2>The economics paragraph</h2>
+   <ul class="plain">
+    <li><span class="mp">Point</span> One sentence that answers part of the question.</li>
+    <li><span class="mx">Explain</span> What causes what, one step at a time.</li>
+    <li><span class="md">Diagram</span> Refer to it in a sentence and say what shifts.</li>
+    <li><span class="me">Evidence</span> A figure with its date, and what it shows.</li>
+    <li><span class="ml">Link and judge</span> Back to the question: how much, what limits it, what it depends on.</li>
+   </ul>
+   <p class="note">This is the paragraph in the course booklet, and the one the <a href="../essay-builder/">Extended Response Builder</a> plans. To practise the last move by itself, use the <a href="../judgement-trainer/">Judgement Trainer</a>.</p>
+  </div>
+ </div>
+</section>
+</main>
+<div id="sheet"></div>
+<p class="foot">The questions are from past HSC Economics papers (© NSW Education Standards Authority), as held in the class <a href="../hsc-question-finder-site/">Question Finder</a>. The figures are from the class <a href="../evidence-finder/">Evidence Finder</a> and were checked in __ASAT__. The paragraphs at each level are teaching aids written for this class: copy the pattern, not the words. What you write is kept in this browser only.</p>
+</div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(function(){
+'use strict';
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const params = new URLSearchParams(location.search);
+if (params.get('embed') === '1') document.body.classList.add('embed');
+if (['light','dark'].includes(params.get('theme'))) document.documentElement.dataset.theme = params.get('theme');
+const framed = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
+if (framed) $$('a[href]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+
+const R = D.rounds, SECS = D.secs;
+const MOVE = { P: ['mp', 'Point'], X: ['mx', 'Explain'], D: ['md', 'Diagram'], E: ['me', 'Evidence'], L: ['ml', 'Link and judge'] };
+const LEVEL = ['', 'Describes', 'Explains', 'Analyses and judges'];
+const CK1 = [
+  ['Point', 'My first sentence makes the point.'],
+  ['Explain', 'Each step is joined to the next with “because”, “so” or “which”. No step is skipped.'],
+  ['Terms', 'I used at least two of the economic terms.'],
+  ['Evidence', 'I used a figure with its date.']
+];
+const ck2 = r => (r.dia ? [['Diagram', 'I refer to a diagram and say what shifts.']] : []).concat([
+  ['Evidence', 'My figures are part of the explanation: I say what they show.'],
+  ['Link', 'My last sentence answers the question.'],
+  ['Judge', 'I say how much it matters, what limits it, or what it depends on.']
+]);
+
+/* ---------- saved work ---------- */
+const KEY = 'econ-paragraph-upgrader-v1';
+let S = { r: {}, k: {}, name: '', cur: 0, rcur: 0, sec: '' };
+try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}') || {}); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const blank = () => ({ t: null, ck: [], chk: 0, mod: 0 });
+const rs = id => S.r[id] || (S.r[id] = { stage: 1, u1: blank(), u2: blank(), base2: 0 });
+const words = t => (String(t || '').trim().match(/\S+/g) || []).length;
+const plain = segs => segs.map(s => s[1]).join(' ');
+const upDone = id => { const s = S.r[id]; return !!(s && s.u2.mod); };
+const rankDone = id => !!(S.k[id] && S.k[id].chk);
+
+const qRef = q => `${q.y} HSC, Section ${q.s}, ${q.l.replace('Q', 'Question ')}${q.m ? ` (${q.m} marks)` : ''}`;
+const qBox = q => `<div class="q"><p class="ref">${esc(qRef(q))}</p><p class="txt">${esc(q.t)}</p></div>`;
+const toast = msg => { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 1800); };
+const segH = (segs, onlyNew) => segs.map(([k, t]) => { const nw = k.endsWith('+'), m = MOVE[k[0]]; return (!onlyNew || nw) ? `<span class="${m[0]}" title="${m[1]}">${esc(t)}</span>` : esc(t); }).join(' ');
+const legendH = keys => `<div class="legend">${keys.map(k => `<span style="--c:var(--${MOVE[k][0]})"><i></i>${MOVE[k][1]}</span>`).join('')}</div>`;
+const movesIn = (segs, onlyNew) => Object.keys(MOVE).filter(k => segs.some(s => s[0][0] === k && (!onlyNew || s[0].endsWith('+'))));
+const chainH = c => `<div class="chain">${c.split('→').map(x => { x = x.trim(); const d = /↑$/.test(x) ? 'u' : /↓$/.test(x) ? 'd' : ''; return `<span class="${d}">${esc(x)}</span>`; }).join('<i>→</i>')}</div>`;
+const ladderH = at => `<ol class="ladder" aria-label="Levels">${[1, 2, 3].map(n => `<li class="${n < at ? 'past' : n === at ? 'now' : ''}" style="--c:var(--l${n})"><b>${n}</b>${LEVEL[n]}</li>`).join('')}</ol>`;
+
+/* ---------- views ---------- */
+const VIEWS = ['up', 'rank', 'work', 'guide'];
+let view = 'up';
+function show(v, quiet) {
+  view = VIEWS.includes(v) ? v : 'up';
+  $$('.tab').forEach(t => t.setAttribute('aria-selected', t.dataset.view === view));
+  $$('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + view));
+  if (view === 'up') renderUp(); else if (view === 'rank') renderRank(); else if (view === 'work') renderWork();
+  if (!quiet) setHash();
+}
+function setHash() {
+  let h = 'view=' + view;
+  if (view === 'up' && list()[S.cur]) h = 'r=' + list()[S.cur].id;
+  if (view === 'rank' && R[S.rcur]) h = 'k=' + R[S.rcur].id;
+  try { history.replaceState(null, '', '#' + h); } catch (e) {}
+}
+$$('.tab').forEach(t => t.addEventListener('click', () => show(t.dataset.view)));
+const list = () => S.sec ? R.filter(r => r.sec === S.sec) : R;
+function navH(items, cur, done, kind) {
+  return `<div class="nav noprint"><div class="dots" role="group" aria-label="Choose a ${kind}">` +
+    items.map((it, i) => `<button class="dot${done(it.id) ? ' done' : ''}" data-go="${i}" ${i === cur ? 'aria-current="true"' : ''} aria-label="${kind} ${i + 1}${done(it.id) ? ', done' : ''}">${done(it.id) && i !== cur ? '✓' : i + 1}</button>`).join('') +
+    `</div><span class="sub">${kind[0].toUpperCase() + kind.slice(1)} ${cur + 1} of ${items.length}</span></div>`;
+}
+function checksH(lst, st) {
+  const n = lst.filter((_, i) => st.ck[i]).length;
+  return `<ul class="checks">${lst.map(([h, d], i) => `<li><label><input type="checkbox" data-ck="${i}" ${st.ck[i] ? 'checked' : ''}><span><b>${h}</b><small>${d}</small></span></label></li>`).join('')}</ul>` +
+    `<p class="tally${n === lst.length ? ' all' : ''}">${n === lst.length ? 'All ' + n + ' are there. Now compare your paragraph with the model.' : n + ' of ' + lst.length + ' ticked. Add what is missing to your paragraph, then tick it.'}</p>`;
+}
+
+/* ---------- Upgrade it ---------- */
+function renderUp() {
+  const L = list();
+  if (S.cur >= L.length) S.cur = 0;
+  const r = L[S.cur], st = rs(r.id), box = $('#v-up');
+  const two = st.stage === 2, u = two ? st.u2 : st.u1, lst = two ? ck2(r) : CK1;
+  if (st.u1.t == null) st.u1.t = r.l1;
+  const chips = (arr, cls) => arr.map(o => `<button class="chip ${cls || ''}" data-ins="${esc(o.t || o)}">${esc(o.t || o)}</button>`).join('');
+  const jobs = two
+    ? `<ol class="jobs">${r.dia ? `<li><b>Refer to a diagram.</b> Say what shifts and what changes.<div class="hint">${esc(r.dia)}</div></li>` : ''}
+        <li><b>Make your figures do work.</b> Say what each figure shows. Add a second one if it helps.<div class="opts">${chips(r.evidence, 'ev')}</div></li>
+        <li><b>Link and judge.</b> End by answering the question: how much it matters, what limits it, or what it depends on.<div class="opts">${chips(['However, ', 'This depends on ', 'Therefore, ', 'in the short term', 'in the long term', 'the most important'])}</div></li></ol>`
+    : `<ol class="jobs"><li><b>Explain how.</b> Add every step between the cause and the effect, joined with “because”, “so” or “which”.${chainH(r.chain)}</li>
+        <li><b>Use economic terms.</b> Swap everyday words for at least two of these.<div class="opts">${chips(r.terms)}</div></li>
+        <li><b>Add evidence.</b> Use one figure with its date.<div class="opts">${chips(r.evidence, 'ev')}</div></li></ol>`;
+  const model = two ? r.l3 : r.l2;
+  box.innerHTML =
+    `<div class="secs noprint" role="group" aria-label="Part of the topic"><button class="chip" data-sec="" aria-pressed="${!S.sec}">All of Topic 2</button>` +
+    Object.keys(SECS).map(k => `<button class="chip" data-sec="${k}" aria-pressed="${S.sec === k}">${esc(SECS[k])}</button>`).join('') + `</div>` +
+    navH(L, S.cur, upDone, 'round') +
+    `<div class="panel">
+      <p class="sub" style="font-weight:700">${esc(SECS[r.sec] || '')}</p>
+      ${ladderH(two ? (u.mod ? 3 : 2) : (u.mod ? 2 : 1))}
+      <div class="step" style="margin-top:10px"><h3><b>1</b>Read the question</h3>${qBox(r.q)}</div>` +
+    (two
+      ? `<details class="fold"><summary>Where this paragraph started (Level 1) and your Level 2</summary><p class="lab" style="margin-top:8px">Level 1</p><div class="yours">${esc(r.l1)}</div><p class="lab">Your Level 2</p><div class="yours">${esc(st.u1.t)}</div></details>`
+      : `<div class="step"><h3><b>2</b>This paragraph is at Level 1: it describes</h3><p class="desc">${esc(r.l1)}</p><p class="why"><b>What is missing:</b> It says what happens, in everyday words, but not how. Steps are skipped and no figure is given.</p></div>`) +
+    `<div class="step"><h3><b>${two ? 2 : 3}</b>Upgrade it to Level ${two ? '3: analyse and judge' : '2: explain'}</h3>${jobs}
+        <label class="lab" for="txt" style="margin-top:12px">${two ? 'Your paragraph so far. Change it and add to it.' : 'The paragraph is in the box. Change it and add to it.'}</label>
+        <textarea id="txt" class="tall" spellcheck="true">${esc(u.t)}</textarea>
+        <p class="count" id="count"></p>
+        <div class="row" style="margin-top:8px"><button class="btn" id="check" ${u.chk ? 'hidden' : ''}>Check my paragraph</button>${two && !u.chk ? '<button class="btn ghost" id="usemodel">Start from the Level 2 model instead</button>' : ''}</div>
+      </div>
+      <div class="step" id="s-check" ${u.chk ? '' : 'hidden'}><h3><b>${two ? 3 : 4}</b>Check: tick what your paragraph does</h3><div id="cks">${checksH(lst, u)}</div>
+        <div class="row" style="margin-top:10px"><button class="btn" id="model" ${u.mod ? 'hidden' : ''}>Compare with a Level ${two ? 3 : 2} model</button></div>
+      </div>
+      <div class="step" id="s-model" ${u.mod ? '' : 'hidden'}><h3><b>${two ? 4 : 5}</b>Compare with a Level ${two ? 3 : 2} model</h3>
+        <p class="lab">What the model added is coloured</p>${legendH(movesIn(model, true))}<div class="model">${segH(model, true)}</div>
+        <p class="note">Copy the pattern, not the words. Change your paragraph above if you want to.</p>
+        <div class="row" style="margin-top:12px">${two ? `<button class="btn" id="next">${S.cur + 1 < L.length ? 'Next round' : 'See my work'}</button>` : '<button class="btn" id="to3">Now upgrade it to Level 3</button>'}<button class="btn ghost" id="again">Start this round again</button></div>
+      </div>
+    </div>`;
+  count();
+}
+function gate() { const r = list()[S.cur], st = rs(r.id); return st.stage === 2 ? Math.max(st.base2, words(r.l1)) + 15 : words(r.l1) + 15; }
+function count() {
+  const t = $('#txt'), c = $('#count'); if (!t || !c) return;
+  const n = words(t.value), g = gate();
+  c.textContent = n + ' words' + (n < g ? '. Add to the paragraph before you check (about ' + (g - n) + ' more words).' : '');
+  const b = $('#check'); if (b) b.disabled = n < g;
+}
+function insert(text) {
+  const t = $('#txt'); if (!t) return;
+  const a = t.selectionStart == null ? t.value.length : t.selectionStart, b = t.selectionEnd == null ? a : t.selectionEnd;
+  const before = t.value.slice(0, b), pad = before && !/\s$/.test(before) ? ' ' : '';
+  t.value = before + pad + text + t.value.slice(b);
+  const p = (before + pad + text).length; t.focus(); t.setSelectionRange(p, p);
+  t.dispatchEvent(new Event('input', { bubbles: true }));
+}
+$('#v-up').addEventListener('click', e => {
+  const L = list(), r = L[S.cur], st = rs(r.id), u = st.stage === 2 ? st.u2 : st.u1, b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.sec !== undefined) { S.sec = b.dataset.sec; S.cur = 0; save(); renderUp(); setHash(); return; }
+  if (b.dataset.go !== undefined) { S.cur = +b.dataset.go; save(); renderUp(); setHash(); window.scrollTo(0, 0); return; }
+  if (b.dataset.ins !== undefined) { insert(b.dataset.ins); return; }
+  if (b.id === 'check') { u.chk = 1; save(); $('#s-check').hidden = false; b.hidden = true; const m = $('#usemodel'); if (m) m.hidden = true; $('#s-check').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); return; }
+  if (b.id === 'model') { u.mod = 1; save(); const y = window.scrollY; renderUp(); window.scrollTo(0, y); $('#s-model').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); return; }
+  if (b.id === 'to3') { st.stage = 2; if (st.u2.t == null) { st.u2.t = st.u1.t; st.base2 = words(st.u1.t); } save(); renderUp(); window.scrollTo(0, 0); return; }
+  if (b.id === 'usemodel') { st.u2.t = plain(r.l2); st.base2 = words(st.u2.t); save(); renderUp(); return; }
+  if (b.id === 'next') { if (S.cur + 1 < L.length) { S.cur++; save(); renderUp(); setHash(); window.scrollTo(0, 0); } else show('work'); return; }
+  if (b.id === 'again') { delete S.r[r.id]; save(); renderUp(); window.scrollTo(0, 0); }
+});
+$('#v-up').addEventListener('input', e => {
+  const r = list()[S.cur], st = rs(r.id), u = st.stage === 2 ? st.u2 : st.u1;
+  if (e.target.id === 'txt') { u.t = e.target.value; save(); count(); }
+  if (e.target.dataset.ck !== undefined) { u.ck[+e.target.dataset.ck] = e.target.checked ? 1 : 0; save(); $('#cks').innerHTML = checksH(st.stage === 2 ? ck2(r) : CK1, u); }
+});
+
+/* ---------- Rank it ---------- */
+const ORDERS = [[1, 3, 2], [3, 1, 2], [2, 1, 3], [3, 2, 1], [2, 3, 1]];
+const orderFor = r => ORDERS[[...r.id].reduce((a, c) => a + c.charCodeAt(0), 0) % ORDERS.length];
+const ks = id => S.k[id] || (S.k[id] = { g: [0, 0, 0], chk: 0 });
+const ADDS = ['', 'States facts in everyday words. Steps are skipped and there is no dated figure.', 'Adds what is coloured: the steps between cause and effect, economic terms and a dated figure.', 'Adds what is coloured: the judgement, and a diagram or more evidence where it fits.'];
+function renderRank() {
+  if (S.rcur >= R.length) S.rcur = 0;
+  const r = R[S.rcur], st = ks(r.id), ord = orderFor(r), box = $('#v-rank');
+  const text = lv => lv === 1 ? r.l1 : plain(lv === 2 ? r.l2 : r.l3);
+  const ready = st.g.every(x => x) && new Set(st.g).size === 3;
+  const right = st.g.filter((g, i) => g === ord[i]).length;
+  box.innerHTML = navH(R, S.rcur, rankDone, 'set') +
+    `<div class="panel">
+      <p class="sub" style="font-weight:700">${esc(SECS[r.sec] || '')}</p>
+      <div class="step" style="margin-top:6px"><h3><b>1</b>Read the question</h3>${qBox(r.q)}</div>
+      <div class="step"><h3><b>2</b>Three paragraphs make the same point. Give each one a level.</h3>
+      <div class="cards">${ord.map((lv, i) => `<div class="rcard${st.chk ? (st.g[i] === lv ? ' ok' : ' no') : ''}">
+          <div class="rhead"><b>Paragraph ${'ABC'[i]}</b>${st.chk ? `<span class="res">${st.g[i] === lv ? '✓' : '✗ You chose Level ' + st.g[i] + '.'} Level ${lv}: ${LEVEL[lv]}</span>` : `<span class="lvpick" role="group" aria-label="Level for paragraph ${'ABC'[i]}">${[1, 2, 3].map(n => `<button class="chip" data-card="${i}" data-lv="${n}" aria-pressed="${st.g[i] === n}">Level ${n}</button>`).join('')}</span>`}</div>
+          <p>${st.chk && lv > 1 ? segH(lv === 2 ? r.l2 : r.l3, true) : esc(text(lv))}</p>
+          ${st.chk ? `<p class="note">${ADDS[lv]}</p>` : ''}</div>`).join('')}</div>
+      <p class="sub" style="margin-top:8px">Level 1 describes · Level 2 explains · Level 3 analyses and judges</p>
+      ${st.chk ? `<p class="tally${right === 3 ? ' all' : ''}">${right === 3 ? 'All three are right.' : right + ' of 3 right. Read what each level adds.'}</p>${legendH(Object.keys(MOVE))}
+        <div class="row" style="margin-top:12px"><button class="btn" id="knext">${S.rcur + 1 < R.length ? 'Next set' : 'Upgrade a paragraph'}</button><button class="btn ghost" id="kagain">Try this set again</button></div>`
+      : `<div class="row" style="margin-top:10px"><button class="btn" id="kcheck" ${ready ? '' : 'disabled'}>Check my ranking</button>${st.g.every(x => x) && !ready ? '<span class="sub">Use each level once.</span>' : ''}</div>`}
+      </div></div>`;
+}
+$('#v-rank').addEventListener('click', e => {
+  const r = R[S.rcur], st = ks(r.id), b = e.target.closest('button'); if (!b) return;
+  const keep = () => { const y = window.scrollY; renderRank(); window.scrollTo(0, y); };
+  if (b.dataset.go !== undefined) { S.rcur = +b.dataset.go; save(); renderRank(); setHash(); window.scrollTo(0, 0); return; }
+  if (b.dataset.card !== undefined) { const i = +b.dataset.card, n = +b.dataset.lv; st.g[i] = st.g[i] === n ? 0 : n; save(); keep(); return; }
+  if (b.id === 'kcheck') { st.chk = 1; save(); keep(); return; }
+  if (b.id === 'kagain') { delete S.k[r.id]; save(); keep(); return; }
+  if (b.id === 'knext') { if (S.rcur + 1 < R.length) { S.rcur++; save(); renderRank(); setHash(); window.scrollTo(0, 0); } else show('up'); }
+});
+
+/* ---------- My work ---------- */
+function workItems() {
+  const out = [];
+  R.forEach(r => {
+    const s = S.r[r.id]; if (!s) return;
+    const add = (lv, u, lst) => { if (u.t && u.t.trim() && u.t.trim() !== r.l1 && (lv === 2 || u.chk || u.t !== s.u1.t)) out.push({ lv, q: r.q, text: u.t.trim(), ck: lst.filter((_, i) => u.ck[i]).map(c => c[0]), of: lst.length, chk: u.chk }); };
+    add(2, s.u1, CK1); if (s.stage === 2) add(3, s.u2, ck2(r));
+  });
+  return out;
+}
+const ckLine = w => w.chk ? `Self-check: ${w.ck.length} of ${w.of} ticked${w.ck.length ? ' (' + w.ck.join(', ') + ')' : ''}` : 'Not checked yet';
+function renderWork() {
+  const it = workItems(), box = $('#v-work');
+  const date = new Date().toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' });
+  box.innerHTML = `<div class="panel work">
+    <div class="row noprint" style="justify-content:space-between;margin-bottom:12px">
+      <div class="field"><label for="name" class="lab" style="margin:0">Name</label><input id="name" value="${esc(S.name)}" autocomplete="off" placeholder="For the printed copy"></div>
+      <div class="row">${framed ? `<a class="btn ghost" href="${esc(location.href.split('#')[0].replace(/[?&]embed=1/, ''))}#view=work" target="_blank" rel="noopener">Open in a new tab to print</a>` : `<button class="btn" id="pwork" ${it.length ? '' : 'disabled'}>Print my work</button>`}<button class="btn ghost" id="copy" ${it.length ? '' : 'disabled'}>Copy my work</button></div>
+    </div>
+    <div class="wshead"><div><h2 style="font-size:1.1rem">Paragraph Upgrader: my work</h2><p class="sub">HSC Economics, Topic 2 · ${esc(date)}</p></div><p id="pname" style="font-weight:700">${esc(S.name)}</p></div>
+    ${it.length ? it.map(w => `<div class="item"><h3>My Level ${w.lv} paragraph: ${esc(qRef(w.q))}</h3><p class="meta">${esc(w.q.t)}</p><div class="yours" style="margin:0 0 4px">${esc(w.text)}</div><p class="meta">${ckLine(w)}</p></div>`).join('') : '<p class="sub" style="margin-top:10px">Nothing written yet. Start with “Upgrade it”.</p>'}
+  </div>
+  <div class="panel noprint" style="margin-top:16px">
+    <h2 style="font-size:1.1rem">Paper worksheet</h2>
+    <p class="sub" style="margin:4px 0 10px">The same rounds on A4, one to a page, for writing by hand. The three levels of each paragraph print as a separate sheet for the teacher.</p>
+    ${framed ? '<p class="sub">Open the tool in a new tab to print.</p>' : `<div class="row"><button class="btn ghost" data-sheet="rounds">Print the rounds (${R.length})</button><button class="btn ghost" data-sheet="models">Print the three levels of each paragraph</button></div>`}
+    <p style="margin-top:14px"><button class="btn ghost" id="clear" style="font-size:.82rem">Clear all my work</button></p>
+  </div>`;
+}
+function workText() {
+  return ['Paragraph Upgrader: my work' + (S.name ? ' (' + S.name + ')' : ''), ''].concat(workItems().map(w => `My Level ${w.lv} paragraph: ${qRef(w.q)}\n${w.q.t}\n\n${w.text}\n\n${ckLine(w)}\n`)).join('\n');
+}
+function doPrint(cls) { document.body.classList.add(cls); const off = () => { document.body.classList.remove(cls); window.removeEventListener('afterprint', off); }; window.addEventListener('afterprint', off); window.print(); }
+$('#v-work').addEventListener('input', e => { if (e.target.id === 'name') { S.name = e.target.value; save(); $('#pname').textContent = S.name; } });
+$('#v-work').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.id === 'pwork') doPrint('p-work');
+  if (b.id === 'copy') { const t = workText(); (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Copied. Paste it where your teacher asked.'), () => { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); toast('Copied.'); } catch (x) { toast('Could not copy. Select the text and copy it.'); } a.remove(); }); }
+  if (b.dataset.sheet) { sheet(b.dataset.sheet); doPrint('p-sheet'); }
+  if (b.id === 'clear') { if (confirm('Clear everything you have written in the Paragraph Upgrader on this device?')) { S.r = {}; S.k = {}; S.cur = 0; S.rcur = 0; save(); renderWork(); } }
+});
+
+/* ---------- paper worksheet ---------- */
+function sheet(kind) {
+  const head = t => `<div class="wshead"><div><h2>Paragraph Upgrader: ${t}</h2><p>HSC Economics, Topic 2: Australia's place in the global economy</p></div><p>Name: ______________________</p></div>`;
+  const lines = n => `<div class="lines">${'<div></div>'.repeat(n)}</div>`;
+  let h = '';
+  if (kind === 'rounds') {
+    h = R.map((r, i) => `<div class="ws full${i ? ' pb' : ''}">${head('round ' + (i + 1) + ' · ' + esc(SECS[r.sec] || ''))}${qBox(r.q)}
+      <p class="o" style="margin-top:6px"><b>Level 1: it describes</b></p><p class="desc">${esc(r.l1)}</p>
+      <p class="o" style="margin-top:6px"><b>Rewrite it at Level 3.</b> Do each job and tick it.</p>
+      <p class="o"><span class="box"></span><b>Explain how</b>, one step at a time: ${esc(r.chain)}</p>
+      <p class="o"><span class="box"></span><b>Use at least two terms:</b> ${esc(r.terms.join(', '))}</p>
+      <p class="o"><span class="box"></span><b>Use a figure with its date:</b>${r.evidence.map(o => `<br>&nbsp;&nbsp;&nbsp;&nbsp;• ${esc(o.t)}`).join('')}</p>
+      ${r.dia ? `<p class="o"><span class="box"></span><b>Refer to a diagram:</b> ${esc(r.dia)}</p>` : ''}
+      <p class="o"><span class="box"></span><b>Link and judge:</b> end by answering the question (how much, what limits it, what it depends on).</p>
+      ${lines(r.dia ? 15 : 16)}</div>`).join('');
+  } else {
+    h = head('the three levels (teacher copy)') + `<p style="font-size:9.5pt;margin-bottom:8px">Teaching aids, not marking guidelines. What each level adds to the one before is coloured. Figures checked ${esc(D.asAt)}.</p><div class="legend">${Object.keys(MOVE).map(k => `<span class="${MOVE[k][0]}">${MOVE[k][1]}</span>`).join(' ')}</div>` +
+      R.map((r, i) => `<div class="wsm"><h3>Round ${i + 1}: ${esc(qRef(r.q))}</h3><p style="font-size:9pt;margin-bottom:3px">${esc(r.q.t)}</p><p><b>Level 1.</b> ${esc(r.l1)}</p><p style="margin-top:3px"><b>Level 2.</b> ${segH(r.l2, true)}</p><p style="margin-top:3px"><b>Level 3.</b> ${segH(r.l3, true)}</p></div>`).join('');
+  }
+  $('#sheet').innerHTML = h;
+}
+
+/* ---------- links in ---------- */
+function fromHash() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get('sec') && SECS[h.get('sec')]) { S.sec = h.get('sec'); S.cur = 0; }
+  if (h.get('r')) { const i = R.findIndex(r => r.id === h.get('r')); if (i >= 0) { S.sec = ''; S.cur = i; return 'up'; } }
+  if (h.get('k')) { const i = R.findIndex(r => r.id === h.get('k')); if (i >= 0) { S.rcur = i; return 'rank'; } }
+  if (h.get('sec')) return 'up';
+  return h.get('view') || 'up';
+}
+window.addEventListener('hashchange', () => show(fromHash(), true));
+show(fromHash(), true);
+})();
+</script>
+</body>
+</html>

@@ -38,6 +38,18 @@ SITES = [
     # The Judgement Trainer is being trialled by the teacher first (22 Dec 2026), so it is not listed. To list it, uncomment:
     # ("Writing and skills", "judge", "Judgement Trainer", "Turn describing into judging, and write conclusions", "judgement-trainer/",
     #  '<path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5l2.5 2.5 4.5-5"/>'),
+    # The Paragraph Upgrader is being trialled by the teacher first (22 Dec 2026), so it is not listed. To list it, uncomment:
+    # ("Writing and skills", "upgrade", "Paragraph Upgrader", "Lift a paragraph from describing to judging", "paragraph-upgrader/",
+    #  '<path d="M4 20h4v-4h4v-4h4V8h4"/><path d="M14 4h6v6"/>'),
+    # Evidence into Sentences is being trialled by the teacher first (22 Dec 2026), so it is not listed. To list it, uncomment:
+    # ("Writing and skills", "evsent", "Evidence into Sentences", "Choose the right figure and make it do work", "evidence-sentences/",
+    #  '<path d="M4 19V9M9 19V5M14 19v-7"/><path d="M17 17l3 3M20 17l-3 3" transform="translate(0 -1)"/>'),
+    # Be the Marker is being trialled by the teacher first (22 Dec 2026), so it is not listed. To list it, uncomment:
+    # ("Writing and skills", "marker", "Be the Marker", "Mark sample paragraphs against the criteria", "be-the-marker/",
+    #  '<path d="M5 4h10l4 4v12H5z"/><path d="M8.5 13l2.5 2.5 4.5-5"/>'),
+    # Chain to Prose is being trialled by the teacher first (22 Dec 2026), so it is not listed. To list it, uncomment:
+    # ("Writing and skills", "prose", "Chain to Prose", "Write a chain as sentences, no step skipped", "chain-to-prose/",
+    #  '<circle cx="5" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><path d="M7 6h3M14 6h3l2 0M4 13h16M4 17h11"/>'),
     ("Writing and skills", "chain", "Chain Builder", "Cause and effect, one link at a time", "chain-builder/",
      '<circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="12" r="2.5"/><path d="M7.5 12h9M13.5 9l3 3-3 3"/>'),
     ("Writing and skills", "macro", "Macro Diagram Lab", "AD–AS, the dollar, labour, Lorenz, externalities", "macro-diagram-lab/",
@@ -71,6 +83,10 @@ PAGES = {
     "ws":      ["worksheet-maker/template.html", "worksheet-maker/index.html"],   # carries the menu; not listed in it (teacher tool)
     "essay":   ["essay-builder/template.html", "essay-builder/index.html"],
     "judge":   ["judgement-trainer/template.html", "judgement-trainer/index.html"],   # carries the menu; not listed in it yet (trial)
+    "upgrade": ["paragraph-upgrader/template.html", "paragraph-upgrader/index.html"],   # carries the menu; not listed in it yet (trial)
+    "evsent":  ["evidence-sentences/template.html", "evidence-sentences/index.html"],   # carries the menu; not listed in it yet (trial)
+    "marker":  ["be-the-marker/template.html", "be-the-marker/index.html"],   # carries the menu; not listed in it yet (trial)
+    "prose":   ["chain-to-prose/template.html", "chain-to-prose/index.html"],   # carries the menu; not listed in it yet (trial)
     "chain":   ["chain-builder/template.html", "chain-builder/index.html"],
     "macro":   ["macro-diagram-lab/template.html", "macro-diagram-lab/index.html"],
     "policy":  ["policy-simulator/template.html", "policy-simulator/index.html"],

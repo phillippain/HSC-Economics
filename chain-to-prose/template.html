@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<!-- GA:START (Google Analytics; written by build/build_analytics.py, do not edit here) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-11YGV11ZES"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-11YGV11ZES');</script>
+<!-- GA:END -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HSC Economics Chain to Prose</title>
+<meta name="description" content="Practise writing cause and effect in HSC Economics: turn a chain of arrows into linked sentences with no step skipped, then find the missing step in an explanation.">
+<style>
+/*__FONTS__*/
+:root{
+  --bg:#f3f5fa; --card:#ffffff; --card2:#e9eef8; --ink:#0b1330; --mut:#3b4663; --rule:#c9d2e4; --rule2:#a7b3cd;
+  --acc:#1c3fb0; --acc-ink:#ffffff; --acc-soft:#e3eafb; --gap:#c93a22; --ok:#1c7d52;
+  --mv:#6d3fc4; --mr:#1c63b0; --me:#b85c00; --ml:#0f7b7b;
+  --shadow:0 1px 0 rgba(14,21,38,.06),0 8px 24px -14px rgba(14,21,38,.25);
+  --head:'Manrope','Avenir Next','Segoe UI',system-ui,sans-serif;
+  --body:'Manrope','Segoe UI',system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#0c1120; --card:#151c30; --card2:#1b2339; --ink:#e9eefb; --mut:#a2aec9; --rule:#27304b; --rule2:#3a4566;
+  --acc:#8fa6ff; --acc-ink:#0c1120; --acc-soft:#212c52; --gap:#ff8b72; --ok:#59d39b;
+  --mv:#b79bff; --mr:#7fb6ff; --me:#ffb066; --ml:#5fd6d0;
+  --shadow:0 1px 0 rgba(0,0,0,.4),0 8px 24px -14px rgba(0,0,0,.6);
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0c1120; --card:#151c30; --card2:#1b2339; --ink:#e9eefb; --mut:#a2aec9; --rule:#27304b; --rule2:#3a4566;
+    --acc:#8fa6ff; --acc-ink:#0c1120; --acc-soft:#212c52; --gap:#ff8b72; --ok:#59d39b;
+    --mv:#b79bff; --mr:#7fb6ff; --me:#ffb066; --ml:#5fd6d0;
+    --shadow:0 1px 0 rgba(0,0,0,.4),0 8px 24px -14px rgba(0,0,0,.6);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:500 1rem/1.5 var(--body);color:var(--ink);background:var(--bg)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 60px}
+h1,h2,h3{font-family:var(--head);letter-spacing:-.015em;margin:0}
+p{margin:0}
+.mast{padding:18px 0 14px;border-bottom:2px solid var(--acc);margin-bottom:16px}
+.school{font-size:.78rem;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.mast h1{font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.1;font-weight:800}
+.mast .tag{color:var(--mut);font-size:.95rem;margin-top:2px}
+body.embed .school{display:none}
+.tabs{display:flex;gap:4px;border-bottom:2px solid var(--rule2);margin:6px 0 16px;flex-wrap:wrap}
+.tab{border:0;background:none;padding:.55rem .9rem;font-family:var(--head);font-weight:700;font-size:1rem;color:var(--mut);border-bottom:3px solid transparent;margin-bottom:-2px}
+.tab[aria-selected="true"]{color:var(--acc);border-color:var(--acc)}
+.view{display:none}.view.on{display:block}
+.btn{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--acc);background:var(--acc);color:var(--acc-ink);border-radius:8px;padding:.55rem 1rem;font-weight:700;font-size:.95rem;text-decoration:none}
+.btn.ghost{background:var(--card);color:var(--ink);border-color:var(--rule2);font-weight:600}
+.btn.ghost:hover{border-color:var(--acc);color:var(--acc)}
+.btn:disabled{opacity:.45;cursor:default}
+.sub{color:var(--mut);font-size:.93rem}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nav{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.dots{display:flex;flex-wrap:wrap;gap:6px}
+.dot{width:2.1rem;height:2.1rem;border-radius:50%;border:2px solid var(--rule2);background:var(--card);font-weight:700;font-size:.9rem;display:grid;place-items:center;padding:0}
+.dot.done{border-color:var(--ok);color:var(--ok)}
+.dot[aria-current="true"]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.secs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chip{border:1.5px solid var(--rule2);background:var(--card);border-radius:999px;padding:.35rem .8rem;font-size:.9rem;font-weight:600;text-align:left}
+.chip:hover{border-color:var(--acc)}
+.chip[aria-pressed="true"]{background:var(--acc-soft);border-color:var(--acc);color:var(--acc)}
+.chip.ev{border-radius:10px;font-weight:500}
+.step{margin-top:18px}
+.step>h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);font-family:var(--body);font-weight:700;display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.step>h3 b{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--acc);color:var(--acc-ink);font-size:.8rem;letter-spacing:0}
+.q{border-left:6px solid var(--acc);background:var(--card2);border-radius:10px;padding:12px 14px}
+.q .ref{font-size:.8rem;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.q .txt{font-size:1.08rem;font-weight:600;margin-top:2px}
+.desc{border:2px dashed var(--rule2);border-radius:10px;padding:10px 14px;font-size:1.05rem}
+.why{margin-top:6px;font-size:.93rem;color:var(--mut)}
+.why b{color:var(--gap)}
+.pick{display:grid;gap:10px}
+.pick label,.lab{font-weight:700;font-size:.93rem;display:block;margin-bottom:4px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+textarea{width:100%;min-height:9.5rem;border:2px solid var(--rule2);border-radius:10px;background:var(--card);padding:.6rem .75rem;font-size:1.02rem;line-height:1.5;resize:vertical}
+textarea:focus{border-color:var(--acc);outline:none}
+.plan{font-size:.9rem;color:var(--mut);margin-bottom:6px}
+.plan span{color:var(--ink);font-weight:600}
+.starters{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.starters .chip{font-size:.82rem;padding:.2rem .65rem}
+.count{font-size:.82rem;color:var(--mut);margin-top:2px}
+.checks{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.checks label{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--rule);border-radius:10px;padding:.5rem .7rem;cursor:pointer}
+.checks input{width:1.2rem;height:1.2rem;margin-top:.15rem;flex:none;accent-color:var(--ok)}
+.checks label:has(input:checked){border-color:var(--ok)}
+.checks small{display:block;color:var(--mut);font-size:.84rem}
+.tally{margin-top:8px;font-weight:700}
+.tally.all{color:var(--ok)}
+.model{border-radius:10px;border:1px solid var(--rule);padding:12px 14px;font-size:1.03rem;line-height:1.65}
+.mv,.mr,.me,.ml{padding:.08em .25em;border-radius:4px;border-bottom:3px solid var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.mv{--c:var(--mv)}.mr{--c:var(--mr)}.me{--c:var(--me)}.ml{--c:var(--ml)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.84rem;margin-bottom:8px}
+.legend i{display:inline-block;width:.8em;height:.8em;border-radius:3px;background:var(--c);margin-right:5px;vertical-align:-1px}
+.note{font-size:.86rem;color:var(--mut);margin-top:8px}
+.yours{border-left:4px solid var(--rule2);padding:6px 12px;margin-bottom:10px;white-space:pre-wrap;font-size:1rem}
+.four{display:grid;gap:12px}
+.four textarea{min-height:4.6rem}
+.four .n{display:flex;gap:8px;align-items:baseline;font-weight:700;font-size:.95rem;margin-bottom:4px}
+.four .n b{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:6px;background:var(--c);color:#fff;font-size:.82rem;flex:none}
+.four .n span{font-weight:500;color:var(--mut);font-size:.88rem}
+ul.plain{margin:4px 0 0;padding-left:1.15em;display:grid;gap:3px}
+.guide{display:grid;gap:14px}
+.guide h2{font-size:1.15rem;margin-bottom:6px}
+.bank{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.bank div{border:1px solid var(--rule);border-radius:10px;padding:8px 12px;background:var(--card2)}
+.bank h3{font-size:.9rem;margin-bottom:2px}
+.bank p{font-size:.9rem}
+.work .item{border-top:1px solid var(--rule);padding:12px 0}
+.work .item:first-child{border-top:0;padding-top:0}
+.work .item h3{font-size:.95rem}
+.work .meta{font-size:.84rem;color:var(--mut);margin:2px 0 6px}
+.field{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.field input{border:2px solid var(--rule2);border-radius:8px;background:var(--card);padding:.4rem .6rem;width:14em;max-width:100%}
+.wshead{display:flex;justify-content:space-between;gap:10px;align-items:flex-end;flex-wrap:wrap;margin-bottom:10px}
+.foot{color:var(--mut);font-size:.82rem;margin-top:26px;border-top:1px solid var(--rule2);padding-top:12px}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:.5rem .9rem;border-radius:8px;font-size:.9rem;z-index:20}
+#sheet{display:none}
+@media (max-width:560px){.wrap{padding:0 12px 50px}.panel{padding:14px 14px}.tab{padding:.5rem .6rem;font-size:.93rem}}
+
+/* printing: body.p-work prints "My work"; body.p-sheet prints the paper worksheet */
+@media print{
+  @page{size:A4;margin:14mm}
+  :root,:root[data-theme="dark"],:root:not([data-theme="light"]){--bg:#fff;--card:#fff;--card2:#f1f3f8;--ink:#000;--mut:#333;--rule:#999;--rule2:#777;--acc:#10253f;--mv:#6d3fc4;--mr:#1c63b0;--me:#b85c00;--ml:#0f7b7b}
+  body{background:#fff;font-size:10.5pt}
+  .smbar,.mast,.tabs,.foot,.noprint,.toast{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .view{display:none!important}
+  .panel{box-shadow:none;border:0;padding:0}
+  body.p-work #v-work{display:block!important}
+  body.p-sheet #sheet{display:block!important}
+  .work .item{break-inside:avoid}
+  .ws{break-inside:avoid;border:1px solid #777;border-radius:6px;padding:8px 12px;margin-bottom:10px}
+  .ws h3{font-size:10pt}
+  .ws .q{border-left:4px solid #10253f;padding:5px 9px;margin:4px 0}
+  .ws .q .txt{font-size:10.5pt}
+  .ws .desc{border:1px dashed #777;padding:4px 9px;font-size:10.5pt;margin:4px 0}
+  .ws .o{font-size:9.5pt;margin:2px 0}
+  .ws .o b{display:inline-block;min-width:8.2em}
+  .ws .box{display:inline-block;width:.85em;height:.85em;border:1px solid #000;border-radius:2px;margin:0 .3em 0 .7em;vertical-align:-1px}
+  .ws .lines div{border-bottom:1px solid #999;height:7.5mm}
+  .ws .ck{font-size:9pt;margin-top:5px}
+  .wshead{display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid #10253f;padding-bottom:4px;margin-bottom:8px}
+  .wshead h2{font-size:13pt}
+  .wshead p{font-size:9.5pt}
+  .wsm{break-inside:avoid;margin-bottom:9px;font-size:10pt}
+  .wsm h3{font-size:10pt}
+  .pb{break-before:page}
+}
+
+/* chain to prose */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.steps li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;border:1.5px solid var(--rule2);border-left:5px solid var(--rule2);border-radius:9px;padding:.4rem .7rem;background:var(--card2);position:relative}
+.steps li.u{border-left-color:var(--ok)}.steps li.d{border-left-color:var(--gap)}
+.steps li.trig{background:var(--card);border-style:dashed}
+.steps b{font-size:.78rem;min-width:2.3rem;color:var(--mut);padding-top:.15rem}
+.steps span{font-weight:600;font-size:.97rem}
+.steps i{font-style:normal;font-weight:800}
+.steps li.u i{color:var(--ok)}.steps li.d i{color:var(--gap)}
+.steps small{display:block;font-weight:500;color:var(--mut);font-size:.86rem;margin-top:2px}
+.msteps{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.msteps li{display:grid;grid-template-columns:2.6rem 1fr;gap:8px;border:1px solid var(--rule);border-radius:9px;padding:.45rem .7rem;font-size:1rem;line-height:1.55}
+.msteps li>span{font-size:.78rem;font-weight:700;color:var(--mut);padding-top:.2rem}
+.msteps b{color:var(--mv)}
+textarea.tall{min-height:13rem}
+.checks label.miss{border-color:var(--gap);border-style:dashed}
+.checks label.miss small{color:var(--gap)}
+.figs{display:grid;gap:7px}
+.fig{text-align:left;border:1.5px solid var(--rule2);background:var(--card);border-radius:10px;padding:.55rem .8rem;font-size:.97rem;font-weight:500}
+.fig:hover:not(:disabled){border-color:var(--acc)}
+.fig[aria-pressed="true"]{border-color:var(--acc);background:var(--acc-soft)}
+.fig.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent);font-weight:600}
+.fig.no{border-color:var(--gap);background:color-mix(in srgb,var(--gap) 10%,transparent)}
+.fig:disabled{cursor:default;opacity:.6}.fig.ok:disabled,.fig.no:disabled{opacity:1}
+.fb{margin-top:8px;font-size:.95rem;font-weight:600;border-left:4px solid var(--c);padding:2px 10px}
+.fb.ok{--c:var(--ok)}.fb.no{--c:var(--gap)}
+#v-gap .steps{margin-top:10px}
+@media print{.ws .o.arr b{min-width:0}}
+</style>
+</head>
+<body>
+<!-- SITEMENU:START built by build/build_sitemenu.py; edit the list of tools there, not here -->
+<style>
+.smbar{display:flex;justify-content:flex-end;padding:10px 20px 0;font-family:'Manrope','Public Sans','Segoe UI',system-ui,-apple-system,sans-serif}
+.smw{display:inline-flex;gap:8px;align-items:center;font-size:13px;line-height:1.3}
+.sm{position:relative;display:inline-block;text-align:left}
+.smw svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sm-btn{list-style:none;cursor:pointer;display:inline-flex;gap:7px;align-items:center;background:#ffd24a;color:#1a1d2b;border:1px solid #d9ad16;border-radius:999px;padding:6px 13px;font-weight:700;white-space:nowrap;text-decoration:none;user-select:none;-webkit-user-select:none}
+.sm-btn::-webkit-details-marker{display:none}
+.sm-btn:hover{background:#ffe07a}
+.sm-btn:focus-visible{outline:3px solid #1746d1;outline-offset:2px}
+.sm[open] .sm-caret{transform:rotate(180deg)}
+.sm-list{position:fixed;top:0;left:0;z-index:1000;width:min(340px,calc(100vw - 16px));max-height:calc(100vh - 90px);overflow:auto;background:#fff;color:#1a1d2b;border:1px solid #dcdfea;border-radius:14px;box-shadow:0 12px 34px rgba(10,14,40,.3);padding:8px;display:flex;flex-direction:column;gap:1px;font-weight:400}
+.sm:not([open]) .sm-list{display:none}
+.sm-h{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:#5a6072;padding:8px 10px 3px}
+.sm-a{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center;padding:7px 10px;border-radius:9px;color:inherit;text-decoration:none}
+.sm-a svg{font-size:18px;color:#1746d1}
+.sm-a b{display:block;font-size:14px;font-weight:700;color:inherit}
+.sm-a em{display:block;font-style:normal;font-size:12px;color:#5a6072}
+a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
+.sm-cur{background:#fff3c9}
+.sm-cur em{color:#7d5f00;font-weight:700}
+.sm-ext{border-top:1px solid #dcdfea;margin-top:6px;padding-top:10px;border-radius:0 0 9px 9px}
+@media print{.smbar{display:none !important}}
+:root[data-theme="dark"] .sm-list{background:#151c30;color:#e9eefb;border-color:#27304b}
+:root[data-theme="dark"] .sm-h,:root[data-theme="dark"] .sm-a em{color:#a2aec9}
+:root[data-theme="dark"] .sm-a svg{color:#8fa6ff}
+:root[data-theme="dark"] a.sm-a:hover,:root[data-theme="dark"] a.sm-a:focus-visible{background:#212c52}
+:root[data-theme="dark"] .sm-cur{background:#3a3010}
+:root[data-theme="dark"] .sm-cur em{color:#e6bd45}
+:root[data-theme="dark"] .sm-ext{border-color:#27304b}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) .sm-list{background:#151c30;color:#e9eefb;border-color:#27304b}
+:root:not([data-theme="light"]) .sm-h,:root:not([data-theme="light"]) .sm-a em{color:#a2aec9}
+:root:not([data-theme="light"]) .sm-a svg{color:#8fa6ff}
+:root:not([data-theme="light"]) a.sm-a:hover,:root:not([data-theme="light"]) a.sm-a:focus-visible{background:#212c52}
+:root:not([data-theme="light"]) .sm-cur{background:#3a3010}
+:root:not([data-theme="light"]) .sm-cur em{color:#e6bd45}
+:root:not([data-theme="light"]) .sm-ext{border-color:#27304b}
+}
+</style>
+<div class="smbar"><span class="smw"><a class="sm-btn sm-home" href="https://sites.google.com/education.nsw.gov.au/hsceconomics-at-sscbwb/home" aria-label="Home: back to the HSC Economics website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Home</a>
+<details class="sm" id="sitemenu"><summary class="sm-btn" aria-label="Other tools: open the list of HSC Economics tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Other tools<svg class="sm-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="sm-list">
+  <span class="sm-h">Finders</span>
+  <a class="sm-a" href="../hsc-question-finder-site/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 16h6"/></svg><span><b>Question Finder</b><em>Every HSC question, 2002 to 2025</em></span></a>
+  <a class="sm-a" href="../evidence-finder/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg><span><b>Evidence Finder</b><em>News, statistics and reports by dot point</em></span></a>
+  <span class="sm-h">Writing and skills</span>
+  <a class="sm-a" href="../essay-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></svg><span><b>Extended Response Builder</b><em>Plan a Section II, III or IV answer</em></span></a>
+  <a class="sm-a" href="../chain-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="12" r="2.5"/><path d="M7.5 12h9M13.5 9l3 3-3 3"/></svg><span><b>Chain Builder</b><em>Cause and effect, one link at a time</em></span></a>
+  <a class="sm-a" href="../macro-diagram-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="M7 7l11 9M7 17l11-9"/><circle cx="12.5" cy="12" r="1.6"/></svg><span><b>Macro Diagram Lab</b><em>AD–AS, the dollar, labour, Lorenz, externalities</em></span></a>
+  <a class="sm-a" href="../policy-simulator/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V10M10 20V10M14 20V10M18 20V10M3 10l9-6 9 6z"/></svg><span><b>Policy Simulator</b><em>You set the cash rate and the budget</em></span></a>
+  <a class="sm-a" href="../calculation-trainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h0M16 12h0M8 16h2M12 16h0M16 16h0"/></svg><span><b>Calculation Trainer</b><em>Every HSC calculation, with the working</em></span></a>
+  <a class="sm-a" href="../multiple-choice-drill/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M11 7h9M11 17h9M5 17l1 1 2-2"/></svg><span><b>Multiple Choice Drill</b><em>All 340 Section I questions, 2009 to 2025</em></span></a>
+  <a class="sm-a" href="../exchange-rate-explorer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/></svg><span><b>Exchange Rate Explorer</b><em>Floating, managed, flexible peg and fixed rates</em></span></a>
+  <a class="sm-a" href="../bop-explorer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 20h12M5 8h14M5 8l-2.5 6h5zM19 8l-2.5 6h5z"/></svg><span><b>Balance of Payments Explorer</b><em>Sort transactions, trace shocks, read the record</em></span></a>
+  <a class="sm-a" href="../protection-explainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7.5 20h9M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/></svg><span><b>Who Wins from Protection</b><em>Tariffs, quotas and subsidies explained</em></span></a>
+  <a class="sm-a" href="../diagram-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="M7 8l10 9M7 17l10-9"/></svg><span><b>Protection Diagram Lab</b><em>Experiment, predict and build the diagram</em></span></a>
+  <span class="sm-h">Reference</span>
+  <a class="sm-a" href="../economy-at-a-glance/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span><b>Economy at a Glance</b><em>The latest Australian indicators</em></span></a>
+  <a class="sm-a" href="../glossary/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/></svg><span><b>Economics Glossary</b><em>Key terms, flashcards and a quiz</em></span></a>
+  <a class="sm-a" href="../mind-map/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 000-6H9a3 3 0 010-6h6.5"/></svg><span><b>Topic Map</b><em>See how the course fits together</em></span></a>
+  <a class="sm-a sm-ext" href="https://sites.google.com/education.nsw.gov.au/hsceconomics-at-sscbwb/home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><span><b>HSC Economics website</b><em>Back to the main class site</em></span></a>
+</div></details></span></div>
+<script>(function(){var d=document.getElementById('sitemenu');if(!d)return;var s=d.querySelector('summary'),l=d.querySelector('.sm-list');var framed=false;try{framed=window.self!==window.top}catch(e){framed=true}if(framed)d.parentNode.querySelectorAll('a').forEach(function(a){a.target='_blank';a.rel='noopener'});function place(){var b=s.getBoundingClientRect(),w=l.offsetWidth,x=Math.min(Math.max(8,b.right-w),window.innerWidth-w-8),y=b.bottom+8;l.style.left=x+'px';l.style.top=y+'px';l.style.maxHeight=Math.max(160,window.innerHeight-y-12)+'px'}function shut(){if(d.open)d.open=false}d.addEventListener('toggle',function(){if(d.open)place()});document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))shut()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){shut();s.focus()}});window.addEventListener('scroll',shut,{passive:true});window.addEventListener('resize',shut)})();</script>
+<!-- SITEMENU:END -->
+<div class="wrap">
+<header class="mast">
+  <p class="school">Sydney Secondary College, Blackwattle Bay Campus</p>
+  <h1>Chain to Prose</h1>
+  <p class="tag">Write a cause and effect chain as sentences, with no step skipped</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Views">
+  <button class="tab" role="tab" data-view="write">Write the chain</button>
+  <button class="tab" role="tab" data-view="gap">Find the gap</button>
+  <button class="tab" role="tab" data-view="work">My work</button>
+  <button class="tab" role="tab" data-view="guide">How to explain</button>
+</nav>
+<main>
+<section class="view" id="v-write"></section>
+<section class="view" id="v-gap"></section>
+<section class="view" id="v-work"></section>
+<section class="view" id="v-guide">
+ <div class="guide">
+  <div class="panel">
+   <h2>Arrows are a plan. Sentences are the answer.</h2>
+   <p>A chain such as “dollar ↓ → exports cheaper → export volumes ↑” is a good plan, but markers read sentences. Explaining means writing every step and saying why each one leads to the next. A skipped step is the most common reason a paragraph reads as description.</p>
+  </div>
+  <div class="panel">
+   <h2>Three rules</h2>
+   <ul class="plain">
+    <li><b>One step, one sentence</b> (or one clause). If the chain has four boxes, the reader should be able to count four steps.</li>
+    <li><b>Join each step to the next</b> with a linking word, so the reader sees the cause.</li>
+    <li><b>Arrive where the question ends.</b> A chain about a depreciation that stops at “exports rise” has not reached “employment”.</li>
+   </ul>
+  </div>
+  <div class="panel">
+   <h2>Linking words</h2>
+   <div class="bank">
+    <div><h3>Cause first</h3><p>because, since, as</p></div>
+    <div><h3>Effect next</h3><p>so, therefore, as a result, this means</p></div>
+    <div><h3>In the same sentence</h3><p>which, which leads to, which causes</p></div>
+    <div><h3>Later steps</h3><p>in turn, then, over time</p></div>
+   </div>
+   <p class="note">Say which way each thing moves: rises, falls, widens, narrows, appreciates, depreciates. “Affects” and “impacts” do not say which way.</p>
+  </div>
+  <div class="panel">
+   <h2>Where the chains come from</h2>
+   <p>Every chain here is one channel of a chain in the <a href="../chain-builder/">Chain Builder</a>, where you can explore it, build it link by link and predict each direction. To see a chain used in a whole paragraph, use the <a href="../paragraph-upgrader/">Paragraph Upgrader</a>.</p>
+  </div>
+ </div>
+</section>
+</main>
+<div id="sheet"></div>
+<p class="foot">The questions are from past HSC Economics papers (© NSW Education Standards Authority), as held in the class <a href="../hsc-question-finder-site/">Question Finder</a>. The chains are from the class <a href="../chain-builder/">Chain Builder</a>: they are simplified teaching models. The model sentences are teaching aids written for this class: copy the pattern, not the words. The step finder looks for key words only, so it can miss a step written in other words. What you write is kept in this browser only.</p>
+</div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(function(){
+'use strict';
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const params = new URLSearchParams(location.search);
+if (params.get('embed') === '1') document.body.classList.add('embed');
+if (['light','dark'].includes(params.get('theme'))) document.documentElement.dataset.theme = params.get('theme');
+const framed = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
+if (framed) $$('a[href]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+
+const R = D.rounds, SECS = D.secs;
+const ARROW = { '1': '↑', '-1': '↓', '0': '' };
+const LINKERS = ['because', 'since', 'so', 'therefore', 'as a result', 'this means', 'which means', 'which', 'leads to', 'causes', 'in turn', 'then', 'consequently', 'hence'];
+const EXTRA = [
+  ['Linked', 'Each step is joined to the next with a linking word.'],
+  ['In order', 'The steps are in the order of the chain.'],
+  ['Arrives', 'My last sentence reaches the end of the chain, in the words of the question.']
+];
+
+/* ---------- saved work ---------- */
+const KEY = 'econ-chain-to-prose-v1';
+let S = { r: {}, g: {}, name: '', cur: 0, gcur: 0, sec: '' };
+try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}') || {}); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const rs = id => S.r[id] || (S.r[id] = { t: '', hint: 0, lk: [], ck: [], chk: 0, mod: 0 });
+const gs = id => S.g[id] || (S.g[id] = { g: -1, chk: 0 });
+const words = t => (String(t || '').trim().match(/\S+/g) || []).length;
+const rDone = id => !!(S.r[id] && S.r[id].mod);
+const gDone = id => !!(S.g[id] && S.g[id].chk);
+const found = (r, text) => { const t = ' ' + String(text || '').toLowerCase().replace(/\s+/g, ' ') + ' '; return r.keys.map(ks => ks.some(k => t.includes(k))); };
+const linkers = text => { const t = ' ' + String(text || '').toLowerCase().replace(/[^a-z ]+/g, ' ').replace(/\s+/g, ' ') + ' '; return LINKERS.filter(w => t.includes(' ' + w + ' ')); };
+
+const qRef = q => `${q.y} HSC, Section ${q.s}, ${q.l.replace('Q', 'Question ')}${q.m ? ` (${q.m} marks)` : ''}`;
+const qBox = q => `<div class="q"><p class="ref">${esc(qRef(q))}</p><p class="txt">${esc(q.t)}</p></div>`;
+const toast = msg => { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 1800); };
+const stepName = l => l.v + (ARROW[l.d] ? ' ' + ARROW[l.d] : '');
+const chainH = (r, hint) => `<ol class="steps"><li class="trig"><b>Start</b><span>${esc(r.trigger)}</span></li>${r.links.map((l, i) => `<li class="${l.d > 0 ? 'u' : l.d < 0 ? 'd' : ''}"><b>${i + 1}</b><span>${esc(l.v)} <i>${ARROW[l.d]}</i>${hint ? `<small>${esc(l.why)}</small>` : ''}</span></li>`).join('')}</ol>`;
+const boldLinkers = s => { let h = esc(s); ['As a result', 'This means', 'which means', 'in turn', 'Because', 'because', 'therefore', 'Therefore', ' so ', 'which', ' then ', 'causes'].forEach(w => { h = h.split(w).join('<b>' + w + '</b>'); }); return h; };
+
+/* ---------- views ---------- */
+const VIEWS = ['write', 'gap', 'work', 'guide'];
+let view = 'write';
+function show(v, quiet) {
+  view = VIEWS.includes(v) ? v : 'write';
+  $$('.tab').forEach(t => t.setAttribute('aria-selected', t.dataset.view === view));
+  $$('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + view));
+  if (view === 'write') renderWrite(); else if (view === 'gap') renderGap(); else if (view === 'work') renderWork();
+  if (!quiet) setHash();
+}
+function setHash() {
+  let h = 'view=' + view;
+  if (view === 'write' && list()[S.cur]) h = 'r=' + list()[S.cur].id;
+  if (view === 'gap' && R[S.gcur]) h = 'g=' + R[S.gcur].id;
+  try { history.replaceState(null, '', '#' + h); } catch (e) {}
+}
+$$('.tab').forEach(t => t.addEventListener('click', () => show(t.dataset.view)));
+const list = () => S.sec ? R.filter(r => r.sec === S.sec) : R;
+function navH(items, cur, done, kind) {
+  return `<div class="nav noprint"><div class="dots" role="group" aria-label="Choose a ${kind}">` +
+    items.map((it, i) => `<button class="dot${done(it.id) ? ' done' : ''}" data-go="${i}" ${i === cur ? 'aria-current="true"' : ''} aria-label="${kind} ${i + 1}${done(it.id) ? ', done' : ''}">${done(it.id) && i !== cur ? '✓' : i + 1}</button>`).join('') +
+    `</div><span class="sub">${kind[0].toUpperCase() + kind.slice(1)} ${cur + 1} of ${items.length}</span></div>`;
+}
+
+/* ---------- Write the chain ---------- */
+function checkH(r, st) {
+  const f = found(r, st.t), lw = linkers(st.t);
+  const total = r.links.length + EXTRA.length, n = r.links.filter((_, i) => st.lk[i]).length + EXTRA.filter((_, i) => st.ck[i]).length;
+  return `<p class="lab">The steps</p><ul class="checks">${r.links.map((l, i) => `<li><label class="${f[i] ? '' : 'miss'}"><input type="checkbox" data-lk="${i}" ${st.lk[i] ? 'checked' : ''}><span><b>${i + 1}. ${esc(stepName(l))}</b><small>${f[i] ? 'Found in your writing.' : 'Not seen. Add this step, or tick it if you wrote it in other words.'}</small></span></label></li>`).join('')}</ul>
+    <p class="lab" style="margin-top:10px">The writing</p><p class="sub" style="margin-bottom:6px">${lw.length ? 'Linking words found: ' + lw.map(esc).join(', ') + '.' : 'No linking words found yet (because, so, therefore, which…).'}</p>
+    <ul class="checks">${EXTRA.map(([h, d], i) => `<li><label><input type="checkbox" data-ck="${i}" ${st.ck[i] ? 'checked' : ''}><span><b>${h}</b><small>${d}</small></span></label></li>`).join('')}</ul>
+    <p class="tally${n === total ? ' all' : ''}">${n === total ? 'All ' + n + ' are there. Now compare your writing with the model.' : n + ' of ' + total + ' ticked. Add what is missing to your writing, then tick it.'}</p>`;
+}
+function renderWrite() {
+  const L = list();
+  if (S.cur >= L.length) S.cur = 0;
+  const r = L[S.cur], st = rs(r.id), box = $('#v-write');
+  box.innerHTML =
+    `<div class="secs noprint" role="group" aria-label="Part of the topic"><button class="chip" data-sec="" aria-pressed="${!S.sec}">All of Topic 2</button>` +
+    Object.keys(SECS).map(k => `<button class="chip" data-sec="${k}" aria-pressed="${S.sec === k}">${esc(SECS[k])}</button>`).join('') + `</div>` +
+    navH(L, S.cur, rDone, 'chain') +
+    `<div class="panel">
+      <p class="sub" style="font-weight:700">${esc(SECS[r.sec] || '')} · ${esc(r.title)}</p>
+      <div class="step" style="margin-top:6px"><h3><b>1</b>Read the question</h3>${qBox(r.q)}<p class="sub" style="margin-top:6px">This chain is one part of an answer. It should arrive at <b>${esc(r.end)}</b>.</p></div>
+      <div class="step"><h3><b>2</b>Read the chain</h3>${chainH(r, st.hint)}
+        <div class="row" style="margin-top:8px"><button class="btn ghost" id="hint">${st.hint ? 'Hide the hints' : 'Stuck? Show why each step happens'}</button><a class="sub" href="../chain-builder/#chain=${esc(r.chain)}" target="_blank" rel="noopener">See the whole chain in the Chain Builder</a></div></div>
+      <div class="step"><h3><b>3</b>Write it as sentences</h3>
+        <label class="lab" for="txt">Start from the first box. Write one sentence for each step and join each step to the next.</label>
+        <div class="starters">${['because ', 'so ', 'This means ', 'As a result, ', 'therefore ', 'which ', 'in turn '].map(s => `<button class="chip" data-start="${esc(s)}">${esc(s.trim())}</button>`).join('')}</div>
+        <textarea id="txt" class="tall" spellcheck="true" placeholder="When…">${esc(st.t)}</textarea>
+        <p class="count" id="count"></p>
+        <div class="row" style="margin-top:8px"><button class="btn" id="check" ${st.chk ? 'hidden' : ''}>Check my chain</button></div>
+      </div>
+      <div class="step" id="s-check" ${st.chk ? '' : 'hidden'}><h3><b>4</b>Check: is every step there?</h3><div id="cks">${st.chk ? checkH(r, st) : ''}</div>
+        <div class="row" style="margin-top:10px"><button class="btn ghost" id="recheck">Look again for the steps</button><button class="btn" id="model" ${st.mod ? 'hidden' : ''}>Compare with a model</button></div>
+      </div>
+      <div class="step" id="s-model" ${st.mod ? '' : 'hidden'}><h3><b>5</b>Compare with a model</h3>
+        <p class="lab">Yours</p><div class="yours" id="yours">${esc(st.t)}</div>
+        <p class="lab">A model, one sentence for each step. The linking words are in bold.</p>
+        <ol class="msteps"><li><span>Start</span><div>${boldLinkers(r.model[0])}</div></li>${r.links.map((l, i) => `<li><span>${i + 1}</span><div>${boldLinkers(r.model[i + 1])}</div></li>`).join('')}</ol>
+        <p class="note">Copy the pattern, not the words. Two short steps can share a sentence, as long as the reader can see both.</p>
+        <div class="row" style="margin-top:12px"><button class="btn" id="next">${S.cur + 1 < L.length ? 'Next chain' : 'See my work'}</button><button class="btn ghost" id="again">Start this chain again</button></div>
+      </div>
+    </div>`;
+  count();
+}
+const gate = r => 8 * r.links.length;
+function count() {
+  const t = $('#txt'), c = $('#count'), r = list()[S.cur]; if (!t || !c) return;
+  const n = words(t.value), g = gate(r);
+  c.textContent = n + (n === 1 ? ' word' : ' words') + (n < g ? '. Write the whole chain before you check (this one needs about ' + g + ' words or more).' : '');
+  const b = $('#check'); if (b) b.disabled = n < g;
+}
+function insert(text) {
+  const t = $('#txt'); if (!t) return;
+  const b = t.selectionEnd == null ? t.value.length : t.selectionEnd;
+  const before = t.value.slice(0, b), pad = before && !/\s$/.test(before) ? ' ' : '';
+  t.value = before + pad + text + t.value.slice(b);
+  const p = (before + pad + text).length; t.focus(); t.setSelectionRange(p, p);
+  t.dispatchEvent(new Event('input', { bubbles: true }));
+}
+function autoTick(r, st) { const f = found(r, st.t); r.links.forEach((_, i) => { if (f[i]) st.lk[i] = 1; }); if (linkers(st.t).length >= Math.max(2, r.links.length - 1)) st.ck[0] = 1; }
+$('#v-write').addEventListener('click', e => {
+  const L = list(), r = L[S.cur], st = rs(r.id), b = e.target.closest('button'); if (!b) return;
+  const keep = () => { const y = window.scrollY; renderWrite(); window.scrollTo(0, y); };
+  if (b.dataset.sec !== undefined) { S.sec = b.dataset.sec; S.cur = 0; save(); renderWrite(); setHash(); return; }
+  if (b.dataset.go !== undefined) { S.cur = +b.dataset.go; save(); renderWrite(); setHash(); window.scrollTo(0, 0); return; }
+  if (b.dataset.start !== undefined) { insert(b.dataset.start); return; }
+  if (b.id === 'hint') { st.hint = st.hint ? 0 : 1; st.hinted = 1; save(); keep(); return; }
+  if (b.id === 'check') { st.chk = 1; autoTick(r, st); save(); keep(); $('#s-check').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); return; }
+  if (b.id === 'recheck') { autoTick(r, st); save(); $('#cks').innerHTML = checkH(r, st); return; }
+  if (b.id === 'model') { st.mod = 1; save(); keep(); $('#s-model').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); return; }
+  if (b.id === 'next') { if (S.cur + 1 < L.length) { S.cur++; save(); renderWrite(); setHash(); window.scrollTo(0, 0); } else show('work'); return; }
+  if (b.id === 'again') { delete S.r[r.id]; save(); renderWrite(); window.scrollTo(0, 0); }
+});
+$('#v-write').addEventListener('input', e => {
+  const r = list()[S.cur], st = rs(r.id);
+  if (e.target.id === 'txt') { st.t = e.target.value; save(); count(); const y = $('#yours'); if (y) y.textContent = st.t; }
+  if (e.target.dataset.lk !== undefined) { st.lk[+e.target.dataset.lk] = e.target.checked ? 1 : 0; save(); $('#cks').innerHTML = checkH(r, st); }
+  if (e.target.dataset.ck !== undefined) { st.ck[+e.target.dataset.ck] = e.target.checked ? 1 : 0; save(); $('#cks').innerHTML = checkH(r, st); }
+});
+
+/* ---------- Find the gap ---------- */
+const optOrder = r => { const n = r.links.length, k = [...r.id].reduce((a, c) => a + c.charCodeAt(0), 0) % n; return r.links.map((_, i) => (i + k) % n); };
+function renderGap() {
+  if (S.gcur >= R.length) S.gcur = 0;
+  const r = R[S.gcur], st = gs(r.id), box = $('#v-gap');
+  const prose = r.model.filter((_, i) => i !== r.gap + 1).join(' ');
+  const score = R.filter(x => gDone(x.id) && S.g[x.id].g === x.gap).length, dn = R.filter(x => gDone(x.id)).length;
+  box.innerHTML = navH(R, S.gcur, gDone, 'paragraph') +
+    `<div class="panel">
+      <p class="sub" style="font-weight:700">${esc(r.title)}</p>
+      <div class="step" style="margin-top:6px"><h3><b>1</b>Read this explanation. One step has been skipped.</h3><p class="desc">${esc(prose)}</p></div>
+      <div class="step"><h3><b>2</b>Which step is missing?</h3>
+        <div class="figs">${optOrder(r).map(i => `<button class="fig${st.chk ? (i === r.gap ? ' ok' : (i === st.g ? ' no' : '')) : ''}" data-g="${i}" aria-pressed="${st.g === i}" ${st.chk ? 'disabled' : ''}>${esc(stepName(r.links[i]))}</button>`).join('')}</div>
+        ${st.chk ? '' : `<div class="row" style="margin-top:10px"><button class="btn" id="gcheck" ${st.g >= 0 ? '' : 'disabled'}>Check</button></div>`}
+      </div>
+      ${st.chk ? `<div class="step"><h3><b>3</b>The missing step</h3><p class="fb ${st.g === r.gap ? 'ok' : 'no'}" role="status">${st.g === r.gap ? 'Right.' : 'Not quite.'} The explanation jumps over “${esc(stepName(r.links[r.gap]))}”. Without it, the reader has to guess how the step before leads to the step after.</p>
+        <p class="lab" style="margin-top:10px">The sentence that was left out</p><div class="model">${esc(r.model[r.gap + 1])}</div>
+        ${chainH(r, 0)}
+        <p class="tally" style="font-weight:600">${score} right of ${dn} checked</p>
+        <div class="row" style="margin-top:12px"><button class="btn" id="gnext">${S.gcur + 1 < R.length ? 'Next paragraph' : 'Write a chain yourself'}</button><button class="btn ghost" id="gagain">Try this one again</button></div></div>` : ''}
+    </div>`;
+}
+$('#v-gap').addEventListener('click', e => {
+  const r = R[S.gcur], st = gs(r.id), b = e.target.closest('button'); if (!b) return;
+  const keep = () => { const y = window.scrollY; renderGap(); window.scrollTo(0, y); };
+  if (b.dataset.go !== undefined) { S.gcur = +b.dataset.go; save(); renderGap(); setHash(); window.scrollTo(0, 0); return; }
+  if (b.dataset.g !== undefined) { st.g = st.g === +b.dataset.g ? -1 : +b.dataset.g; save(); keep(); return; }
+  if (b.id === 'gcheck') { st.chk = 1; save(); keep(); return; }
+  if (b.id === 'gagain') { delete S.g[r.id]; save(); keep(); return; }
+  if (b.id === 'gnext') { if (S.gcur + 1 < R.length) { S.gcur++; save(); renderGap(); setHash(); window.scrollTo(0, 0); } else show('write'); }
+});
+
+/* ---------- My work ---------- */
+const items = () => R.map(r => ({ r, st: S.r[r.id] })).filter(x => x.st && x.st.t.trim());
+const ckLine = x => { if (!x.st.chk) return 'Not checked yet'; const n = x.r.links.length, f = found(x.r, x.st.t).filter(Boolean).length, t = x.r.links.filter((_, i) => x.st.lk[i]).length; return `Steps: ${t} of ${n} ticked (${f} found by key words)${x.st.hinted ? ' · hints used' : ''} · Writing: ${EXTRA.filter((_, i) => x.st.ck[i]).length} of ${EXTRA.length} ticked`; };
+const gapLine = () => { const dn = R.filter(x => gDone(x.id)).length; return dn ? `Find the gap: ${R.filter(x => gDone(x.id) && S.g[x.id].g === x.gap).length} right of ${dn} checked (${R.length} paragraphs)` : ''; };
+function renderWork() {
+  const it = items(), box = $('#v-work'), gl = gapLine();
+  const date = new Date().toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' });
+  box.innerHTML = `<div class="panel work">
+    <div class="row noprint" style="justify-content:space-between;margin-bottom:12px">
+      <div class="field"><label for="name" class="lab" style="margin:0">Name</label><input id="name" value="${esc(S.name)}" autocomplete="off" placeholder="For the printed copy"></div>
+      <div class="row">${framed ? `<a class="btn ghost" href="${esc(location.href.split('#')[0].replace(/[?&]embed=1/, ''))}#view=work" target="_blank" rel="noopener">Open in a new tab to print</a>` : `<button class="btn" id="pwork" ${it.length ? '' : 'disabled'}>Print my work</button>`}<button class="btn ghost" id="copy" ${it.length ? '' : 'disabled'}>Copy my work</button></div>
+    </div>
+    <div class="wshead"><div><h2 style="font-size:1.1rem">Chain to Prose: my work</h2><p class="sub">HSC Economics, Topic 2 · ${esc(date)}</p></div><p id="pname" style="font-weight:700">${esc(S.name)}</p></div>
+    ${gl ? `<p class="meta" style="font-weight:700;margin-bottom:8px">${gl}</p>` : ''}
+    ${it.length ? it.map(x => `<div class="item"><h3>${esc(x.r.title)}</h3><p class="meta">${esc(qRef(x.r.q))} · ${esc(x.r.links.map(stepName).join(' → '))}</p><div class="yours" style="margin:0 0 4px">${esc(x.st.t.trim())}</div><p class="meta">${ckLine(x)}</p></div>`).join('') : '<p class="sub" style="margin-top:10px">Nothing written yet. Start with “Write the chain”.</p>'}
+  </div>
+  <div class="panel noprint" style="margin-top:16px">
+    <h2 style="font-size:1.1rem">Paper worksheet</h2>
+    <p class="sub" style="margin:4px 0 10px">The same tasks on A4, for writing by hand. The answers print as a separate sheet for the teacher.</p>
+    ${framed ? '<p class="sub">Open the tool in a new tab to print.</p>' : `<div class="row"><button class="btn ghost" data-sheet="rounds">Print Write the chain (${R.length})</button><button class="btn ghost" data-sheet="gaps">Print Find the gap (${R.length})</button><button class="btn ghost" data-sheet="models">Print the answers</button></div>`}
+    <p style="margin-top:14px"><button class="btn ghost" id="clear" style="font-size:.82rem">Clear all my work</button></p>
+  </div>`;
+}
+function workText() {
+  const gl = gapLine();
+  return ['Chain to Prose: my work' + (S.name ? ' (' + S.name + ')' : '')].concat(gl ? [gl] : [], ['']).concat(items().map(x => `${x.r.title}\n${qRef(x.r.q)}\n${x.r.links.map(stepName).join(' → ')}\n\n${x.st.t.trim()}\n\n${ckLine(x)}\n`)).join('\n');
+}
+function doPrint(cls) { document.body.classList.add(cls); const off = () => { document.body.classList.remove(cls); window.removeEventListener('afterprint', off); }; window.addEventListener('afterprint', off); window.print(); }
+$('#v-work').addEventListener('input', e => { if (e.target.id === 'name') { S.name = e.target.value; save(); $('#pname').textContent = S.name; } });
+$('#v-work').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.id === 'pwork') doPrint('p-work');
+  if (b.id === 'copy') { const t = workText(); (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Copied. Paste it where your teacher asked.'), () => { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); toast('Copied.'); } catch (x) { toast('Could not copy. Select the text and copy it.'); } a.remove(); }); }
+  if (b.dataset.sheet) { sheet(b.dataset.sheet); doPrint('p-sheet'); }
+  if (b.id === 'clear') { if (confirm('Clear everything you have done in Chain to Prose on this device?')) { S.r = {}; S.g = {}; S.cur = 0; S.gcur = 0; save(); renderWork(); } }
+});
+
+/* ---------- paper worksheet ---------- */
+function sheet(kind) {
+  const head = t => `<div class="wshead"><div><h2>Chain to Prose: ${t}</h2><p>HSC Economics, Topic 2: Australia's place in the global economy</p></div><p>Name: ______________________</p></div>`;
+  const lines = n => `<div class="lines">${'<div></div>'.repeat(n)}</div>`;
+  const arrows = r => `<b>Start:</b> ${esc(r.trigger)}<br>${r.links.map((l, i) => `<b>${i + 1}</b> ${esc(stepName(l))}`).join(' &nbsp;→&nbsp; ')}`;
+  let h = '';
+  if (kind === 'rounds') {
+    h = head('write the chain') + `<p style="font-size:9.5pt;margin-bottom:8px">Write each chain as sentences. One sentence for each step, each step joined to the next (because, so, therefore, as a result, which). Tick each step number when it is in your writing.</p>` +
+      R.map((r, i) => `<div class="ws"><h3>${i + 1} · ${esc(r.title)}</h3>${qBox(r.q)}<p class="o arr" style="font-size:10pt">${arrows(r)}</p>${lines(r.links.length + 3)}<p class="ck"><b>Check:</b> ${r.links.map((_, j) => `<span class="box"></span>${j + 1}`).join('')}${EXTRA.map(c => `<span class="box"></span>${c[0]}`).join('')}</p></div>`).join('');
+  } else if (kind === 'gaps') {
+    h = head('find the gap') + `<p style="font-size:9.5pt;margin-bottom:8px">Each explanation skips one step. Tick the step that is missing, then write the sentence that should be there.</p>` +
+      R.map((r, i) => `<div class="ws"><h3>${i + 1} · ${esc(r.title)}</h3><p class="desc">${esc(r.model.filter((_, j) => j !== r.gap + 1).join(' '))}</p><p class="o">${optOrder(r).map(j => `<span class="box" style="margin-left:0"></span>${esc(stepName(r.links[j]))}`).join(' &nbsp; ')}</p>${lines(2)}</div>`).join('');
+  } else {
+    h = head('answers (teacher copy)') + `<p style="font-size:9.5pt;margin-bottom:8px">Teaching aids, not marking guidelines. Other wording is acceptable when every step is there and joined. The step missing from Find the gap is marked ★.</p>` +
+      R.map((r, i) => `<div class="wsm"><h3>${i + 1}. ${esc(r.title)} · ${esc(qRef(r.q))}</h3><p style="font-size:9pt">${r.links.map((l, j) => `${j === r.gap ? '★ ' : ''}${j + 1} ${esc(stepName(l))}`).join(' → ')}</p><p>${r.model.map((s, j) => `${j ? `<b>${j}</b> ` : ''}${esc(s)}`).join(' ')}</p></div>`).join('');
+  }
+  $('#sheet').innerHTML = h;
+}
+
+/* ---------- links in ---------- */
+function fromHash() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get('sec') && SECS[h.get('sec')]) { S.sec = h.get('sec'); S.cur = 0; }
+  if (h.get('r')) { const i = R.findIndex(r => r.id === h.get('r')); if (i >= 0) { S.sec = ''; S.cur = i; return 'write'; } }
+  if (h.get('g')) { const i = R.findIndex(r => r.id === h.get('g')); if (i >= 0) { S.gcur = i; return 'gap'; } }
+  if (h.get('sec')) return 'write';
+  return h.get('view') || 'write';
+}
+window.addEventListener('hashchange', () => show(fromHash(), true));
+show(fromHash(), true);
+})();
+</script>
+</body>
+</html>
