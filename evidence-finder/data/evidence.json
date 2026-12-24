@@ -56824,5 +56824,214 @@
    "label": "Year 11 news summary",
    "pages": 1
   }
+ },
+ {
+  "id": "2026-12-25-china-development-indicators",
+  "title": "China case study: HDI of 0.813, almost 800 million out of poverty, but a Gini of 0.465",
+  "date": "2026-12-25",
+  "added": "2026-12-25",
+  "type": "case",
+  "outlets": [
+   "UNDP",
+   "World Bank",
+   "National Bureau of Statistics of China",
+   "PIIE",
+   "Our World in Data"
+  ],
+  "summary": "Gives the development, inequality and environment figures for the China case study, so an answer can separate China's economic growth from its economic development.",
+  "lede": "China entered the very high human development group for the first time in the Human Development Report 2026, with an HDI of 0.813 and a rank of 74. Growth since 1978 lifted almost 800 million people out of extreme poverty, but the Gini coefficient is 0.465, household consumption is about 40% of GDP and China emits almost one-third of the world's CO2.",
+  "about": {
+   "h09": [
+    "1E.1",
+    "1D.3",
+    "1D.1",
+    "1D.6"
+   ],
+   "y12": [
+    "Y3d.3",
+    "Y3d.2",
+    "Y3d.7",
+    "Y3d.1"
+   ],
+   "y11": []
+  },
+  "also": {
+   "h09": [
+    "1D.2",
+    "1D.8",
+    "1D.5",
+    "1D.4"
+   ],
+   "y12": [
+    "Y3d.5",
+    "Y3d.4",
+    "Y1e.3"
+   ],
+   "y11": []
+  },
+  "issues": [
+   "global",
+   "growth",
+   "inequality",
+   "environment"
+  ],
+  "levers": [
+   "global"
+  ],
+  "diagrams": [
+   "compare"
+  ],
+  "figures": [
+   {
+    "label": "China, Human Development Index",
+    "value": "0.813 (rank 74 of 193; very high group for the first time)",
+    "asAt": "2025 (HDR 2026)",
+    "issue": "global",
+    "source": "UNDP, Human Development Report 2026"
+   },
+   {
+    "label": "China, people lifted out of extreme poverty",
+    "value": "almost 800 million (extreme poverty eradicated by 2020)",
+    "asAt": "since 1978",
+    "issue": "inequality",
+    "source": "World Bank, China overview"
+   },
+   {
+    "label": "China, average GDP growth since reform began",
+    "value": "over 9% a year",
+    "asAt": "1978 to 2026",
+    "issue": "growth",
+    "source": "World Bank, China overview"
+   },
+   {
+    "label": "China, people living on less than US$8.30 a day",
+    "value": "15.2%",
+    "asAt": "2024",
+    "issue": "inequality",
+    "source": "World Bank, China overview"
+   },
+   {
+    "label": "China, Gini coefficient (income)",
+    "value": "0.465 (0.491 in 2008)",
+    "asAt": "2024",
+    "issue": "inequality",
+    "source": "Caixin Global, 30 March 2026"
+   },
+   {
+    "label": "China, urban income compared with rural income",
+    "value": "2.31 to 1 (2.56 to 1 in 2020)",
+    "asAt": "2025",
+    "issue": "inequality",
+    "source": "Xinhua via China Daily, 4 February 2026"
+   },
+   {
+    "label": "China, household consumption as a share of GDP",
+    "value": "about 40% (other upper-middle-income economies 48%)",
+    "asAt": "2024 (comparison 2023)",
+    "issue": "growth",
+    "source": "PIIE Policy Brief 25-7, December 2025"
+   },
+   {
+    "label": "China, share of world CO2 emissions",
+    "value": "31.84% (12.4 billion tonnes; 8.77 tonnes per person)",
+    "asAt": "2025",
+    "issue": "environment",
+    "source": "Our World in Data"
+   },
+   {
+    "label": "China, life expectancy at birth",
+    "value": "78.4 years (world 73.7)",
+    "asAt": "HDR 2026",
+    "issue": "global",
+    "source": "UNDP, as reported by x-cmd"
+   },
+   {
+    "label": "China, mean years of schooling",
+    "value": "8.3 years (world 9.0; expected 15.9)",
+    "asAt": "HDR 2026",
+    "issue": "global",
+    "source": "UNDP, as reported by x-cmd"
+   },
+   {
+    "label": "China, GDP per person",
+    "value": "99,665 yuan (up 5.1%)",
+    "asAt": "2025",
+    "issue": "growth",
+    "source": "National Bureau of Statistics of China"
+   },
+   {
+    "label": "China, disposable income per person: urban / rural",
+    "value": "56,502 / 24,456 yuan",
+    "asAt": "2025",
+    "issue": "inequality",
+    "source": "National Bureau of Statistics of China"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Human Development Index (HDI)",
+    "def": "A composite index of life expectancy, education and income per person."
+   },
+   {
+    "term": "Gini coefficient",
+    "def": "A measure of inequality from 0 (complete equality) to 1 (complete inequality)."
+   },
+   {
+    "term": "Rebalancing",
+    "def": "Shifting the sources of growth from exports and investment towards household consumption."
+   }
+  ],
+  "angle": "Use the HDI and poverty figures to show that globalisation raised living standards, then the Gini coefficient, the urban to rural income ratio, the consumption share and the emissions share to show where development has lagged behind growth.",
+  "questions": [
+   {
+    "q": "Using TWO indicators, distinguish between economic growth and economic development in China.",
+    "marks": 4
+   }
+  ],
+  "extended": "Evaluate the impact of globalisation on economic growth and development in an economy other than Australia.",
+  "note": "A data sheet compiled on 25 December 2026 from several sources, not one report. The life expectancy and schooling figures are from a secondary report of the Human Development Report 2026 (x-cmd) and should be checked against the UNDP tables. The years differ between figures. Foreign direct investment is not covered.",
+  "file": {
+   "path": "files/2026-12/2026-12-25-china-development-indicators.pdf",
+   "label": "Two-page data sheet",
+   "pages": 2
+  },
+  "links": [
+   {
+    "label": "China Daily, China reaches 'very high human development' on the HDI, 4 December 2026",
+    "url": "https://www.chinadailyhk.com/article/643721"
+   },
+   {
+    "label": "World Bank, China overview (updated 1 December 2026)",
+    "url": "https://www.worldbank.org/en/country/china/overview"
+   },
+   {
+    "label": "National Bureau of Statistics of China, Households' Income and Consumption Expenditure in 2025",
+    "url": "https://www.stats.gov.cn/english/PressRelease/202601/t20260120_1962356.html"
+   },
+   {
+    "label": "National Bureau of Statistics of China, Statistical Communiqué on 2025",
+    "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html"
+   },
+   {
+    "label": "China Daily (Xinhua), China's urban-rural income gap narrows, 4 February 2026",
+    "url": "https://www.chinadaily.com.cn/a/202602/04/WS6982ecbaa310d6866eb37701.html"
+   },
+   {
+    "label": "Caixin Global, China targets income growth to rebalance its economy, 30 March 2026",
+    "url": "https://www.caixinglobal.com/2026-03-30/cover-story-china-targets-income-growth-to-rebalance-its-economy-102428741.html"
+   },
+   {
+    "label": "PIIE Policy Brief 25-7, Does a Weak Social Safety Net Hold Back Private Consumption in China?, December 2025",
+    "url": "https://www.piie.com/sites/default/files/2025-12/pb25-7.pdf"
+   },
+   {
+    "label": "Our World in Data, China: CO2 country profile",
+    "url": "https://ourworldindata.org/co2/country/china"
+   },
+   {
+    "label": "x-cmd, China Enters the Very High Human Development Tier, 10 December 2026",
+    "url": "https://www.x-cmd.com/blog/261210-china-extreme-hdi/"
+   }
+  ]
  }
 ]
