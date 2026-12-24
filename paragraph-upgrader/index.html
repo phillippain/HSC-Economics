@@ -197,6 +197,20 @@ textarea.tall{min-height:13rem}
 .lv3 h3{font-size:.95rem;margin-bottom:3px}
 .lv3 p{font-size:.9rem}
 @media print{.ws.full{border:0;padding:0;margin:0;break-inside:auto}.ws.full .lines{margin-top:8px}.ws.full .o b{min-width:0}.ws.full .o{font-size:10pt;margin:4px 0}.ws.full .box{margin-left:0}}
+
+/* wide screens: more of the page, in two columns (reading on the left, writing on the right) */
+.wrap{max-width:1320px}
+.guide{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:start}
+@media (min-width:1000px){
+  .cols2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 32px;align-items:start}
+  .cols2>.colA{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto;padding-right:4px}
+  .cols2>.colB{border-left:1px solid var(--rule);padding-left:32px;min-height:12rem}
+  .cols2>*>.step:first-child{margin-top:6px}
+  .colB[data-wait]:not(:has(>.step:not([hidden])))::before{content:attr(data-wait);display:block;color:var(--mut);font-size:.95rem;padding-top:10px}
+  .cards.wide3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cards.wide2{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media print{.cols2{display:block}.cols2>.colB{border:0;padding:0}}
 </style>
 </head>
 <body>
@@ -415,26 +429,26 @@ function renderUp() {
     navH(L, S.cur, upDone, 'round') +
     `<div class="panel">
       <p class="sub" style="font-weight:700">${esc(SECS[r.sec] || '')}</p>
-      ${ladderH(two ? (u.mod ? 3 : 2) : (u.mod ? 2 : 1))}
+      ${ladderH(two ? (u.mod ? 3 : 2) : (u.mod ? 2 : 1))}<div class="cols2"><div class="colA">
       <div class="step" style="margin-top:10px"><h3><b>1</b>Read the question</h3>${qBox(r.q)}</div>` +
     (two
       ? `<details class="fold"><summary>Where this paragraph started (Level 1) and your Level 2</summary><p class="lab" style="margin-top:8px">Level 1</p><div class="yours">${esc(r.l1)}</div><p class="lab">Your Level 2</p><div class="yours">${esc(st.u1.t)}</div></details>`
       : `<div class="step"><h3><b>2</b>This paragraph is at Level 1: it describes</h3><p class="desc">${esc(r.l1)}</p><p class="why"><b>What is missing:</b> It says what happens, in everyday words, but not how. Steps are skipped and no figure is given.</p></div>`) +
     `<div class="step"><h3><b>${two ? 2 : 3}</b>Upgrade it to Level ${two ? '3: analyse and judge' : '2: explain'}</h3>${jobs}
-        <label class="lab" for="txt" style="margin-top:12px">${two ? 'Your paragraph so far. Change it and add to it.' : 'The paragraph is in the box. Change it and add to it.'}</label>
+        </div></div><div class="colB"><div class="step"><h3><b>${two ? 3 : 4}</b>Rewrite the paragraph</h3><label class="lab" for="txt">${two ? 'Your paragraph so far. Change it and add to it.' : 'The paragraph is in the box. Change it and add to it.'}</label>
         <textarea id="txt" class="tall" spellcheck="true">${esc(u.t)}</textarea>
         <p class="count" id="count"></p>
         <div class="row" style="margin-top:8px"><button class="btn" id="check" ${u.chk ? 'hidden' : ''}>Check my paragraph</button>${two && !u.chk ? '<button class="btn ghost" id="usemodel">Start from the Level 2 model instead</button>' : ''}</div>
       </div>
-      <div class="step" id="s-check" ${u.chk ? '' : 'hidden'}><h3><b>${two ? 3 : 4}</b>Check: tick what your paragraph does</h3><div id="cks">${checksH(lst, u)}</div>
+      <div class="step" id="s-check" ${u.chk ? '' : 'hidden'}><h3><b>${two ? 4 : 5}</b>Check: tick what your paragraph does</h3><div id="cks">${checksH(lst, u)}</div>
         <div class="row" style="margin-top:10px"><button class="btn" id="model" ${u.mod ? 'hidden' : ''}>Compare with a Level ${two ? 3 : 2} model</button></div>
       </div>
-      <div class="step" id="s-model" ${u.mod ? '' : 'hidden'}><h3><b>${two ? 4 : 5}</b>Compare with a Level ${two ? 3 : 2} model</h3>
+      <div class="step" id="s-model" ${u.mod ? '' : 'hidden'}><h3><b>${two ? 5 : 6}</b>Compare with a Level ${two ? 3 : 2} model</h3>
         <p class="lab">What the model added is coloured</p>${legendH(movesIn(model, true))}<div class="model">${segH(model, true)}</div>
         <p class="note">Copy the pattern, not the words. Change your paragraph above if you want to.</p>
         <div class="row" style="margin-top:12px">${two ? `<button class="btn" id="next">${S.cur + 1 < L.length ? 'Next round' : 'See my work'}</button>` : '<button class="btn" id="to3">Now upgrade it to Level 3</button>'}<button class="btn ghost" id="again">Start this round again</button></div>
       </div>
-    </div>`;
+    </div></div></div>`;
   count();
 }
 function gate() { const r = list()[S.cur], st = rs(r.id); return st.stage === 2 ? Math.max(st.base2, words(r.l1)) + 15 : words(r.l1) + 15; }
@@ -486,7 +500,7 @@ function renderRank() {
       <p class="sub" style="font-weight:700">${esc(SECS[r.sec] || '')}</p>
       <div class="step" style="margin-top:6px"><h3><b>1</b>Read the question</h3>${qBox(r.q)}</div>
       <div class="step"><h3><b>2</b>Three paragraphs make the same point. Give each one a level.</h3>
-      <div class="cards">${ord.map((lv, i) => `<div class="rcard${st.chk ? (st.g[i] === lv ? ' ok' : ' no') : ''}">
+      <div class="cards wide3">${ord.map((lv, i) => `<div class="rcard${st.chk ? (st.g[i] === lv ? ' ok' : ' no') : ''}">
           <div class="rhead"><b>Paragraph ${'ABC'[i]}</b>${st.chk ? `<span class="res">${st.g[i] === lv ? '✓' : '✗ You chose Level ' + st.g[i] + '.'} Level ${lv}: ${LEVEL[lv]}</span>` : `<span class="lvpick" role="group" aria-label="Level for paragraph ${'ABC'[i]}">${[1, 2, 3].map(n => `<button class="chip" data-card="${i}" data-lv="${n}" aria-pressed="${st.g[i] === n}">Level ${n}</button>`).join('')}</span>`}</div>
           <p>${st.chk && lv > 1 ? segH(lv === 2 ? r.l2 : r.l3, true) : esc(text(lv))}</p>
           ${st.chk ? `<p class="note">${ADDS[lv]}</p>` : ''}</div>`).join('')}</div>

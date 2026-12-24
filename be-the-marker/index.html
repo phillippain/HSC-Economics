@@ -188,6 +188,21 @@ ul.plain{margin:4px 0 0;padding-left:1.15em;display:grid;gap:3px}
 .gwhy b{color:var(--ink)}
 @media (max-width:560px){.grow{grid-template-columns:1fr}}
 @media print{table.gt{width:100%;border-collapse:collapse;font-size:9.5pt;margin:4px 0}table.gt td{border:1px solid #999;padding:2px 6px}table.gt td.c{white-space:nowrap;text-align:center;width:1%}}
+
+/* wide screens: more of the page, in two columns (reading on the left, writing on the right) */
+.wrap{max-width:1320px}
+.guide{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:start}
+@media (min-width:1000px){
+  .cols2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 32px;align-items:start}
+  .cols2>.colA{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto;padding-right:4px}
+  .cols2>.colB{border-left:1px solid var(--rule);padding-left:32px;min-height:12rem}
+  .cols2>*>.step:first-child{margin-top:6px}
+  .colB[data-wait]:not(:has(>.step:not([hidden])))::before{content:attr(data-wait);display:block;color:var(--mut);font-size:.95rem;padding-top:10px}
+  .cards.wide3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cards.wide2{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:1000px){.cols2>.colA{position:static;max-height:none;overflow:visible}}  /* the marking grid is long, so this tool's left column scrolls with the page */
+@media print{.cols2{display:block}.cols2>.colB{border:0;padding:0}}
 </style>
 </head>
 <body>
@@ -383,7 +398,7 @@ function renderMark() {
     `<div class="panel src noprint"><div><b>You need the sample responses open.</b> <span class="sub">${esc(SET.source.note)}</span></div><a class="btn ghost" href="${esc(SET.source.link)}" target="_blank" rel="noopener">Open the samples</a></div>
     <div class="nav noprint" style="margin-top:12px"><div class="dots" role="group" aria-label="Choose a paragraph">${T.map((x, i) => `<button class="dot${done(x.id) ? ' done' : ''}" data-go="${i}" ${i === S.cur ? 'aria-current="true"' : ''} aria-label="Paragraph ${i + 1}${done(x.id) ? ', done' : ''}">${done(x.id) && i !== S.cur ? '✓' : i + 1}</button>`).join('')}</div><span class="sub">Paragraph ${S.cur + 1} of ${T.length}</span></div>
     <div class="panel">
-      <div class="step" style="margin-top:0"><h3><b>1</b>Read the question</h3>${qBox}${critH}</div>
+      <div class="cols2"><div class="colA"><div class="step" style="margin-top:0"><h3><b>1</b>Read the question</h3>${qBox}${critH}</div>
       <div class="step"><h3><b>2</b>Find and read this paragraph</h3><p class="point"><span>${esc(SET.source.title)}</span>${where(t)}</p></div>
       <div class="step"><h3><b>3</b>Mark it</h3>
         <div class="grid">${CRIT.map(([h, d], i) => `<div class="grow${cmp ? (st.g[i] === t.grid[i] ? ' ok' : ' no') : ''}"><div class="gq"><b>${h}</b><span>${d}</span></div><div class="ypn" role="group" aria-label="${h}">${[2, 1, 0].map(v => `<button class="chip${cmp && t.grid[i] === v ? ' sug' : ''}" data-crit="${i}" data-v="${v}" aria-pressed="${st.g[i] === v}" ${cmp ? 'disabled' : ''}>${YPN[v]}</button>`).join('')}</div>${cmp ? `<p class="gwhy"><b>Suggested: ${YPN[t.grid[i]]}.</b> ${esc(t.why[i])}</p>` : ''}</div>`).join('')}</div>
@@ -391,7 +406,7 @@ function renderMark() {
         <div class="opts" role="group" aria-label="Level">${[1, 2, 3].map(n => `<button class="chip lvl${cmp && t.level === n ? ' sug' : ''}" data-lv="${n}" aria-pressed="${st.lv === n}" ${cmp ? 'disabled' : ''}>${LEVEL[n]}</button>`).join('')}</div>
         ${cmp ? `<p class="gwhy" style="margin-top:6px"><b>Suggested: ${LEVEL[t.level]}.</b></p>` : ''}
       </div>
-      <div class="step" ${marked || st.t ? '' : 'hidden'}><h3><b>4</b>Write a marker's comment to the writer</h3>
+      </div><div class="colB" data-wait="Mark the paragraph on the left. Then you write your comment here."><div class="step" ${marked || st.t ? '' : 'hidden'}><h3><b>4</b>Write a marker's comment to the writer</h3>
         <label class="lab" for="txt">Two sentences: what the paragraph does well, then one way to strengthen it.</label>
         <div class="starters">${['You explain ', 'Your figure for ', 'To strengthen your response, you could ', ', as the paragraph '].map(s => `<button class="chip" data-start="${esc(s)}">${esc(s.trim())}</button>`).join('')}</div>
         <textarea id="txt" spellcheck="true" placeholder="You…">${esc(st.t)}</textarea>
@@ -408,7 +423,7 @@ function renderMark() {
         <p class="lab">A suggested comment</p><div class="model">${esc(t.comment)}</div>
         <p class="hint" style="margin-top:10px"><b>What to notice:</b> ${esc(t.tip)}</p>
         <div class="row" style="margin-top:12px"><button class="btn" id="next">${S.cur + 1 < T.length ? 'Next paragraph' : 'See my marking'}</button><button class="btn ghost" id="again">Mark this one again</button></div></div>` : ''}
-    </div>`;
+    </div></div></div>`;
   count();
 }
 function count() {

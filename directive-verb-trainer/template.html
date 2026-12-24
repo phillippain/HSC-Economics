@@ -196,6 +196,20 @@ table.stat td,table.stat th{border:1px solid var(--rule2);padding:4px 10px;text-
 table.stat th{background:var(--card2);font-size:.8rem}
 table.stat .n{text-align:right;font-variant-numeric:tabular-nums}
 @media print{.wq{break-inside:avoid;margin-bottom:9px}.wq p{font-size:10.5pt}.wq .lines div{border-bottom:1px solid #999;height:7mm}.vgrid{grid-template-columns:1fr 1fr}.vcard{break-inside:avoid;background:#fff}}
+
+/* wide screens: more of the page, in two columns (reading on the left, writing on the right) */
+.wrap{max-width:1320px}
+.guide{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:start}
+@media (min-width:1000px){
+  .cols2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 32px;align-items:start}
+  .cols2>.colA{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto;padding-right:4px}
+  .cols2>.colB{border-left:1px solid var(--rule);padding-left:32px;min-height:12rem}
+  .cols2>*>.step:first-child{margin-top:6px}
+  .colB[data-wait]:not(:has(>.step:not([hidden])))::before{content:attr(data-wait);display:block;color:var(--mut);font-size:.95rem;padding-top:10px}
+  .cards.wide3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cards.wide2{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media print{.cols2{display:block}.cols2>.colB{border:0;padding:0}}
 </style>
 </head>
 <body>
@@ -354,14 +368,14 @@ function renderWrite() {
     `<div class="ladder4 noprint" role="group" aria-label="Verb">${ORD.map(k => `<button class="rung${k === v ? ' now' : ''}${wDone(set.id, k) ? ' done' : ''}" data-verb="${k}" aria-pressed="${k === v}"><b>${esc(V[k].name)}</b><span>${marksTxt(set.v[k].marks)}${wDone(set.id, k) ? ' ✓' : ''}</span></button>`).join('')}</div>
     <div class="panel">
       <p class="sub" style="font-weight:700">${esc(SECS[set.sec] || '')} · ${esc(set.title)}</p>
-      <div class="step" style="margin-top:6px"><h3><b>1</b>Read the question</h3><div class="q"><p class="ref">Practice question in HSC style · Section II · ${marksTxt(it.marks)}</p><p class="txt">${esc(it.q)}</p></div>
+      <div class="cols2"><div class="colA"><div class="step" style="margin-top:6px"><h3><b>1</b>Read the question</h3><div class="q"><p class="ref">Practice question in HSC style · Section II · ${marksTxt(it.marks)}</p><p class="txt">${esc(it.q)}</p></div>
         ${it.past.length ? `<details class="fold"><summary>Past HSC questions on this content that use “${esc(vb.name)}”</summary><ul class="plain" style="margin-top:6px">${it.past.map(p => `<li><b>${p.y} ${esc(p.l)}</b> (${marksTxt(p.m)}): ${esc(p.t)}</li>`).join('')}</ul></details>` : ''}</div>
       <div class="step"><h3><b>2</b>What “${esc(vb.name)}” asks for</h3>
         <div class="verb"><p class="vdef"><b>${esc(vb.name)}</b> ${esc(vb.def)} <span class="sub">(NESA glossary)</span></p>
         <ul class="plain">${vb.does.map(d => `<li>${esc(d)}</li>`).join('')}</ul>
         <p class="why" style="margin-top:6px"><b>Watch for:</b> ${esc(vb.dont)}</p>
         <p class="sub" style="margin-top:6px">${marksTxt(it.marks)}: about ${it.marks * 2} minutes, and about ${g[0]} to ${g[1]} words.</p></div></div>
-      <div class="step"><h3><b>3</b>Write your answer</h3>
+      </div><div class="colB"><div class="step"><h3><b>3</b>Write your answer</h3>
         <label class="lab" for="txt">Answer the question as you would in the exam.</label>
         <textarea id="txt" class="${it.marks > 3 ? 'tall' : ''}" spellcheck="true">${esc(st.t)}</textarea>
         <p class="count" id="count"></p>
@@ -376,7 +390,7 @@ function renderWrite() {
         <p class="hint" style="margin-top:10px"><b>One verb up:</b> ${esc(vb.next)}</p>
         <div class="row" style="margin-top:12px">${nextV ? `<button class="btn" id="nextverb">Same content: now ${esc(V[nextV].name.toLowerCase())} it</button>` : `<button class="btn" id="nextset">${S.set + 1 < SETS.length ? 'Next content' : 'See my work'}</button>`}<button class="btn ghost" id="again">Start this answer again</button></div>
       </div>
-    </div>`;
+    </div></div></div>`;
   count();
 }
 function count() {
@@ -418,7 +432,7 @@ function renderMatch() {
       <p class="sub" style="font-weight:700">${esc(SECS[set.sec] || '')} · ${esc(set.title)}</p>
       <div class="step" style="margin-top:6px"><h3><b>1</b>Four answers on the same content. Which verb was each one answering?</h3>
       <p class="sub" style="margin-bottom:8px">Outline (${set.v.outline.marks}) · Explain (${set.v.explain.marks}) · Analyse (${set.v.analyse.marks}) · Assess (${set.v.assess.marks} marks). Use each verb once.</p>
-      <div class="cards">${ord.map((k, i) => `<div class="rcard${st.chk ? (st.g[i] === k ? ' ok' : ' no') : ''}">
+      <div class="cards wide2">${ord.map((k, i) => `<div class="rcard${st.chk ? (st.g[i] === k ? ' ok' : ' no') : ''}">
         <div class="rhead"><b>Answer ${'ABCD'[i]}</b>${st.chk ? `<span class="res">${st.g[i] === k ? '✓' : '✗ You chose ' + esc(V[st.g[i]].name) + '.'} ${esc(V[k].name)}, ${marksTxt(set.v[k].marks)}</span>` : `<span class="lvpick" role="group" aria-label="Verb for answer ${'ABCD'[i]}">${ORD.map(o => `<button class="chip" data-card="${i}" data-pick="${o}" aria-pressed="${st.g[i] === o}">${esc(V[o].name)}</button>`).join('')}</span>`}</div>
         <p>${esc(set.v[k].model)}</p>
         ${st.chk ? `<p class="note"><b>${esc(set.v[k].q)}</b> ${esc(V[k].does[0])}</p>` : ''}</div>`).join('')}</div>

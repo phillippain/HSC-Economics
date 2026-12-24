@@ -188,6 +188,20 @@ textarea.tall{min-height:13rem}
 .fb.ok{--c:var(--ok)}.fb.no{--c:var(--gap)}
 #v-gap .steps{margin-top:10px}
 @media print{.ws .o.arr b{min-width:0}}
+
+/* wide screens: more of the page, in two columns (reading on the left, writing on the right) */
+.wrap{max-width:1320px}
+.guide{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:start}
+@media (min-width:1000px){
+  .cols2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 32px;align-items:start}
+  .cols2>.colA{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto;padding-right:4px}
+  .cols2>.colB{border-left:1px solid var(--rule);padding-left:32px;min-height:12rem}
+  .cols2>*>.step:first-child{margin-top:6px}
+  .colB[data-wait]:not(:has(>.step:not([hidden])))::before{content:attr(data-wait);display:block;color:var(--mut);font-size:.95rem;padding-top:10px}
+  .cards.wide3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cards.wide2{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media print{.cols2{display:block}.cols2>.colB{border:0;padding:0}}
 </style>
 </head>
 <body>
@@ -397,10 +411,10 @@ function renderWrite() {
     navH(L, S.cur, rDone, 'chain') +
     `<div class="panel">
       <p class="sub" style="font-weight:700">${esc(SECS[r.sec] || '')} · ${esc(r.title)}</p>
-      <div class="step" style="margin-top:6px"><h3><b>1</b>Read the question</h3>${qBox(r.q)}<p class="sub" style="margin-top:6px">This chain is one part of an answer. It should arrive at <b>${esc(r.end)}</b>.</p></div>
+      <div class="cols2"><div class="colA"><div class="step" style="margin-top:6px"><h3><b>1</b>Read the question</h3>${qBox(r.q)}<p class="sub" style="margin-top:6px">This chain is one part of an answer. It should arrive at <b>${esc(r.end)}</b>.</p></div>
       <div class="step"><h3><b>2</b>Read the chain</h3>${chainH(r, st.hint)}
         <div class="row" style="margin-top:8px"><button class="btn ghost" id="hint">${st.hint ? 'Hide the hints' : 'Stuck? Show why each step happens'}</button><a class="sub" href="../chain-builder/#chain=${esc(r.chain)}" target="_blank" rel="noopener">See the whole chain in the Chain Builder</a></div></div>
-      <div class="step"><h3><b>3</b>Write it as sentences</h3>
+      </div><div class="colB"><div class="step"><h3><b>3</b>Write it as sentences</h3>
         <label class="lab" for="txt">Start from the first box. Write one sentence for each step and join each step to the next.</label>
         <div class="starters">${['because ', 'so ', 'This means ', 'As a result, ', 'therefore ', 'which ', 'in turn '].map(s => `<button class="chip" data-start="${esc(s)}">${esc(s.trim())}</button>`).join('')}</div>
         <textarea id="txt" class="tall" spellcheck="true" placeholder="When…">${esc(st.t)}</textarea>
@@ -417,7 +431,7 @@ function renderWrite() {
         <p class="note">Copy the pattern, not the words. Two short steps can share a sentence, as long as the reader can see both.</p>
         <div class="row" style="margin-top:12px"><button class="btn" id="next">${S.cur + 1 < L.length ? 'Next chain' : 'See my work'}</button><button class="btn ghost" id="again">Start this chain again</button></div>
       </div>
-    </div>`;
+    </div></div></div>`;
   count();
 }
 const gate = r => 8 * r.links.length;
@@ -466,8 +480,8 @@ function renderGap() {
   box.innerHTML = navH(R, S.gcur, gDone, 'paragraph') +
     `<div class="panel">
       <p class="sub" style="font-weight:700">${esc(r.title)}</p>
-      <div class="step" style="margin-top:6px"><h3><b>1</b>Read this explanation. One step has been skipped.</h3><p class="desc">${esc(prose)}</p></div>
-      <div class="step"><h3><b>2</b>Which step is missing?</h3>
+      <div class="cols2"><div class="colA"><div class="step" style="margin-top:6px"><h3><b>1</b>Read this explanation. One step has been skipped.</h3><p class="desc">${esc(prose)}</p></div>
+      </div><div class="colB"><div class="step"><h3><b>2</b>Which step is missing?</h3>
         <div class="figs">${optOrder(r).map(i => `<button class="fig${st.chk ? (i === r.gap ? ' ok' : (i === st.g ? ' no' : '')) : ''}" data-g="${i}" aria-pressed="${st.g === i}" ${st.chk ? 'disabled' : ''}>${esc(stepName(r.links[i]))}</button>`).join('')}</div>
         ${st.chk ? '' : `<div class="row" style="margin-top:10px"><button class="btn" id="gcheck" ${st.g >= 0 ? '' : 'disabled'}>Check</button></div>`}
       </div>
@@ -476,7 +490,7 @@ function renderGap() {
         ${chainH(r, 0)}
         <p class="tally" style="font-weight:600">${score} right of ${dn} checked</p>
         <div class="row" style="margin-top:12px"><button class="btn" id="gnext">${S.gcur + 1 < R.length ? 'Next paragraph' : 'Write a chain yourself'}</button><button class="btn ghost" id="gagain">Try this one again</button></div></div>` : ''}
-    </div>`;
+    </div></div></div>`;
 }
 $('#v-gap').addEventListener('click', e => {
   const r = R[S.gcur], st = gs(r.id), b = e.target.closest('button'); if (!b) return;
