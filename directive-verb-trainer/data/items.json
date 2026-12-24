@@ -1,0 +1,84 @@
+{
+ "_how_to": "Verbs and content sets for the Directive Verb Trainer. verbs: for each of the four verbs, def is the NESA glossary definition (the same wording as the Extended Response Builder), does lists what the answer must do, dont is the common mistake, checks is the self-check (four items, [name, description]) and next says what the next verb up would add. sets: one piece of content asked four ways. Each set has sec, codes (2009 syllabus dot points, used to list real past Section II questions on the same content), evidence (ev is the Evidence Finder record id and has lists text that must still be in that record) and, for each verb, q (a practice question written for this class in HSC style), marks and model. Models are teaching aids written by Claude: edit freely, then run python3 directive-verb-trainer/build.py.",
+ "asAt": "December 2026",
+ "wordsPerMark": [15, 28],
+ "topics": [
+  {"id": "T2", "name": "Topic 2: Australia's place in the global economy", "secs": {"2B": "Balance of payments", "2C": "Exchange rates", "2D": "Free trade and protection"}}
+ ],
+ "verbs": {
+  "outline": {
+   "name": "Outline", "def": "Sketch in general terms; indicate the main features of.",
+   "does": ["Name the features the question asks for. If it says TWO, give two.", "Give each feature one sentence, in the correct terms."],
+   "dont": "No reasons and no examples are needed. If you are writing “because”, you have started to explain.",
+   "checks": [["Features", "I gave the number of features the question asks for."], ["Terms", "I used the correct economic terms."], ["Brief", "Each feature has one sentence."], ["Stopped", "I did not go on to explain or judge."]],
+   "next": "To explain, each feature would need its cause and effect: how it happens, step by step."
+  },
+  "explain": {
+   "name": "Explain", "def": "Relate cause and effect; make the relationships between things evident; provide why and/or how.",
+   "does": ["Say how or why, one step at a time, joined with “because” and “so”.", "Follow the chain to the end point the question names.", "Add an example or a figure with its date if it makes a step clearer."],
+   "dont": "No judgement is needed. A list of true statements with no “because” or “so” is an outline.",
+   "checks": [["Cause and effect", "Each step is joined to the next with “because”, “so” or “which”."], ["No gaps", "I did not skip a step."], ["End point", "My answer reaches what the question asks about."], ["Terms", "I used the correct economic terms."]],
+   "next": "To analyse, the separate effects would need to be related to each other, and you would say what follows from them."
+  },
+  "analyse": {
+   "name": "Analyse", "def": "Identify components and the relationship between them; draw out and relate implications.",
+   "does": ["Break the content into its parts: the different effects, causes or groups.", "Show how the parts relate: do they add to each other or work against each other?", "Draw out what follows: “this means…”."],
+   "dont": "Several effects, each explained by itself, is still an explanation. The marks are in how the parts connect and what they imply.",
+   "checks": [["Parts", "I identified the separate parts (effects, causes or groups)."], ["Explained", "Each part has its cause and effect."], ["Related", "I said how the parts relate to each other."], ["Implication", "I said what follows: “this means”, “the implication is”."]],
+   "next": "To assess, you would decide how large, how good or how serious it is overall, and say what that depends on."
+  },
+  "assess": {
+   "name": "Assess", "def": "Make a judgement of value, quality, outcomes, results or size.",
+   "does": ["State a judgement: how much, how good, or how serious.", "Give the reasons on both sides, with evidence.", "End with the judgement and what it depends on."],
+   "dont": "Advantages and disadvantages with no decision is a discussion. NESA's criteria for the top marks ask for “a clear judgement of value”.",
+   "checks": [["Judgement", "I state a judgement, and it is clear which way I lean."], ["Both sides", "I give reasons for and against, each with cause and effect."], ["Evidence", "I used a figure with its date."], ["Depends on", "I end with the judgement and what it depends on."]],
+   "next": "This is the top of the ladder for a short answer. In an essay, the same judgement is carried through every paragraph."
+  }
+ },
+ "sets": [
+  {
+   "id": "depreciation", "sec": "2C", "title": "A depreciation of the Australian dollar", "codes": ["2C.3", "2C.6"],
+   "evidence": [
+    {"ev": "2026-11-22-miners-slump-aud-11-month-low", "has": ["US66.5c", "US70c in late October"]},
+    {"ev": "2026-12-10-aud-slips-after-fed-rise", "has": ["4.85%"]},
+    {"ev": "2026-11-11-weak-aud-threatens-rba-inflation-fight", "has": ["bring inflation down"]}
+   ],
+   "outline": {"marks": 2, "q": "Outline TWO effects of a depreciation of the Australian dollar on the Australian economy.",
+    "model": "A depreciation lowers the price of Australian exports in foreign currency, which improves their international competitiveness. It also raises the price of imports in Australian dollars, which adds to inflation."},
+   "explain": {"marks": 4, "q": "Explain how a depreciation of the Australian dollar affects the volume of Australia's exports and imports.",
+    "model": "When the dollar depreciates, each unit of foreign currency buys more Australian dollars, so the price of Australian exports falls in foreign currency. Australian goods and services become more competitive, so overseas buyers purchase more and export volumes rise. At the same time, each Australian dollar buys less foreign currency, so imports cost more in Australian dollars. Households and firms switch to local substitutes where they can, so import volumes fall. For example, the dollar fell from about US70 cents in late October 2026 to about US66.5 cents in November, which made Australian tourism and education cheaper for overseas buyers."},
+   "analyse": {"marks": 5, "q": "Analyse the effects of a depreciation of the Australian dollar on the Australian economy.",
+    "model": "A depreciation has three main effects, and they do not all work in the same direction. First, it lowers the price of exports in foreign currency and raises the price of imports, so net exports and aggregate demand rise, which supports growth and employment. Second, dearer imports raise costs for firms and prices for consumers, so imported inflation increases and real incomes fall. Third, debt owed in foreign currencies is worth more in Australian dollars, so servicing costs and the net primary income deficit grow. These effects are related: the gain in competitiveness is smaller for firms that rely on imported inputs, and higher inflation may lead the RBA to raise interest rates, which would slow the growth the depreciation created. This means the benefit to exporters comes at a cost to households and borrowers."},
+   "assess": {"marks": 6, "q": "Assess the impact of a depreciation of the Australian dollar on the Australian economy.",
+    "model": "Overall, a depreciation is positive for economic growth but negative for price stability, and how the two balance depends on the state of the economy. It makes exports cheaper in foreign currency and imports dearer, so net exports rise, which lifts output and employment in export and import-competing industries. The fall in the dollar from about US70 cents in late October 2026 to about US66.5 cents in November gave exporters a gain of this kind. However, dearer imports add to inflation, and this matters more when the RBA is already trying to bring inflation down: with the cash rate at 4.85%, a weaker dollar makes that task harder. A depreciation also raises the Australian-dollar cost of servicing debt owed in foreign currencies. On balance, the impact is beneficial when the economy has spare capacity and inflation is low, but in late 2026 the cost to price stability outweighs the gain to growth."}
+  },
+  {
+   "id": "protection", "sec": "2D", "title": "Tariffs and protection", "codes": ["2D.1", "2D.3", "1C.1", "1C.2"],
+   "evidence": [
+    {"ev": "2026-11-30-nyrstar-trafigura-seeks-billions-smelters", "has": ["$240m", "1,350", "billions of dollars"]}
+   ],
+   "outline": {"marks": 2, "q": "Outline TWO reasons why governments protect domestic industries.",
+    "model": "Governments protect infant industries so that new firms have time to grow before they face overseas competitors. They also use protection to keep jobs in industries and regions that would otherwise lose them to cheaper imports."},
+   "explain": {"marks": 4, "q": "Explain how a tariff affects consumers and producers in the country that imposes it.",
+    "model": "A tariff is a tax on an imported good, so it raises the price of the import above the world price. Local producers can then charge a higher price as well, so domestic production expands and these firms employ more workers. Consumers pay more for both the imported good and the local good, so the quantity they buy falls and their real incomes are lower. Because local output is higher and purchases are lower, the volume of imports contracts. The government collects revenue on the imports that remain."},
+   "analyse": {"marks": 5, "q": "Analyse the effects of a tariff on the Australian economy.",
+    "model": "A tariff affects four groups, and the gain to one is paid for by the others. Protected producers gain, because the higher price lets them expand output and employment, and the government gains revenue on each import. Consumers lose, because they pay more and buy less, and firms that use the protected good as an input face higher costs, which makes them less competitive. These effects are linked: jobs saved in the protected industry are offset by jobs lost in industries that pay more for inputs or meet retaliation overseas. The wider implication is that resources stay in an industry in which Australia does not have a comparative advantage, so productivity and living standards are lower in the long term than they would be with free trade."},
+   "assess": {"marks": 6, "q": "Assess the effectiveness of protection as a way of supporting Australian industries.",
+    "model": "Protection is effective at keeping an industry operating in the short term, but it is a costly and largely ineffective way of making that industry viable. A tariff or a subsidy raises the price a local firm receives or lowers its costs, so the firm can keep producing and employing workers. Governments paid $240 million over 18 months to keep the Port Pirie and Hobart smelters open, which supports 1,350 direct jobs (ABC News, November 2026). However, that is about $178,000 for each job, and the owner has since asked for billions more, which shows that the support did not make the smelters competitive. Protection also raises costs for consumers and for firms that use the protected goods. On balance, protection buys time, and it is effective only if the industry uses that time to become efficient; otherwise the cost grows while the problem remains."}
+  },
+  {
+   "id": "cad", "sec": "2B", "title": "The current account deficit", "codes": ["2B.1", "2B.3", "2B.4", "3D.1"],
+   "evidence": [
+    {"ev": "2026-12-01-current-account-deficit-37-7b", "has": ["–$37.7b", "–$24.7b", "$1,492.9b", "$1,537.1b", "+84.2%", "largest since 2011"]}
+   ],
+   "outline": {"marks": 2, "q": "Outline TWO causes of a current account deficit in Australia.",
+    "model": "One cause is the net primary income deficit: Australia pays more interest and dividends to overseas lenders and investors than it receives. A second cause is a deficit on goods and services, which occurs when spending on imports is greater than income from exports."},
+   "explain": {"marks": 4, "q": "Explain how a rise in net foreign debt affects Australia's current account.",
+    "model": "When net foreign debt rises, Australia owes more to overseas lenders, so interest payments increase. These payments are recorded as debits on the primary income account, so the net primary income deficit widens. Because net primary income is part of the current account, the current account deficit grows. A larger deficit must then be financed by more borrowing or by selling assets, which adds to foreign liabilities again. For example, net foreign debt rose from $1,492.9 billion to $1,537.1 billion in the September quarter 2026, when the net primary income deficit was $24.7 billion (ABS)."},
+   "analyse": {"marks": 5, "q": "Analyse the causes of Australia's current account deficit.",
+    "model": "Australia's current account deficit has structural and cyclical causes, and the structural ones explain why it persists. The main structural cause is the gap between national saving and investment: Australia funds part of its investment with foreign savings, so it pays interest and dividends overseas every quarter. In the September quarter 2026 the net primary income deficit was $24.7 billion of a $37.7 billion deficit (ABS). The cyclical causes act on the balance on goods and services: lower commodity prices cut export income, and strong investment raises imports of capital goods, as it did when imports of data-processing equipment were up 84.2%. The two are related, because each deficit adds to foreign liabilities, which raises future income payments. This means a period of high export prices can narrow the deficit, but only higher national saving can remove it."},
+   "assess": {"marks": 6, "q": "Assess the extent to which a high current account deficit is a problem for the Australian economy.",
+    "model": "A high current account deficit is a moderate risk for Australia, not a serious problem, as long as the borrowing behind it is used productively. The deficit must be financed from overseas, so it adds to foreign liabilities and to the income paid on them: the deficit reached $37.7 billion in the September quarter 2026, the largest since 2011, and net foreign debt reached $1,537.1 billion (ABS). This leaves Australia exposed if lenders lose confidence, because a sudden fall in capital inflow would lower the dollar and raise interest rates. However, most of the debt is owed by private firms and banks that expect to repay it, and part of the recent deficit reflects imports of capital equipment that will raise future output. A floating exchange rate also adjusts gradually. On balance, the deficit is sustainable while it funds investment, and it becomes a problem only if it funds consumption or if confidence falls."}
+  }
+ ]
+}

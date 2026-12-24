@@ -50,6 +50,9 @@ SITES = [
     # Chain to Prose is being trialled by the teacher first (22 Dec 2026), so it is not listed. To list it, uncomment:
     # ("Writing and skills", "prose", "Chain to Prose", "Write a chain as sentences, no step skipped", "chain-to-prose/",
     #  '<circle cx="5" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><path d="M7 6h3M14 6h3l2 0M4 13h16M4 17h11"/>'),
+    # The Directive Verb Trainer is being trialled by the teacher first (22 Dec 2026), so it is not listed. To list it, uncomment:
+    # ("Writing and skills", "verbs", "Directive Verb Trainer", "Outline, explain, analyse, assess: the right depth", "directive-verb-trainer/",
+    #  '<path d="M4 20h4v-4h4v-4h4V8h4V4"/>'),
     ("Writing and skills", "chain", "Chain Builder", "Cause and effect, one link at a time", "chain-builder/",
      '<circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="12" r="2.5"/><path d="M7.5 12h9M13.5 9l3 3-3 3"/>'),
     ("Writing and skills", "macro", "Macro Diagram Lab", "AD–AS, the dollar, labour, Lorenz, externalities", "macro-diagram-lab/",
@@ -87,6 +90,7 @@ PAGES = {
     "evsent":  ["evidence-sentences/template.html", "evidence-sentences/index.html"],   # carries the menu; not listed in it yet (trial)
     "marker":  ["be-the-marker/template.html", "be-the-marker/index.html"],   # carries the menu; not listed in it yet (trial)
     "prose":   ["chain-to-prose/template.html", "chain-to-prose/index.html"],   # carries the menu; not listed in it yet (trial)
+    "verbs":   ["directive-verb-trainer/template.html", "directive-verb-trainer/index.html"],   # carries the menu; not listed in it yet (trial)
     "chain":   ["chain-builder/template.html", "chain-builder/index.html"],
     "macro":   ["macro-diagram-lab/template.html", "macro-diagram-lab/index.html"],
     "policy":  ["policy-simulator/template.html", "policy-simulator/index.html"],

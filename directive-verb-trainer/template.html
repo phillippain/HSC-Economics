@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<!-- GA:START (Google Analytics; written by build/build_analytics.py, do not edit here) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-11YGV11ZES"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-11YGV11ZES');</script>
+<!-- GA:END -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HSC Economics Directive Verb Trainer</title>
+<meta name="description" content="Practise HSC Economics short answers: the same content asked as outline, explain, analyse and assess, with answers sized to the marks, then match four answers to their verbs.">
+<style>
+/*__FONTS__*/
+:root{
+  --bg:#f3f5fa; --card:#ffffff; --card2:#e9eef8; --ink:#0b1330; --mut:#3b4663; --rule:#c9d2e4; --rule2:#a7b3cd;
+  --acc:#1c3fb0; --acc-ink:#ffffff; --acc-soft:#e3eafb; --gap:#c93a22; --ok:#1c7d52;
+  --mv:#6d3fc4; --mr:#1c63b0; --me:#b85c00; --ml:#0f7b7b;
+  --shadow:0 1px 0 rgba(14,21,38,.06),0 8px 24px -14px rgba(14,21,38,.25);
+  --head:'Manrope','Avenir Next','Segoe UI',system-ui,sans-serif;
+  --body:'Manrope','Segoe UI',system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#0c1120; --card:#151c30; --card2:#1b2339; --ink:#e9eefb; --mut:#a2aec9; --rule:#27304b; --rule2:#3a4566;
+  --acc:#8fa6ff; --acc-ink:#0c1120; --acc-soft:#212c52; --gap:#ff8b72; --ok:#59d39b;
+  --mv:#b79bff; --mr:#7fb6ff; --me:#ffb066; --ml:#5fd6d0;
+  --shadow:0 1px 0 rgba(0,0,0,.4),0 8px 24px -14px rgba(0,0,0,.6);
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0c1120; --card:#151c30; --card2:#1b2339; --ink:#e9eefb; --mut:#a2aec9; --rule:#27304b; --rule2:#3a4566;
+    --acc:#8fa6ff; --acc-ink:#0c1120; --acc-soft:#212c52; --gap:#ff8b72; --ok:#59d39b;
+    --mv:#b79bff; --mr:#7fb6ff; --me:#ffb066; --ml:#5fd6d0;
+    --shadow:0 1px 0 rgba(0,0,0,.4),0 8px 24px -14px rgba(0,0,0,.6);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:500 1rem/1.5 var(--body);color:var(--ink);background:var(--bg)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 60px}
+h1,h2,h3{font-family:var(--head);letter-spacing:-.015em;margin:0}
+p{margin:0}
+.mast{padding:18px 0 14px;border-bottom:2px solid var(--acc);margin-bottom:16px}
+.school{font-size:.78rem;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.mast h1{font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.1;font-weight:800}
+.mast .tag{color:var(--mut);font-size:.95rem;margin-top:2px}
+body.embed .school{display:none}
+.tabs{display:flex;gap:4px;border-bottom:2px solid var(--rule2);margin:6px 0 16px;flex-wrap:wrap}
+.tab{border:0;background:none;padding:.55rem .9rem;font-family:var(--head);font-weight:700;font-size:1rem;color:var(--mut);border-bottom:3px solid transparent;margin-bottom:-2px}
+.tab[aria-selected="true"]{color:var(--acc);border-color:var(--acc)}
+.view{display:none}.view.on{display:block}
+.btn{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--acc);background:var(--acc);color:var(--acc-ink);border-radius:8px;padding:.55rem 1rem;font-weight:700;font-size:.95rem;text-decoration:none}
+.btn.ghost{background:var(--card);color:var(--ink);border-color:var(--rule2);font-weight:600}
+.btn.ghost:hover{border-color:var(--acc);color:var(--acc)}
+.btn:disabled{opacity:.45;cursor:default}
+.sub{color:var(--mut);font-size:.93rem}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nav{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.dots{display:flex;flex-wrap:wrap;gap:6px}
+.dot{width:2.1rem;height:2.1rem;border-radius:50%;border:2px solid var(--rule2);background:var(--card);font-weight:700;font-size:.9rem;display:grid;place-items:center;padding:0}
+.dot.done{border-color:var(--ok);color:var(--ok)}
+.dot[aria-current="true"]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.secs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chip{border:1.5px solid var(--rule2);background:var(--card);border-radius:999px;padding:.35rem .8rem;font-size:.9rem;font-weight:600;text-align:left}
+.chip:hover{border-color:var(--acc)}
+.chip[aria-pressed="true"]{background:var(--acc-soft);border-color:var(--acc);color:var(--acc)}
+.chip.ev{border-radius:10px;font-weight:500}
+.step{margin-top:18px}
+.step>h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);font-family:var(--body);font-weight:700;display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.step>h3 b{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--acc);color:var(--acc-ink);font-size:.8rem;letter-spacing:0}
+.q{border-left:6px solid var(--acc);background:var(--card2);border-radius:10px;padding:12px 14px}
+.q .ref{font-size:.8rem;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.q .txt{font-size:1.08rem;font-weight:600;margin-top:2px}
+.desc{border:2px dashed var(--rule2);border-radius:10px;padding:10px 14px;font-size:1.05rem}
+.why{margin-top:6px;font-size:.93rem;color:var(--mut)}
+.why b{color:var(--gap)}
+.pick{display:grid;gap:10px}
+.pick label,.lab{font-weight:700;font-size:.93rem;display:block;margin-bottom:4px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+textarea{width:100%;min-height:9.5rem;border:2px solid var(--rule2);border-radius:10px;background:var(--card);padding:.6rem .75rem;font-size:1.02rem;line-height:1.5;resize:vertical}
+textarea:focus{border-color:var(--acc);outline:none}
+.plan{font-size:.9rem;color:var(--mut);margin-bottom:6px}
+.plan span{color:var(--ink);font-weight:600}
+.starters{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.starters .chip{font-size:.82rem;padding:.2rem .65rem}
+.count{font-size:.82rem;color:var(--mut);margin-top:2px}
+.checks{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.checks label{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--rule);border-radius:10px;padding:.5rem .7rem;cursor:pointer}
+.checks input{width:1.2rem;height:1.2rem;margin-top:.15rem;flex:none;accent-color:var(--ok)}
+.checks label:has(input:checked){border-color:var(--ok)}
+.checks small{display:block;color:var(--mut);font-size:.84rem}
+.tally{margin-top:8px;font-weight:700}
+.tally.all{color:var(--ok)}
+.model{border-radius:10px;border:1px solid var(--rule);padding:12px 14px;font-size:1.03rem;line-height:1.65}
+.mv,.mr,.me,.ml{padding:.08em .25em;border-radius:4px;border-bottom:3px solid var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.mv{--c:var(--mv)}.mr{--c:var(--mr)}.me{--c:var(--me)}.ml{--c:var(--ml)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.84rem;margin-bottom:8px}
+.legend i{display:inline-block;width:.8em;height:.8em;border-radius:3px;background:var(--c);margin-right:5px;vertical-align:-1px}
+.note{font-size:.86rem;color:var(--mut);margin-top:8px}
+.yours{border-left:4px solid var(--rule2);padding:6px 12px;margin-bottom:10px;white-space:pre-wrap;font-size:1rem}
+.four{display:grid;gap:12px}
+.four textarea{min-height:4.6rem}
+.four .n{display:flex;gap:8px;align-items:baseline;font-weight:700;font-size:.95rem;margin-bottom:4px}
+.four .n b{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:6px;background:var(--c);color:#fff;font-size:.82rem;flex:none}
+.four .n span{font-weight:500;color:var(--mut);font-size:.88rem}
+ul.plain{margin:4px 0 0;padding-left:1.15em;display:grid;gap:3px}
+.guide{display:grid;gap:14px}
+.guide h2{font-size:1.15rem;margin-bottom:6px}
+.bank{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.bank div{border:1px solid var(--rule);border-radius:10px;padding:8px 12px;background:var(--card2)}
+.bank h3{font-size:.9rem;margin-bottom:2px}
+.bank p{font-size:.9rem}
+.work .item{border-top:1px solid var(--rule);padding:12px 0}
+.work .item:first-child{border-top:0;padding-top:0}
+.work .item h3{font-size:.95rem}
+.work .meta{font-size:.84rem;color:var(--mut);margin:2px 0 6px}
+.field{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.field input{border:2px solid var(--rule2);border-radius:8px;background:var(--card);padding:.4rem .6rem;width:14em;max-width:100%}
+.wshead{display:flex;justify-content:space-between;gap:10px;align-items:flex-end;flex-wrap:wrap;margin-bottom:10px}
+.foot{color:var(--mut);font-size:.82rem;margin-top:26px;border-top:1px solid var(--rule2);padding-top:12px}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:.5rem .9rem;border-radius:8px;font-size:.9rem;z-index:20}
+#sheet{display:none}
+@media (max-width:560px){.wrap{padding:0 12px 50px}.panel{padding:14px 14px}.tab{padding:.5rem .6rem;font-size:.93rem}}
+
+/* printing: body.p-work prints "My work"; body.p-sheet prints the paper worksheet */
+@media print{
+  @page{size:A4;margin:14mm}
+  :root,:root[data-theme="dark"],:root:not([data-theme="light"]){--bg:#fff;--card:#fff;--card2:#f1f3f8;--ink:#000;--mut:#333;--rule:#999;--rule2:#777;--acc:#10253f;--mv:#6d3fc4;--mr:#1c63b0;--me:#b85c00;--ml:#0f7b7b}
+  body{background:#fff;font-size:10.5pt}
+  .smbar,.mast,.tabs,.foot,.noprint,.toast{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .view{display:none!important}
+  .panel{box-shadow:none;border:0;padding:0}
+  body.p-work #v-work{display:block!important}
+  body.p-sheet #sheet{display:block!important}
+  .work .item{break-inside:avoid}
+  .ws{break-inside:avoid;border:1px solid #777;border-radius:6px;padding:8px 12px;margin-bottom:10px}
+  .ws h3{font-size:10pt}
+  .ws .q{border-left:4px solid #10253f;padding:5px 9px;margin:4px 0}
+  .ws .q .txt{font-size:10.5pt}
+  .ws .desc{border:1px dashed #777;padding:4px 9px;font-size:10.5pt;margin:4px 0}
+  .ws .o{font-size:9.5pt;margin:2px 0}
+  .ws .o b{display:inline-block;min-width:8.2em}
+  .ws .box{display:inline-block;width:.85em;height:.85em;border:1px solid #000;border-radius:2px;margin:0 .3em 0 .7em;vertical-align:-1px}
+  .ws .lines div{border-bottom:1px solid #999;height:7.5mm}
+  .ws .ck{font-size:9pt;margin-top:5px}
+  .wshead{display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid #10253f;padding-bottom:4px;margin-bottom:8px}
+  .wshead h2{font-size:13pt}
+  .wshead p{font-size:9.5pt}
+  .wsm{break-inside:avoid;margin-bottom:9px;font-size:10pt}
+  .wsm h3{font-size:10pt}
+  .pb{break-before:page}
+}
+
+/* directive verb trainer */
+.ladder4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.rung{border:1.5px solid var(--rule2);background:var(--card);border-radius:10px;padding:.45rem .6rem;text-align:left;display:grid;gap:1px}
+.rung b{font-size:.98rem}.rung span{font-size:.8rem;color:var(--mut)}
+.rung:hover{border-color:var(--acc)}
+.rung.now{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}.rung.now span{color:var(--acc-ink);opacity:.85}
+.rung.done:not(.now){border-color:var(--ok)}.rung.done:not(.now) span{color:var(--ok);font-weight:700}
+@media (max-width:560px){.ladder4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.verb{border:1px solid var(--rule);border-left:6px solid var(--mv);border-radius:10px;padding:10px 14px;background:var(--card2)}
+.vdef{font-size:1.02rem;margin-bottom:6px}
+.vdef b{color:var(--mv)}
+.fold{margin-top:8px;border:1px solid var(--rule);border-radius:10px;padding:8px 12px}
+.fold summary{cursor:pointer;font-weight:600;font-size:.93rem}
+.fold li{font-size:.92rem}
+.hint{border:1px dashed var(--rule2);border-radius:8px;padding:6px 10px;font-size:.93rem}
+textarea.tall{min-height:13rem}
+.count.over{color:var(--gap);font-weight:600}
+.cards{display:grid;gap:10px}
+.rcard{border:1.5px solid var(--rule2);border-radius:12px;padding:10px 14px}
+.rcard.ok{border-color:var(--ok)}.rcard.no{border-color:var(--gap)}
+.rcard p{line-height:1.6}
+.rhead{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;margin-bottom:6px}
+.rhead .res{font-weight:700;font-size:.92rem}
+.rcard.ok .res{color:var(--ok)}.rcard.no .res{color:var(--gap)}
+.lvpick{display:flex;gap:5px;flex-wrap:wrap}
+.lvpick .chip{font-size:.84rem;padding:.25rem .7rem}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.vcard{border:1px solid var(--rule);border-top:5px solid var(--mv);border-radius:10px;padding:8px 12px;background:var(--card2)}
+.vcard h3{font-size:1rem;margin-bottom:2px}
+.vcard .vdef{font-size:.92rem;font-style:italic}
+.vcard li,.vcard .why{font-size:.9rem}
+table.stat{border-collapse:collapse;font-size:.95rem;width:100%;max-width:520px}
+table.stat td,table.stat th{border:1px solid var(--rule2);padding:4px 10px;text-align:left}
+table.stat th{background:var(--card2);font-size:.8rem}
+table.stat .n{text-align:right;font-variant-numeric:tabular-nums}
+@media print{.wq{break-inside:avoid;margin-bottom:9px}.wq p{font-size:10.5pt}.wq .lines div{border-bottom:1px solid #999;height:7mm}.vgrid{grid-template-columns:1fr 1fr}.vcard{break-inside:avoid;background:#fff}}
+</style>
+</head>
+<body>
+<!-- SITEMENU:START built by build/build_sitemenu.py; edit the list of tools there, not here -->
+<style>
+.smbar{display:flex;justify-content:flex-end;padding:10px 20px 0;font-family:'Manrope','Public Sans','Segoe UI',system-ui,-apple-system,sans-serif}
+.smw{display:inline-flex;gap:8px;align-items:center;font-size:13px;line-height:1.3}
+.sm{position:relative;display:inline-block;text-align:left}
+.smw svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sm-btn{list-style:none;cursor:pointer;display:inline-flex;gap:7px;align-items:center;background:#ffd24a;color:#1a1d2b;border:1px solid #d9ad16;border-radius:999px;padding:6px 13px;font-weight:700;white-space:nowrap;text-decoration:none;user-select:none;-webkit-user-select:none}
+.sm-btn::-webkit-details-marker{display:none}
+.sm-btn:hover{background:#ffe07a}
+.sm-btn:focus-visible{outline:3px solid #1746d1;outline-offset:2px}
+.sm[open] .sm-caret{transform:rotate(180deg)}
+.sm-list{position:fixed;top:0;left:0;z-index:1000;width:min(340px,calc(100vw - 16px));max-height:calc(100vh - 90px);overflow:auto;background:#fff;color:#1a1d2b;border:1px solid #dcdfea;border-radius:14px;box-shadow:0 12px 34px rgba(10,14,40,.3);padding:8px;display:flex;flex-direction:column;gap:1px;font-weight:400}
+.sm:not([open]) .sm-list{display:none}
+.sm-h{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:#5a6072;padding:8px 10px 3px}
+.sm-a{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center;padding:7px 10px;border-radius:9px;color:inherit;text-decoration:none}
+.sm-a svg{font-size:18px;color:#1746d1}
+.sm-a b{display:block;font-size:14px;font-weight:700;color:inherit}
+.sm-a em{display:block;font-style:normal;font-size:12px;color:#5a6072}
+a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
+.sm-cur{background:#fff3c9}
+.sm-cur em{color:#7d5f00;font-weight:700}
+.sm-ext{border-top:1px solid #dcdfea;margin-top:6px;padding-top:10px;border-radius:0 0 9px 9px}
+@media print{.smbar{display:none !important}}
+:root[data-theme="dark"] .sm-list{background:#151c30;color:#e9eefb;border-color:#27304b}
+:root[data-theme="dark"] .sm-h,:root[data-theme="dark"] .sm-a em{color:#a2aec9}
+:root[data-theme="dark"] .sm-a svg{color:#8fa6ff}
+:root[data-theme="dark"] a.sm-a:hover,:root[data-theme="dark"] a.sm-a:focus-visible{background:#212c52}
+:root[data-theme="dark"] .sm-cur{background:#3a3010}
+:root[data-theme="dark"] .sm-cur em{color:#e6bd45}
+:root[data-theme="dark"] .sm-ext{border-color:#27304b}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) .sm-list{background:#151c30;color:#e9eefb;border-color:#27304b}
+:root:not([data-theme="light"]) .sm-h,:root:not([data-theme="light"]) .sm-a em{color:#a2aec9}
+:root:not([data-theme="light"]) .sm-a svg{color:#8fa6ff}
+:root:not([data-theme="light"]) a.sm-a:hover,:root:not([data-theme="light"]) a.sm-a:focus-visible{background:#212c52}
+:root:not([data-theme="light"]) .sm-cur{background:#3a3010}
+:root:not([data-theme="light"]) .sm-cur em{color:#e6bd45}
+:root:not([data-theme="light"]) .sm-ext{border-color:#27304b}
+}
+</style>
+<div class="smbar"><span class="smw"><a class="sm-btn sm-home" href="https://sites.google.com/education.nsw.gov.au/hsceconomics-at-sscbwb/home" aria-label="Home: back to the HSC Economics website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Home</a>
+<details class="sm" id="sitemenu"><summary class="sm-btn" aria-label="Other tools: open the list of HSC Economics tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Other tools<svg class="sm-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="sm-list">
+  <span class="sm-h">Finders</span>
+  <a class="sm-a" href="../hsc-question-finder-site/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 16h6"/></svg><span><b>Question Finder</b><em>Every HSC question, 2002 to 2025</em></span></a>
+  <a class="sm-a" href="../evidence-finder/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg><span><b>Evidence Finder</b><em>News, statistics and reports by dot point</em></span></a>
+  <span class="sm-h">Writing and skills</span>
+  <a class="sm-a" href="../essay-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></svg><span><b>Extended Response Builder</b><em>Plan a Section II, III or IV answer</em></span></a>
+  <a class="sm-a" href="../chain-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="12" r="2.5"/><path d="M7.5 12h9M13.5 9l3 3-3 3"/></svg><span><b>Chain Builder</b><em>Cause and effect, one link at a time</em></span></a>
+  <a class="sm-a" href="../macro-diagram-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="M7 7l11 9M7 17l11-9"/><circle cx="12.5" cy="12" r="1.6"/></svg><span><b>Macro Diagram Lab</b><em>AD–AS, the dollar, labour, Lorenz, externalities</em></span></a>
+  <a class="sm-a" href="../policy-simulator/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V10M10 20V10M14 20V10M18 20V10M3 10l9-6 9 6z"/></svg><span><b>Policy Simulator</b><em>You set the cash rate and the budget</em></span></a>
+  <a class="sm-a" href="../calculation-trainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h0M16 12h0M8 16h2M12 16h0M16 16h0"/></svg><span><b>Calculation Trainer</b><em>Every HSC calculation, with the working</em></span></a>
+  <a class="sm-a" href="../multiple-choice-drill/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M11 7h9M11 17h9M5 17l1 1 2-2"/></svg><span><b>Multiple Choice Drill</b><em>All 340 Section I questions, 2009 to 2025</em></span></a>
+  <a class="sm-a" href="../exchange-rate-explorer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/></svg><span><b>Exchange Rate Explorer</b><em>Floating, managed, flexible peg and fixed rates</em></span></a>
+  <a class="sm-a" href="../bop-explorer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 20h12M5 8h14M5 8l-2.5 6h5zM19 8l-2.5 6h5z"/></svg><span><b>Balance of Payments Explorer</b><em>Sort transactions, trace shocks, read the record</em></span></a>
+  <a class="sm-a" href="../protection-explainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7.5 20h9M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/></svg><span><b>Who Wins from Protection</b><em>Tariffs, quotas and subsidies explained</em></span></a>
+  <a class="sm-a" href="../diagram-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="M7 8l10 9M7 17l10-9"/></svg><span><b>Protection Diagram Lab</b><em>Experiment, predict and build the diagram</em></span></a>
+  <span class="sm-h">Reference</span>
+  <a class="sm-a" href="../economy-at-a-glance/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span><b>Economy at a Glance</b><em>The latest Australian indicators</em></span></a>
+  <a class="sm-a" href="../glossary/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/></svg><span><b>Economics Glossary</b><em>Key terms, flashcards and a quiz</em></span></a>
+  <a class="sm-a" href="../mind-map/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 000-6H9a3 3 0 010-6h6.5"/></svg><span><b>Topic Map</b><em>See how the course fits together</em></span></a>
+  <a class="sm-a sm-ext" href="https://sites.google.com/education.nsw.gov.au/hsceconomics-at-sscbwb/home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><span><b>HSC Economics website</b><em>Back to the main class site</em></span></a>
+</div></details></span></div>
+<script>(function(){var d=document.getElementById('sitemenu');if(!d)return;var s=d.querySelector('summary'),l=d.querySelector('.sm-list');var framed=false;try{framed=window.self!==window.top}catch(e){framed=true}if(framed)d.parentNode.querySelectorAll('a').forEach(function(a){a.target='_blank';a.rel='noopener'});function place(){var b=s.getBoundingClientRect(),w=l.offsetWidth,x=Math.min(Math.max(8,b.right-w),window.innerWidth-w-8),y=b.bottom+8;l.style.left=x+'px';l.style.top=y+'px';l.style.maxHeight=Math.max(160,window.innerHeight-y-12)+'px'}function shut(){if(d.open)d.open=false}d.addEventListener('toggle',function(){if(d.open)place()});document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))shut()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){shut();s.focus()}});window.addEventListener('scroll',shut,{passive:true});window.addEventListener('resize',shut)})();</script>
+<!-- SITEMENU:END -->
+<div class="wrap">
+<header class="mast">
+  <p class="school">Sydney Secondary College, Blackwattle Bay Campus</p>
+  <h1>Directive Verb Trainer</h1>
+  <p class="tag">Answer what the verb asks, at the depth the marks need</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Views">
+  <button class="tab" role="tab" data-view="write">Write it</button>
+  <button class="tab" role="tab" data-view="match">Match it</button>
+  <button class="tab" role="tab" data-view="work">My work</button>
+  <button class="tab" role="tab" data-view="guide">The verbs</button>
+</nav>
+<main>
+<section class="view" id="v-write"></section>
+<section class="view" id="v-match"></section>
+<section class="view" id="v-work"></section>
+<section class="view" id="v-guide"></section>
+</main>
+<div id="sheet"></div>
+<p class="foot">The definitions of the verbs are from the NESA glossary of key words. The practice questions were written for this class in the style of HSC questions; the past questions listed under them are from HSC Economics papers (© NSW Education Standards Authority), as held in the class <a href="../hsc-question-finder-site/">Question Finder</a>. The figures are from the class <a href="../evidence-finder/">Evidence Finder</a> and were checked in __ASAT__. The model answers are teaching aids written for this class: copy the pattern, not the words. The word guide is a rule of thumb, not a NESA rule. What you write is kept in this browser only.</p>
+</div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(function(){
+'use strict';
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const params = new URLSearchParams(location.search);
+if (params.get('embed') === '1') document.body.classList.add('embed');
+if (['light','dark'].includes(params.get('theme'))) document.documentElement.dataset.theme = params.get('theme');
+const framed = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
+
+const SETS = D.sets, V = D.verbs, ORD = D.order, SECS = D.secs;
+const round5 = n => Math.round(n / 5) * 5;
+const guide = m => [round5(m * D.wpm[0]), round5(m * D.wpm[1])];
+
+/* ---------- saved work ---------- */
+const KEY = 'econ-directive-verb-trainer-v1';
+let S = { w: {}, m: {}, name: '', set: 0, verb: 'outline', mset: 0 };
+try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}') || {}); } catch (e) {}
+if (!ORD.includes(S.verb)) S.verb = 'outline';
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const ws = (sid, v) => S.w[sid + ':' + v] || (S.w[sid + ':' + v] = { t: '', ck: [], chk: 0, mod: 0 });
+const mst = id => S.m[id] || (S.m[id] = { g: ['', '', '', ''], chk: 0 });
+const words = t => (String(t || '').trim().match(/\S+/g) || []).length;
+const wDone = (sid, v) => !!(S.w[sid + ':' + v] && S.w[sid + ':' + v].mod);
+const mDone = id => !!(S.m[id] && S.m[id].chk);
+const toast = msg => { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 1800); };
+const marksTxt = m => m + (m === 1 ? ' mark' : ' marks');
+
+/* ---------- views ---------- */
+const VIEWS = ['write', 'match', 'work', 'guide'];
+let view = 'write';
+function show(v, quiet) {
+  view = VIEWS.includes(v) ? v : 'write';
+  $$('.tab').forEach(t => t.setAttribute('aria-selected', t.dataset.view === view));
+  $$('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + view));
+  if (view === 'write') renderWrite(); else if (view === 'match') renderMatch(); else if (view === 'work') renderWork(); else renderGuide();
+  if (!quiet) setHash();
+}
+function setHash() {
+  let h = 'view=' + view;
+  if (view === 'write') h = 'set=' + SETS[S.set].id + '&verb=' + S.verb;
+  if (view === 'match') h = 'm=' + SETS[S.mset].id;
+  try { history.replaceState(null, '', '#' + h); } catch (e) {}
+}
+$$('.tab').forEach(t => t.addEventListener('click', () => show(t.dataset.view)));
+function checksH(lst, st) {
+  const n = lst.filter((_, i) => st.ck[i]).length;
+  return `<ul class="checks">${lst.map(([h, d], i) => `<li><label><input type="checkbox" data-ck="${i}" ${st.ck[i] ? 'checked' : ''}><span><b>${esc(h)}</b><small>${esc(d)}</small></span></label></li>`).join('')}</ul>` +
+    `<p class="tally${n === lst.length ? ' all' : ''}">${n === lst.length ? 'All ' + n + ' are there. Now compare your answer with the model.' : n + ' of ' + lst.length + ' ticked. Change your answer, then tick what it now does.'}</p>`;
+}
+const setChips = (cur, attr) => `<div class="secs noprint" role="group" aria-label="Content">${SETS.map((s, i) => `<button class="chip" ${attr}="${i}" aria-pressed="${i === cur}">${esc(s.title)}</button>`).join('')}</div>`;
+
+/* ---------- Write it ---------- */
+function renderWrite() {
+  if (S.set >= SETS.length) S.set = 0;
+  const set = SETS[S.set], v = S.verb, it = set.v[v], vb = V[v], st = ws(set.id, v), box = $('#v-write');
+  const g = guide(it.marks), idx = ORD.indexOf(v), nextV = ORD[idx + 1];
+  box.innerHTML = setChips(S.set, 'data-set') +
+    `<div class="ladder4 noprint" role="group" aria-label="Verb">${ORD.map(k => `<button class="rung${k === v ? ' now' : ''}${wDone(set.id, k) ? ' done' : ''}" data-verb="${k}" aria-pressed="${k === v}"><b>${esc(V[k].name)}</b><span>${marksTxt(set.v[k].marks)}${wDone(set.id, k) ? ' ✓' : ''}</span></button>`).join('')}</div>
+    <div class="panel">
+      <p class="sub" style="font-weight:700">${esc(SECS[set.sec] || '')} · ${esc(set.title)}</p>
+      <div class="step" style="margin-top:6px"><h3><b>1</b>Read the question</h3><div class="q"><p class="ref">Practice question in HSC style · Section II · ${marksTxt(it.marks)}</p><p class="txt">${esc(it.q)}</p></div>
+        ${it.past.length ? `<details class="fold"><summary>Past HSC questions on this content that use “${esc(vb.name)}”</summary><ul class="plain" style="margin-top:6px">${it.past.map(p => `<li><b>${p.y} ${esc(p.l)}</b> (${marksTxt(p.m)}): ${esc(p.t)}</li>`).join('')}</ul></details>` : ''}</div>
+      <div class="step"><h3><b>2</b>What “${esc(vb.name)}” asks for</h3>
+        <div class="verb"><p class="vdef"><b>${esc(vb.name)}</b> ${esc(vb.def)} <span class="sub">(NESA glossary)</span></p>
+        <ul class="plain">${vb.does.map(d => `<li>${esc(d)}</li>`).join('')}</ul>
+        <p class="why" style="margin-top:6px"><b>Watch for:</b> ${esc(vb.dont)}</p>
+        <p class="sub" style="margin-top:6px">${marksTxt(it.marks)}: about ${it.marks * 2} minutes, and about ${g[0]} to ${g[1]} words.</p></div></div>
+      <div class="step"><h3><b>3</b>Write your answer</h3>
+        <label class="lab" for="txt">Answer the question as you would in the exam.</label>
+        <textarea id="txt" class="${it.marks > 3 ? 'tall' : ''}" spellcheck="true">${esc(st.t)}</textarea>
+        <p class="count" id="count"></p>
+        <div class="row" style="margin-top:8px"><button class="btn" id="check" ${st.chk ? 'hidden' : ''}>Check my answer</button></div>
+      </div>
+      <div class="step" id="s-check" ${st.chk ? '' : 'hidden'}><h3><b>4</b>Check: tick what your answer does</h3><div id="cks">${checksH(vb.checks, st)}</div>
+        <div class="row" style="margin-top:10px"><button class="btn" id="model" ${st.mod ? 'hidden' : ''}>Compare with a model</button></div>
+      </div>
+      <div class="step" id="s-model" ${st.mod ? '' : 'hidden'}><h3><b>5</b>Compare with a model</h3>
+        <p class="lab">Yours (${words(st.t)} words)</p><div class="yours" id="yours">${esc(st.t)}</div>
+        <p class="lab">A model (${words(it.model)} words)</p><div class="model">${esc(it.model)}</div>
+        <p class="hint" style="margin-top:10px"><b>One verb up:</b> ${esc(vb.next)}</p>
+        <div class="row" style="margin-top:12px">${nextV ? `<button class="btn" id="nextverb">Same content: now ${esc(V[nextV].name.toLowerCase())} it</button>` : `<button class="btn" id="nextset">${S.set + 1 < SETS.length ? 'Next content' : 'See my work'}</button>`}<button class="btn ghost" id="again">Start this answer again</button></div>
+      </div>
+    </div>`;
+  count();
+}
+function count() {
+  const t = $('#txt'), c = $('#count'); if (!t || !c) return;
+  const it = SETS[S.set].v[S.verb], g = guide(it.marks), n = words(t.value), min = it.marks * 10;
+  let msg = n + (n === 1 ? ' word' : ' words') + '. Guide for ' + marksTxt(it.marks) + ': ' + g[0] + ' to ' + g[1] + '.';
+  if (n > g[1] * 1.6) msg += ' This is long for ' + marksTxt(it.marks) + '. Check that you are still doing what the verb asks, and no more.';
+  else if (n < min) msg += ' Write more before you check.';
+  c.textContent = msg; c.classList.toggle('over', n > g[1] * 1.6);
+  const b = $('#check'); if (b) b.disabled = n < min;
+}
+$('#v-write').addEventListener('click', e => {
+  const set = SETS[S.set], st = ws(set.id, S.verb), b = e.target.closest('button'); if (!b) return;
+  const keep = () => { const y = window.scrollY; renderWrite(); window.scrollTo(0, y); };
+  const go = () => { save(); renderWrite(); setHash(); window.scrollTo(0, 0); };
+  if (b.dataset.set !== undefined) { S.set = +b.dataset.set; go(); return; }
+  if (b.dataset.verb !== undefined) { S.verb = b.dataset.verb; go(); return; }
+  if (b.id === 'check') { st.chk = 1; save(); $('#s-check').hidden = false; b.hidden = true; $('#s-check').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); return; }
+  if (b.id === 'model') { st.mod = 1; save(); keep(); $('#s-model').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); return; }
+  if (b.id === 'nextverb') { S.verb = ORD[ORD.indexOf(S.verb) + 1]; go(); return; }
+  if (b.id === 'nextset') { if (S.set + 1 < SETS.length) { S.set++; S.verb = ORD[0]; go(); } else show('work'); return; }
+  if (b.id === 'again') { delete S.w[set.id + ':' + S.verb]; go(); }
+});
+$('#v-write').addEventListener('input', e => {
+  const set = SETS[S.set], st = ws(set.id, S.verb);
+  if (e.target.id === 'txt') { st.t = e.target.value; save(); count(); const y = $('#yours'); if (y) y.textContent = st.t; }
+  if (e.target.dataset.ck !== undefined) { st.ck[+e.target.dataset.ck] = e.target.checked ? 1 : 0; save(); $('#cks').innerHTML = checksH(V[S.verb].checks, st); }
+});
+
+/* ---------- Match it ---------- */
+const PERMS = [[2, 0, 3, 1], [1, 3, 0, 2], [3, 1, 2, 0], [2, 3, 1, 0], [1, 2, 3, 0]];
+const orderFor = s => PERMS[[...s.id].reduce((a, c) => a + c.charCodeAt(0), 0) % PERMS.length].map(i => ORD[i]);
+function renderMatch() {
+  if (S.mset >= SETS.length) S.mset = 0;
+  const set = SETS[S.mset], st = mst(set.id), ord = orderFor(set), box = $('#v-match');
+  const ready = st.g.every(x => x) && new Set(st.g).size === 4, right = st.g.filter((g, i) => g === ord[i]).length;
+  box.innerHTML = setChips(S.mset, 'data-mset') +
+    `<div class="panel">
+      <p class="sub" style="font-weight:700">${esc(SECS[set.sec] || '')} · ${esc(set.title)}</p>
+      <div class="step" style="margin-top:6px"><h3><b>1</b>Four answers on the same content. Which verb was each one answering?</h3>
+      <p class="sub" style="margin-bottom:8px">Outline (${set.v.outline.marks}) · Explain (${set.v.explain.marks}) · Analyse (${set.v.analyse.marks}) · Assess (${set.v.assess.marks} marks). Use each verb once.</p>
+      <div class="cards">${ord.map((k, i) => `<div class="rcard${st.chk ? (st.g[i] === k ? ' ok' : ' no') : ''}">
+        <div class="rhead"><b>Answer ${'ABCD'[i]}</b>${st.chk ? `<span class="res">${st.g[i] === k ? '✓' : '✗ You chose ' + esc(V[st.g[i]].name) + '.'} ${esc(V[k].name)}, ${marksTxt(set.v[k].marks)}</span>` : `<span class="lvpick" role="group" aria-label="Verb for answer ${'ABCD'[i]}">${ORD.map(o => `<button class="chip" data-card="${i}" data-pick="${o}" aria-pressed="${st.g[i] === o}">${esc(V[o].name)}</button>`).join('')}</span>`}</div>
+        <p>${esc(set.v[k].model)}</p>
+        ${st.chk ? `<p class="note"><b>${esc(set.v[k].q)}</b> ${esc(V[k].does[0])}</p>` : ''}</div>`).join('')}</div>
+      ${st.chk ? `<p class="tally${right === 4 ? ' all' : ''}" style="margin-top:10px">${right === 4 ? 'All four are right.' : right + ' of 4 right. Read the question under each answer and look for what the verb added.'}</p>
+        <div class="row" style="margin-top:12px"><button class="btn" id="mnext">${S.mset + 1 < SETS.length ? 'Next content' : 'Write an answer yourself'}</button><button class="btn ghost" id="magain">Try this one again</button></div>`
+      : `<div class="row" style="margin-top:10px"><button class="btn" id="mcheck" ${ready ? '' : 'disabled'}>Check my matches</button>${st.g.every(x => x) && !ready ? '<span class="sub">Use each verb once.</span>' : ''}</div>`}
+      </div></div>`;
+}
+$('#v-match').addEventListener('click', e => {
+  const set = SETS[S.mset], st = mst(set.id), b = e.target.closest('button'); if (!b) return;
+  const keep = () => { const y = window.scrollY; renderMatch(); window.scrollTo(0, y); };
+  if (b.dataset.mset !== undefined) { S.mset = +b.dataset.mset; save(); renderMatch(); setHash(); return; }
+  if (b.dataset.card !== undefined) { const i = +b.dataset.card; st.g[i] = st.g[i] === b.dataset.pick ? '' : b.dataset.pick; save(); keep(); return; }
+  if (b.id === 'mcheck') { st.chk = 1; save(); keep(); return; }
+  if (b.id === 'magain') { delete S.m[set.id]; save(); keep(); return; }
+  if (b.id === 'mnext') { if (S.mset + 1 < SETS.length) { S.mset++; save(); renderMatch(); setHash(); window.scrollTo(0, 0); } else show('write'); }
+});
+
+/* ---------- My work ---------- */
+function items() { const out = []; SETS.forEach(s => ORD.forEach(k => { const st = S.w[s.id + ':' + k]; if (st && st.t.trim()) out.push({ s, k, it: s.v[k], st }); })); return out; }
+const ckLine = x => { const g = guide(x.it.marks); return `${words(x.st.t)} words (guide ${g[0]} to ${g[1]}) · ` + (x.st.chk ? `Self-check: ${V[x.k].checks.filter((_, i) => x.st.ck[i]).length} of ${V[x.k].checks.length} ticked` : 'Not checked yet'); };
+const matchLine = () => { const dn = SETS.filter(s => mDone(s.id)); return dn.length ? 'Match it: ' + dn.map(s => `${s.title} ${S.m[s.id].g.filter((g, i) => g === orderFor(s)[i]).length} of 4`).join('; ') : ''; };
+function renderWork() {
+  const it = items(), box = $('#v-work'), ml = matchLine();
+  const date = new Date().toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' });
+  box.innerHTML = `<div class="panel work">
+    <div class="row noprint" style="justify-content:space-between;margin-bottom:12px">
+      <div class="field"><label for="name" class="lab" style="margin:0">Name</label><input id="name" value="${esc(S.name)}" autocomplete="off" placeholder="For the printed copy"></div>
+      <div class="row">${framed ? `<a class="btn ghost" href="${esc(location.href.split('#')[0].replace(/[?&]embed=1/, ''))}#view=work" target="_blank" rel="noopener">Open in a new tab to print</a>` : `<button class="btn" id="pwork" ${it.length ? '' : 'disabled'}>Print my work</button>`}<button class="btn ghost" id="copy" ${it.length ? '' : 'disabled'}>Copy my work</button></div>
+    </div>
+    <div class="wshead"><div><h2 style="font-size:1.1rem">Directive Verb Trainer: my work</h2><p class="sub">HSC Economics, Topic 2 · ${esc(date)}</p></div><p id="pname" style="font-weight:700">${esc(S.name)}</p></div>
+    ${ml ? `<p class="meta" style="font-weight:700;margin-bottom:8px">${esc(ml)}</p>` : ''}
+    ${it.length ? it.map(x => `<div class="item"><h3>${esc(V[x.k].name)} (${marksTxt(x.it.marks)})</h3><p class="meta">${esc(x.it.q)}</p><div class="yours" style="margin:0 0 4px">${esc(x.st.t.trim())}</div><p class="meta">${ckLine(x)}</p></div>`).join('') : '<p class="sub" style="margin-top:10px">Nothing written yet. Start with “Write it”.</p>'}
+  </div>
+  <div class="panel noprint" style="margin-top:16px">
+    <h2 style="font-size:1.1rem">Paper worksheet</h2>
+    <p class="sub" style="margin:4px 0 10px">One page for each piece of content: the four questions with lines sized to the marks. The model answers print as a separate sheet for the teacher.</p>
+    ${framed ? '<p class="sub">Open the tool in a new tab to print.</p>' : `<div class="row"><button class="btn ghost" data-sheet="rounds">Print the questions (${SETS.length} pages)</button><button class="btn ghost" data-sheet="verbs">Print the verb sheet</button><button class="btn ghost" data-sheet="models">Print the model answers</button></div>`}
+    <p style="margin-top:14px"><button class="btn ghost" id="clear" style="font-size:.82rem">Clear all my work</button></p>
+  </div>`;
+}
+function workText() {
+  const ml = matchLine();
+  return ['Directive Verb Trainer: my work' + (S.name ? ' (' + S.name + ')' : '')].concat(ml ? [ml] : [], ['']).concat(items().map(x => `${V[x.k].name} (${marksTxt(x.it.marks)}): ${x.it.q}\n\n${x.st.t.trim()}\n\n${ckLine(x)}\n`)).join('\n');
+}
+function doPrint(cls) { document.body.classList.add(cls); const off = () => { document.body.classList.remove(cls); window.removeEventListener('afterprint', off); }; window.addEventListener('afterprint', off); window.print(); }
+$('#v-work').addEventListener('input', e => { if (e.target.id === 'name') { S.name = e.target.value; save(); $('#pname').textContent = S.name; } });
+$('#v-work').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.id === 'pwork') doPrint('p-work');
+  if (b.id === 'copy') { const t = workText(); (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Copied. Paste it where your teacher asked.'), () => { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); toast('Copied.'); } catch (x) { toast('Could not copy. Select the text and copy it.'); } a.remove(); }); }
+  if (b.dataset.sheet) { sheet(b.dataset.sheet); doPrint('p-sheet'); }
+  if (b.id === 'clear') { if (confirm('Clear everything you have done in the Directive Verb Trainer on this device?')) { S.w = {}; S.m = {}; S.set = 0; S.verb = ORD[0]; S.mset = 0; save(); renderWork(); } }
+});
+
+/* ---------- The verbs ---------- */
+const verbTable = () => ORD.map(k => `<div class="vcard"><h3>${esc(V[k].name)}</h3><p class="vdef">${esc(V[k].def)}</p><ul class="plain">${V[k].does.map(d => `<li>${esc(d)}</li>`).join('')}</ul><p class="why"><b>Watch for:</b> ${esc(V[k].dont)}</p></div>`).join('');
+function renderGuide() {
+  $('#v-guide').innerHTML = `<div class="guide">
+    <div class="panel"><h2>The verb sets the depth</h2><p>Two questions on the same content can need very different answers. “Outline two effects of a depreciation” and “Assess the impact of a depreciation” are both about a depreciation, but the first wants two sentences and the second wants a judgement with reasons and evidence. Read the verb and the marks before you read anything else.</p></div>
+    <div class="panel"><h2>A ladder of four verbs</h2><div class="vgrid">${verbTable()}</div><p class="note">Each verb includes the one below it: to assess you must also explain. Definitions are from the NESA glossary of key words.</p></div>
+    <div class="panel"><h2>How often each verb is used in Section II</h2><p class="sub" style="margin-bottom:8px">Counted from the first word of all ${D.total} Section II parts in the Question Finder, ${D.years}.</p>
+      <table class="stat"><tr><th>Verb</th><th class="n">Times used</th><th>Marks</th><th>Usually</th></tr>${D.stats.map(s => `<tr><td><b>${esc(s.name)}</b></td><td class="n">${s.n}</td><td>${s.lo === s.hi ? s.lo : s.lo + ' to ' + s.hi}</td><td>${marksTxt(s.mode)}</td></tr>`).join('')}</table>
+      <p class="note">“Explain” is by far the most common, so cause and effect is the skill Section II rewards most. Other parts begin with words such as “how”, “why” or “what”: treat “how” and “why” as explain.</p></div>
+    <div class="panel"><h2>Sizing an answer</h2><ul class="plain"><li><b>Time:</b> roughly two minutes a mark.</li><li><b>Length:</b> about ${D.wpm[0]} to ${D.wpm[1]} words a mark is a useful guide, and the lines on the paper are another. Neither is a rule.</li><li><b>More is not better.</b> Extra sentences that go past what the verb asks earn nothing and cost time.</li></ul>
+      <p class="note">To plan a whole Section II question, use the <a href="../essay-builder/"${framed ? ' target="_blank" rel="noopener"' : ''}>Extended Response Builder</a>. To practise cause and effect, use <a href="../chain-to-prose/"${framed ? ' target="_blank" rel="noopener"' : ''}>Chain to Prose</a>; to practise judging, the <a href="../judgement-trainer/"${framed ? ' target="_blank" rel="noopener"' : ''}>Judgement Trainer</a>.</p></div>
+  </div>`;
+}
+
+/* ---------- paper worksheet ---------- */
+function sheet(kind) {
+  const head = t => `<div class="wshead"><div><h2>Directive Verb Trainer: ${t}</h2><p>HSC Economics, Topic 2: Australia's place in the global economy</p></div><p>Name: ______________________</p></div>`;
+  const lines = n => `<div class="lines">${'<div></div>'.repeat(n)}</div>`;
+  let h = '';
+  if (kind === 'rounds') {
+    h = SETS.map((s, i) => `<div class="${i ? 'pb' : ''}">${head(esc(s.title))}<p style="font-size:9.5pt;margin-bottom:6px">The same content, asked four ways. Give each answer what its verb asks for, and no more. <b>Outline:</b> the features. <b>Explain:</b> cause and effect. <b>Analyse:</b> the parts, how they relate, what follows. <b>Assess:</b> a judgement with reasons and evidence.</p>
+      ${ORD.map(k => `<div class="wq"><p><b>${esc(s.v[k].q)}</b> <span style="float:right">${marksTxt(s.v[k].marks)}</span></p>${lines(Math.round(s.v[k].marks * 1.5))}</div>`).join('')}</div>`).join('');
+  } else if (kind === 'verbs') {
+    h = head('the four verbs') + `<div class="vgrid">${verbTable()}</div><p style="font-size:9.5pt;margin-top:8px">Time: roughly two minutes a mark. Length: about ${D.wpm[0]} to ${D.wpm[1]} words a mark, as a guide only. Each verb includes the one below it.</p>`;
+  } else {
+    h = head('model answers (teacher copy)') + `<p style="font-size:9.5pt;margin-bottom:8px">Teaching aids, not marking guidelines. The practice questions were written for this class in HSC style. Figures checked ${esc(D.asAt)}.</p>` +
+      SETS.map(s => `<h2 style="font-size:11.5pt;margin:8px 0 4px">${esc(s.title)}</h2>` + ORD.map(k => `<div class="wsm"><h3>${esc(V[k].name)} (${marksTxt(s.v[k].marks)}, ${words(s.v[k].model)} words): ${esc(s.v[k].q)}</h3><p>${esc(s.v[k].model)}</p></div>`).join('')).join('');
+  }
+  $('#sheet').innerHTML = h;
+}
+
+/* ---------- links in ---------- */
+function fromHash() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get('set')) { const i = SETS.findIndex(s => s.id === h.get('set')); if (i >= 0) { S.set = i; if (ORD.includes(h.get('verb'))) S.verb = h.get('verb'); return 'write'; } }
+  if (h.get('m')) { const i = SETS.findIndex(s => s.id === h.get('m')); if (i >= 0) { S.mset = i; return 'match'; } }
+  return h.get('view') || 'write';
+}
+if (framed) $$('.foot a[href]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+window.addEventListener('hashchange', () => show(fromHash(), true));
+show(fromHash(), true);
+})();
+</script>
+</body>
+</html>
