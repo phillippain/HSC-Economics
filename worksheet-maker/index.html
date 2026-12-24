@@ -2022,7 +2022,7 @@ function driveDialog(then) {
   $('#d-url').value = conn.url || '';
   $('#d-copy').onclick = async () => {
     let src;
-    try { const r = await fetch('drive-saver/Code.gs?v=ba8dbc16b0'); if (!r.ok) throw 0; src = await r.text(); } catch (e) { $('#d-msg').textContent = 'The script could not be loaded. Check the connection and try again.'; return; }
+    try { const r = await fetch('drive-saver/Code.gs?v=f939883f23'); if (!r.ok) throw 0; src = await r.text(); } catch (e) { $('#d-msg').textContent = 'The script could not be loaded. Check the connection and try again.'; return; }
     if (!src.includes("'__WORKSHEET_SAVER_KEY__'")) { $('#d-msg').textContent = 'The script file looks wrong. Reload the page and try again.'; return; }
     src = src.replace("'__WORKSHEET_SAVER_KEY__'", `'${conn.key}'`);
     if (!src.includes(`'${location.origin}'`)) src = src.replace(/const ORIGINS = \[/, `const ORIGINS = ['${location.origin}', `);
@@ -2516,7 +2516,7 @@ function renderHelp() {
 async function init() {
   try {
     // The version in the address stops browsers keeping an old copy; plain data.json is the fallback
-    let r = await fetch('data.json?v=ba8dbc16b0').catch(() => null);
+    let r = await fetch('data.json?v=f939883f23').catch(() => null);
     if (!r || !r.ok) r = await fetch('data.json');
     if (!r.ok) throw new Error(r.status);
     D = await r.json();

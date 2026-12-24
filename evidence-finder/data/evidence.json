@@ -56941,16 +56941,16 @@
    {
     "label": "China, life expectancy at birth",
     "value": "78.4 years (world 73.7)",
-    "asAt": "HDR 2026",
+    "asAt": "2025 (HDR 2026)",
     "issue": "global",
-    "source": "UNDP, as reported by x-cmd"
+    "source": "UNDP, Human Development Report 2026, Table 1"
    },
    {
     "label": "China, mean years of schooling",
     "value": "8.3 years (world 9.0; expected 15.9)",
-    "asAt": "HDR 2026",
+    "asAt": "2025 (HDR 2026)",
     "issue": "global",
-    "source": "UNDP, as reported by x-cmd"
+    "source": "UNDP, Human Development Report 2026, Table 1"
    },
    {
     "label": "China, GDP per person",
@@ -56989,13 +56989,17 @@
    }
   ],
   "extended": "Evaluate the impact of globalisation on economic growth and development in an economy other than Australia.",
-  "note": "A data sheet compiled on 25 December 2026 from several sources, not one report. The life expectancy and schooling figures are from a secondary report of the Human Development Report 2026 (x-cmd) and should be checked against the UNDP tables. The years differ between figures. Foreign direct investment is not covered.",
+  "note": "A data sheet compiled on 25 December 2026 from several sources, not one report. The HDI, life expectancy and schooling figures were checked against Table 1 of the Human Development Report 2026. The years differ between figures. Foreign direct investment is not covered.",
   "file": {
    "path": "files/2026-12/2026-12-25-china-development-indicators.pdf",
    "label": "Two-page data sheet",
    "pages": 2
   },
   "links": [
+   {
+    "label": "UNDP, Human Development Report 2026, Table 1: HDI and its components",
+    "url": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf"
+   },
    {
     "label": "China Daily, China reaches 'very high human development' on the HDI, 4 December 2026",
     "url": "https://www.chinadailyhk.com/article/643721"
@@ -57027,10 +57031,6 @@
    {
     "label": "Our World in Data, China: CO2 country profile",
     "url": "https://ourworldindata.org/co2/country/china"
-   },
-   {
-    "label": "x-cmd, China Enters the Very High Human Development Tier, 10 December 2026",
-    "url": "https://www.x-cmd.com/blog/261210-china-extreme-hdi/"
    }
   ]
  }

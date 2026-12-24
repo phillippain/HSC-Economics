@@ -41,12 +41,12 @@
               {"t": "China's GDP growth target: 4.5 to 5.0%", "ok": false, "why": "Close, but no. A growth target says how fast, not what the growth depends on.", "ev": "2026-12-07-china-politburo-industrial-upgrading", "has": ["4.5–5.0%"]}],
   "weak": "China's trade surplus is US$1.16 trillion.",
   "model": [["C", "China's economic growth depends heavily on exports:"], ["F", "its trade surplus reached US$1.16 trillion, with exports up 30.2% on a year earlier,"], ["W", "in 2026,"], ["S", "which means demand from other economies, not from Chinese households, is carrying growth."]]},
- {"id": "es1-china-consumption", "sec": "1E", "q": {"s": "II", "y": 2021, "l": "Q21(c)"}, "point": "Household demand in China is weak.",
-  "figures": [{"t": "China's retail sales grew 0.4% over the year to October 2026; consumer prices rose 0.6% over the year to November", "ok": true, "why": "Yes. Slow retail sales show households are spending little, and prices that barely rise confirm that demand is weak.", "ev": "2026-11-18-china-slowdown-deepens-reuters", "has": ["+0.4%"]},
-              {"t": "China's industrial output grew 4.8% over the year to October 2026", "ok": false, "why": "Not this one. Factory output is supply, and much of it is exported. It does not show what households are buying.", "ev": "2026-11-18-china-slowdown-deepens-reuters", "has": ["+4.8%"]},
-              {"t": "China's producer prices rose 5.3%", "ok": false, "why": "Close, but no. Producer prices are costs for firms. Household demand shows in consumer prices and retail sales.", "ev": "2026-12-09-china-november-cpi-ppi", "has": ["5.3%"]}],
-  "weak": "Retail sales in China grew 0.4%.",
-  "model": [["C", "Household demand in China is weak:"], ["F", "retail sales grew only 0.4% and consumer prices only 0.6%"], ["W", "over the year to October and November 2026,"], ["S", "which shows that the gains from growth are not yet reaching household living standards."]]}
+ {"id": "es1-china-inequality", "sec": "1E", "q": {"s": "II", "y": 2021, "l": "Q21(c)"}, "point": "The gains from China's growth have been shared unequally.",
+  "figures": [{"t": "China's Gini coefficient for income: 0.465 (2024); urban incomes 2.31 times rural incomes (2025)", "ok": true, "why": "Yes. The Gini coefficient measures how unequally income is shared, and the urban to rural comparison shows who has gained most.", "ev": "2026-12-25-china-development-indicators", "has": ["0.465", "2.31 to 1"]},
+              {"t": "China's HDI: 0.813, rank 74 of 193 (2025)", "ok": false, "why": "Close, but no. The HDI measures average development. An average cannot show how the gains are shared.", "ev": "2026-12-25-china-development-indicators", "has": ["0.813 (rank 74 of 193"]},
+              {"t": "China produces 31.84% of the world's CO2 emissions (2025)", "ok": false, "why": "Not this one. This is a cost of China's growth, but it is about the environment, not about income.", "ev": "2026-12-25-china-development-indicators", "has": ["31.84%"]}],
+  "weak": "China's Gini coefficient is 0.465.",
+  "model": [["C", "The gains from China's growth have been shared unequally:"], ["F", "urban incomes were 2.31 times rural incomes"], ["W", "in 2025 (Xinhua, using official figures),"], ["S", "which shows that the strategy of export-led growth has favoured cities over the countryside."]]}
 ],
 "fixes": [
  {"id": "f1-vague", "top": "T1", "point": "China has a large trade surplus.", "sentence": "China sells way more to the world than it buys.", "answer": "A", "why": "“Way more” is not a figure. The point needs the size of the surplus.", "fix": "China's trade surplus reached US$1.16 trillion in 2026.", "evidence": [{"ev": "2026-12-09-us-trade-deficit-widens", "has": ["US$1.16tn"]}]},
