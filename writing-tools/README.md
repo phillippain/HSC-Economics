@@ -1,7 +1,7 @@
 # Writing tools (hub page)
 
 The page behind the **Writing tools** row of the Other tools menu. It is one list: a row for each
-of the six writing tools and one for the Extended Response Builder. Each row has the tool's name,
+of the seven writing tools and one for the Extended Response Builder. Each row has the tool's name,
 its one-line description, and "Use it when:" followed by the kind of feedback that points to it,
 so a student can go from a comment on their work to the right tool.
 

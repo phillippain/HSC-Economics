@@ -36,7 +36,7 @@ SITES = [
     #  '<path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7zM10 17.5h4"/>'),
     ("Writing", "essay", "Extended Response Builder", "Plan a Section II, III or IV answer", "essay-builder/",
      '<path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/>'),
-    # The Writing tools page. The menu lists the six writing tools (HUB below) straight under this row.
+    # The Writing tools page. The menu lists the writing tools (HUB below) straight under this row.
     ("Writing", "writing", "Writing tools", "Start here: find the right tool for you", "writing-tools/",
      '<path d="M4 6h16M4 11h16M4 16h9"/><path d="M15.5 19.5l1-3.5 3.5-3.5 2.5 2.5-3.5 3.5z"/>'),
     ("Diagrams and models", "chain", "Chain Builder", "Cause and effect, one link at a time", "chain-builder/",
@@ -82,6 +82,8 @@ HUB = [
      '<circle cx="5" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><path d="M7 6h3M14 6h3l2 0M4 13h16M4 17h11"/>'),
     ("evsent", "Evidence into Sentences", "Choose the right figure and make it do work", "evidence-sentences/",
      '<path d="M4 19V9M9 19V5M14 19v-7"/><path d="M17 17l3 3M20 17l-3 3" transform="translate(0 -1)"/>'),
+    ("stim", "Using the Stimulus", "Use the information provided in Section III", "stimulus-weaver/",
+     '<path d="M4 5h16v6H4z"/><path d="M4 8h16M10 5v6"/><path d="M5 15h14M5 19h9"/>'),
     ("upgrade", "Paragraph Upgrader", "Lift a paragraph from describing to judging", "paragraph-upgrader/",
      '<path d="M4 20h4v-4h4v-4h4V8h4"/><path d="M14 4h6v6"/>'),
     ("judge", "Judgement Trainer", "Turn describing into judging, and write conclusions", "judgement-trainer/",
@@ -103,6 +105,7 @@ PAGES = {
     "upgrade": ["paragraph-upgrader/template.html", "paragraph-upgrader/index.html"],
     "evsent":  ["evidence-sentences/template.html", "evidence-sentences/index.html"],
     "marker":  ["be-the-marker/template.html", "be-the-marker/index.html"],
+    "stim":    ["stimulus-weaver/template.html", "stimulus-weaver/index.html"],
     "prose":   ["chain-to-prose/template.html", "chain-to-prose/index.html"],
     "verbs":   ["directive-verb-trainer/template.html", "directive-verb-trainer/index.html"],
     "chain":   ["chain-builder/template.html", "chain-builder/index.html"],

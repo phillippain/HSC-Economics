@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<!-- GA:START (Google Analytics; written by build/build_analytics.py, do not edit here) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-11YGV11ZES"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-11YGV11ZES');</script>
+<!-- GA:END -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HSC Economics Using the Stimulus</title>
+<meta name="description" content="Practise using statistics in HSC Economics writing: choose the figure that supports a point, then weave itto a sentence with its date, source and what it shows.">
+<style>
+/*__FONTS__*/
+:root{
+  --bg:#f3f5fa; --card:#ffffff; --card2:#e9eef8; --ink:#0b1330; --mut:#3b4663; --rule:#c9d2e4; --rule2:#a7b3cd;
+  --acc:#1c3fb0; --acc-ink:#ffffff; --acc-soft:#e3eafb; --gap:#c93a22; --ok:#1c7d52;
+  --mv:#6d3fc4; --mr:#1c63b0; --me:#b85c00; --ml:#0f7b7b;
+  --shadow:0 1px 0 rgba(14,21,38,.06),0 8px 24px -14px rgba(14,21,38,.25);
+  --head:'Manrope','Avenir Next','Segoe UI',system-ui,sans-serif;
+  --body:'Manrope','Segoe UI',system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#0c1120; --card:#151c30; --card2:#1b2339; --ink:#e9eefb; --mut:#a2aec9; --rule:#27304b; --rule2:#3a4566;
+  --acc:#8fa6ff; --acc-ink:#0c1120; --acc-soft:#212c52; --gap:#ff8b72; --ok:#59d39b;
+  --mv:#b79bff; --mr:#7fb6ff; --me:#ffb066; --ml:#5fd6d0;
+  --shadow:0 1px 0 rgba(0,0,0,.4),0 8px 24px -14px rgba(0,0,0,.6);
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0c1120; --card:#151c30; --card2:#1b2339; --ink:#e9eefb; --mut:#a2aec9; --rule:#27304b; --rule2:#3a4566;
+    --acc:#8fa6ff; --acc-ink:#0c1120; --acc-soft:#212c52; --gap:#ff8b72; --ok:#59d39b;
+    --mv:#b79bff; --mr:#7fb6ff; --me:#ffb066; --ml:#5fd6d0;
+    --shadow:0 1px 0 rgba(0,0,0,.4),0 8px 24px -14px rgba(0,0,0,.6);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:500 1rem/1.5 var(--body);color:var(--ink);background:var(--bg)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 60px}
+h1,h2,h3{font-family:var(--head);letter-spacing:-.015em;margin:0}
+p{margin:0}
+.mast{padding:18px 0 14px;border-bottom:2px solid var(--acc);margin-bottom:16px}
+.school{font-size:.78rem;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.mast h1{font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.1;font-weight:800}
+.mast .tag{color:var(--mut);font-size:.95rem;margin-top:2px}
+body.embed .school{display:none}
+.tabs{display:flex;gap:4px;border-bottom:2px solid var(--rule2);margin:6px 0 16px;flex-wrap:wrap}
+.tab{border:0;background:none;padding:.55rem .9rem;font-family:var(--head);font-weight:700;font-size:1rem;color:var(--mut);border-bottom:3px solid transparent;margin-bottom:-2px}
+.tab[aria-selected="true"]{color:var(--acc);border-color:var(--acc)}
+.view{display:none}.view.on{display:block}
+.btn{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--acc);background:var(--acc);color:var(--acc-ink);border-radius:8px;padding:.55rem 1rem;font-weight:700;font-size:.95rem;text-decoration:none}
+.btn.ghost{background:var(--card);color:var(--ink);border-color:var(--rule2);font-weight:600}
+.btn.ghost:hover{border-color:var(--acc);color:var(--acc)}
+.btn:disabled{opacity:.45;cursor:default}
+.sub{color:var(--mut);font-size:.93rem}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nav{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.dots{display:flex;flex-wrap:wrap;gap:6px}
+.dot{width:2.1rem;height:2.1rem;border-radius:50%;border:2px solid var(--rule2);background:var(--card);font-weight:700;font-size:.9rem;display:grid;place-items:center;padding:0}
+.dot.done{border-color:var(--ok);color:var(--ok)}
+.dot[aria-current="true"]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.secs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chip{border:1.5px solid var(--rule2);background:var(--card);border-radius:999px;padding:.35rem .8rem;font-size:.9rem;font-weight:600;text-align:left}
+.chip:hover{border-color:var(--acc)}
+.chip[aria-pressed="true"]{background:var(--acc-soft);border-color:var(--acc);color:var(--acc)}
+.chip.ev{border-radius:10px;font-weight:500}
+.step{margin-top:18px}
+.step>h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);font-family:var(--body);font-weight:700;display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.step>h3 b{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--acc);color:var(--acc-ink);font-size:.8rem;letter-spacing:0}
+.q{border-left:6px solid var(--acc);background:var(--card2);border-radius:10px;padding:12px 14px}
+.q .ref{font-size:.8rem;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.q .txt{font-size:1.08rem;font-weight:600;margin-top:2px}
+.desc{border:2px dashed var(--rule2);border-radius:10px;padding:10px 14px;font-size:1.05rem}
+.why{margin-top:6px;font-size:.93rem;color:var(--mut)}
+.why b{color:var(--gap)}
+.pick{display:grid;gap:10px}
+.pick label,.lab{font-weight:700;font-size:.93rem;display:block;margin-bottom:4px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+textarea{width:100%;min-height:9.5rem;border:2px solid var(--rule2);border-radius:10px;background:var(--card);padding:.6rem .75rem;font-size:1.02rem;line-height:1.5;resize:vertical}
+textarea:focus{border-color:var(--acc);outline:none}
+.plan{font-size:.9rem;color:var(--mut);margin-bottom:6px}
+.plan span{color:var(--ink);font-weight:600}
+.starters{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.starters .chip{font-size:.82rem;padding:.2rem .65rem}
+.count{font-size:.82rem;color:var(--mut);margin-top:2px}
+.checks{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.checks label{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--rule);border-radius:10px;padding:.5rem .7rem;cursor:pointer}
+.checks input{width:1.2rem;height:1.2rem;margin-top:.15rem;flex:none;accent-color:var(--ok)}
+.checks label:has(input:checked){border-color:var(--ok)}
+.checks small{display:block;color:var(--mut);font-size:.84rem}
+.tally{margin-top:8px;font-weight:700}
+.tally.all{color:var(--ok)}
+.model{border-radius:10px;border:1px solid var(--rule);padding:12px 14px;font-size:1.03rem;line-height:1.65}
+.mv,.mr,.me,.ml{padding:.08em .25em;border-radius:4px;border-bottom:3px solid var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.mv{--c:var(--mv)}.mr{--c:var(--mr)}.me{--c:var(--me)}.ml{--c:var(--ml)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.84rem;margin-bottom:8px}
+.legend i{display:inline-block;width:.8em;height:.8em;border-radius:3px;background:var(--c);margin-right:5px;vertical-align:-1px}
+.note{font-size:.86rem;color:var(--mut);margin-top:8px}
+.yours{border-left:4px solid var(--rule2);padding:6px 12px;margin-bottom:10px;white-space:pre-wrap;font-size:1rem}
+.four{display:grid;gap:12px}
+.four textarea{min-height:4.6rem}
+.four .n{display:flex;gap:8px;align-items:baseline;font-weight:700;font-size:.95rem;margin-bottom:4px}
+.four .n b{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:6px;background:var(--c);color:#fff;font-size:.82rem;flex:none}
+.four .n span{font-weight:500;color:var(--mut);font-size:.88rem}
+ul.plain{margin:4px 0 0;padding-left:1.15em;display:grid;gap:3px}
+.guide{display:grid;gap:14px}
+.guide h2{font-size:1.15rem;margin-bottom:6px}
+.bank{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.bank div{border:1px solid var(--rule);border-radius:10px;padding:8px 12px;background:var(--card2)}
+.bank h3{font-size:.9rem;margin-bottom:2px}
+.bank p{font-size:.9rem}
+.work .item{border-top:1px solid var(--rule);padding:12px 0}
+.work .item:first-child{border-top:0;padding-top:0}
+.work .item h3{font-size:.95rem}
+.work .meta{font-size:.84rem;color:var(--mut);margin:2px 0 6px}
+.field{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.field input{border:2px solid var(--rule2);border-radius:8px;background:var(--card);padding:.4rem .6rem;width:14em;max-width:100%}
+.wshead{display:flex;justify-content:space-between;gap:10px;align-items:flex-end;flex-wrap:wrap;margin-bottom:10px}
+.foot{color:var(--mut);font-size:.82rem;margin-top:26px;border-top:1px solid var(--rule2);padding-top:12px}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:.5rem .9rem;border-radius:8px;font-size:.9rem;z-index:20}
+#sheet{display:none}
+@media (max-width:560px){.wrap{padding:0 12px 50px}.panel{padding:14px 14px}.tab{padding:.5rem .6rem;font-size:.93rem}}
+
+/* printing: body.p-work prints "My work"; body.p-sheet prints the paper worksheet */
+@media print{
+  @page{size:A4;margin:14mm}
+  :root,:root[data-theme="dark"],:root:not([data-theme="light"]){--bg:#fff;--card:#fff;--card2:#f1f3f8;--ink:#000;--mut:#333;--rule:#999;--rule2:#777;--acc:#10253f;--mv:#6d3fc4;--mr:#1c63b0;--me:#b85c00;--ml:#0f7b7b}
+  body{background:#fff;font-size:10.5pt}
+  .smbar,.mast,.tabs,.foot,.noprint,.toast{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .view{display:none!important}
+  .panel{box-shadow:none;border:0;padding:0}
+  body.p-work #v-work{display:block!important}
+  body.p-sheet #sheet{display:block!important}
+  .work .item{break-inside:avoid}
+  .ws{break-inside:avoid;border:1px solid #777;border-radius:6px;padding:8px 12px;margin-bottom:10px}
+  .ws h3{font-size:10pt}
+  .ws .q{border-left:4px solid #10253f;padding:5px 9px;margin:4px 0}
+  .ws .q .txt{font-size:10.5pt}
+  .ws .desc{border:1px dashed #777;padding:4px 9px;font-size:10.5pt;margin:4px 0}
+  .ws .o{font-size:9.5pt;margin:2px 0}
+  .ws .o b{display:inline-block;min-width:8.2em}
+  .ws .box{display:inline-block;width:.85em;height:.85em;border:1px solid #000;border-radius:2px;margin:0 .3em 0 .7em;vertical-align:-1px}
+  .ws .lines div{border-bottom:1px solid #999;height:7.5mm}
+  .ws .ck{font-size:9pt;margin-top:5px}
+  .wshead{display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid #10253f;padding-bottom:4px;margin-bottom:8px}
+  .wshead h2{font-size:13pt}
+  .wshead p{font-size:9.5pt}
+  .wsm{break-inside:avoid;margin-bottom:9px;font-size:10pt}
+  .wsm h3{font-size:10pt}
+  .pb{break-before:page}
+}
+
+/* evidence into sentences */
+:root{--mp:#b3261e}
+:root[data-theme="dark"]{--mp:#ff8b72}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--mp:#ff8b72}}
+.mp{--c:var(--mp);padding:.08em .25em;border-radius:4px;border-bottom:3px solid var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.point{margin-top:8px;border:2px solid var(--acc);border-radius:10px;padding:8px 14px;font-size:1.05rem;font-weight:600}
+.point span{display:block;font-size:.76rem;text-transform:uppercase;letter-spacing:.05em;color:var(--acc);font-weight:700}
+.figs{display:grid;gap:7px}
+.fig{text-align:left;border:1.5px solid var(--rule2);background:var(--card);border-radius:10px;padding:.55rem .8rem;font-size:.97rem;font-weight:500}
+.fig:hover:not(:disabled){border-color:var(--acc)}
+.fig[aria-pressed="true"]{border-color:var(--acc);background:var(--acc-soft)}
+.fig.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent);font-weight:600}
+.fig.no{border-color:var(--gap);background:color-mix(in srgb,var(--gap) 10%,transparent)}
+.fig:disabled{cursor:default;opacity:.6}.fig.ok:disabled,.fig.no:disabled{opacity:1}
+.fb{margin-top:8px;font-size:.95rem;font-weight:600;border-left:4px solid var(--c);padding:2px 10px}
+.fb.ok{--c:var(--ok)}.fb.no{--c:var(--gap)}
+@media print{:root,:root[data-theme="dark"],:root:not([data-theme="light"]){--mp:#b3261e}}
+
+/* wide screens: more of the page, in two columns (reading on the left, writing on the right) */
+.wrap{max-width:1320px}
+.guide{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:start}
+@media (min-width:1000px){
+  .cols2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 32px;align-items:start}
+  .cols2>.colA{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto;padding-right:4px}
+  .cols2>.colB{border-left:1px solid var(--rule);padding-left:32px;min-height:12rem}
+  .cols2>*>.step:first-child{margin-top:6px}
+  .colB[data-wait]:not(:has(>.step:not([hidden])))::before{content:attr(data-wait);display:block;color:var(--mut);font-size:.95rem;padding-top:10px}
+  .cards.wide3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cards.wide2{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media print{.cols2{display:block}.cols2>.colB{border:0;padding:0}}
+
+/* the stimulus */
+.stim{border:1.5px solid var(--rule2);border-radius:10px;padding:10px 12px;margin:10px 0;background:var(--card2)}
+.stimh{font-weight:800;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:var(--acc);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.stimh span{font-weight:500;text-transform:none;letter-spacing:0;color:var(--mut)}
+.stim figure{margin:10px 0 0}.stim figcaption{font-weight:700;font-size:.92rem;margin-bottom:4px}
+.stim table{width:100%;border-collapse:collapse;font-size:.9rem;background:var(--card)}
+.stim th,.stim td{border:1px solid var(--rule);padding:.3rem .5rem;text-align:right}
+.stim thead th{background:var(--acc-soft);font-weight:700}.stim th[scope=row],.stim thead th:first-child{text-align:left;font-weight:600}
+.stim svg{width:100%;max-width:460px;height:auto;display:block;background:var(--card);border:1px solid var(--rule);border-radius:6px}
+.stim .sb{fill:var(--acc)}.stim .sl,.stim .sv{font-size:12px;font-weight:500;fill:var(--ink)}.stim .sv{font-weight:700}
+.stim blockquote{margin:0;padding:.45rem .7rem;border-left:4px solid var(--acc);background:var(--card);font-size:.95rem}
+.stim .ssrc{font-size:.76rem;color:var(--mut);margin-top:3px}
+@media print{#sheet .q{border-left:4px solid #10253f;padding:5px 9px;margin:6px 0;font-size:10.5pt}#sheet .q .ref{font-size:8.5pt;font-weight:700}.stim{background:#fff;border-color:#777;break-inside:avoid}.stim.tight{font-size:9pt}.stim .sb{fill:#10253f}.stim table,.stim svg,.stim blockquote{background:#fff}}
+
+/* topic picker */
+.tops{margin-bottom:8px}
+.chip.tp{border-radius:10px;display:grid;gap:0;padding:.35rem .85rem;font-weight:800;text-align:left}
+.chip.tp span{font-weight:500;font-size:.78rem;color:var(--mut)}
+.chip.tp[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.chip.tp[aria-pressed="true"] span{color:var(--acc-ink);opacity:.85}
+</style>
+</head>
+<body>
+<!-- SITEMENU:START built by build/build_sitemenu.py; edit the list of tools there, not here -->
+<style>
+.smbar{display:flex;justify-content:flex-end;padding:10px 20px 0;font-family:'Manrope','Public Sans','Segoe UI',system-ui,-apple-system,sans-serif}
+.smw{display:inline-flex;gap:8px;align-items:center;font-size:13px;line-height:1.3}
+.sm{position:relative;display:inline-block;text-align:left}
+.smw svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sm-btn{list-style:none;cursor:pointer;display:inline-flex;gap:7px;align-items:center;background:#ffd24a;color:#1a1d2b;border:1px solid #d9ad16;border-radius:999px;padding:6px 13px;font-weight:700;white-space:nowrap;text-decoration:none;user-select:none;-webkit-user-select:none}
+.sm-btn::-webkit-details-marker{display:none}
+.sm-btn:hover{background:#ffe07a}
+.sm-btn:focus-visible{outline:3px solid #1746d1;outline-offset:2px}
+.sm[open]>summary .sm-caret{transform:rotate(180deg)}
+.sm-list{position:fixed;top:0;left:0;z-index:1000;width:min(340px,calc(100vw - 16px));max-height:calc(100vh - 90px);overflow:auto;background:#fff;color:#1a1d2b;border:1px solid #dcdfea;border-radius:14px;box-shadow:0 12px 34px rgba(10,14,40,.3);padding:8px;display:flex;flex-direction:column;gap:1px;font-weight:400}
+.sm:not([open]) .sm-list{display:none}
+.sm-g>summary{list-style:none;cursor:pointer;display:flex;gap:8px;align-items:center;padding:9px 10px;border-radius:9px;font-size:14px;font-weight:800;user-select:none;-webkit-user-select:none}
+.sm-g>summary::-webkit-details-marker{display:none}
+.sm-g>summary:hover,.sm-g>summary:focus-visible{background:#eaf0fe;outline:none}
+.sm-g>summary i{font-style:normal;font-size:11px;font-weight:700;color:#5a6072;background:#eef0f6;border-radius:999px;padding:1px 7px}
+.sm-g>summary .sm-gc{margin-left:auto;font-size:16px;color:#5a6072}
+.sm-g[open]>summary .sm-gc{transform:rotate(180deg)}
+.sm-g[open]{padding-bottom:4px}
+.sm-g.sm-here>summary b{color:#7d5f00}
+.sm-a{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center;padding:7px 10px;border-radius:9px;color:inherit;text-decoration:none}
+.sm-a svg{font-size:18px;color:#1746d1}
+.sm-a b{display:block;font-size:14px;font-weight:700;color:inherit}
+.sm-a em{display:block;font-style:normal;font-size:12px;color:#5a6072}
+a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
+.sm-sub{margin-left:14px;padding-top:5px;padding-bottom:5px}
+.sm-cur{background:#fff3c9}
+.sm-cur em{color:#7d5f00;font-weight:700}
+.sm-ext{border-top:1px solid #dcdfea;margin-top:6px;padding-top:10px;border-radius:0 0 9px 9px}
+@media print{.smbar{display:none !important}}
+:root[data-theme="dark"] .sm-list{background:#151c30;color:#e9eefb;border-color:#27304b}
+:root[data-theme="dark"] .sm-a em,:root[data-theme="dark"] .sm-g>summary i,:root[data-theme="dark"] .sm-g>summary .sm-gc{color:#a2aec9}
+:root[data-theme="dark"] .sm-g>summary i{background:#212c52}
+:root[data-theme="dark"] .sm-g>summary:hover,:root[data-theme="dark"] .sm-g>summary:focus-visible{background:#212c52}
+:root[data-theme="dark"] .sm-g.sm-here>summary b{color:#e6bd45}
+:root[data-theme="dark"] .sm-a svg{color:#8fa6ff}
+:root[data-theme="dark"] a.sm-a:hover,:root[data-theme="dark"] a.sm-a:focus-visible{background:#212c52}
+:root[data-theme="dark"] .sm-cur{background:#3a3010}
+:root[data-theme="dark"] .sm-cur em{color:#e6bd45}
+:root[data-theme="dark"] .sm-ext{border-color:#27304b}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) .sm-list{background:#151c30;color:#e9eefb;border-color:#27304b}
+:root:not([data-theme="light"]) .sm-a em,:root:not([data-theme="light"]) .sm-g>summary i,:root:not([data-theme="light"]) .sm-g>summary .sm-gc{color:#a2aec9}
+:root:not([data-theme="light"]) .sm-g>summary i{background:#212c52}
+:root:not([data-theme="light"]) .sm-g>summary:hover,:root:not([data-theme="light"]) .sm-g>summary:focus-visible{background:#212c52}
+:root:not([data-theme="light"]) .sm-g.sm-here>summary b{color:#e6bd45}
+:root:not([data-theme="light"]) .sm-a svg{color:#8fa6ff}
+:root:not([data-theme="light"]) a.sm-a:hover,:root:not([data-theme="light"]) a.sm-a:focus-visible{background:#212c52}
+:root:not([data-theme="light"]) .sm-cur{background:#3a3010}
+:root:not([data-theme="light"]) .sm-cur em{color:#e6bd45}
+:root:not([data-theme="light"]) .sm-ext{border-color:#27304b}
+}
+</style>
+<div class="smbar"><span class="smw"><a class="sm-btn sm-home" href="https://sites.google.com/education.nsw.gov.au/hsceconomics-at-sscbwb/home" aria-label="Home: back to the HSC Economics website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Home</a>
+<details class="sm" id="sitemenu"><summary class="sm-btn" aria-label="Other tools: open the list of HSC Economics tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Other tools<svg class="sm-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="sm-list">
+  <details class="sm-g" name="sm-g"><summary><b>Finders</b><i>2</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../hsc-question-finder-site/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 16h6"/></svg><span><b>Question Finder</b><em>Every HSC question, 2002 to 2025</em></span></a>
+    <a class="sm-a" href="../evidence-finder/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg><span><b>Evidence Finder</b><em>News, statistics and reports by dot point</em></span></a>
+  </details>
+  <details class="sm-g sm-here" name="sm-g" open><summary><b>Writing</b><i>9</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../essay-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></svg><span><b>Extended Response Builder</b><em>Plan a Section II, III or IV answer</em></span></a>
+    <a class="sm-a" href="../writing-tools/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 11h16M4 16h9"/><path d="M15.5 19.5l1-3.5 3.5-3.5 2.5 2.5-3.5 3.5z"/></svg><span><b>Writing tools</b><em>Start here: find the right tool for you</em></span></a>
+    <a class="sm-a sm-sub" href="../chain-to-prose/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><path d="M7 6h3M14 6h3l2 0M4 13h16M4 17h11"/></svg><span><b>Cause and Effect Writer</b><em>Write cause and effect as linked sentences</em></span></a>
+    <a class="sm-a sm-sub" href="../evidence-sentences/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M9 19V5M14 19v-7"/><path d="M17 17l3 3M20 17l-3 3" transform="translate(0 -1)"/></svg><span><b>Evidence into Sentences</b><em>Choose the right figure and make it do work</em></span></a>
+    <span class="sm-a sm-cur sm-sub" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v6H4z"/><path d="M4 8h16M10 5v6"/><path d="M5 15h14M5 19h9"/></svg><span><b>Using the Stimulus</b><em>You are here</em></span></span>
+    <a class="sm-a sm-sub" href="../paragraph-upgrader/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4v-4h4v-4h4V8h4"/><path d="M14 4h6v6"/></svg><span><b>Paragraph Upgrader</b><em>Lift a paragraph from describing to judging</em></span></a>
+    <a class="sm-a sm-sub" href="../judgement-trainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5l2.5 2.5 4.5-5"/></svg><span><b>Judgement Trainer</b><em>Turn describing into judging, and write conclusions</em></span></a>
+    <a class="sm-a sm-sub" href="../directive-verb-trainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4v-4h4v-4h4V8h4V4"/></svg><span><b>Directive Verb Trainer</b><em>Outline, explain, analyse, assess: the right depth</em></span></a>
+    <a class="sm-a sm-sub" href="../be-the-marker/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10l4 4v12H5z"/><path d="M8.5 13l2.5 2.5 4.5-5"/></svg><span><b>Be the Marker</b><em>Mark sample paragraphs against the criteria</em></span></a>
+  </details>
+  <details class="sm-g" name="sm-g"><summary><b>Diagrams and models</b><i>7</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../chain-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="12" r="2.5"/><path d="M7.5 12h9M13.5 9l3 3-3 3"/></svg><span><b>Chain Builder</b><em>Cause and effect, one link at a time</em></span></a>
+    <a class="sm-a" href="../macro-diagram-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="M7 7l11 9M7 17l11-9"/><circle cx="12.5" cy="12" r="1.6"/></svg><span><b>Macro Diagram Lab</b><em>AD–AS, the dollar, labour, Lorenz, externalities</em></span></a>
+    <a class="sm-a" href="../policy-simulator/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V10M10 20V10M14 20V10M18 20V10M3 10l9-6 9 6z"/></svg><span><b>Policy Simulator</b><em>You set the cash rate and the budget</em></span></a>
+    <a class="sm-a" href="../exchange-rate-explorer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/></svg><span><b>Exchange Rate Explorer</b><em>Floating, managed, flexible peg and fixed rates</em></span></a>
+    <a class="sm-a" href="../bop-explorer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 20h12M5 8h14M5 8l-2.5 6h5zM19 8l-2.5 6h5z"/></svg><span><b>Balance of Payments Explorer</b><em>Sort transactions, trace shocks, read the record</em></span></a>
+    <a class="sm-a" href="../protection-explainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7.5 20h9M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/></svg><span><b>Who Wins from Protection</b><em>Tariffs, quotas and subsidies explained</em></span></a>
+    <a class="sm-a" href="../diagram-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="M7 8l10 9M7 17l10-9"/></svg><span><b>Protection Diagram Lab</b><em>Experiment, predict and build the diagram</em></span></a>
+  </details>
+  <details class="sm-g" name="sm-g"><summary><b>Practice</b><i>2</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../calculation-trainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h0M16 12h0M8 16h2M12 16h0M16 16h0"/></svg><span><b>Calculation Trainer</b><em>Every HSC calculation, with the working</em></span></a>
+    <a class="sm-a" href="../multiple-choice-drill/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M11 7h9M11 17h9M5 17l1 1 2-2"/></svg><span><b>Multiple Choice Drill</b><em>All 340 Section I questions, 2009 to 2025</em></span></a>
+  </details>
+  <details class="sm-g" name="sm-g"><summary><b>Games</b><i>3</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../games/rate-call/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg><span><b>Rate call</b><em>Run the Reserve Bank for eight meetings</em></span></a>
+    <a class="sm-a" href="../games/balancing-act/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 9l5 10H7zM3 9h18"/><circle cx="6" cy="6" r="1.8"/><circle cx="18" cy="6" r="1.8"/></svg><span><b>Balancing act</b><em>Steer the balance of payments through shocks</em></span></a>
+    <a class="sm-a" href="../games/float/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><circle cx="12" cy="8" r="4"/></svg><span><b>Float</b><em>Trade the Aussie dollar as events hit</em></span></a>
+  </details>
+  <details class="sm-g" name="sm-g"><summary><b>Reference</b><i>3</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../economy-at-a-glance/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span><b>Economy at a Glance</b><em>The latest Australian indicators</em></span></a>
+    <a class="sm-a" href="../glossary/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/></svg><span><b>Economics Glossary</b><em>Key terms, flashcards and a quiz</em></span></a>
+    <a class="sm-a" href="../mind-map/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 000-6H9a3 3 0 010-6h6.5"/></svg><span><b>Topic Map</b><em>See how the course fits together</em></span></a>
+  </details>
+  <a class="sm-a sm-ext" href="https://sites.google.com/education.nsw.gov.au/hsceconomics-at-sscbwb/home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><span><b>HSC Economics website</b><em>Back to the main class site</em></span></a>
+</div></details></span></div>
+<script>(function(){var d=document.getElementById('sitemenu');if(!d)return;var s=d.querySelector('summary'),l=d.querySelector('.sm-list');var framed=false;try{framed=window.self!==window.top}catch(e){framed=true}if(framed)d.parentNode.querySelectorAll('a').forEach(function(a){a.target='_blank';a.rel='noopener'});function place(){var b=s.getBoundingClientRect(),w=l.offsetWidth,x=Math.min(Math.max(8,b.right-w),window.innerWidth-w-8),y=b.bottom+8;l.style.left=x+'px';l.style.top=y+'px';l.style.maxHeight=Math.max(160,window.innerHeight-y-12)+'px'}function shut(){if(d.open)d.open=false}d.addEventListener('toggle',function(){if(d.open)place()});var gs=l.querySelectorAll('details');gs.forEach(function(g){g.addEventListener('toggle',function(){if(g.open)gs.forEach(function(o){if(o!==g)o.open=false})})});document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))shut()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){shut();s.focus()}});window.addEventListener('scroll',shut,{passive:true});window.addEventListener('resize',shut)})();</script>
+<!-- SITEMENU:END -->
+<div class="wrap">
+<header class="mast">
+  <p class="school">Sydney Secondary College, Blackwattle Bay Campus</p>
+  <h1>Using the Stimulus</h1>
+  <p class="tag">Use the information provided in a Section III answer</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Views">
+  <button class="tab" role="tab" data-view="write">Weave it</button>
+  <button class="tab" role="tab" data-view="fix">Spot the problem</button>
+  <button class="tab" role="tab" data-view="work">My work</button>
+  <button class="tab" role="tab" data-view="guide">How to use stimulus</button>
+</nav>
+<main>
+<section class="view" id="v-write"></section>
+<section class="view" id="v-fix"></section>
+<section class="view" id="v-work"></section>
+<section class="view" id="v-guide">
+ <div class="guide">
+  <div class="panel">
+   <h2>What “refer to the information provided” means</h2>
+   <p>Every Section III question gives you stimulus: usually a table, a graph and a short extract. Markers look for answers that <b>use</b> it. Copying a figure out of the table is not using it. Using it means saying what it shows and then going further with what you know.</p>
+  </div>
+  <div class="panel">
+   <h2>The five parts of a woven sentence</h2>
+   <ul class="plain">
+    <li><span class="mp">Claim</span> The point your paragraph is making.</li>
+    <li><span class="mr">Refer</span> Say where it is: “As Table 1 shows”, “According to the extract”.</li>
+    <li><span class="me">Figure or phrase</span> The exact number with its unit, or a few words from the extract.</li>
+    <li><span class="mv">What it shows</span> “which shows”, “which means”, “so”.</li>
+    <li><span class="ml">Beyond the stimulus</span> Something the stimulus does not say: the reason, the economic term, or a figure of your own.</li>
+   </ul>
+  </div>
+  <div class="panel">
+   <h2>Four ways to read a table or graph</h2>
+   <div class="bank">
+    <div><h3>Change</h3><p>“widened from $32.8 billion to $37.7 billion”</p></div>
+    <div><h3>Share</h3><p>“about two-thirds of the deficit”</p></div>
+    <div><h3>Comparison</h3><p>“twice as high as for income”</p></div>
+    <div><h3>Trend</h3><p>“rises in each of the next two years”</p></div>
+   </div>
+  </div>
+  <div class="panel">
+   <h2>Four ways to lose the marks</h2>
+   <ul class="plain">
+    <li><b>Copying.</b> The figure is quoted and nothing is said about it.</li>
+    <li><b>Ignoring.</b> The paragraph never mentions the stimulus.</li>
+    <li><b>Misreading.</b> The wrong row, the wrong unit or the wrong direction.</li>
+    <li><b>Stopping.</b> The stimulus is read correctly, and then nothing of your own is added.</li>
+   </ul>
+   <p class="note">Aim to use each piece of stimulus once in a response, in the paragraph it fits best. Plan where each one goes in the <a href="../essay-builder/">Extended Response Builder</a>.</p>
+  </div>
+ </div>
+</section>
+</main>
+<div id="sheet"></div>
+<p class="foot">The questions are from past HSC Economics papers (© NSW Education Standards Authority), as held in the class <a href="../hsc-question-finder-site/">Question Finder</a>. The stimulus is <b>not</b> from those papers: it was made for this class from the <a href="../evidence-finder/">Evidence Finder</a>, class explainers and <a href="../economy-this-week/">The Economy This Week</a>, and checked against them in __ASAT__. The model sentences are teaching aids written for this class: copy the pattern, not the words. What you write is kept in this browser only.</p>
+</div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(function(){
+'use strict';
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const params = new URLSearchParams(location.search);
+if (params.get('embed') === '1') document.body.classList.add('embed');
+if (['light','dark'].includes(params.get('theme'))) document.documentElement.dataset.theme = params.get('theme');
+const framed = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
+if (framed) $$('a[href]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+
+const ALL = D.rounds, ALLF = D.fixes, SECS = D.secs, TOPICS = D.topics;
+let R = ALL, F = ALLF;
+const MOVE = { C: ['mp', 'Claim'], R: ['mr', 'Refer'], F: ['me', 'Figure or phrase'], S: ['mv', 'What it shows'], B: ['ml', 'Beyond the stimulus'] };
+const SETS = D.sets;
+const CHECKS = [
+  ['Refer', 'I say where it is from: “As Table 1 shows”, “According to the extract”.'],
+  ['Figure or phrase', 'I use the exact number with its unit, or a few words from the extract.'],
+  ['What it shows', 'I say what it shows for the point: “which shows”, “which means”, “so”.'],
+  ['Beyond', 'I add something the stimulus does not say: a reason, an economic term or a figure of my own.'],
+  ['Question', 'My sentences are about the question, in its words.']
+];
+const PROB = { A: 'Copies the stimulus: it does not say what it shows', B: 'Does not refer to the stimulus at all', C: 'Misreads the stimulus', D: 'Stops at the stimulus: adds nothing of its own' };
+
+/* ---------- saved work ---------- */
+const KEY = 'econ-stimulus-weaver-v1';
+let S = { r: {}, f: {}, name: '', cur: 0, fcur: 0, sec: '', top: '' };
+try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}') || {}); } catch (e) {}
+function setTop(id) { S.top = TOPICS.some(t => t.id === id) ? id : D.defaultTopic; R = ALL.filter(r => r.top === S.top); F = ALLF.filter(f => f.top === S.top); if (S.sec && !TOPIC().secs.includes(S.sec)) S.sec = ''; }
+const TOPIC = () => TOPICS.find(t => t.id === S.top);
+const topicChips = () => TOPICS.length < 2 ? '' : `<div class="secs tops noprint" role="group" aria-label="Topic">${TOPICS.map(t => `<button class="chip tp" data-top="${t.id}" aria-pressed="${t.id === S.top}">${esc(t.short)}<span>${esc(t.brief)}</span></button>`).join('')}</div>`;
+setTop(S.top);
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const rs = id => S.r[id] || (S.r[id] = { f: -1, tries: 0, t: '', ck: [], chk: 0, mod: 0 });
+const fs = id => S.f[id] || (S.f[id] = { g: '', chk: 0 });
+const words = t => (String(t || '').trim().match(/\S+/g) || []).length;
+const rDone = id => { const s = S.r[id]; return !!(s && s.mod); };
+const fDone = id => !!(S.f[id] && S.f[id].chk);
+
+const qRef = q => `${q.y} HSC, Section ${q.s}, ${q.l.replace('Q', 'Question ')}${q.m ? ` (${q.m} marks)` : ''}`;
+const qBox = q => `<div class="q"><p class="ref">${esc(qRef(q))}</p><p class="txt">${esc(q.t)}</p></div>`;
+const toast = msg => { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 1800); };
+const modelH = m => `<div class="legend">${Object.keys(MOVE).map(k => `<span style="--c:var(--${MOVE[k][0]})"><i></i>${MOVE[k][1]}</span>`).join('')}</div><div class="model">${m.map(([k, t]) => `<span class="${MOVE[k][0]}">${esc(t)}</span>`).join(' ')}</div>`;
+
+/* ---------- the stimulus ---------- */
+function chartH(it) {
+  const max = Math.max(...it.bars.map(b => b.v)), rowH = 30, w = 420, lab = 150, h = it.bars.length * rowH + 6;
+  return `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(it.title)}: ${esc(it.bars.map(b => b.l + ' ' + b.t).join(', '))}">` +
+    it.bars.map((b, i) => { const bw = Math.max(2, (w - lab - 78) * b.v / max), y = i * rowH + 5;
+      return `<text x="${lab - 8}" y="${y + 14}" text-anchor="end" class="sl">${esc(b.l)}</text><rect x="${lab}" y="${y}" width="${bw.toFixed(1)}" height="20" rx="3" class="sb"/><text x="${lab + bw + 6}" y="${y + 14}" class="sv">${esc(b.t)}</text>`; }).join('') + `</svg>`;
+}
+function stimH(id, tight) {
+  const st = SETS[id];
+  return `<div class="stim${tight ? ' tight' : ''}"><p class="stimh">The information provided<span>Made for this class. Not from an HSC paper.</span></p>` + st.items.map(it =>
+    `<figure><figcaption>${esc(it.label)}: ${esc(it.title)}</figcaption>` +
+    (it.kind === 'table' ? `<table><thead><tr>${it.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${it.rows.map(r => `<tr>${r.map((c, i) => i ? `<td>${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table>` :
+     it.kind === 'chart' ? chartH(it) : `<blockquote>${esc(it.text)}</blockquote>`) +
+    `<p class="ssrc">Source: ${esc(it.src)}</p></figure>`).join('') + `</div>`;
+}
+/* ---------- views ---------- */
+const VIEWS = ['write', 'fix', 'work', 'guide'];
+let view = 'write';
+function show(v, quiet) {
+  view = VIEWS.includes(v) ? v : 'write';
+  $$('.tab').forEach(t => t.setAttribute('aria-selected', t.dataset.view === view));
+  $$('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + view));
+  if (view === 'write') renderWrite(); else if (view === 'fix') renderFix(); else if (view === 'work') renderWork();
+  if (!quiet) setHash();
+}
+function setHash() {
+  let h = 'view=' + view;
+  if (view === 'write' && list()[S.cur]) h = 'r=' + list()[S.cur].id;
+  if (view === 'fix' && F[S.fcur]) h = 'f=' + F[S.fcur].id;
+  try { history.replaceState(null, '', '#' + h); } catch (e) {}
+}
+$$('.tab').forEach(t => t.addEventListener('click', () => show(t.dataset.view)));
+const list = () => S.sec ? R.filter(r => r.sec === S.sec) : R;
+function navH(items, cur, done, kind) {
+  return `<div class="nav noprint"><div class="dots" role="group" aria-label="Choose a ${kind}">` +
+    items.map((it, i) => `<button class="dot${done(it.id) ? ' done' : ''}" data-go="${i}" ${i === cur ? 'aria-current="true"' : ''} aria-label="${kind} ${i + 1}${done(it.id) ? ', done' : ''}">${done(it.id) && i !== cur ? '✓' : i + 1}</button>`).join('') +
+    `</div><span class="sub">${kind[0].toUpperCase() + kind.slice(1)} ${cur + 1} of ${items.length}</span></div>`;
+}
+function checksH(st) {
+  const n = CHECKS.filter((_, i) => st.ck[i]).length;
+  return `<ul class="checks">${CHECKS.map(([h, d], i) => `<li><label><input type="checkbox" data-ck="${i}" ${st.ck[i] ? 'checked' : ''}><span><b>${h}</b><small>${d}</small></span></label></li>`).join('')}</ul>` +
+    `<p class="tally${n === CHECKS.length ? ' all' : ''}">${n === CHECKS.length ? 'All ' + n + ' are there. Now compare your writing with the model.' : n + ' of ' + CHECKS.length + ' ticked. Add what is missing to your writing, then tick it.'}</p>`;
+}
+
+/* ---------- Weave it ---------- */
+function renderWrite() {
+  const L = list();
+  if (S.cur >= L.length) S.cur = 0;
+  const r = L[S.cur], st = rs(r.id), box = $('#v-write');
+  const got = st.f >= 0 && r.figures[st.f].ok;
+  box.innerHTML =
+    topicChips() + `<div class="secs noprint" role="group" aria-label="Part of the topic"><button class="chip" data-sec="" aria-pressed="${!S.sec}">All of ${esc(TOPIC().short)}</button>` +
+    TOPIC().secs.map(k => `<button class="chip" data-sec="${k}" aria-pressed="${S.sec === k}">${esc(SECS[k])}</button>`).join('') + `</div>` +
+    navH(L, S.cur, rDone, 'round') +
+    `<div class="panel">
+      <p class="sub" style="font-weight:700">${esc(SECS[r.sec] || '')}</p>
+      <div class="cols2"><div class="colA"><div class="step" style="margin-top:6px"><h3><b>1</b>Read the question, the stimulus and your point</h3>${qBox(r.q)}${stimH(r.set)}<p class="point"><span>Your paragraph's point</span>${esc(r.point)}</p></div>
+      </div><div class="colB"><div class="step"><h3><b>2</b>Choose the part of the stimulus that supports the point</h3>
+        <div class="figs">${r.figures.map((f, i) => `<button class="fig${st.f === i ? (f.ok ? ' ok' : ' no') : ''}" data-fig="${i}" aria-pressed="${st.f === i}" ${got && st.f !== i ? 'disabled' : ''}>${esc(f.t)}</button>`).join('')}</div>
+        ${st.f >= 0 ? `<p class="fb ${got ? 'ok' : 'no'}" role="status">${esc(r.figures[st.f].why)}${got ? '' : ' Choose again.'}</p>` : ''}
+      </div>
+      <div class="step" ${got ? '' : 'hidden'}><h3><b>3</b>This sentence only copies the stimulus</h3><p class="desc">${esc(r.weak)}</p><p class="why"><b>What is missing:</b> what it shows for the point, and anything of the writer's own.</p></div>
+      <div class="step" ${got ? '' : 'hidden'}><h3><b>4</b>Weave it in</h3>
+        <label class="lab" for="txt">Write two or three sentences that use the stimulus to support the point, then go beyond it.</label>
+        <div class="starters">${['As Table 1 shows, ', 'As Figure 1 shows, ', 'According to the extract, ', 'which shows that ', 'This is because ', 'In addition, '].map(s => `<button class="chip" data-start="${esc(s)}">${esc(s.trim())}</button>`).join('')}</div>
+        <textarea id="txt" spellcheck="true" placeholder="Start with the point, then refer to the stimulus…">${esc(st.t)}</textarea>
+        <p class="count" id="count"></p>
+        <div class="row" style="margin-top:8px"><button class="btn" id="check" ${st.chk ? 'hidden' : ''}>Check my writing</button></div>
+      </div>
+      <div class="step" id="s-check" ${st.chk ? '' : 'hidden'}><h3><b>5</b>Check: tick what your writing does</h3><div id="cks">${checksH(st)}</div>
+        <div class="row" style="margin-top:10px"><button class="btn" id="model" ${st.mod ? 'hidden' : ''}>Compare with a model</button></div>
+      </div>
+      <div class="step" id="s-model" ${st.mod ? '' : 'hidden'}><h3><b>6</b>Compare with a model</h3>
+        <p class="lab">Yours</p><div class="yours" id="yours">${esc(st.t)}</div>
+        <p class="lab">A model</p>${modelH(r.model)}
+        <p class="note">Copy the pattern, not the words. The parts can come in a different order, as long as all five are there.</p>
+        <div class="row" style="margin-top:12px"><button class="btn" id="next">${S.cur + 1 < L.length ? 'Next round' : 'See my work'}</button><button class="btn ghost" id="again">Start this round again</button></div>
+      </div>
+    </div></div></div>`;
+  count();
+}
+function count() {
+  const t = $('#txt'), c = $('#count'); if (!t || !c) return;
+  const n = words(t.value);
+  c.textContent = n + (n === 1 ? ' word' : ' words') + (n < 20 ? '. Write at least two sentences before you check.' : '');
+  const b = $('#check'); if (b) b.disabled = n < 20;
+}
+function insert(text) {
+  const t = $('#txt'); if (!t) return;
+  const b = t.selectionEnd == null ? t.value.length : t.selectionEnd;
+  const before = t.value.slice(0, b), pad = before && !/\s$/.test(before) ? ' ' : '';
+  t.value = before + pad + text + t.value.slice(b);
+  const p = (before + pad + text).length; t.focus(); t.setSelectionRange(p, p);
+  t.dispatchEvent(new Event('input', { bubbles: true }));
+}
+$('#v-write').addEventListener('click', e => {
+  const L = list(), r = L[S.cur], st = rs(r.id), b = e.target.closest('button'); if (!b) return;
+  const keep = () => { const y = window.scrollY; renderWrite(); window.scrollTo(0, y); };
+  if (b.dataset.sec !== undefined) { S.sec = b.dataset.sec; S.cur = 0; save(); renderWrite(); setHash(); return; }
+  if (b.dataset.go !== undefined) { S.cur = +b.dataset.go; save(); renderWrite(); setHash(); window.scrollTo(0, 0); return; }
+  if (b.dataset.fig !== undefined) { st.f = +b.dataset.fig; st.tries++; save(); keep(); return; }
+  if (b.dataset.start !== undefined) { insert(b.dataset.start); return; }
+  if (b.id === 'check') { st.chk = 1; save(); $('#s-check').hidden = false; b.hidden = true; $('#s-check').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); return; }
+  if (b.id === 'model') { st.mod = 1; save(); keep(); $('#s-model').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); return; }
+  if (b.id === 'next') { if (S.cur + 1 < L.length) { S.cur++; save(); renderWrite(); setHash(); window.scrollTo(0, 0); } else show('work'); return; }
+  if (b.id === 'again') { delete S.r[r.id]; save(); renderWrite(); window.scrollTo(0, 0); }
+});
+$('#v-write').addEventListener('input', e => {
+  const r = list()[S.cur], st = rs(r.id);
+  if (e.target.id === 'txt') { st.t = e.target.value; save(); count(); const y = $('#yours'); if (y) y.textContent = st.t; }
+  if (e.target.dataset.ck !== undefined) { st.ck[+e.target.dataset.ck] = e.target.checked ? 1 : 0; save(); $('#cks').innerHTML = checksH(st); }
+});
+
+/* ---------- Spot the problem ---------- */
+function renderFix() {
+  if (S.fcur >= F.length) S.fcur = 0;
+  const f = F[S.fcur], st = fs(f.id), box = $('#v-fix');
+  const score = F.filter(x => S.f[x.id] && S.f[x.id].chk && S.f[x.id].g === x.answer).length, done = F.filter(x => fDone(x.id)).length;
+  box.innerHTML = topicChips() + navH(F, S.fcur, fDone, 'sentence') +
+    `<div class="panel">
+      <div class="cols2"><div class="colA"><div class="step" style="margin-top:0"><h3><b>1</b>Read the stimulus, the point and the sentence</h3>${stimH(f.set)}<p class="point"><span>The point</span>${esc(f.point)}</p><p class="desc" style="margin-top:8px">${esc(f.sentence)}</p></div>
+      </div><div class="colB"><div class="step"><h3><b>2</b>What is the main problem with the way the stimulus is used?</h3>
+        <div class="figs">${Object.keys(PROB).map(k => `<button class="fig${st.chk ? (k === f.answer ? ' ok' : (k === st.g ? ' no' : '')) : ''}" data-g="${k}" aria-pressed="${st.g === k}" ${st.chk ? 'disabled' : ''}>${esc(PROB[k])}</button>`).join('')}</div>
+        ${st.chk ? '' : `<div class="row" style="margin-top:10px"><button class="btn" id="fcheck" ${st.g ? '' : 'disabled'}>Check</button></div>`}
+      </div>
+      ${st.chk ? `<div class="step"><h3><b>3</b>The fix</h3><p class="fb ${st.g === f.answer ? 'ok' : 'no'}" role="status">${st.g === f.answer ? 'Right.' : 'Not quite.'} ${esc(f.why)}</p>
+        <p class="lab" style="margin-top:10px">Fixed</p><div class="model">${esc(f.fix)}</div>
+        <p class="tally" style="font-weight:600">${score} right of ${done} checked</p>
+        <div class="row" style="margin-top:12px"><button class="btn" id="fnext">${S.fcur + 1 < F.length ? 'Next sentence' : 'Write one in yourself'}</button><button class="btn ghost" id="fagain">Try this one again</button></div></div>` : ''}
+    </div></div></div>`;
+}
+$('#v-fix').addEventListener('click', e => {
+  const f = F[S.fcur], st = fs(f.id), b = e.target.closest('button'); if (!b) return;
+  const keep = () => { const y = window.scrollY; renderFix(); window.scrollTo(0, y); };
+  if (b.dataset.go !== undefined) { S.fcur = +b.dataset.go; save(); renderFix(); setHash(); window.scrollTo(0, 0); return; }
+  if (b.dataset.g !== undefined) { st.g = st.g === b.dataset.g ? '' : b.dataset.g; save(); keep(); return; }
+  if (b.id === 'fcheck') { st.chk = 1; save(); keep(); return; }
+  if (b.id === 'fagain') { delete S.f[f.id]; save(); keep(); return; }
+  if (b.id === 'fnext') { if (S.fcur + 1 < F.length) { S.fcur++; save(); renderFix(); setHash(); window.scrollTo(0, 0); } else show('write'); }
+});
+
+/* ---------- My work ---------- */
+function workItems() {
+  const out = [];
+  ALL.forEach(r => { const s = S.r[r.id]; if (s && s.t.trim()) out.push({ r, text: s.t.trim(), ck: CHECKS.filter((_, i) => s.ck[i]).map(c => c[0]), chk: s.chk, tries: s.tries }); });
+  return out;
+}
+const ckLine = w => (w.tries ? `Stimulus chosen on try ${w.tries}. ` : '') + (w.chk ? `Self-check: ${w.ck.length} of ${CHECKS.length} ticked${w.ck.length ? ' (' + w.ck.join(', ') + ')' : ''}` : 'Not checked yet');
+function fixLine() { const done = ALLF.filter(x => fDone(x.id)).length; return done ? `Spot the problem: ${ALLF.filter(x => fDone(x.id) && S.f[x.id].g === x.answer).length} right of ${done} checked` : ''; }
+function renderWork() {
+  const it = workItems(), box = $('#v-work'), fl = fixLine();
+  const date = new Date().toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' });
+  box.innerHTML = `<div class="panel work">
+    <div class="row noprint" style="justify-content:space-between;margin-bottom:12px">
+      <div class="field"><label for="name" class="lab" style="margin:0">Name</label><input id="name" value="${esc(S.name)}" autocomplete="off" placeholder="For the printed copy"></div>
+      <div class="row">${framed ? `<a class="btn ghost" href="${esc(location.href.split('#')[0].replace(/[?&]embed=1/, ''))}#view=work" target="_blank" rel="noopener">Open in a new tab to print</a>` : `<button class="btn" id="pwork" ${it.length ? '' : 'disabled'}>Print my work</button>`}<button class="btn ghost" id="copy" ${it.length ? '' : 'disabled'}>Copy my work</button></div>
+    </div>
+    <div class="wshead"><div><h2 style="font-size:1.1rem">Using the Stimulus: my work</h2><p class="sub">HSC Economics · ${esc(date)}</p></div><p id="pname" style="font-weight:700">${esc(S.name)}</p></div>
+    ${fl ? `<p class="meta" style="font-weight:700;margin-bottom:8px">${fl}</p>` : ''}
+    ${it.length ? it.map(w => `<div class="item"><h3>${esc(w.r.point)}</h3><p class="meta">${esc(qRef(w.r.q))}</p><div class="yours" style="margin:0 0 4px">${esc(w.text)}</div><p class="meta">${ckLine(w)}</p></div>`).join('') : '<p class="sub" style="margin-top:10px">Nothing written yet. Start with “Weave it”.</p>'}
+  </div>
+  <div class="panel noprint" style="margin-top:16px">
+    <h2 style="font-size:1.1rem">Paper worksheet</h2>
+    <p class="sub" style="margin:4px 0 6px">The worksheets print for one topic. Choose it here.</p>${topicChips()}
+    <p class="sub" style="margin:4px 0 10px">The same tasks on A4, for writing by hand. The answers print as a separate sheet for the teacher.</p>
+    ${framed ? '<p class="sub">Open the tool in a new tab to print.</p>' : `<div class="row"><button class="btn ghost" data-sheet="rounds">Print Weave it (${R.length})</button><button class="btn ghost" data-sheet="fix">Print Spot the problem (${F.length})</button><button class="btn ghost" data-sheet="models">Print the answers</button></div>`}
+    <p style="margin-top:14px"><button class="btn ghost" id="clear" style="font-size:.82rem">Clear all my work</button></p>
+  </div>`;
+}
+function workText() {
+  const fl = fixLine();
+  return ['Using the Stimulus: my work' + (S.name ? ' (' + S.name + ')' : ''), fl, ''].filter((x, i) => x || i === 2).concat(workItems().map(w => `Point: ${w.r.point}\n${qRef(w.r.q)}\n\n${w.text}\n\n${ckLine(w)}\n`)).join('\n');
+}
+function doPrint(cls) { document.body.classList.add(cls); const off = () => { document.body.classList.remove(cls); window.removeEventListener('afterprint', off); }; window.addEventListener('afterprint', off); window.print(); }
+$('#v-work').addEventListener('input', e => { if (e.target.id === 'name') { S.name = e.target.value; save(); $('#pname').textContent = S.name; } });
+$('#v-work').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.id === 'pwork') doPrint('p-work');
+  if (b.id === 'copy') { const t = workText(); (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Copied. Paste it where your teacher asked.'), () => { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); toast('Copied.'); } catch (x) { toast('Could not copy. Select the text and copy it.'); } a.remove(); }); }
+  if (b.dataset.sheet) { sheet(b.dataset.sheet); doPrint('p-sheet'); }
+  if (b.id === 'clear') { if (confirm('Clear everything you have done in Using the Stimulus on this device?')) { S.r = {}; S.f = {}; S.cur = 0; S.fcur = 0; save(); renderWork(); } }
+});
+
+/* ---------- paper worksheet ---------- */
+function sheet(kind) {
+  const head = t => `<div class="wshead"><div><h2>Using the Stimulus: ${t}</h2><p>HSC Economics, ${esc(TOPIC().short)}: ${esc(TOPIC().name)}</p></div><p>Name: ______________________</p></div>`;
+  const lines = n => `<div class="lines">${'<div></div>'.repeat(n)}</div>`;
+  let h = '';
+  if (kind === 'rounds') {
+    h = head('weave it') + `<p style="font-size:9.5pt;margin-bottom:8px">For each point, tick the part of the stimulus that supports it. Then write two or three sentences: <b>claim</b>, <b>refer</b> to the stimulus, the <b>figure or phrase</b>, <b>what it shows</b>, and something <b>beyond</b> the stimulus.</p>` +
+      R.map((r, i) => `${i === 0 || R[i - 1].set !== r.set ? `<div class="${i ? 'pb' : ''}">${qBox(r.q)}${stimH(r.set, 1)}</div>` : ''}<div class="ws"><h3>${i + 1} · ${esc(SECS[r.sec] || '')} · ${esc(qRef(r.q))}</h3><p class="desc" style="border-style:solid"><b>Point:</b> ${esc(r.point)}</p>
+        <p class="o">${r.figures.map(f => `<span class="box" style="margin-left:0"></span>${esc(f.t)}`).join('<br>')}</p>
+        ${lines(6)}<p class="ck"><b>Check:</b> ${CHECKS.map(c => `<span class="box"></span>${c[0]}`).join('')}</p></div>`).join('');
+  } else if (kind === 'fix') {
+    h = head('spot the problem') + `<p style="font-size:9.5pt;margin-bottom:6px">Each sentence has one main problem with the way it uses the stimulus. Write the letter, then rewrite the sentence so the stimulus does its work.</p>
+      <p style="font-size:9.5pt;margin-bottom:8px">${Object.keys(PROB).map(k => `<b>${k}</b> ${esc(PROB[k])}`).join(' &nbsp; ')}</p>` +
+      F.map((f, i) => `${i === 0 || F[i - 1].set !== f.set ? `<div class="${i ? 'pb' : ''}">${stimH(f.set, 1)}</div>` : ''}<div class="ws"><h3>${i + 1} · Point: ${esc(f.point)}</h3><p class="desc">${esc(f.sentence)}</p><p class="o"><b>Problem:</b> ______</p>${lines(4)}</div>`).join('');
+  } else {
+    h = head('answers (teacher copy)') + `<p style="font-size:9.5pt;margin-bottom:8px">Teaching aids, not marking guidelines. Other wording is acceptable when all five parts are there. Stimulus checked against the class resources ${esc(D.asAt)}.</p>
+      <div class="legend">${Object.keys(MOVE).map(k => `<span class="${MOVE[k][0]}">${MOVE[k][1]}</span>`).join(' ')}</div><h2 style="font-size:11.5pt;margin:6px 0">Weave it</h2>` +
+      R.map((r, i) => `<div class="wsm"><h3>${i + 1}. ${esc(r.point)}</h3><p style="font-size:9pt"><b>Stimulus:</b> ${esc(r.figures.find(f => f.ok).t)}</p><p>${r.model.map(([k, t]) => `<span class="${MOVE[k][0]}">${esc(t)}</span>`).join(' ')}</p></div>`).join('') +
+      `<h2 class="pb" style="font-size:11.5pt;margin-bottom:6px">Spot the problem</h2>` +
+      F.map((f, i) => `<div class="wsm"><h3>${i + 1}. ${f.answer}: ${esc(PROB[f.answer])}</h3><p style="font-size:9pt">${esc(f.why)}</p><p>${esc(f.fix)}</p></div>`).join('');
+  }
+  $('#sheet').innerHTML = h;
+}
+
+/* ---------- links in ---------- */
+function fromHash() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get('top')) { setTop(h.get('top')); S.sec = ''; S.cur = 0; S.fcur = 0; }
+  if (h.get('sec') && SECS[h.get('sec')]) { setTop('T' + h.get('sec')[0]); S.sec = TOPIC().secs.includes(h.get('sec')) ? h.get('sec') : ''; S.cur = 0; }
+  if (h.get('r')) { const a = ALL.find(r => r.id === h.get('r')); if (a) setTop(a.top); const i = R.findIndex(r => r.id === h.get('r')); if (i >= 0) { S.sec = ''; S.cur = i; return 'write'; } }
+  if (h.get('f')) { const a = ALLF.find(f => f.id === h.get('f')); if (a) setTop(a.top); const i = F.findIndex(f => f.id === h.get('f')); if (i >= 0) { S.fcur = i; return 'fix'; } }
+  if (h.get('sec')) return 'write';
+  return h.get('view') || 'write';
+}
+document.addEventListener('click', e => { const b = e.target.closest('button[data-top]'); if (!b) return; setTop(b.dataset.top); S.sec = ''; S.cur = 0; S.fcur = 0; save(); show(view); window.scrollTo(0, 0); });
+window.addEventListener('hashchange', () => show(fromHash(), true));
+show(fromHash(), true);
+})();
+</script>
+</body>
+</html>

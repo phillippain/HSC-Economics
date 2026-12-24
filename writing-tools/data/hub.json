@@ -7,6 +7,9 @@
   "evsent": {
    "when": "your figures are missing, undated or dropped in."
   },
+  "stim": {
+   "when": "you copy the stimulus, or forget to use it."
+  },
   "upgrade": {
    "when": "your paragraphs describe and need more depth."
   },
