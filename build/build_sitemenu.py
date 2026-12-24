@@ -36,8 +36,8 @@ SITES = [
     #  '<path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7zM10 17.5h4"/>'),
     ("Writing", "essay", "Extended Response Builder", "Plan a Section II, III or IV answer", "essay-builder/",
      '<path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/>'),
-    # One row for the six writing tools: it opens the Writing tools page, which lists them (HUB below).
-    ("Writing", "writing", "Writing tools", "Six tools for sentences, paragraphs and answers", "writing-tools/",
+    # The Writing tools page. The menu lists the six writing tools (HUB below) straight under this row.
+    ("Writing", "writing", "Writing tools", "Start here: find the right tool for you", "writing-tools/",
      '<path d="M4 6h16M4 11h16M4 16h9"/><path d="M15.5 19.5l1-3.5 3.5-3.5 2.5 2.5-3.5 3.5z"/>'),
     ("Diagrams and models", "chain", "Chain Builder", "Cause and effect, one link at a time", "chain-builder/",
      '<circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="12" r="2.5"/><path d="M7.5 12h9M13.5 9l3 3-3 3"/>'),
@@ -65,9 +65,9 @@ SITES = [
      '<circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 000-6H9a3 3 0 010-6h6.5"/>'),
 ]
 
-# The writing tools sit behind one menu row ("writing" above) and are listed on the Writing tools page,
-# which writing-tools/build.py builds from this list. Their own pages still carry the menu: there the
-# "Writing tools" row is highlighted and names the tool. key, label, one-line description, folder, icon.
+# The writing tools. The menu lists them under the "Writing tools" row of the Writing group, and
+# writing-tools/build.py builds the Writing tools page from the same list, so the two cannot disagree.
+# key, label, one-line description, folder, icon.
 # To add a writing tool: add it here and to PAGES, add its card text to writing-tools/data/hub.json,
 # then run this script and writing-tools/build.py.
 HUB_KEY = "writing"
@@ -142,6 +142,7 @@ CSS = """
 .sm-a b{display:block;font-size:14px;font-weight:700;color:inherit}
 .sm-a em{display:block;font-style:normal;font-size:12px;color:#5a6072}
 a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
+.sm-sub{margin-left:14px;padding-top:5px;padding-bottom:5px}
 .sm-cur{background:#fff3c9}
 .sm-cur em{color:#7d5f00;font-weight:700}
 .sm-ext{border-top:1px solid #dcdfea;margin-top:6px;padding-top:10px;border-radius:0 0 9px 9px}
@@ -188,19 +189,21 @@ def svg(paths, cls=""):
 def menu(key, dark):
     grid = '<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>'
     house = '<path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/>'
-    child = next((h for h in HUB if h[0] == key), None)   # a writing tool: its page highlights the "Writing tools" row
+    def row(k, label, desc, path, icon, sub=""):
+        if k == key:
+            return f'    <span class="sm-a sm-cur{sub}" aria-current="page">{svg(icon)}<span><b>{label}</b><em>You are here</em></span></span>'
+        return f'    <a class="sm-a{sub}" href="../{path}">{svg(icon)}<span><b>{label}</b><em>{desc}</em></span></a>'
+
     groups = []
     for g, k, label, desc, path, icon in SITES:
         if not groups or groups[-1][0] != g:
             groups.append([g, [], False])
-        if k == key:
-            groups[-1][2] = True
-            groups[-1][1].append(f'    <span class="sm-a sm-cur" aria-current="page">{svg(icon)}<span><b>{label}</b><em>You are here</em></span></span>')
-        elif child and k == HUB_KEY:
-            groups[-1][2] = True
-            groups[-1][1].append(f'    <a class="sm-a sm-cur" href="../{path}">{svg(icon)}<span><b>{label}</b><em>You are in the {child[1]}</em></span></a>')
-        else:
-            groups[-1][1].append(f'    <a class="sm-a" href="../{path}">{svg(icon)}<span><b>{label}</b><em>{desc}</em></span></a>')
+        groups[-1][1].append(row(k, label, desc, path, icon))
+        groups[-1][2] = groups[-1][2] or k == key
+        if k == HUB_KEY:   # the writing tools are listed straight under the "Writing tools" row, slightly indented
+            for hk, hlabel, hdesc, hpath, hicon in HUB:
+                groups[-1][1].append(row(hk, hlabel, hdesc, hpath, hicon, " sm-sub"))
+                groups[-1][2] = groups[-1][2] or hk == key
     down = chr(60) + "path d=" + chr(34) + "M6 9l6 6 6-6" + chr(34) + "/>"
     rows = []
     for g, items, here in groups:   # the group that holds this page starts open; opening one closes the others
@@ -250,7 +253,7 @@ def main():
                 stale.append(f)
                 if not CHECK:
                     p.write_text(new, encoding="utf-8")
-    print(f"site menu: Other tools list of {len(SITES)} rows in {len({g[0] for g in SITES})} groups ({len(HUB)} writing tools behind one row){' plus the class website' if HOME else ''}, on {n} files")
+    print(f"site menu: Other tools list of {len(SITES)} rows in {len({g[0] for g in SITES})} groups and {len(HUB)} writing tools{' plus the class website' if HOME else ''}, on {n} files")
     if CHECK:
         if stale:
             print("OUT OF DATE: " + ", ".join(stale) + ". Run python3 build/build_sitemenu.py")
