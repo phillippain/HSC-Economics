@@ -20,7 +20,10 @@ QF = REPO / "hsc-question-finder-site" / "index.html"
 EV = REPO / "evidence-finder" / "data" / "evidence.json"
 FONTS = REPO / "evidence-finder" / "build" / "fonts.css"
 
-items = json.loads((HERE / "data" / "items.json").read_text(encoding="utf8"))
+sys.path.insert(0, str(REPO / "build"))
+import writing_topics as WT   # noqa: E402
+
+items = WT.load_items(HERE)
 
 s = QF.read_text(encoding="utf8")
 i = s.index("const DATA =")
@@ -52,7 +55,7 @@ def figures(lst, where):
     return out
 
 
-topic = items["topics"][0]
+topic = {"secs": WT.all_secs()}
 MOVES = set("PXDEL")
 rounds = []
 for r in items["rounds"]:
@@ -69,13 +72,14 @@ for r in items["rounds"]:
         problems.append(f"{w}: l3 should end with link and judge (L)")
     if bool(r.get("dia")) != any(p[0][0] == "D" for p in r["l3"]):
         problems.append(f"{w}: give dia when l3 has a diagram part (D), and only then")
-    rounds.append({"id": r["id"], "sec": r["sec"], "q": question(r["q"], w), "terms": r["terms"], "chain": r["chain"], "dia": r.get("dia", ""),
+    rounds.append({"id": r["id"], "sec": r["sec"], "top": WT.top_of(r), "q": question(r["q"], w), "terms": r["terms"], "chain": r["chain"], "dia": r.get("dia", ""),
                    "evidence": figures(r["evidence"], w), "l1": r["l1"], "l2": r["l2"], "l3": r["l3"]})
 if problems:
     print("paragraph-upgrader: NOT built. Fix these in data/items.json:\n  - " + "\n  - ".join(problems))
     sys.exit(1)
 
-data = {"asAt": items["asAt"], "secs": topic["secs"], "rounds": rounds}
+topics = WT.topics_for(rounds)
+data = {"asAt": items["asAt"], "secs": topic["secs"], "topics": topics, "defaultTopic": WT.default_for(topics), "rounds": rounds}
 html = (HERE / "template.html").read_text(encoding="utf8")
 html = html.replace("/*__FONTS__*/", FONTS.read_text(encoding="utf8") if FONTS.exists() else "")
 html = html.replace("__ASAT__", items["asAt"])

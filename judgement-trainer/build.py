@@ -20,7 +20,10 @@ QF = REPO / "hsc-question-finder-site" / "index.html"
 EV = REPO / "evidence-finder" / "data" / "evidence.json"
 FONTS = REPO / "evidence-finder" / "build" / "fonts.css"
 
-items = json.loads((HERE / "data" / "items.json").read_text(encoding="utf8"))
+sys.path.insert(0, str(REPO / "build"))
+import writing_topics as WT   # noqa: E402
+
+items = WT.load_items(HERE)
 
 s = QF.read_text(encoding="utf8")
 i = s.index("const DATA =")
@@ -52,7 +55,7 @@ def figures(lst, where):
     return out
 
 
-topic = items["topics"][0]
+topic = {"secs": WT.all_secs()}
 rounds, concl = [], []
 for r in items["rounds"]:
     w = f'round {r["id"]}'
@@ -60,19 +63,20 @@ for r in items["rounds"]:
         problems.append(f'{w}: unknown section {r["sec"]}')
     if [m[0] for m in r["model"]] != ["V", "R", "E", "L"]:
         problems.append(f"{w}: the model needs four parts in the order V, R, E, L")
-    rounds.append({"id": r["id"], "sec": r["sec"], "q": question(r["q"], w), "describe": r["describe"], "why": r["why"],
+    rounds.append({"id": r["id"], "sec": r["sec"], "top": WT.top_of(r), "q": question(r["q"], w), "describe": r["describe"], "why": r["why"],
                    "against": r["against"], "evidence": figures(r["evidence"], w), "verdicts": r["verdicts"], "model": r["model"]})
 for c in items["conclusions"]:
     w = f'conclusion {c["id"]}'
     if len(c["model"]) != 4:
         problems.append(f"{w}: the model needs four sentences")
-    concl.append({"id": c["id"], "sec": c["sec"], "q": question(c["q"], w), "argued": c["argued"],
+    concl.append({"id": c["id"], "sec": c["sec"], "top": WT.top_of(c), "q": question(c["q"], w), "argued": c["argued"],
                   "evidence": figures(c["evidence"], w), "model": c["model"]})
 if problems:
     print("judgement-trainer: NOT built. Fix these in data/items.json:\n  - " + "\n  - ".join(problems))
     sys.exit(1)
 
-data = {"asAt": items["asAt"], "secs": topic["secs"], "rounds": rounds, "conclusions": concl}
+topics = WT.topics_for(rounds + concl)
+data = {"asAt": items["asAt"], "secs": topic["secs"], "topics": topics, "defaultTopic": WT.default_for(topics), "rounds": rounds, "conclusions": concl}
 html = (HERE / "template.html").read_text(encoding="utf8")
 html = html.replace("/*__FONTS__*/", FONTS.read_text(encoding="utf8") if FONTS.exists() else "")
 html = html.replace("__ASAT__", items["asAt"])

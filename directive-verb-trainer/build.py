@@ -21,7 +21,10 @@ QF = REPO / "hsc-question-finder-site" / "index.html"
 EV = REPO / "evidence-finder" / "data" / "evidence.json"
 FONTS = REPO / "evidence-finder" / "build" / "fonts.css"
 
-items = json.loads((HERE / "data" / "items.json").read_text(encoding="utf8"))
+sys.path.insert(0, str(REPO / "build"))
+import writing_topics as WT   # noqa: E402
+
+items = WT.load_items(HERE)
 
 s = QF.read_text(encoding="utf8")
 i = s.index("const DATA =")
@@ -56,7 +59,7 @@ def figures(lst, where):
 import re
 from collections import Counter
 
-topic = items["topics"][0]
+topic = {"secs": WT.all_secs()}
 ORDER = ["outline", "explain", "analyse", "assess"]
 SAME = {"assess": ("assess", "evaluate")}
 sec2 = [q for q in bank.values() if q["s"] == "II"]
@@ -81,7 +84,7 @@ for st in items["sets"]:
         words = SAME.get(k, (k,))
         past = sorted((q for q in sec2 if first_word(q["t"]) in words and set(q["c"]) & set(st["codes"])), key=lambda q: (-q["y"], q["l"]))[:3]
         v[k] = {"marks": it["marks"], "q": it["q"], "model": it["model"], "past": [{"y": q["y"], "l": q["l"], "m": q["m"], "t": q["t"]} for q in past]}
-    sets.append({"id": st["id"], "sec": st["sec"], "title": st["title"], "v": v})
+    sets.append({"id": st["id"], "sec": st["sec"], "top": WT.top_of(st), "title": st["title"], "v": v})
 for k in ORDER:
     if len(items["verbs"][k]["checks"]) != 4:
         problems.append(f"verb {k}: checks needs four items")
@@ -97,7 +100,8 @@ for name, words in [("Outline", ("outline",)), ("Explain", ("explain",)), ("Anal
         stats.append({"name": name, "n": len(marks), "lo": min(marks), "hi": max(marks), "mode": Counter(marks).most_common(1)[0][0]})
 years = sorted({q["y"] for q in sec2})
 
-data = {"asAt": items["asAt"], "secs": topic["secs"], "wpm": items["wordsPerMark"], "order": ORDER, "verbs": {k: items["verbs"][k] for k in ORDER},
+topics = WT.topics_for(sets)
+data = {"asAt": items["asAt"], "secs": topic["secs"], "topics": topics, "defaultTopic": WT.default_for(topics), "wpm": items["wordsPerMark"], "order": ORDER, "verbs": {k: items["verbs"][k] for k in ORDER},
         "sets": sets, "stats": stats, "total": len(sec2), "years": f"{years[0]} to {years[-1]}"}
 html = (HERE / "template.html").read_text(encoding="utf8")
 html = html.replace("/*__FONTS__*/", FONTS.read_text(encoding="utf8") if FONTS.exists() else "")

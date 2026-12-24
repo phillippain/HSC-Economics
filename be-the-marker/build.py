@@ -17,7 +17,11 @@ REPO = HERE.parent
 QF = REPO / "hsc-question-finder-site" / "index.html"
 FONTS = REPO / "evidence-finder" / "build" / "fonts.css"
 
-items = json.loads((HERE / "data" / "items.json").read_text(encoding="utf8"))
+REPO_BUILD = REPO / "build"
+sys.path.insert(0, str(REPO_BUILD))
+import writing_topics as WT   # noqa: E402
+
+items = WT.load_items(HERE)
 s = QF.read_text(encoding="utf8")
 i = s.index("const DATA =")
 qf = json.JSONDecoder().raw_decode(s[s.index("{", i):])[0]
@@ -25,15 +29,19 @@ bank = {(q["s"], q["y"], q["l"]): q for q in qf["items"]}
 problems, sets = [], []
 for st in items["sets"]:
     w = f'set {st["id"]}'
-    ref = st["q"]
-    q = bank.get((ref["s"], ref["y"], ref["l"]))
-    crit = qf["crit"].get(f'{ref["y"]}|{ref["l"]}')
-    if not q:
-        problems.append(f'{w}: no {ref["y"]} Section {ref["s"]} {ref["l"]} in the Question Finder')
-        continue
-    if not crit:
-        problems.append(f'{w}: no marking criteria for {ref["y"]} {ref["l"]} in the Question Finder')
-        continue
+    if "q" in st:      # a past HSC question: wording, marks and NESA criteria come from the Question Finder
+        ref = st["q"]
+        q = bank.get((ref["s"], ref["y"], ref["l"]))
+        crit = qf["crit"].get(f'{ref["y"]}|{ref["l"]}')
+        if not q:
+            problems.append(f'{w}: no {ref["y"]} Section {ref["s"]} {ref["l"]} in the Question Finder')
+            continue
+        if not crit:
+            problems.append(f'{w}: no marking criteria for {ref["y"]} {ref["l"]} in the Question Finder')
+            continue
+        question = {"ref": f'{q["y"]} HSC, Section {q["s"]}, {q["l"].replace("Q", "Question ")} ({q["m"]} marks)', "t": q["t"], "crit": crit["c"]}
+    else:              # a class task: the set gives its own wording, and no NESA criteria are shown
+        question = {"ref": st["task"]["ref"], "t": st["task"]["text"], "crit": []}
     if not st["source"]["link"].startswith("https://drive.google.com/"):
         problems.append(f"{w}: the source link should be a Google Drive link (samples stay on the class Drive)")
     for t in st["stops"]:
@@ -48,13 +56,16 @@ for st in items["sets"]:
             problems.append(f'{v}: the comment should turn with "To strengthen your response, you could"')
         if len(t["opens"].split()) > 10:
             problems.append(f"{v}: opens should be ten words or fewer (it is a pointer, not a quotation)")
-    sets.append({"id": st["id"], "q": {"s": q["s"], "y": q["y"], "l": q["l"], "m": q["m"], "t": q["t"], "crit": crit["c"]},
-                 "source": st["source"], "stops": st["stops"]})
+    sets.append({"id": st["id"], "sec": st["sec"], "top": WT.top_of(st), "q": question, "source": st["source"], "stops": st["stops"]})
+ids = [t["id"] for x in sets for t in x["stops"]]
+if len(ids) != len(set(ids)):
+    problems.append("two stops share an id: ids must be unique across all sets")
 if problems:
     print("be-the-marker: NOT built. Fix these in data/items.json:\n  - " + "\n  - ".join(problems))
     sys.exit(1)
 
-data = {"asAt": items["asAt"], "sets": sets}
+topics = WT.topics_for(sets)
+data = {"asAt": items["asAt"], "topics": topics, "defaultTopic": WT.default_for(topics), "sets": sets}
 html = (HERE / "template.html").read_text(encoding="utf8")
 html = html.replace("/*__FONTS__*/", FONTS.read_text(encoding="utf8") if FONTS.exists() else "")
 html = html.replace("__ASAT__", items["asAt"])

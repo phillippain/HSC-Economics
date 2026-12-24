@@ -20,7 +20,10 @@ QF = REPO / "hsc-question-finder-site" / "index.html"
 EV = REPO / "evidence-finder" / "data" / "evidence.json"
 FONTS = REPO / "evidence-finder" / "build" / "fonts.css"
 
-items = json.loads((HERE / "data" / "items.json").read_text(encoding="utf8"))
+sys.path.insert(0, str(REPO / "build"))
+import writing_topics as WT   # noqa: E402
+
+items = WT.load_items(HERE)
 
 s = QF.read_text(encoding="utf8")
 i = s.index("const DATA =")
@@ -52,7 +55,7 @@ def figures(lst, where):
     return out
 
 
-topic = items["topics"][0]
+topic = {"secs": WT.all_secs()}
 rounds, fixes = [], []
 for r in items["rounds"]:
     w = f'round {r["id"]}'
@@ -66,18 +69,19 @@ for r in items["rounds"]:
     for out, f in zip(figs, r["figures"]):
         out["ok"] = bool(f.get("ok"))
         out["why"] = f["why"]
-    rounds.append({"id": r["id"], "sec": r["sec"], "q": question(r["q"], w), "point": r["point"], "figures": figs, "weak": r["weak"], "model": r["model"]})
+    rounds.append({"id": r["id"], "sec": r["sec"], "top": WT.top_of(r), "q": question(r["q"], w), "point": r["point"], "figures": figs, "weak": r["weak"], "model": r["model"]})
 for f in items["fixes"]:
     w = f'fix-it {f["id"]}'
     if f["answer"] not in "ABCDE" or len(f["answer"]) != 1:
         problems.append(f"{w}: answer must be one of A, B, C, D, E")
     figures([dict(e, t=f["fix"]) for e in f["evidence"]], w)
-    fixes.append({k: f[k] for k in ("id", "point", "sentence", "answer", "why", "fix")})
+    fixes.append(dict({k: f[k] for k in ("id", "point", "sentence", "answer", "why", "fix")}, top=f.get("top", "T2")))
 if problems:
     print("evidence-sentences: NOT built. Fix these in data/items.json:\n  - " + "\n  - ".join(problems))
     sys.exit(1)
 
-data = {"asAt": items["asAt"], "secs": topic["secs"], "rounds": rounds, "fixes": fixes}
+topics = WT.topics_for(rounds)
+data = {"asAt": items["asAt"], "secs": topic["secs"], "topics": topics, "defaultTopic": WT.default_for(topics), "rounds": rounds, "fixes": fixes}
 html = (HERE / "template.html").read_text(encoding="utf8")
 html = html.replace("/*__FONTS__*/", FONTS.read_text(encoding="utf8") if FONTS.exists() else "")
 html = html.replace("__ASAT__", items["asAt"])

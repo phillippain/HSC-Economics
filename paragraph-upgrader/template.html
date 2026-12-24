@@ -209,6 +209,13 @@ textarea.tall{min-height:13rem}
   .cards.wide2{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media print{.cols2{display:block}.cols2>.colB{border:0;padding:0}}
+
+/* topic picker */
+.tops{margin-bottom:8px}
+.chip.tp{border-radius:10px;display:grid;gap:0;padding:.35rem .85rem;font-weight:800;text-align:left}
+.chip.tp span{font-weight:500;font-size:.78rem;color:var(--mut)}
+.chip.tp[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.chip.tp[aria-pressed="true"] span{color:var(--acc-ink);opacity:.85}
 </style>
 </head>
 <body>
@@ -296,6 +303,11 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
     <a class="sm-a" href="../calculation-trainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h0M16 12h0M8 16h2M12 16h0M16 16h0"/></svg><span><b>Calculation Trainer</b><em>Every HSC calculation, with the working</em></span></a>
     <a class="sm-a" href="../multiple-choice-drill/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M11 7h9M11 17h9M5 17l1 1 2-2"/></svg><span><b>Multiple Choice Drill</b><em>All 340 Section I questions, 2009 to 2025</em></span></a>
   </details>
+  <details class="sm-g" name="sm-g"><summary><b>Games</b><i>3</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../games/rate-call/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg><span><b>Rate call</b><em>Run the Reserve Bank for eight meetings</em></span></a>
+    <a class="sm-a" href="../games/balancing-act/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 9l5 10H7zM3 9h18"/><circle cx="6" cy="6" r="1.8"/><circle cx="18" cy="6" r="1.8"/></svg><span><b>Balancing act</b><em>Steer the balance of payments through shocks</em></span></a>
+    <a class="sm-a" href="../games/float/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><circle cx="12" cy="8" r="4"/></svg><span><b>Float</b><em>Trade the Aussie dollar as events hit</em></span></a>
+  </details>
   <details class="sm-g" name="sm-g"><summary><b>Reference</b><i>3</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
     <a class="sm-a" href="../economy-at-a-glance/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span><b>Economy at a Glance</b><em>The latest Australian indicators</em></span></a>
     <a class="sm-a" href="../glossary/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/></svg><span><b>Economics Glossary</b><em>Key terms, flashcards and a quiz</em></span></a>
@@ -362,7 +374,8 @@ if (['light','dark'].includes(params.get('theme'))) document.documentElement.dat
 const framed = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
 if (framed) $$('a[href]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
 
-const R = D.rounds, SECS = D.secs;
+const ALL = D.rounds, SECS = D.secs, TOPICS = D.topics;
+let R = ALL;
 const MOVE = { P: ['mp', 'Point'], X: ['mx', 'Explain'], D: ['md', 'Diagram'], E: ['me', 'Evidence'], L: ['ml', 'Link and judge'] };
 const LEVEL = ['', 'Describes', 'Explains', 'Analyses and judges'];
 const CK1 = [
@@ -379,8 +392,12 @@ const ck2 = r => (r.dia ? [['Diagram', 'I refer to a diagram and say what shifts
 
 /* ---------- saved work ---------- */
 const KEY = 'econ-paragraph-upgrader-v1';
-let S = { r: {}, k: {}, name: '', cur: 0, rcur: 0, sec: '' };
+let S = { r: {}, k: {}, name: '', cur: 0, rcur: 0, sec: '', top: '' };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}') || {}); } catch (e) {}
+function setTop(id) { S.top = TOPICS.some(t => t.id === id) ? id : D.defaultTopic; R = ALL.filter(r => r.top === S.top); if (S.sec && !TOPIC().secs.includes(S.sec)) S.sec = ''; }
+const TOPIC = () => TOPICS.find(t => t.id === S.top);
+const topicChips = () => TOPICS.length < 2 ? '' : `<div class="secs tops noprint" role="group" aria-label="Topic">${TOPICS.map(t => `<button class="chip tp" data-top="${t.id}" aria-pressed="${t.id === S.top}">${esc(t.short)}<span>${esc(t.brief)}</span></button>`).join('')}</div>`;
+setTop(S.top);
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 const blank = () => ({ t: null, ck: [], chk: 0, mod: 0 });
 const rs = id => S.r[id] || (S.r[id] = { stage: 1, u1: blank(), u2: blank(), base2: 0 });
@@ -444,8 +461,8 @@ function renderUp() {
         <li><b>Add evidence.</b> Use one figure with its date.<div class="opts">${chips(r.evidence, 'ev')}</div></li></ol>`;
   const model = two ? r.l3 : r.l2;
   box.innerHTML =
-    `<div class="secs noprint" role="group" aria-label="Part of the topic"><button class="chip" data-sec="" aria-pressed="${!S.sec}">All of Topic 2</button>` +
-    Object.keys(SECS).map(k => `<button class="chip" data-sec="${k}" aria-pressed="${S.sec === k}">${esc(SECS[k])}</button>`).join('') + `</div>` +
+    topicChips() + `<div class="secs noprint" role="group" aria-label="Part of the topic"><button class="chip" data-sec="" aria-pressed="${!S.sec}">All of ${esc(TOPIC().short)}</button>` +
+    TOPIC().secs.map(k => `<button class="chip" data-sec="${k}" aria-pressed="${S.sec === k}">${esc(SECS[k])}</button>`).join('') + `</div>` +
     navH(L, S.cur, upDone, 'round') +
     `<div class="panel">
       <p class="sub" style="font-weight:700">${esc(SECS[r.sec] || '')}</p>
@@ -515,7 +532,7 @@ function renderRank() {
   const text = lv => lv === 1 ? r.l1 : plain(lv === 2 ? r.l2 : r.l3);
   const ready = st.g.every(x => x) && new Set(st.g).size === 3;
   const right = st.g.filter((g, i) => g === ord[i]).length;
-  box.innerHTML = navH(R, S.rcur, rankDone, 'set') +
+  box.innerHTML = topicChips() + navH(R, S.rcur, rankDone, 'set') +
     `<div class="panel">
       <p class="sub" style="font-weight:700">${esc(SECS[r.sec] || '')}</p>
       <div class="step" style="margin-top:6px"><h3><b>1</b>Read the question</h3>${qBox(r.q)}</div>
@@ -543,7 +560,7 @@ $('#v-rank').addEventListener('click', e => {
 /* ---------- My work ---------- */
 function workItems() {
   const out = [];
-  R.forEach(r => {
+  ALL.forEach(r => {
     const s = S.r[r.id]; if (!s) return;
     const add = (lv, u, lst) => { if (u.t && u.t.trim() && u.t.trim() !== r.l1 && (lv === 2 || u.chk || u.t !== s.u1.t)) out.push({ lv, q: r.q, text: u.t.trim(), ck: lst.filter((_, i) => u.ck[i]).map(c => c[0]), of: lst.length, chk: u.chk }); };
     add(2, s.u1, CK1); if (s.stage === 2) add(3, s.u2, ck2(r));
@@ -559,11 +576,12 @@ function renderWork() {
       <div class="field"><label for="name" class="lab" style="margin:0">Name</label><input id="name" value="${esc(S.name)}" autocomplete="off" placeholder="For the printed copy"></div>
       <div class="row">${framed ? `<a class="btn ghost" href="${esc(location.href.split('#')[0].replace(/[?&]embed=1/, ''))}#view=work" target="_blank" rel="noopener">Open in a new tab to print</a>` : `<button class="btn" id="pwork" ${it.length ? '' : 'disabled'}>Print my work</button>`}<button class="btn ghost" id="copy" ${it.length ? '' : 'disabled'}>Copy my work</button></div>
     </div>
-    <div class="wshead"><div><h2 style="font-size:1.1rem">Paragraph Upgrader: my work</h2><p class="sub">HSC Economics, Topic 2 · ${esc(date)}</p></div><p id="pname" style="font-weight:700">${esc(S.name)}</p></div>
+    <div class="wshead"><div><h2 style="font-size:1.1rem">Paragraph Upgrader: my work</h2><p class="sub">HSC Economics · ${esc(date)}</p></div><p id="pname" style="font-weight:700">${esc(S.name)}</p></div>
     ${it.length ? it.map(w => `<div class="item"><h3>My Level ${w.lv} paragraph: ${esc(qRef(w.q))}</h3><p class="meta">${esc(w.q.t)}</p><div class="yours" style="margin:0 0 4px">${esc(w.text)}</div><p class="meta">${ckLine(w)}</p></div>`).join('') : '<p class="sub" style="margin-top:10px">Nothing written yet. Start with “Upgrade it”.</p>'}
   </div>
   <div class="panel noprint" style="margin-top:16px">
     <h2 style="font-size:1.1rem">Paper worksheet</h2>
+    <p class="sub" style="margin:4px 0 6px">The worksheets print for one topic. Choose it here.</p>${topicChips()}
     <p class="sub" style="margin:4px 0 10px">The same rounds on A4, one to a page, for writing by hand. The three levels of each paragraph print as a separate sheet for the teacher.</p>
     ${framed ? '<p class="sub">Open the tool in a new tab to print.</p>' : `<div class="row"><button class="btn ghost" data-sheet="rounds">Print the rounds (${R.length})</button><button class="btn ghost" data-sheet="models">Print the three levels of each paragraph</button></div>`}
     <p style="margin-top:14px"><button class="btn ghost" id="clear" style="font-size:.82rem">Clear all my work</button></p>
@@ -584,7 +602,7 @@ $('#v-work').addEventListener('click', e => {
 
 /* ---------- paper worksheet ---------- */
 function sheet(kind) {
-  const head = t => `<div class="wshead"><div><h2>Paragraph Upgrader: ${t}</h2><p>HSC Economics, Topic 2: Australia's place in the global economy</p></div><p>Name: ______________________</p></div>`;
+  const head = t => `<div class="wshead"><div><h2>Paragraph Upgrader: ${t}</h2><p>HSC Economics, ${esc(TOPIC().short)}: ${esc(TOPIC().name)}</p></div><p>Name: ______________________</p></div>`;
   const lines = n => `<div class="lines">${'<div></div>'.repeat(n)}</div>`;
   let h = '';
   if (kind === 'rounds') {
@@ -607,12 +625,14 @@ function sheet(kind) {
 /* ---------- links in ---------- */
 function fromHash() {
   const h = new URLSearchParams(location.hash.slice(1));
-  if (h.get('sec') && SECS[h.get('sec')]) { S.sec = h.get('sec'); S.cur = 0; }
-  if (h.get('r')) { const i = R.findIndex(r => r.id === h.get('r')); if (i >= 0) { S.sec = ''; S.cur = i; return 'up'; } }
-  if (h.get('k')) { const i = R.findIndex(r => r.id === h.get('k')); if (i >= 0) { S.rcur = i; return 'rank'; } }
+  if (h.get('top')) { setTop(h.get('top')); S.sec = ''; S.cur = 0; S.rcur = 0; }
+  if (h.get('sec') && SECS[h.get('sec')]) { setTop('T' + h.get('sec')[0]); S.sec = TOPIC().secs.includes(h.get('sec')) ? h.get('sec') : ''; S.cur = 0; }
+  if (h.get('r')) { const a = ALL.find(r => r.id === h.get('r')); if (a) setTop(a.top); const i = R.findIndex(r => r.id === h.get('r')); if (i >= 0) { S.sec = ''; S.cur = i; return 'up'; } }
+  if (h.get('k')) { const a = ALL.find(r => r.id === h.get('k')); if (a) setTop(a.top); const i = R.findIndex(r => r.id === h.get('k')); if (i >= 0) { S.rcur = i; return 'rank'; } }
   if (h.get('sec')) return 'up';
   return h.get('view') || 'up';
 }
+document.addEventListener('click', e => { const b = e.target.closest('button[data-top]'); if (!b) return; setTop(b.dataset.top); S.sec = ''; S.cur = 0; S.rcur = 0; save(); show(view); window.scrollTo(0, 0); });
 window.addEventListener('hashchange', () => show(fromHash(), true));
 show(fromHash(), true);
 })();

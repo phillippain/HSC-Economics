@@ -210,6 +210,13 @@ table.stat .n{text-align:right;font-variant-numeric:tabular-nums}
   .cards.wide2{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media print{.cols2{display:block}.cols2>.colB{border:0;padding:0}}
+
+/* topic picker */
+.tops{margin-bottom:8px}
+.chip.tp{border-radius:10px;display:grid;gap:0;padding:.35rem .85rem;font-weight:800;text-align:left}
+.chip.tp span{font-weight:500;font-size:.78rem;color:var(--mut)}
+.chip.tp[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.chip.tp[aria-pressed="true"] span{color:var(--acc-ink);opacity:.85}
 </style>
 </head>
 <body>
@@ -297,6 +304,11 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
     <a class="sm-a" href="../calculation-trainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h0M16 12h0M8 16h2M12 16h0M16 16h0"/></svg><span><b>Calculation Trainer</b><em>Every HSC calculation, with the working</em></span></a>
     <a class="sm-a" href="../multiple-choice-drill/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M11 7h9M11 17h9M5 17l1 1 2-2"/></svg><span><b>Multiple Choice Drill</b><em>All 340 Section I questions, 2009 to 2025</em></span></a>
   </details>
+  <details class="sm-g" name="sm-g"><summary><b>Games</b><i>3</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../games/rate-call/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg><span><b>Rate call</b><em>Run the Reserve Bank for eight meetings</em></span></a>
+    <a class="sm-a" href="../games/balancing-act/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 9l5 10H7zM3 9h18"/><circle cx="6" cy="6" r="1.8"/><circle cx="18" cy="6" r="1.8"/></svg><span><b>Balancing act</b><em>Steer the balance of payments through shocks</em></span></a>
+    <a class="sm-a" href="../games/float/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><circle cx="12" cy="8" r="4"/></svg><span><b>Float</b><em>Trade the Aussie dollar as events hit</em></span></a>
+  </details>
   <details class="sm-g" name="sm-g"><summary><b>Reference</b><i>3</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
     <a class="sm-a" href="../economy-at-a-glance/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span><b>Economy at a Glance</b><em>The latest Australian indicators</em></span></a>
     <a class="sm-a" href="../glossary/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/></svg><span><b>Economics Glossary</b><em>Key terms, flashcards and a quiz</em></span></a>
@@ -339,15 +351,20 @@ if (params.get('embed') === '1') document.body.classList.add('embed');
 if (['light','dark'].includes(params.get('theme'))) document.documentElement.dataset.theme = params.get('theme');
 const framed = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
 
-const SETS = D.sets, V = D.verbs, ORD = D.order, SECS = D.secs;
+const ALLS = D.sets, V = D.verbs, ORD = D.order, SECS = D.secs, TOPICS = D.topics;
+let SETS = ALLS;
 const round5 = n => Math.round(n / 5) * 5;
 const guide = m => [round5(m * D.wpm[0]), round5(m * D.wpm[1])];
 
 /* ---------- saved work ---------- */
 const KEY = 'econ-directive-verb-trainer-v1';
-let S = { w: {}, m: {}, name: '', set: 0, verb: 'outline', mset: 0 };
+let S = { w: {}, m: {}, name: '', set: 0, verb: 'outline', mset: 0, top: '' };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}') || {}); } catch (e) {}
 if (!ORD.includes(S.verb)) S.verb = 'outline';
+function setTop(id) { S.top = TOPICS.some(t => t.id === id) ? id : D.defaultTopic; SETS = ALLS.filter(s => s.top === S.top); }
+const TOPIC = () => TOPICS.find(t => t.id === S.top);
+const topicChips = () => TOPICS.length < 2 ? '' : `<div class="secs tops noprint" role="group" aria-label="Topic">${TOPICS.map(t => `<button class="chip tp" data-top="${t.id}" aria-pressed="${t.id === S.top}">${esc(t.short)}<span>${esc(t.brief)}</span></button>`).join('')}</div>`;
+setTop(S.top);
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 const ws = (sid, v) => S.w[sid + ':' + v] || (S.w[sid + ':' + v] = { t: '', ck: [], chk: 0, mod: 0 });
 const mst = id => S.m[id] || (S.m[id] = { g: ['', '', '', ''], chk: 0 });
@@ -379,7 +396,7 @@ function checksH(lst, st) {
   return `<ul class="checks">${lst.map(([h, d], i) => `<li><label><input type="checkbox" data-ck="${i}" ${st.ck[i] ? 'checked' : ''}><span><b>${esc(h)}</b><small>${esc(d)}</small></span></label></li>`).join('')}</ul>` +
     `<p class="tally${n === lst.length ? ' all' : ''}">${n === lst.length ? 'All ' + n + ' are there. Now compare your answer with the model.' : n + ' of ' + lst.length + ' ticked. Change your answer, then tick what it now does.'}</p>`;
 }
-const setChips = (cur, attr) => `<div class="secs noprint" role="group" aria-label="Content">${SETS.map((s, i) => `<button class="chip" ${attr}="${i}" aria-pressed="${i === cur}">${esc(s.title)}</button>`).join('')}</div>`;
+const setChips = (cur, attr) => topicChips() + `<div class="secs noprint" role="group" aria-label="Content">${SETS.map((s, i) => `<button class="chip" ${attr}="${i}" aria-pressed="${i === cur}">${esc(s.title)}</button>`).join('')}</div>`;
 
 /* ---------- Write it ---------- */
 function renderWrite() {
@@ -474,9 +491,9 @@ $('#v-match').addEventListener('click', e => {
 });
 
 /* ---------- My work ---------- */
-function items() { const out = []; SETS.forEach(s => ORD.forEach(k => { const st = S.w[s.id + ':' + k]; if (st && st.t.trim()) out.push({ s, k, it: s.v[k], st }); })); return out; }
+function items() { const out = []; ALLS.forEach(s => ORD.forEach(k => { const st = S.w[s.id + ':' + k]; if (st && st.t.trim()) out.push({ s, k, it: s.v[k], st }); })); return out; }
 const ckLine = x => { const g = guide(x.it.marks); return `${words(x.st.t)} words (guide ${g[0]} to ${g[1]}) · ` + (x.st.chk ? `Self-check: ${V[x.k].checks.filter((_, i) => x.st.ck[i]).length} of ${V[x.k].checks.length} ticked` : 'Not checked yet'); };
-const matchLine = () => { const dn = SETS.filter(s => mDone(s.id)); return dn.length ? 'Match it: ' + dn.map(s => `${s.title} ${S.m[s.id].g.filter((g, i) => g === orderFor(s)[i]).length} of 4`).join('; ') : ''; };
+const matchLine = () => { const dn = ALLS.filter(s => mDone(s.id)); return dn.length ? 'Match it: ' + dn.map(s => `${s.title} ${S.m[s.id].g.filter((g, i) => g === orderFor(s)[i]).length} of 4`).join('; ') : ''; };
 function renderWork() {
   const it = items(), box = $('#v-work'), ml = matchLine();
   const date = new Date().toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -485,12 +502,13 @@ function renderWork() {
       <div class="field"><label for="name" class="lab" style="margin:0">Name</label><input id="name" value="${esc(S.name)}" autocomplete="off" placeholder="For the printed copy"></div>
       <div class="row">${framed ? `<a class="btn ghost" href="${esc(location.href.split('#')[0].replace(/[?&]embed=1/, ''))}#view=work" target="_blank" rel="noopener">Open in a new tab to print</a>` : `<button class="btn" id="pwork" ${it.length ? '' : 'disabled'}>Print my work</button>`}<button class="btn ghost" id="copy" ${it.length ? '' : 'disabled'}>Copy my work</button></div>
     </div>
-    <div class="wshead"><div><h2 style="font-size:1.1rem">Directive Verb Trainer: my work</h2><p class="sub">HSC Economics, Topic 2 · ${esc(date)}</p></div><p id="pname" style="font-weight:700">${esc(S.name)}</p></div>
+    <div class="wshead"><div><h2 style="font-size:1.1rem">Directive Verb Trainer: my work</h2><p class="sub">HSC Economics · ${esc(date)}</p></div><p id="pname" style="font-weight:700">${esc(S.name)}</p></div>
     ${ml ? `<p class="meta" style="font-weight:700;margin-bottom:8px">${esc(ml)}</p>` : ''}
     ${it.length ? it.map(x => `<div class="item"><h3>${esc(V[x.k].name)} (${marksTxt(x.it.marks)})</h3><p class="meta">${esc(x.it.q)}</p><div class="yours" style="margin:0 0 4px">${esc(x.st.t.trim())}</div><p class="meta">${ckLine(x)}</p></div>`).join('') : '<p class="sub" style="margin-top:10px">Nothing written yet. Start with “Write it”.</p>'}
   </div>
   <div class="panel noprint" style="margin-top:16px">
     <h2 style="font-size:1.1rem">Paper worksheet</h2>
+    <p class="sub" style="margin:4px 0 6px">The worksheets print for one topic. Choose it here.</p>${topicChips()}
     <p class="sub" style="margin:4px 0 10px">One page for each piece of content: the four questions with lines sized to the marks. The model answers print as a separate sheet for the teacher.</p>
     ${framed ? '<p class="sub">Open the tool in a new tab to print.</p>' : `<div class="row"><button class="btn ghost" data-sheet="rounds">Print the questions (${SETS.length} pages)</button><button class="btn ghost" data-sheet="verbs">Print the verb sheet</button><button class="btn ghost" data-sheet="models">Print the model answers</button></div>`}
     <p style="margin-top:14px"><button class="btn ghost" id="clear" style="font-size:.82rem">Clear all my work</button></p>
@@ -526,7 +544,7 @@ function renderGuide() {
 
 /* ---------- paper worksheet ---------- */
 function sheet(kind) {
-  const head = t => `<div class="wshead"><div><h2>Directive Verb Trainer: ${t}</h2><p>HSC Economics, Topic 2: Australia's place in the global economy</p></div><p>Name: ______________________</p></div>`;
+  const head = t => `<div class="wshead"><div><h2>Directive Verb Trainer: ${t}</h2><p>HSC Economics, ${esc(TOPIC().short)}: ${esc(TOPIC().name)}</p></div><p>Name: ______________________</p></div>`;
   const lines = n => `<div class="lines">${'<div></div>'.repeat(n)}</div>`;
   let h = '';
   if (kind === 'rounds') {
@@ -544,11 +562,13 @@ function sheet(kind) {
 /* ---------- links in ---------- */
 function fromHash() {
   const h = new URLSearchParams(location.hash.slice(1));
-  if (h.get('set')) { const i = SETS.findIndex(s => s.id === h.get('set')); if (i >= 0) { S.set = i; if (ORD.includes(h.get('verb'))) S.verb = h.get('verb'); return 'write'; } }
-  if (h.get('m')) { const i = SETS.findIndex(s => s.id === h.get('m')); if (i >= 0) { S.mset = i; return 'match'; } }
+  if (h.get('top')) { setTop(h.get('top')); S.set = 0; S.mset = 0; }
+  if (h.get('set')) { const a = ALLS.find(s => s.id === h.get('set')); if (a) setTop(a.top); const i = SETS.findIndex(s => s.id === h.get('set')); if (i >= 0) { S.set = i; if (ORD.includes(h.get('verb'))) S.verb = h.get('verb'); return 'write'; } }
+  if (h.get('m')) { const a = ALLS.find(s => s.id === h.get('m')); if (a) setTop(a.top); const i = SETS.findIndex(s => s.id === h.get('m')); if (i >= 0) { S.mset = i; return 'match'; } }
   return h.get('view') || 'write';
 }
 if (framed) $$('.foot a[href]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+document.addEventListener('click', e => { const b = e.target.closest('button[data-top]'); if (!b) return; setTop(b.dataset.top); S.set = 0; S.mset = 0; S.verb = ORD[0]; save(); show(view); window.scrollTo(0, 0); });
 window.addEventListener('hashchange', () => show(fromHash(), true));
 show(fromHash(), true);
 })();
