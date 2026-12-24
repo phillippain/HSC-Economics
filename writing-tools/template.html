@@ -160,31 +160,18 @@ ul.plain{margin:4px 0 0;padding-left:1.15em;display:grid;gap:3px}
   .pb{break-before:page}
 }
 
-/* writing tools hub */
-.wrap{max-width:1320px}
-.hub{display:grid;gap:16px}
-.says{display:grid;gap:6px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));margin-top:10px}
-.say{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;border:1.5px solid var(--rule);border-radius:10px;padding:.5rem .7rem;text-decoration:none;color:inherit;background:var(--card)}
-.say:hover,.say:focus-visible{border-color:var(--acc);background:var(--acc-soft);outline:none}
-.say q{quotes:"“" "”";font-size:.97rem}
-.say b{font-size:.86rem;color:var(--acc);white-space:nowrap;display:flex;gap:5px;align-items:center}
-.stages{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:start}
-.stage>h2{font-size:1.15rem}
-.stage>p{color:var(--mut);font-size:.9rem;margin-bottom:8px}
-.stage .n{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--acc);color:var(--acc-ink);font-size:.85rem;margin-right:8px;vertical-align:1px}
-.tcards{display:grid;gap:10px}
-.tcard{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;border:1px solid var(--rule);border-radius:14px;padding:14px 16px;background:var(--card);box-shadow:var(--shadow);text-decoration:none;color:inherit}
-.tcard:hover,.tcard:focus-visible{border-color:var(--acc);outline:none}
-.tcard svg{width:28px;height:28px;fill:none;stroke:var(--acc);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;grid-row:1 / span 2;margin-top:2px}
-.tcard h3{font-size:1.05rem}
-.tcard p{font-size:.93rem;grid-column:2}
-.tcard .go{grid-column:2;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;margin-top:6px}
-.tcard .open{font-weight:700;color:var(--acc);font-size:.93rem}
-.tcard .prog{font-size:.82rem;color:var(--mut);font-variant-numeric:tabular-nums}
-.tcard .prog.some{color:var(--ok);font-weight:700}
-.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
-.flow span{border:1.5px solid var(--rule2);border-radius:999px;padding:.25rem .8rem;font-weight:700;font-size:.9rem;background:var(--card2)}
-.flow i{font-style:normal;color:var(--mut)}
+/* writing tools hub: one list */
+.wrap{max-width:860px}
+.tools{display:grid;gap:10px}
+.tool{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 14px;align-items:center;border:1px solid var(--rule);border-radius:14px;padding:14px 18px;background:var(--card);box-shadow:var(--shadow);text-decoration:none;color:inherit}
+.tool:hover,.tool:focus-visible{border-color:var(--acc);outline:none}
+.tool svg{width:26px;height:26px;fill:none;stroke:var(--acc);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;grid-row:1 / span 3}
+.tool h2{font-size:1.1rem;grid-column:2}
+.tool p{grid-column:2;font-size:.97rem}
+.tool p.when{font-size:.9rem;color:var(--mut)}
+.tool p.when b{color:var(--ok)}
+.tool .open{grid-column:3;grid-row:1 / span 3;font-weight:700;color:var(--acc);font-size:.93rem;white-space:nowrap}
+@media (max-width:560px){.tool{grid-template-columns:auto minmax(0,1fr);padding:12px 14px}.tool .open{grid-column:2;grid-row:auto;margin-top:4px}}
 </style>
 </head>
 <body>
@@ -252,7 +239,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
   <details class="sm-g sm-here" name="sm-g" open><summary><b>Writing</b><i>8</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
     <a class="sm-a" href="../essay-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></svg><span><b>Extended Response Builder</b><em>Plan a Section II, III or IV answer</em></span></a>
     <span class="sm-a sm-cur" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 11h16M4 16h9"/><path d="M15.5 19.5l1-3.5 3.5-3.5 2.5 2.5-3.5 3.5z"/></svg><span><b>Writing tools</b><em>You are here</em></span></span>
-    <a class="sm-a sm-sub" href="../chain-to-prose/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><path d="M7 6h3M14 6h3l2 0M4 13h16M4 17h11"/></svg><span><b>Chain to Prose</b><em>Write a chain as sentences, no step skipped</em></span></a>
+    <a class="sm-a sm-sub" href="../chain-to-prose/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><path d="M7 6h3M14 6h3l2 0M4 13h16M4 17h11"/></svg><span><b>Cause and Effect Writer</b><em>Write cause and effect as linked sentences</em></span></a>
     <a class="sm-a sm-sub" href="../evidence-sentences/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M9 19V5M14 19v-7"/><path d="M17 17l3 3M20 17l-3 3" transform="translate(0 -1)"/></svg><span><b>Evidence into Sentences</b><em>Choose the right figure and make it do work</em></span></a>
     <a class="sm-a sm-sub" href="../paragraph-upgrader/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4v-4h4v-4h4V8h4"/><path d="M14 4h6v6"/></svg><span><b>Paragraph Upgrader</b><em>Lift a paragraph from describing to judging</em></span></a>
     <a class="sm-a sm-sub" href="../judgement-trainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5l2.5 2.5 4.5-5"/></svg><span><b>Judgement Trainer</b><em>Turn describing into judging, and write conclusions</em></span></a>
@@ -285,25 +272,14 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
 <header class="mast">
   <p class="school">Sydney Secondary College, Blackwattle Bay Campus</p>
   <h1>Writing tools</h1>
-  <p class="tag">Short tools for writing better Economics answers, one skill at a time</p>
+  <p class="tag">Pick the line that sounds like the comments on your work</p>
 </header>
-<main class="hub">
-  <section class="panel">
-    <h2 style="font-size:1.15rem">Start with your feedback</h2>
-    <p class="sub">Find the line that sounds like the comments on your work, and open that tool.</p>
-    <div class="says">__SAYS__</div>
-  </section>
-  <section class="stages">__STAGES__</section>
-  <section class="panel">
-    <h2 style="font-size:1.15rem">How every tool works</h2>
-    <div class="flow"><span>Read</span><i>→</i><span>Write</span><i>→</i><span>Check</span><i>→</i><span>Compare</span><i>→</i><span>Print or copy</span></div>
-    <p>Each tool gives you a past HSC question or a paragraph to work on. You write, tick a short checklist about your own writing, then compare it with a model. The tools do not mark your writing: the checking is yours, and you can print or copy your work for your teacher. Most tools also have a quick activity that is marked for you, as a warm-up.</p>
-    <p class="note">Your work is saved in this browser only, so use the same device to come back to it. The tools use Topic 2 content for now.</p>
-  </section>
+<main>
+  <div class="tools">__TOOLS__</div>
+  <p class="note" style="margin-top:14px">The tools do not mark your writing: you check it yourself, compare it with a model, and can print or copy it for your teacher. Your work is saved on this device only.</p>
 </main>
 <p class="foot">The questions in the tools are from past HSC Economics papers (© NSW Education Standards Authority), as held in the class <a href="../hsc-question-finder-site/">Question Finder</a>. The model answers in the tools are teaching aids written for this class.</p>
 </div>
-<script type="application/json" id="data">__DATA__</script>
 <script>
 (function(){
 'use strict';
@@ -312,19 +288,6 @@ if (params.get('embed') === '1') document.body.classList.add('embed');
 if (['light','dark'].indexOf(params.get('theme')) >= 0) document.documentElement.dataset.theme = params.get('theme');
 var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
 if (framed) document.querySelectorAll('.wrap a[href]').forEach(function (a) { a.target = '_blank'; a.rel = 'noopener'; });
-/* progress: how many rounds of each tool have been finished in this browser */
-var D = JSON.parse(document.getElementById('data').textContent);
-function get(o, path) { return path.split('.').reduce(function (x, k) { return x == null ? x : x[k]; }, o); }
-Object.keys(D).forEach(function (key) {
-  var t = D[key], el = document.querySelector('[data-prog="' + key + '"]'); if (!el) return;
-  var n = 0;
-  try {
-    var S = JSON.parse(localStorage.getItem(t.store) || 'null');
-    if (S) t.done.forEach(function (d) { var g = S[d[0]] || {}; Object.keys(g).forEach(function (id) { var v = get(g[id], d[1]); if (d.length > 2 ? v === d[2] : !!v) n++; }); });
-  } catch (e) {}
-  el.textContent = n ? Math.min(n, t.total) + ' of ' + t.total + ' done' : t.total + ' to try';
-  el.classList.toggle('some', n > 0);
-});
 })();
 </script>
 </body>

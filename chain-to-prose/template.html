@@ -7,7 +7,7 @@
 <!-- GA:END -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HSC Economics Chain to Prose</title>
+<title>HSC Economics Cause and Effect Writer</title>
 <meta name="description" content="Practise writing cause and effect in HSC Economics: turn a chain of arrows into linked sentences with no step skipped, then find the missing step in an explanation.">
 <style>
 /*__FONTS__*/
@@ -269,7 +269,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
   <details class="sm-g sm-here" name="sm-g" open><summary><b>Writing</b><i>8</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
     <a class="sm-a" href="../essay-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></svg><span><b>Extended Response Builder</b><em>Plan a Section II, III or IV answer</em></span></a>
     <a class="sm-a" href="../writing-tools/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 11h16M4 16h9"/><path d="M15.5 19.5l1-3.5 3.5-3.5 2.5 2.5-3.5 3.5z"/></svg><span><b>Writing tools</b><em>Start here: find the right tool for you</em></span></a>
-    <span class="sm-a sm-cur sm-sub" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><path d="M7 6h3M14 6h3l2 0M4 13h16M4 17h11"/></svg><span><b>Chain to Prose</b><em>You are here</em></span></span>
+    <span class="sm-a sm-cur sm-sub" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><path d="M7 6h3M14 6h3l2 0M4 13h16M4 17h11"/></svg><span><b>Cause and Effect Writer</b><em>You are here</em></span></span>
     <a class="sm-a sm-sub" href="../evidence-sentences/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M9 19V5M14 19v-7"/><path d="M17 17l3 3M20 17l-3 3" transform="translate(0 -1)"/></svg><span><b>Evidence into Sentences</b><em>Choose the right figure and make it do work</em></span></a>
     <a class="sm-a sm-sub" href="../paragraph-upgrader/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4v-4h4v-4h4V8h4"/><path d="M14 4h6v6"/></svg><span><b>Paragraph Upgrader</b><em>Lift a paragraph from describing to judging</em></span></a>
     <a class="sm-a sm-sub" href="../judgement-trainer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5l2.5 2.5 4.5-5"/></svg><span><b>Judgement Trainer</b><em>Turn describing into judging, and write conclusions</em></span></a>
@@ -301,7 +301,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
 <div class="wrap">
 <header class="mast">
   <p class="school">Sydney Secondary College, Blackwattle Bay Campus</p>
-  <h1>Chain to Prose</h1>
+  <h1>Cause and Effect Writer</h1>
   <p class="tag">Write a cause and effect chain as sentences, with no step skipped</p>
 </header>
 <nav class="tabs" role="tablist" aria-label="Views">
@@ -536,7 +536,7 @@ function renderWork() {
       <div class="field"><label for="name" class="lab" style="margin:0">Name</label><input id="name" value="${esc(S.name)}" autocomplete="off" placeholder="For the printed copy"></div>
       <div class="row">${framed ? `<a class="btn ghost" href="${esc(location.href.split('#')[0].replace(/[?&]embed=1/, ''))}#view=work" target="_blank" rel="noopener">Open in a new tab to print</a>` : `<button class="btn" id="pwork" ${it.length ? '' : 'disabled'}>Print my work</button>`}<button class="btn ghost" id="copy" ${it.length ? '' : 'disabled'}>Copy my work</button></div>
     </div>
-    <div class="wshead"><div><h2 style="font-size:1.1rem">Chain to Prose: my work</h2><p class="sub">HSC Economics, Topic 2 · ${esc(date)}</p></div><p id="pname" style="font-weight:700">${esc(S.name)}</p></div>
+    <div class="wshead"><div><h2 style="font-size:1.1rem">Cause and Effect Writer: my work</h2><p class="sub">HSC Economics, Topic 2 · ${esc(date)}</p></div><p id="pname" style="font-weight:700">${esc(S.name)}</p></div>
     ${gl ? `<p class="meta" style="font-weight:700;margin-bottom:8px">${gl}</p>` : ''}
     ${it.length ? it.map(x => `<div class="item"><h3>${esc(x.r.title)}</h3><p class="meta">${esc(qRef(x.r.q))} · ${esc(x.r.links.map(stepName).join(' → '))}</p><div class="yours" style="margin:0 0 4px">${esc(x.st.t.trim())}</div><p class="meta">${ckLine(x)}</p></div>`).join('') : '<p class="sub" style="margin-top:10px">Nothing written yet. Start with “Write the chain”.</p>'}
   </div>
@@ -549,7 +549,7 @@ function renderWork() {
 }
 function workText() {
   const gl = gapLine();
-  return ['Chain to Prose: my work' + (S.name ? ' (' + S.name + ')' : '')].concat(gl ? [gl] : [], ['']).concat(items().map(x => `${x.r.title}\n${qRef(x.r.q)}\n${x.r.links.map(stepName).join(' → ')}\n\n${x.st.t.trim()}\n\n${ckLine(x)}\n`)).join('\n');
+  return ['Cause and Effect Writer: my work' + (S.name ? ' (' + S.name + ')' : '')].concat(gl ? [gl] : [], ['']).concat(items().map(x => `${x.r.title}\n${qRef(x.r.q)}\n${x.r.links.map(stepName).join(' → ')}\n\n${x.st.t.trim()}\n\n${ckLine(x)}\n`)).join('\n');
 }
 function doPrint(cls) { document.body.classList.add(cls); const off = () => { document.body.classList.remove(cls); window.removeEventListener('afterprint', off); }; window.addEventListener('afterprint', off); window.print(); }
 $('#v-work').addEventListener('input', e => { if (e.target.id === 'name') { S.name = e.target.value; save(); $('#pname').textContent = S.name; } });
@@ -558,12 +558,12 @@ $('#v-work').addEventListener('click', e => {
   if (b.id === 'pwork') doPrint('p-work');
   if (b.id === 'copy') { const t = workText(); (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Copied. Paste it where your teacher asked.'), () => { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); toast('Copied.'); } catch (x) { toast('Could not copy. Select the text and copy it.'); } a.remove(); }); }
   if (b.dataset.sheet) { sheet(b.dataset.sheet); doPrint('p-sheet'); }
-  if (b.id === 'clear') { if (confirm('Clear everything you have done in Chain to Prose on this device?')) { S.r = {}; S.g = {}; S.cur = 0; S.gcur = 0; save(); renderWork(); } }
+  if (b.id === 'clear') { if (confirm('Clear everything you have done in Cause and Effect Writer on this device?')) { S.r = {}; S.g = {}; S.cur = 0; S.gcur = 0; save(); renderWork(); } }
 });
 
 /* ---------- paper worksheet ---------- */
 function sheet(kind) {
-  const head = t => `<div class="wshead"><div><h2>Chain to Prose: ${t}</h2><p>HSC Economics, Topic 2: Australia's place in the global economy</p></div><p>Name: ______________________</p></div>`;
+  const head = t => `<div class="wshead"><div><h2>Cause and Effect Writer: ${t}</h2><p>HSC Economics, Topic 2: Australia's place in the global economy</p></div><p>Name: ______________________</p></div>`;
   const lines = n => `<div class="lines">${'<div></div>'.repeat(n)}</div>`;
   const arrows = r => `<b>Start:</b> ${esc(r.trigger)}<br>${r.links.map((l, i) => `<b>${i + 1}</b> ${esc(stepName(l))}`).join(' &nbsp;→&nbsp; ')}`;
   let h = '';

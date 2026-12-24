@@ -1,4 +1,8 @@
-# Chain to Prose
+# Cause and Effect Writer
+
+(Called "Chain to Prose" until 25 December 2026. The teacher renamed it because "prose" was unfamiliar to
+the class. The folder and web address are still `chain-to-prose/`, and so is the storage key, so links
+already shared and work already saved keep working.)
 
 A small writing tool for HSC Economics. One skill: writing a cause and effect chain as linked
 sentences with no step skipped. It is the fifth of the writing skills tools (December 2026) and

@@ -1,19 +1,32 @@
 {
- "_how_to": "Text for the Writing tools page. The list of tools, their names, one-line descriptions, folders and icons come from HUB in build/build_sitemenu.py; this file adds, for each tool key, the stage it belongs to (one of stages), what the student practises, the feedback that points to it (says), and where its saved work is kept so the page can show progress (store is the tool's browser storage key; done lists where finished rounds are recorded: [group, field] or [group, field, value]). extra lists cards for tools that are not writing tools but belong on the page. Run python3 writing-tools/build.py after editing.",
- "stages": [
-  {"id": "sentence", "name": "Sentences", "sub": "Get one idea right"},
-  {"id": "paragraph", "name": "Paragraphs", "sub": "Build an argument"},
-  {"id": "answer", "name": "Whole answers", "sub": "Fit the question and the marks"}
- ],
+ "_how_to": "Text for the Writing tools page, which is one list. The writing tools, their names, one-line descriptions, folders and icons come from HUB in build/build_sitemenu.py, in that order; this file adds, for each tool key, when to use it (the line after 'Use it when:', written to the student as 'you…'). extra lists rows for tools that are not in HUB but belong on the page; they come last. Run python3 writing-tools/build.py after editing.",
  "tools": {
-  "prose": {"stage": "sentence", "practise": "Write a cause and effect chain as linked sentences, with no step skipped.", "says": "I say what happens, but not how or why.", "store": "econ-chain-to-prose-v1", "done": [["r", "mod"]]},
-  "evsent": {"stage": "sentence", "practise": "Choose the figure that supports your point, then write it in with its date and what it shows.", "says": "My figures are missing, undated or just dropped in.", "store": "econ-evidence-sentences-v1", "done": [["r", "mod"]]},
-  "upgrade": {"stage": "paragraph", "practise": "Lift one paragraph from describing, to explaining, to analysing and judging.", "says": "My paragraphs describe. They need more depth.", "store": "econ-paragraph-upgrader-v1", "done": [["r", "u2.mod"]]},
-  "judge": {"stage": "paragraph", "practise": "Turn a sentence that describes into a judgement, and write a conclusion in four sentences.", "says": "I do not make a judgement, or my conclusion only summarises.", "store": "econ-judgement-trainer-v1", "done": [["r", "mod"], ["c", "mod"]]},
-  "verbs": {"stage": "answer", "practise": "Answer the same content as outline, explain, analyse and assess, sized to the marks.", "says": "My short answers are too long, too short, or miss what the verb asks.", "store": "econ-directive-verb-trainer-v1", "done": [["w", "mod"]]},
-  "marker": {"stage": "answer", "practise": "Mark sample paragraphs against the criteria and write a marker's comment.", "says": "I am not sure what markers are looking for.", "store": "econ-be-the-marker-v1", "done": [["m", "stage", 2]]}
+  "prose": {
+   "when": "you say what happens, but not how or why."
+  },
+  "evsent": {
+   "when": "your figures are missing, undated or dropped in."
+  },
+  "upgrade": {
+   "when": "your paragraphs describe and need more depth."
+  },
+  "judge": {
+   "when": "you do not judge, or your conclusion only summarises."
+  },
+  "verbs": {
+   "when": "your short answers miss the verb or the length."
+  },
+  "marker": {
+   "when": "you are not sure what markers look for."
+  }
  },
  "extra": [
-  {"stage": "answer", "label": "Extended Response Builder", "desc": "Plan a Section II, III or IV answer", "path": "essay-builder/", "practise": "Plan a whole response: unpack the question, then build each paragraph.", "says": "I do not know how to plan a whole response.", "icon": "<path d=\"M4 20l1-4L16 5l3 3L8 19zM14 7l3 3\"/>"}
+  {
+   "label": "Extended Response Builder",
+   "desc": "Plan a Section II, III or IV answer",
+   "path": "essay-builder/",
+   "when": "you do not know how to plan a whole response.",
+   "icon": "<path d=\"M4 20l1-4L16 5l3 3L8 19zM14 7l3 3\"/>"
+  }
  ]
 }

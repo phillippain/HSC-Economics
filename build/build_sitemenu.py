@@ -72,7 +72,7 @@ SITES = [
 # then run this script and writing-tools/build.py.
 HUB_KEY = "writing"
 HUB = [
-    ("prose", "Chain to Prose", "Write a chain as sentences, no step skipped", "chain-to-prose/",
+    ("prose", "Cause and Effect Writer", "Write cause and effect as linked sentences", "chain-to-prose/",
      '<circle cx="5" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><path d="M7 6h3M14 6h3l2 0M4 13h16M4 17h11"/>'),
     ("evsent", "Evidence into Sentences", "Choose the right figure and make it do work", "evidence-sentences/",
      '<path d="M4 19V9M9 19V5M14 19v-7"/><path d="M17 17l3 3M20 17l-3 3" transform="translate(0 -1)"/>'),
