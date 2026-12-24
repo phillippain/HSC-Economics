@@ -24,7 +24,8 @@ CHECK = "--check" in sys.argv
 HOME = "https://sites.google.com/education.nsw.gov.au/hsceconomics-at-sscbwb/home"
 HOME_NAME = "HSC Economics website"
 
-# group, key, label, one-line description, folder, icon (24 x 24 stroke paths)
+# group, key, label, one-line description, folder, icon (24 x 24 stroke paths).
+# A group is a run of rows with the same first value; each group is a section of the menu that opens and closes.
 SITES = [
     ("Finders", "qf", "Question Finder", "Every HSC question, 2002 to 2025", "hsc-question-finder-site/",
      '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 16h6"/>'),
@@ -33,38 +34,29 @@ SITES = [
     # The Worksheet Maker is for teachers only for now (27 Nov 2026), so it is not listed. To list it, uncomment:
     # ("Finders", "ws", "Worksheet Maker", "Printable practice sheets and answers as PDFs", "worksheet-maker/",
     #  '<path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7zM10 17.5h4"/>'),
-    ("Writing and skills", "essay", "Extended Response Builder", "Plan a Section II, III or IV answer", "essay-builder/",
+    ("Writing", "essay", "Extended Response Builder", "Plan a Section II, III or IV answer", "essay-builder/",
      '<path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/>'),
-    ("Writing and skills", "judge", "Judgement Trainer", "Turn describing into judging, and write conclusions", "judgement-trainer/",
-     '<path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5l2.5 2.5 4.5-5"/>'),
-    ("Writing and skills", "upgrade", "Paragraph Upgrader", "Lift a paragraph from describing to judging", "paragraph-upgrader/",
-     '<path d="M4 20h4v-4h4v-4h4V8h4"/><path d="M14 4h6v6"/>'),
-    ("Writing and skills", "evsent", "Evidence into Sentences", "Choose the right figure and make it do work", "evidence-sentences/",
-     '<path d="M4 19V9M9 19V5M14 19v-7"/><path d="M17 17l3 3M20 17l-3 3" transform="translate(0 -1)"/>'),
-    ("Writing and skills", "marker", "Be the Marker", "Mark sample paragraphs against the criteria", "be-the-marker/",
-     '<path d="M5 4h10l4 4v12H5z"/><path d="M8.5 13l2.5 2.5 4.5-5"/>'),
-    ("Writing and skills", "prose", "Chain to Prose", "Write a chain as sentences, no step skipped", "chain-to-prose/",
-     '<circle cx="5" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><path d="M7 6h3M14 6h3l2 0M4 13h16M4 17h11"/>'),
-    ("Writing and skills", "verbs", "Directive Verb Trainer", "Outline, explain, analyse, assess: the right depth", "directive-verb-trainer/",
-     '<path d="M4 20h4v-4h4v-4h4V8h4V4"/>'),
-    ("Writing and skills", "chain", "Chain Builder", "Cause and effect, one link at a time", "chain-builder/",
+    # One row for the six writing tools: it opens the Writing tools page, which lists them (HUB below).
+    ("Writing", "writing", "Writing tools", "Six tools for sentences, paragraphs and answers", "writing-tools/",
+     '<path d="M4 6h16M4 11h16M4 16h9"/><path d="M15.5 19.5l1-3.5 3.5-3.5 2.5 2.5-3.5 3.5z"/>'),
+    ("Diagrams and models", "chain", "Chain Builder", "Cause and effect, one link at a time", "chain-builder/",
      '<circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="12" r="2.5"/><path d="M7.5 12h9M13.5 9l3 3-3 3"/>'),
-    ("Writing and skills", "macro", "Macro Diagram Lab", "AD–AS, the dollar, labour, Lorenz, externalities", "macro-diagram-lab/",
+    ("Diagrams and models", "macro", "Macro Diagram Lab", "AD–AS, the dollar, labour, Lorenz, externalities", "macro-diagram-lab/",
      '<path d="M4 4v16h16"/><path d="M7 7l11 9M7 17l11-9"/><circle cx="12.5" cy="12" r="1.6"/>'),
-    ("Writing and skills", "policy", "Policy Simulator", "You set the cash rate and the budget", "policy-simulator/",
+    ("Diagrams and models", "policy", "Policy Simulator", "You set the cash rate and the budget", "policy-simulator/",
      '<path d="M4 20h16M6 20V10M10 20V10M14 20V10M18 20V10M3 10l9-6 9 6z"/>'),
-    ("Writing and skills", "calc", "Calculation Trainer", "Every HSC calculation, with the working", "calculation-trainer/",
-     '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h0M16 12h0M8 16h2M12 16h0M16 16h0"/>'),
-    ("Writing and skills", "mcq", "Multiple Choice Drill", "All 340 Section I questions, 2009 to 2025", "multiple-choice-drill/",
-     '<circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M11 7h9M11 17h9M5 17l1 1 2-2"/>'),
-    ("Writing and skills", "fx", "Exchange Rate Explorer", "Floating, managed, flexible peg and fixed rates", "exchange-rate-explorer/",
+    ("Diagrams and models", "fx", "Exchange Rate Explorer", "Floating, managed, flexible peg and fixed rates", "exchange-rate-explorer/",
      '<path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/>'),
-    ("Writing and skills", "bop", "Balance of Payments Explorer", "Sort transactions, trace shocks, read the record", "bop-explorer/",
+    ("Diagrams and models", "bop", "Balance of Payments Explorer", "Sort transactions, trace shocks, read the record", "bop-explorer/",
      '<path d="M12 4v16M6 20h12M5 8h14M5 8l-2.5 6h5zM19 8l-2.5 6h5z"/>'),
-    ("Writing and skills", "explain", "Who Wins from Protection", "Tariffs, quotas and subsidies explained", "protection-explainer/",
+    ("Diagrams and models", "explain", "Who Wins from Protection", "Tariffs, quotas and subsidies explained", "protection-explainer/",
      '<path d="M12 4v16M7.5 20h9M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/>'),
-    ("Writing and skills", "lab", "Protection Diagram Lab", "Experiment, predict and build the diagram", "diagram-lab/",
+    ("Diagrams and models", "lab", "Protection Diagram Lab", "Experiment, predict and build the diagram", "diagram-lab/",
      '<path d="M4 4v16h16"/><path d="M7 8l10 9M7 17l10-9"/>'),
+    ("Practice", "calc", "Calculation Trainer", "Every HSC calculation, with the working", "calculation-trainer/",
+     '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h0M16 12h0M8 16h2M12 16h0M16 16h0"/>'),
+    ("Practice", "mcq", "Multiple Choice Drill", "All 340 Section I questions, 2009 to 2025", "multiple-choice-drill/",
+     '<circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M11 7h9M11 17h9M5 17l1 1 2-2"/>'),
     ("Reference", "glance", "Economy at a Glance", "The latest Australian indicators", "economy-at-a-glance/",
      '<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>'),
     ("Reference", "gloss", "Economics Glossary", "Key terms, flashcards and a quiz", "glossary/",
@@ -73,12 +65,34 @@ SITES = [
      '<circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 000-6H9a3 3 0 010-6h6.5"/>'),
 ]
 
+# The writing tools sit behind one menu row ("writing" above) and are listed on the Writing tools page,
+# which writing-tools/build.py builds from this list. Their own pages still carry the menu: there the
+# "Writing tools" row is highlighted and names the tool. key, label, one-line description, folder, icon.
+# To add a writing tool: add it here and to PAGES, add its card text to writing-tools/data/hub.json,
+# then run this script and writing-tools/build.py.
+HUB_KEY = "writing"
+HUB = [
+    ("prose", "Chain to Prose", "Write a chain as sentences, no step skipped", "chain-to-prose/",
+     '<circle cx="5" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><path d="M7 6h3M14 6h3l2 0M4 13h16M4 17h11"/>'),
+    ("evsent", "Evidence into Sentences", "Choose the right figure and make it do work", "evidence-sentences/",
+     '<path d="M4 19V9M9 19V5M14 19v-7"/><path d="M17 17l3 3M20 17l-3 3" transform="translate(0 -1)"/>'),
+    ("upgrade", "Paragraph Upgrader", "Lift a paragraph from describing to judging", "paragraph-upgrader/",
+     '<path d="M4 20h4v-4h4v-4h4V8h4"/><path d="M14 4h6v6"/>'),
+    ("judge", "Judgement Trainer", "Turn describing into judging, and write conclusions", "judgement-trainer/",
+     '<path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5l2.5 2.5 4.5-5"/>'),
+    ("verbs", "Directive Verb Trainer", "Outline, explain, analyse, assess: the right depth", "directive-verb-trainer/",
+     '<path d="M4 20h4v-4h4v-4h4V8h4V4"/>'),
+    ("marker", "Be the Marker", "Mark sample paragraphs against the criteria", "be-the-marker/",
+     '<path d="M5 4h10l4 4v12H5z"/><path d="M8.5 13l2.5 2.5 4.5-5"/>'),
+]
+
 # key -> the files that carry the menu. Every tool sits one folder below the repo root.
 PAGES = {
     "qf":      ["hsc-question-finder-site/index.html"],
     "ef":      ["evidence-finder/build/template.html", "evidence-finder/index.html"],
     "ws":      ["worksheet-maker/template.html", "worksheet-maker/index.html"],   # carries the menu; not listed in it (teacher tool)
     "essay":   ["essay-builder/template.html", "essay-builder/index.html"],
+    "writing": ["writing-tools/template.html", "writing-tools/index.html"],
     "judge":   ["judgement-trainer/template.html", "judgement-trainer/index.html"],
     "upgrade": ["paragraph-upgrader/template.html", "paragraph-upgrader/index.html"],
     "evsent":  ["evidence-sentences/template.html", "evidence-sentences/index.html"],
@@ -112,10 +126,17 @@ CSS = """
 .sm-btn::-webkit-details-marker{display:none}
 .sm-btn:hover{background:#ffe07a}
 .sm-btn:focus-visible{outline:3px solid #1746d1;outline-offset:2px}
-.sm[open] .sm-caret{transform:rotate(180deg)}
+.sm[open]>summary .sm-caret{transform:rotate(180deg)}
 .sm-list{position:fixed;top:0;left:0;z-index:1000;width:min(340px,calc(100vw - 16px));max-height:calc(100vh - 90px);overflow:auto;background:#fff;color:#1a1d2b;border:1px solid #dcdfea;border-radius:14px;box-shadow:0 12px 34px rgba(10,14,40,.3);padding:8px;display:flex;flex-direction:column;gap:1px;font-weight:400}
 .sm:not([open]) .sm-list{display:none}
-.sm-h{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:#5a6072;padding:8px 10px 3px}
+.sm-g>summary{list-style:none;cursor:pointer;display:flex;gap:8px;align-items:center;padding:9px 10px;border-radius:9px;font-size:14px;font-weight:800;user-select:none;-webkit-user-select:none}
+.sm-g>summary::-webkit-details-marker{display:none}
+.sm-g>summary:hover,.sm-g>summary:focus-visible{background:#eaf0fe;outline:none}
+.sm-g>summary i{font-style:normal;font-size:11px;font-weight:700;color:#5a6072;background:#eef0f6;border-radius:999px;padding:1px 7px}
+.sm-g>summary .sm-gc{margin-left:auto;font-size:16px;color:#5a6072}
+.sm-g[open]>summary .sm-gc{transform:rotate(180deg)}
+.sm-g[open]{padding-bottom:4px}
+.sm-g.sm-here>summary b{color:#7d5f00}
 .sm-a{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center;padding:7px 10px;border-radius:9px;color:inherit;text-decoration:none}
 .sm-a svg{font-size:18px;color:#1746d1}
 .sm-a b{display:block;font-size:14px;font-weight:700;color:inherit}
@@ -129,7 +150,10 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
 
 # Used only on pages that have a dark colour scheme of their own.
 DARK_RULES = """.sm-list{background:#151c30;color:#e9eefb;border-color:#27304b}
-.sm-h,.sm-a em{color:#a2aec9}
+.sm-a em,.sm-g>summary i,.sm-g>summary .sm-gc{color:#a2aec9}
+.sm-g>summary i{background:#212c52}
+.sm-g>summary:hover,.sm-g>summary:focus-visible{background:#212c52}
+.sm-g.sm-here>summary b{color:#e6bd45}
 .sm-a svg{color:#8fa6ff}
 a.sm-a:hover,a.sm-a:focus-visible{background:#212c52}
 .sm-cur{background:#3a3010}
@@ -151,6 +175,7 @@ JS = ("(function(){var d=document.getElementById('sitemenu');if(!d)return;var s=
       "l.style.left=x+'px';l.style.top=y+'px';l.style.maxHeight=Math.max(160,window.innerHeight-y-12)+'px'}"
       "function shut(){if(d.open)d.open=false}"
       "d.addEventListener('toggle',function(){if(d.open)place()});"
+      "var gs=l.querySelectorAll('details');gs.forEach(function(g){g.addEventListener('toggle',function(){if(g.open)gs.forEach(function(o){if(o!==g)o.open=false})})});"
       "document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))shut()});"
       "document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){shut();s.focus()}});"
       "window.addEventListener('scroll',shut,{passive:true});window.addEventListener('resize',shut)})();")
@@ -163,15 +188,25 @@ def svg(paths, cls=""):
 def menu(key, dark):
     grid = '<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>'
     house = '<path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/>'
-    rows, group = [], None
+    child = next((h for h in HUB if h[0] == key), None)   # a writing tool: its page highlights the "Writing tools" row
+    groups = []
     for g, k, label, desc, path, icon in SITES:
-        if g != group:
-            rows.append(f'  <span class="sm-h">{g}</span>')
-            group = g
+        if not groups or groups[-1][0] != g:
+            groups.append([g, [], False])
         if k == key:
-            rows.append(f'  <span class="sm-a sm-cur" aria-current="page">{svg(icon)}<span><b>{label}</b><em>You are here</em></span></span>')
+            groups[-1][2] = True
+            groups[-1][1].append(f'    <span class="sm-a sm-cur" aria-current="page">{svg(icon)}<span><b>{label}</b><em>You are here</em></span></span>')
+        elif child and k == HUB_KEY:
+            groups[-1][2] = True
+            groups[-1][1].append(f'    <a class="sm-a sm-cur" href="../{path}">{svg(icon)}<span><b>{label}</b><em>You are in the {child[1]}</em></span></a>')
         else:
-            rows.append(f'  <a class="sm-a" href="../{path}">{svg(icon)}<span><b>{label}</b><em>{desc}</em></span></a>')
+            groups[-1][1].append(f'    <a class="sm-a" href="../{path}">{svg(icon)}<span><b>{label}</b><em>{desc}</em></span></a>')
+    down = chr(60) + "path d=" + chr(34) + "M6 9l6 6 6-6" + chr(34) + "/>"
+    rows = []
+    for g, items, here in groups:   # the group that holds this page starts open; opening one closes the others
+        rows.append(f'  <details class="sm-g{" sm-here" if here else ""}" name="sm-g"{" open" if here else ""}><summary><b>{g}</b><i>{len(items)}</i>{svg(down, "sm-gc")}</summary>')
+        rows += items
+        rows.append("  </details>")
     home = ""
     if HOME:
         rows.append(f'  <a class="sm-a sm-ext" href="{HOME}">{svg(house)}<span><b>{HOME_NAME}</b><em>Back to the main class site</em></span></a>')
@@ -180,7 +215,7 @@ def menu(key, dark):
             f"<style>\n{CSS}\n{dark_css() if dark else ''}\n</style>\n"
             f'<div class="smbar"><span class="smw">{home}'
             '<details class="sm" id="sitemenu"><summary class="sm-btn" aria-label="Other tools: open the list of HSC Economics tools">'
-            f'{svg(grid)}Other tools{svg(chr(60) + "path d=" + chr(34) + "M6 9l6 6 6-6" + chr(34) + "/>", "sm-caret")}</summary>\n'
+            f'{svg(grid)}Other tools{svg(down, "sm-caret")}</summary>\n'
             '<div class="sm-list">\n' + "\n".join(rows) + "\n</div></details></span></div>\n"
             f"<script>{JS}</script>\n"
             "<!-- SITEMENU:END -->\n")
@@ -215,7 +250,7 @@ def main():
                 stale.append(f)
                 if not CHECK:
                     p.write_text(new, encoding="utf-8")
-    print(f"site menu: Other tools list of {len(SITES)} tools{' plus the class website' if HOME else ''}, on {n} files")
+    print(f"site menu: Other tools list of {len(SITES)} rows in {len({g[0] for g in SITES})} groups ({len(HUB)} writing tools behind one row){' plus the class website' if HOME else ''}, on {n} files")
     if CHECK:
         if stale:
             print("OUT OF DATE: " + ", ".join(stale) + ". Run python3 build/build_sitemenu.py")
