@@ -119,6 +119,14 @@ PAGES = {
     "map":     ["mind-map/index.html"],
 }
 
+# The games sit two folders below the root. They are kept out of PAGES because build_hover.py and
+# build_analytics.py use that list: a hover definition could give away an answer in a game.
+GAMES = {
+    "ratecall":  ["games/rate-call/index.html"],
+    "balancing": ["games/balancing-act/index.html"],
+    "float":     ["games/float/index.html"],
+}
+
 MARKED = re.compile(r"[ \t]*<!-- SITEMENU:START.*?<!-- SITEMENU:END -->\n", re.S)
 BODY = re.compile(r"<body[^>]*>\n?")
 FIRST_HEADER = re.compile(r"<header\b")   # the Topic Map has no <body> tag
@@ -192,13 +200,13 @@ def svg(paths, cls=""):
     return f'<svg{" class=" + chr(34) + cls + chr(34) if cls else ""} viewBox="0 0 24 24" aria-hidden="true">{paths}</svg>'
 
 
-def menu(key, dark):
+def menu(key, dark, up="../"):
     grid = '<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>'
     house = '<path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/>'
     def row(k, label, desc, path, icon, sub=""):
         if k == key:
             return f'    <span class="sm-a sm-cur{sub}" aria-current="page">{svg(icon)}<span><b>{label}</b><em>You are here</em></span></span>'
-        return f'    <a class="sm-a{sub}" href="../{path}">{svg(icon)}<span><b>{label}</b><em>{desc}</em></span></a>'
+        return f'    <a class="sm-a{sub}" href="{up}{path}">{svg(icon)}<span><b>{label}</b><em>{desc}</em></span></a>'
 
     groups = []
     for g, k, label, desc, path, icon in SITES:
@@ -221,7 +229,7 @@ def menu(key, dark):
         rows.append(f'  <a class="sm-a sm-ext" href="{HOME}">{svg(house)}<span><b>{HOME_NAME}</b><em>Back to the main class site</em></span></a>')
         home = f'<a class="sm-btn sm-home" href="{HOME}" aria-label="Home: back to the {HOME_NAME}">{svg(house)}Home</a>\n'
     return ("<!-- SITEMENU:START built by build/build_sitemenu.py; edit the list of tools there, not here -->\n"
-            f"<style>\n{CSS}\n{dark_css() if dark else ''}\n</style>\n"
+            f"<style>\n{CSS}\n{dark_css() if dark else ''}\n{'.smbar{padding-bottom:10px}' + chr(10) if key in GAMES else ''}</style>\n"
             f'<div class="smbar"><span class="smw">{home}'
             '<details class="sm" id="sitemenu"><summary class="sm-btn" aria-label="Other tools: open the list of HSC Economics tools">'
             f'{svg(grid)}Other tools{svg(down, "sm-caret")}</summary>\n'
@@ -233,7 +241,8 @@ def menu(key, dark):
 def patch(key, path):
     src = path.read_text(encoding="utf-8")
     bare = MARKED.sub("", src)
-    block = menu(key, dark="prefers-color-scheme" in bare)
+    game = key in GAMES   # the games follow the system theme with light-dark()
+    block = menu(key, dark=game or "prefers-color-scheme" in bare, up="../../" if game else "../")
     if MARKED.search(src):
         return src, MARKED.sub(lambda m: block, src, count=1)
     m = BODY.search(src)
@@ -246,7 +255,7 @@ def patch(key, path):
 
 def main():
     stale, n = [], 0
-    for key, files in PAGES.items():
+    for key, files in {**PAGES, **GAMES}.items():
         for f in files:
             p = ROOT / f
             if not p.exists():
