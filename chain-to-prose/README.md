@@ -66,4 +66,5 @@ choice. "My work" keeps work from every topic together.
   opens the right topic by itself.
 - Topic 1 uses China as its case study.
 - Topics 1, 2 and 4 have nine chains and Topic 3 has ten.
-- The Chain Builder has only one Topic 1 chain, so six Topic 1 rounds, and one Topic 3 round on externalities, carry a chain of their own under `"own"`: a title, a trigger and links, each with `v`, `d` (1 up, -1 down) and `why`. These rounds have no link to the Chain Builder. If a matching chain is added to the Chain Builder later, replace `own` with `chain` and `strand`.
+- Every round names a chain and a strand in the Chain Builder. Six chains were added to the Chain Builder for this tool on 25 December 2026 (a tariff, a foreign farm subsidy, foreign direct investment, the poverty cycle, China opening its economy, a negative externality). A round can still carry a chain of its own under `"own"` (a title, a trigger and links, each with `v`, `d` and `why`) if the Chain Builder has no match, but none does now.
+- The step finder's key words (`keys`) are chosen so that each step's words appear only in that step's model sentence. Leaving any one sentence out of a model flags that step and no other. Keep this in mind when you edit a model or its key words.

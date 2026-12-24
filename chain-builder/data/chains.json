@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-12-25",
  "chains": [
   {
    "id": "cash-rate-rise",
@@ -764,6 +764,475 @@
    "lab": "adas"
   },
   {
+   "id": "tariff-imposed",
+   "title": "A country imposes a tariff",
+   "short": "Protection in the global economy",
+   "reverse": "A country removes a tariff",
+   "topic": "T1",
+   "codes": [
+    "1C.2",
+    "1C.1",
+    "1B.1"
+   ],
+   "trigger": "A government puts a tariff on an imported good.",
+   "stem": [],
+   "strands": [
+    {
+     "name": "Producers and consumers",
+     "links": [
+      {
+       "v": "Price of the import in the domestic market",
+       "d": 1,
+       "why": "The tariff is a tax, and importers add it to the price."
+      },
+      {
+       "v": "Volume of imports",
+       "d": -1,
+       "why": "Buyers switch to local goods that are now relatively cheaper."
+      },
+      {
+       "v": "Output and employment in the protected industry",
+       "d": 1,
+       "why": "Local producers sell more, at a higher price than before."
+      },
+      {
+       "v": "Real incomes of consumers",
+       "d": -1,
+       "why": "Consumers pay more for both imported and local goods."
+      }
+     ]
+    },
+    {
+     "name": "Efficiency",
+     "links": [
+      {
+       "v": "Competition facing protected firms",
+       "d": -1,
+       "why": "Imports are dearer, so local firms are under less pressure."
+      },
+      {
+       "v": "Incentive to cut costs and innovate",
+       "d": -1,
+       "why": "Firms can survive without becoming more productive."
+      },
+      {
+       "v": "Resources held in a less efficient industry",
+       "d": 1,
+       "why": "Labour and capital stay where the country has no comparative advantage."
+      }
+     ]
+    },
+    {
+     "name": "Trading partners",
+     "links": [
+      {
+       "v": "Exports of the trading partner",
+       "d": -1,
+       "why": "It sells less in the protected market."
+      },
+      {
+       "v": "Risk of retaliation",
+       "d": 1,
+       "why": "The partner may answer with tariffs of its own."
+      },
+      {
+       "v": "Exports of the country that imposed the tariff",
+       "d": -1,
+       "why": "Its exporters lose sales in the partner's market."
+      },
+      {
+       "v": "World trade",
+       "d": -1,
+       "why": "Higher barriers on both sides reduce the volume of trade."
+      }
+     ]
+    },
+    {
+     "name": "Government",
+     "links": [
+      {
+       "v": "Tariff revenue",
+       "d": 1,
+       "why": "The tariff is collected on every unit that is still imported."
+      }
+     ]
+    }
+   ],
+   "tail": [],
+   "overall": "A tariff helps the protected industry in the short term, at a cost to consumers, exporters and efficiency.",
+   "lag": "Prices change as soon as the tariff applies. The loss of efficiency builds over years.",
+   "limits": [
+    "The gain to producers and the government is smaller than the loss to consumers: a deadweight loss.",
+    "Retaliation can remove any gain in jobs.",
+    "An infant industry may never become competitive.",
+    "A tariff does not change national saving, so it may not reduce a trade deficit."
+   ],
+   "diagram": "Tariff diagram: the price rises from Pw to Pw+t, domestic production expands, consumption contracts and imports fall.",
+   "lab": "protection"
+  },
+  {
+   "id": "farm-subsidy",
+   "title": "A foreign government subsidises its farmers",
+   "short": "Subsidies and world markets",
+   "reverse": "A foreign government removes a subsidy to its farmers",
+   "topic": "T1",
+   "codes": [
+    "1C.2",
+    "1B.1",
+    "1D.2"
+   ],
+   "trigger": "A foreign government pays a subsidy to its farmers.",
+   "stem": [],
+   "strands": [
+    {
+     "name": "World market",
+     "links": [
+      {
+       "v": "Costs of production for the subsidised farmers",
+       "d": -1,
+       "why": "The payment covers part of their costs."
+      },
+      {
+       "v": "Their output and exports",
+       "d": 1,
+       "why": "With lower costs they can profitably produce more, and the surplus is sold overseas."
+      },
+      {
+       "v": "World price of the product",
+       "d": -1,
+       "why": "The extra supply on world markets pushes the price down."
+      },
+      {
+       "v": "Income of Australian farmers",
+       "d": -1,
+       "why": "Australian farmers receive the lower world price and lose sales to the subsidised producers."
+      }
+     ]
+    },
+    {
+     "name": "The subsidising economy",
+     "links": [
+      {
+       "v": "Government spending",
+       "d": 1,
+       "why": "The subsidy is paid from the budget."
+      },
+      {
+       "v": "Taxes or government borrowing",
+       "d": 1,
+       "why": "The payment has to be funded."
+      },
+      {
+       "v": "Resources held in farming",
+       "d": 1,
+       "why": "Farms that could not cover their own costs stay in business."
+      }
+     ]
+    },
+    {
+     "name": "Developing economies",
+     "links": [
+      {
+       "v": "Price received by farmers in developing economies",
+       "d": -1,
+       "why": "They also sell at the lower world price."
+      },
+      {
+       "v": "Farm incomes and employment",
+       "d": -1,
+       "why": "Agriculture is often the largest employer in a developing economy."
+      },
+      {
+       "v": "Economic development",
+       "d": -1,
+       "why": "Lower export income leaves less for investment, health and education."
+      }
+     ]
+    }
+   ],
+   "tail": [],
+   "overall": "Farm subsidies in high-income economies protect their own farmers at the expense of efficient producers elsewhere, including Australia and developing economies.",
+   "lag": "World prices respond within a season or two.",
+   "limits": [
+    "The effect depends on how large the subsidising economy is in the world market.",
+    "Consumers in countries that import the product gain from the lower price.",
+    "WTO rules limit some farm subsidies, but agriculture remains heavily protected."
+   ],
+   "diagram": "Subsidy diagram: the supply curve of the subsidised producers shifts to the right. On the world market, supply increases and the world price falls.",
+   "lab": "protection"
+  },
+  {
+   "id": "fdi-inflow",
+   "title": "Transnational corporations invest in a developing economy",
+   "short": "Foreign direct investment",
+   "reverse": null,
+   "topic": "T1",
+   "codes": [
+    "1A.5",
+    "1D.7",
+    "1D.6"
+   ],
+   "trigger": "Transnational corporations set up factories in a developing economy.",
+   "stem": [],
+   "strands": [
+    {
+     "name": "Production and jobs",
+     "links": [
+      {
+       "v": "Capital and technology available",
+       "d": 1,
+       "why": "The corporations bring funds, equipment and know-how that the economy could not supply from its own saving."
+      },
+      {
+       "v": "Productivity of local workers",
+       "d": 1,
+       "why": "Workers with better equipment and training produce more each hour."
+      },
+      {
+       "v": "Exports",
+       "d": 1,
+       "why": "Much of the output is made for sale in world markets."
+      },
+      {
+       "v": "Employment and incomes",
+       "d": 1,
+       "why": "Factories hire local workers at wages above those in farming."
+      }
+     ]
+    },
+    {
+     "name": "Income sent overseas",
+     "links": [
+      {
+       "v": "Profits earned by foreign owners",
+       "d": 1,
+       "why": "The factories belong to the corporations, not to local investors."
+      },
+      {
+       "v": "Profits and dividends sent overseas",
+       "d": 1,
+       "why": "Owners take their returns home."
+      },
+      {
+       "v": "Net primary income deficit",
+       "d": 1,
+       "why": "These payments are debits on the current account."
+      }
+     ]
+    },
+    {
+     "name": "Local firms and the environment",
+     "links": [
+      {
+       "v": "Competition for local firms",
+       "d": 1,
+       "why": "Large foreign firms have lower costs and known brands."
+      },
+      {
+       "v": "Output of small local firms",
+       "d": -1,
+       "why": "Some cannot compete and close."
+      },
+      {
+       "v": "Pressure on the natural environment",
+       "d": 1,
+       "why": "Rules on pollution are often weaker, or less enforced, than in the corporation's home country."
+      }
+     ]
+    }
+   ],
+   "tail": [],
+   "overall": "Foreign direct investment raises output, exports and incomes in a developing economy, but part of the gain leaves as profits and the benefits are uneven.",
+   "lag": "Jobs come when the factories open. Gains in skills and technology spread over years.",
+   "limits": [
+    "The gain depends on how much technology and skill pass to local workers and firms.",
+    "Corporations can move to another country if costs rise.",
+    "Tax concessions used to attract investment reduce government revenue.",
+    "Economies with poor infrastructure or unstable institutions attract little investment."
+   ],
+   "diagram": "Production possibility frontier: more capital and better technology shift the frontier outwards.",
+   "lab": null
+  },
+  {
+   "id": "poverty-cycle",
+   "title": "Incomes in a developing economy are low",
+   "short": "The poverty cycle",
+   "reverse": null,
+   "topic": "T1",
+   "codes": [
+    "1D.5",
+    "1D.1",
+    "1D.3"
+   ],
+   "trigger": "Incomes in a developing economy are low.",
+   "stem": [],
+   "strands": [
+    {
+     "name": "Saving and investment",
+     "links": [
+      {
+       "v": "Saving",
+       "d": -1,
+       "why": "Households must spend almost all their income on necessities."
+      },
+      {
+       "v": "Investment in capital, health and education",
+       "d": -1,
+       "why": "There are few funds for firms or governments to invest."
+      },
+      {
+       "v": "Productivity",
+       "d": -1,
+       "why": "Workers have little equipment, schooling or health care, so output per worker stays low."
+      },
+      {
+       "v": "Incomes",
+       "d": -1,
+       "why": "Low productivity means low wages, which returns the economy to where it started."
+      }
+     ]
+    },
+    {
+     "name": "Government",
+     "links": [
+      {
+       "v": "Tax revenue",
+       "d": -1,
+       "why": "Low incomes give the government little to tax."
+      },
+      {
+       "v": "Public spending on infrastructure, health and education",
+       "d": -1,
+       "why": "The government cannot afford roads, power, schools and clinics."
+      },
+      {
+       "v": "Productivity",
+       "d": -1,
+       "why": "Poor infrastructure and services hold back what workers and firms can produce."
+      }
+     ]
+    }
+   ],
+   "tail": [],
+   "overall": "Low income causes low saving, investment and productivity, which keep income low, unless funds come from outside or policy changes.",
+   "lag": "The cycle repeats from one generation to the next.",
+   "limits": [
+    "Foreign investment, aid and trade can supply the funds that domestic saving cannot.",
+    "Debt relief frees government revenue for health and education.",
+    "Stable institutions and sound policy matter as much as funds.",
+    "Some economies, such as China, have broken the cycle through trade and investment."
+   ],
+   "diagram": "The poverty cycle drawn as a circle: low income, low saving, low investment, low productivity, low income.",
+   "lab": null
+  },
+  {
+   "id": "china-opening",
+   "title": "China opens its economy",
+   "short": "Case study: globalisation and China",
+   "reverse": null,
+   "topic": "T1",
+   "codes": [
+    "1E.1",
+    "1D.6",
+    "1A.5"
+   ],
+   "trigger": "China opens its economy to trade and foreign investment.",
+   "stem": [],
+   "strands": [
+    {
+     "name": "Growth and incomes",
+     "links": [
+      {
+       "v": "Foreign direct investment and technology",
+       "d": 1,
+       "why": "Foreign firms are allowed to set up in special economic zones on the coast."
+      },
+      {
+       "v": "Manufacturing output and exports",
+       "d": 1,
+       "why": "Factories combine foreign capital with China's large labour force to produce for world markets."
+      },
+      {
+       "v": "Employment and wages in the cities",
+       "d": 1,
+       "why": "Workers move from farms to factory jobs that are more productive and better paid."
+      },
+      {
+       "v": "GDP per capita",
+       "d": 1,
+       "why": "More output per person means higher average incomes."
+      }
+     ]
+    },
+    {
+     "name": "Environment",
+     "links": [
+      {
+       "v": "Industrial output",
+       "d": 1,
+       "why": "Factories multiply to supply world markets."
+      },
+      {
+       "v": "Energy use, mainly from coal",
+       "d": 1,
+       "why": "Factories and power stations need more energy, and coal is China's cheapest source."
+      },
+      {
+       "v": "Emissions and air pollution",
+       "d": 1,
+       "why": "Burning coal releases greenhouse gases and particles."
+      },
+      {
+       "v": "Health and quality of life in industrial cities",
+       "d": -1,
+       "why": "Polluted air and water cause illness, which is a cost that GDP does not count."
+      }
+     ]
+    },
+    {
+     "name": "Inequality",
+     "links": [
+      {
+       "v": "Growth concentrated in coastal cities",
+       "d": 1,
+       "why": "The special economic zones and the ports are on the coast."
+      },
+      {
+       "v": "Gap between urban and rural incomes",
+       "d": 1,
+       "why": "Incomes inland and on farms rise more slowly."
+      }
+     ]
+    },
+    {
+     "name": "Dependence on exports",
+     "links": [
+      {
+       "v": "Share of output sold overseas",
+       "d": 1,
+       "why": "Growth is led by exports, not by household spending."
+      },
+      {
+       "v": "Exposure to tariffs and downturns in other economies",
+       "d": 1,
+       "why": "A fall in overseas demand, or new protection, reduces growth in China."
+      }
+     ]
+    }
+   ],
+   "tail": [],
+   "overall": "Opening to trade and investment gave China rapid growth and higher incomes, with costs to the environment, wider inequality and dependence on world markets.",
+   "lag": "Reform began in 1978 and its effects have built over four decades.",
+   "limits": [
+    "Growth has slowed as wages have risen and the population has aged.",
+    "Household consumption is still a small share of spending.",
+    "Protection in other economies limits further export growth.",
+    "Economic development has lagged behind economic growth."
+   ],
+   "diagram": "Production possibility frontier shifting outwards, or the business cycle with a rising trend.",
+   "lab": null
+  },
+  {
    "id": "productivity-rise",
    "title": "Productivity rises",
    "short": "Successful microeconomic reform",
@@ -1320,6 +1789,87 @@
    ],
    "diagram": "AD–AS diagram: AD shifts left and real GDP falls below full-employment output. Or a production possibility frontier with a point inside it.",
    "lab": "adas"
+  },
+  {
+   "id": "negative-externality",
+   "title": "Production creates pollution",
+   "short": "A negative externality",
+   "reverse": null,
+   "topic": "T3",
+   "codes": [
+    "3F.2",
+    "3F.4",
+    "4G.2"
+   ],
+   "trigger": "A firm's production releases pollution that the firm does not have to pay for.",
+   "stem": [],
+   "strands": [
+    {
+     "name": "The market",
+     "links": [
+      {
+       "v": "Costs carried by third parties",
+       "d": 1,
+       "why": "People who neither make nor buy the good bear the cost of dirtier air and water."
+      },
+      {
+       "v": "Private cost compared with social cost",
+       "d": -1,
+       "why": "The firm counts only its own costs, so its costs are lower than the full cost to society."
+      },
+      {
+       "v": "Price of the good",
+       "d": -1,
+       "why": "The price covers private costs only, so it is too low."
+      },
+      {
+       "v": "Quantity produced compared with the socially best level",
+       "d": 1,
+       "why": "A low price means more is bought and made than society would choose: a market failure."
+      }
+     ]
+    },
+    {
+     "name": "Future generations",
+     "links": [
+      {
+       "v": "Quality of air, water and climate",
+       "d": -1,
+       "why": "Pollution builds up faster than the environment can absorb it."
+      },
+      {
+       "v": "Resources available to future generations",
+       "d": -1,
+       "why": "Damage done now reduces what the environment can provide later."
+      },
+      {
+       "v": "Ecologically sustainable development",
+       "d": -1,
+       "why": "Present needs are being met at the expense of future needs."
+      }
+     ]
+    },
+    {
+     "name": "Government",
+     "links": [
+      {
+       "v": "Case for government intervention",
+       "d": 1,
+       "why": "The market will not correct the failure by itself, so a tax, tradable permits or regulation is needed."
+      }
+     ]
+    }
+   ],
+   "tail": [],
+   "overall": "When polluters do not pay the full cost of production, the market produces too much of the good and too much pollution.",
+   "lag": "The private gain is immediate. The damage often appears years later.",
+   "limits": [
+    "External costs are hard to measure, so the right tax or limit is uncertain.",
+    "Policies that raise costs are resisted by the firms and regions affected.",
+    "Pollution crosses borders, so one country's action may not be enough."
+   ],
+   "diagram": "Externality diagram: marginal social cost lies above marginal private cost, so the market quantity is greater than the socially best quantity.",
+   "lab": "extern"
   }
  ]
 }

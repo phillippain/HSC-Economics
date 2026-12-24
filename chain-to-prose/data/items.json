@@ -15,7 +15,7 @@
     "Overseas buyers therefore purchase more, so export volumes rise.",
     "Because exports are an injection, net exports and aggregate demand increase, which lifts output and so employment."
    ],
-   "keys": [["cheaper", "price of", "foreign currency"], ["competitive"], ["volume", "purchase more", "buy more", "more exports", "quantity"], ["aggregate demand", "net exports"]],
+   "keys": [["price of australian exports", "exports fall in foreign currency", "cheaper for overseas", "overseas buyers need less", "price of exports"], ["competitive"], ["volume", "purchase more", "buy more", "more exports", "quantity"], ["aggregate demand", "net exports"]],
    "gap": 2
   },
   {
@@ -41,7 +41,7 @@
     "Interest on that debt is also paid in foreign currency, so the cost of servicing it rises in Australian dollars.",
     "These interest payments are debits on the primary income account, so the net primary income deficit widens and the current account deficit grows."
    ],
-   "keys": [["valuation", "foreign currenc"], ["servic", "interest on", "cost"], ["primary income"]],
+   "keys": [["valuation", "larger amount", "debt is worth more", "value of the debt", "debt that is owed"], ["servic", "interest on"], ["primary income"]],
    "gap": 1
   },
   {
@@ -55,7 +55,7 @@
     "Because export credits fall while import debits are unchanged, the balance on goods and services deteriorates.",
     "A weaker balance on goods and services in turn moves the current account further towards deficit."
    ],
-   "keys": [["terms of trade"], ["export income", "export revenue", "export earnings", "earns less", "earn less"], ["goods and services", "bogs", "trade balance"], ["current account", "cad"]],
+   "keys": [["terms of trade"], ["export income", "export revenue", "export earnings", "earns less", "earn less"], ["balance on goods and services deteriorates", "export credits", "bogs", "trade balance", "goods and services deteriorates", "goods and services worsens", "goods and services falls"], ["current account", "cad"]],
    "gap": 2
   },
   {
@@ -69,7 +69,7 @@
     "Lower demand for the currency causes the Australian dollar to depreciate.",
     "The lower dollar then makes other exports, such as farm goods, tourism and education, more competitive, which is why the floating exchange rate is called a shock absorber."
    ],
-   "keys": [["terms of trade"], ["demand for"], ["depreciat", "dollar falls", "lower dollar", "value of the"], ["competitive", "shock absorber"]],
+   "keys": [["terms of trade"], ["demand for australian dollars", "demand for the australian dollar", "need fewer australian dollars", "demand for the dollar falls", "demand for a$"], ["depreciat", "dollar falls", "value of the dollar falls"], ["competitive", "shock absorber"]],
    "gap": 1
   },
   {
@@ -84,7 +84,7 @@
     "Because profits are lower, the government collects less company tax.",
     "Revenue then falls short of the budget forecasts, so the deficit widens, which limits what fiscal policy can do."
    ],
-   "keys": [["terms of trade"], ["profit", "national income"], ["investment", "jobs", "employment"], ["tax"], ["budget", "deficit", "surplus"]],
+   "keys": [["terms of trade"], ["mining profits", "national income", "earn less"], ["investment", "jobs", "employment"], ["company tax", "tax revenue", "less tax"], ["budget", "deficit", "surplus"]],
    "gap": 3
   },
   {
@@ -112,7 +112,7 @@
     "Competition also forces the remaining firms to cut costs and innovate, so productivity and international competitiveness improve.",
     "More efficient firms with cheaper imported inputs can then sell more overseas, so exports rise."
    ],
-   "keys": [["price of import", "import price", "cheaper", "imports fall"], ["comparative advantage", "resources", "labour and capital", "reallocat"], ["productiv", "competitive"], ["export"]],
+   "keys": [["price of imports", "import prices", "imports are cheaper", "imports become cheaper"], ["comparative advantage", "resources", "labour and capital", "reallocat"], ["productiv", "competitive"], ["export"]],
    "gap": 1
   },
   {
@@ -127,7 +127,7 @@
     "Interest payments are debits on the primary income account, so the net primary income deficit widens.",
     "A wider primary income deficit adds to the current account deficit itself, so the deficit feeds on itself: this is the debt trap."
    ],
-   "keys": [["financial account", "capital inflow", "capital and financial"], ["foreign debt", "net foreign"], ["interest", "servic"], ["primary income"], ["debt trap", "feeds", "adds to the", "widens the c"]],
+   "keys": [["financial account", "capital inflow", "capital and financial"], ["foreign debt", "net foreign"], ["interest payments to", "costs more to service", "servicing"], ["debits on the primary income", "primary income account", "net primary income deficit widens", "primary income deficit widens", "primary income deficit grows"], ["debt trap", "feeds on itself", "adds to the current account"]],
    "gap": 2
   }
  ]
