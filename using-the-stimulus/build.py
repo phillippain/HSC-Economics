@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build stimulus-weaver/index.html from template.html and the files in data/.
+"""Build using-the-stimulus/index.html from template.html and the files in data/.
 
-    python3 stimulus-weaver/build.py           # write index.html
-    python3 stimulus-weaver/build.py --check   # change nothing; fail if index.html is out of date
+    python3 using-the-stimulus/build.py           # write index.html
+    python3 using-the-stimulus/build.py --check   # change nothing; fail if index.html is out of date
 
 The stimulus sets, the rounds, the "spot the problem" sentences and the models are in data/
 (items.json for Topic 2, topic1.json, topic3.json and topic4.json for the others). This script:
@@ -125,7 +125,7 @@ ids = [x["id"] for x in rounds + fixes]
 if len(ids) != len(set(ids)):
     problems.append("two rounds or sentences share an id")
 if problems:
-    print("stimulus-weaver: NOT built. Fix these in data/:\n  - " + "\n  - ".join(problems))
+    print("using-the-stimulus: NOT built. Fix these in data/:\n  - " + "\n  - ".join(problems))
     sys.exit(1)
 
 order = {t["id"]: n for n, t in enumerate(WT.TOPICS)}
@@ -140,7 +140,7 @@ html = html.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=
 target = HERE / "index.html"
 if "--check" in sys.argv:
     ok = target.exists() and target.read_text(encoding="utf8") == html
-    print("stimulus-weaver/index.html is up to date" if ok else "stimulus-weaver/index.html is OUT OF DATE: run stimulus-weaver/build.py")
+    print("using-the-stimulus/index.html is up to date" if ok else "using-the-stimulus/index.html is OUT OF DATE: run using-the-stimulus/build.py")
     sys.exit(0 if ok else 1)
 target.write_text(html, encoding="utf8")
 print(f"Wrote {target} ({len(html)//1024} KB): {len(sets)} stimulus sets, {len(rounds)} rounds, {len(fixes)} sentences to check, {checked} figures and extracts checked against the class resources.")

@@ -1,16 +1,16 @@
 # Using the Stimulus
 
-The tool was first called the Stimulus Weaver. The folder, the web address `stimulus-weaver/`, the menu key `stim` and the storage key keep that name so links and saved work still work.
+The tool was first called the Stimulus Weaver and lived at `stimulus-weaver/` for a day. That address now holds only a page that forwards to this one. Only the menu key `stim` keeps the old name. The storage key changed with the address, so anything typed in the first day under the old address is not carried over.
 
 A student tool for one skill: using the stimulus in a Section III answer ("In your answer, refer to
 the information provided"). It is the seventh writing tool and follows the same pattern as the others:
 read, choose, write, check yourself, compare with a model, then print or copy for the teacher. It does
 not mark writing.
 
-- **Page:** `index.html` (built, do not edit by hand). Published at `/stimulus-weaver/`.
+- **Page:** `index.html` (built, do not edit by hand). Published at `/using-the-stimulus/`.
 - **Menu:** listed under Writing in the Other tools menu, and on the Writing tools page.
 - **Links in:** `#r=<round id>`, `#f=<sentence id>`, `#top=T3`, `#sec=2B`, `#view=fix|work|guide`,
-  `?embed=1`. Storage key `econ-stimulus-weaver-v1`.
+  `?embed=1`. Storage key `econ-using-the-stimulus-v1`.
 
 ## What the student does
 
@@ -67,8 +67,8 @@ length, `t` the label shown). Values must be positive.
 ## Build
 
 ```
-python3 stimulus-weaver/build.py           # write index.html
-python3 stimulus-weaver/build.py --check   # change nothing; fail if index.html is out of date
+python3 using-the-stimulus/build.py           # write index.html
+python3 using-the-stimulus/build.py --check   # change nothing; fail if index.html is out of date
 ```
 
 `template.html` started as a copy of the Evidence into Sentences template. The menu and the

@@ -398,7 +398,7 @@ const CHECKS = [
 const PROB = { A: 'Copies the stimulus: it does not say what it shows', B: 'Does not refer to the stimulus at all', C: 'Misreads the stimulus', D: 'Stops at the stimulus: adds nothing of its own' };
 
 /* ---------- saved work ---------- */
-const KEY = 'econ-stimulus-weaver-v1';
+const KEY = 'econ-using-the-stimulus-v1';
 let S = { r: {}, f: {}, name: '', cur: 0, fcur: 0, sec: '', top: '' };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}') || {}); } catch (e) {}
 function setTop(id) { S.top = TOPICS.some(t => t.id === id) ? id : D.defaultTopic; R = ALL.filter(r => r.top === S.top); F = ALLF.filter(f => f.top === S.top); if (S.sec && !TOPIC().secs.includes(S.sec)) S.sec = ''; }
