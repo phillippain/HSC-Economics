@@ -352,7 +352,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
 </section>
 </main>
 <div id="sheet"></div>
-<p class="foot">The questions and marking criteria are from past HSC Economics papers and marking guidelines (© NSW Education Standards Authority), as held in the class <a href="../hsc-question-finder-site/">Question Finder</a>. The sample responses are not stored in this tool: you open them from the class Drive with your school account. The suggested judgements and comments are teaching aids written for this class in __ASAT__. They are not NESA's marks. What you write is kept in this browser only.</p>
+<p class="foot">The HSC questions and marking criteria are from past HSC Economics papers and marking guidelines (© NSW Education Standards Authority), as held in the class <a href="../hsc-question-finder-site/">Question Finder</a>. Where a set uses a class task, the tool says so and shows no NESA criteria. The sample responses are not stored in this tool: you open them from the class Drive with your school account. The suggested judgements and comments are teaching aids written for this class in __ASAT__. They are not NESA's marks. What you write is kept in this browser only.</p>
 </div>
 <script type="application/json" id="data">__DATA__</script>
 <script>
@@ -545,7 +545,7 @@ function sheet(kind) {
         <table class="gt">${CRIT.map(([c, d]) => `<tr><td><b>${c}</b> ${d}</td><td class="c">Yes &nbsp; Partly &nbsp; No</td></tr>`).join('')}<tr><td><b>Overall, this paragraph mostly</b></td><td class="c">Describes &nbsp; Explains &nbsp; Analyses</td></tr></table>
         ${lines(4)}</div>`).join('');
   } else {
-    h = head('suggested marking (teacher copy)') + `<p style="font-size:9.5pt;margin-bottom:8px">Teaching aids written for this class, ${esc(D.asAt)}. They are not NESA's marks, and markers may reasonably differ. Change them in data/items.json.</p>` +
+    h = head('suggested marking (teacher copy)') + `<p style="font-size:9.5pt;margin-bottom:8px">Teaching aids written for this class, ${esc(D.asAt)}. They are not NESA's marks, and markers may reasonably differ. Change them in the data folder.</p>` +
       T.map((t, i) => `<div class="wsm"><h3>${i + 1} · Sample ${t.sample}: “${esc(t.opens)}…” · ${LEVEL[t.level]}</h3>
         <ul class="plain" style="font-size:9.5pt">${CRIT.map((c, j) => `<li><b>${c[0]}: ${YPN[t.grid[j]]}.</b> ${esc(t.why[j])}</li>`).join('')}</ul>
         <p style="margin-top:3px"><b>Comment.</b> ${esc(t.comment)}</p><p style="font-size:9.5pt;margin-top:2px"><b>What to notice.</b> ${esc(t.tip)}</p></div>`).join('');

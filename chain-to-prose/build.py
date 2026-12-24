@@ -77,4 +77,4 @@ if "--check" in sys.argv:
     print("chain-to-prose/index.html is up to date" if ok else "chain-to-prose/index.html is OUT OF DATE: run chain-to-prose/build.py")
     sys.exit(0 if ok else 1)
 target.write_text(html, encoding="utf8")
-print(f"Wrote {target} ({len(html)//1024} KB): {len(rounds)} chains, {sum(len(r['links']) for r in rounds)} links read from the Chain Builder.")
+print(f"Wrote {target} ({len(html)//1024} KB): {len(rounds)} chains ({sum(1 for r in rounds if not r['chain'])} written for this tool, the rest read from the Chain Builder), {sum(len(r['links']) for r in rounds)} links.")

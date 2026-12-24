@@ -15,7 +15,7 @@ The tool does not mark writing. Feedback is the self-check, the model and the te
 
 ## Content
 
-Everything is in `data/items.json`: nine rounds and three conclusions for Topic 2 (2009 syllabus
+The Topic 2 content is in `data/items.json` (see Topics below for the other topics): nine rounds and three conclusions for Topic 2 (2009 syllabus
 sections 2A to 2D). To add a topic, add rounds with a new `sec` and add the section names to
 `topics`. The models were written by Claude as teaching aids and should be read by a teacher.
 
@@ -40,3 +40,20 @@ into `template.html` by `build/build_sitemenu.py` and `build/build_analytics.py`
 - `?embed=1` hides the school line; print buttons become "open in a new tab" inside a frame.
 
 Work is saved in the browser under `econ-judgement-trainer-v1`.
+
+## Topics
+
+The tool covers all four HSC topics (2009 syllabus). Students choose a topic with the buttons at the
+top of each tab, and the section buttons, counts, worksheets and model answers all follow that
+choice. "My work" keeps work from every topic together.
+
+- Topic 2 content is in `data/items.json`. Topics 1, 3 and 4 are in `data/topic1.json`,
+  `data/topic3.json` and `data/topic4.json`, which hold the same lists and are joined to
+  `items.json` when the page is built. Add or change content in the file for its topic.
+- An item's topic comes from its section code (`"3C"` is Topic 3). The topic names, the section
+  names and the topic a new visitor sees first are in `build/writing_topics.py`, shared by all six
+  writing tools. To open on a different topic, change `DEFAULT` there and rebuild the six tools.
+- A link can open a topic: add `#top=T3` to the address. A link to a round, such as `#r=...`,
+  opens the right topic by itself.
+- Topic 1 uses China as its case study.
+- Each topic has nine rounds and three conclusions.

@@ -54,3 +54,20 @@ Question Finder (the past questions and the counts come from it).
 - `?embed=1` hides the school line; print buttons become "open in a new tab" inside a frame.
 
 Work is saved in the browser under `econ-directive-verb-trainer-v1`.
+
+## Topics
+
+The tool covers all four HSC topics (2009 syllabus). Students choose a topic with the buttons at the
+top of each tab, and the section buttons, counts, worksheets and model answers all follow that
+choice. "My work" keeps work from every topic together.
+
+- Topic 2 content is in `data/items.json`. Topics 1, 3 and 4 are in `data/topic1.json`,
+  `data/topic3.json` and `data/topic4.json`, which hold the same lists and are joined to
+  `items.json` when the page is built. Add or change content in the file for its topic.
+- An item's topic comes from its section code (`"3C"` is Topic 3). The topic names, the section
+  names and the topic a new visitor sees first are in `build/writing_topics.py`, shared by all six
+  writing tools. To open on a different topic, change `DEFAULT` there and rebuild the six tools.
+- A link can open a topic: add `#top=T3` to the address. A link to a round, such as `#r=...`,
+  opens the right topic by itself.
+- Topic 1 uses China as its case study.
+- Each topic has three content sets, each asked four ways.
