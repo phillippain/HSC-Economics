@@ -237,10 +237,10 @@
   "id": "ca",
   "panel": "XM",
   "label": "Current account $b",
-  "display": "−$27.2b",
-  "period": "Jun qtr 2026",
+  "display": "−$37.7b",
+  "period": "Sep qtr 2026",
   "source": "ABS 5302",
-  "note": "Deficit, wider than **−$25.4b** in Mar qtr."
+  "note": "Record deficit, wider than **−$32.8b** (revised) in the Jun qtr."
  },
  {
   "id": "capct",
@@ -273,10 +273,10 @@
   "id": "nfl",
   "panel": "XM",
   "label": "Net foreign liabilities",
-  "display": "$638.9b",
-  "period": "Jun qtr 2026",
+  "display": "$640.0b",
+  "period": "Sep qtr 2026",
   "source": "ABS 5302",
-  "note": "**$761.7b** in the Mar qtr. About 21.8% of GDP (calculated). Net foreign debt $1,486.0b."
+  "note": "**$662.8b** (revised) in the Jun qtr. About 21.5% of GDP (calculated). Net foreign debt $1,537.1b."
  },
  {
   "id": "twi",

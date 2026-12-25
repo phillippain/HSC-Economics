@@ -62,6 +62,8 @@ choice. "My work" keeps work from every topic together.
 - A link can open a topic: add `#top=T3` to the address. A link to a round, such as `#r=...`,
   opens the right topic by itself.
 - Topic 1 uses China as its case study.
+- **2025 syllabus switch.** The buttons at the top right of the page switch between the 2009 syllabus (HSC to 2027) and the 2025 syllabus (HSC from 2028). In 2025 mode the same content is grouped under the three Year 12 focus areas and their sections. The mapping from 2009 sections is `SEC25` in `build/writing_topics.py`: it follows the class crosswalk, except that the China case study (1E) sits under International economic development. The questions are still past HSC questions set on the 2009 syllabus. The choice is remembered on the device for all the writing tools (`econ-writing-fw`); `?fw=y12`, `#top=Y2` and `#sec=Y3c` open the 2025 view.
+- In 2025 mode Focus area 3 has two sets (2012 Question 25 and 2017 Question 27), so a second row of buttons chooses the set.
 - Each topic has one set of eight paragraphs: Topic 1 the 2017 HSC Question 27 samples published by NESA (Australia and China), Topic 2 the 2012 HSC Question 25 samples, Topic 3 two typed responses to 2025 HSC Question 26, and Topic 4 one typed exemplar on fiscal policy and the 2019-20 Budget.
 - A set gives either `q` (a past HSC question: wording and NESA criteria come from the Question Finder) or `task` (`ref` and `text`, for a class task: no NESA criteria are shown). The Topic 4 exemplar has no question printed on it, so its `task` text states the question students should mark it against. Change that wording if the exemplar was written for a different question.
 - Stop ids must be unique across all sets.

@@ -80,6 +80,7 @@ if problems:
 
 topics = WT.topics_for(rounds)
 data = {"asAt": items["asAt"], "secs": topic["secs"], "topics": topics, "defaultTopic": WT.default_for(topics), "rounds": rounds}
+WT.fw25(data, [rounds])
 html = (HERE / "template.html").read_text(encoding="utf8")
 html = html.replace("/*__FONTS__*/", FONTS.read_text(encoding="utf8") if FONTS.exists() else "")
 html = html.replace("__ASAT__", items["asAt"])

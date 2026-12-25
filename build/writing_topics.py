@@ -5,6 +5,7 @@ data/topic1.json, data/topic3.json and data/topic4.json, which hold the same lis
 conclusions, fixes, sets) and are added to the lists in items.json when the tool is built.
 A round's topic comes from the first character of its section code ("3C" is Topic 3) unless it
 gives "top" itself. The page shows one topic at a time; DEFAULT is the topic a new visitor sees.
+The page can also switch to the 2025 syllabus (TOPICS25, SEC25 and fw25 below).
 """
 import json
 
@@ -23,6 +24,50 @@ TOPICS = [
         "4E": "Microeconomic policies", "4F": "Labour market policies", "4G": "Environmental management",
         "4H": "Limitations of policies", "4I": "Policy responses"}},
 ]
+
+
+# The 2025 syllabus (Year 12): the page can switch to it. Content is written against 2009 sections; each
+# 2009 section is shown under one 2025 section, following the class crosswalk in
+# evidence-finder/data/syllabus.json, except 1E (the China case study), which goes to International
+# economic development because that is what its content is about.
+TOPICS25 = [
+    {"id": "Y1", "short": "Focus area 1", "brief": "Economic issues", "name": "Economic issues in the Australian economy", "secs": {
+        "Y1a": "Economic growth", "Y1b": "Employment and unemployment", "Y1c": "Inflation", "Y1d": "Inequality",
+        "Y1e": "Environmental sustainability"}},
+    {"id": "Y2", "short": "Focus area 2", "brief": "Economic management", "name": "Economic management of the Australian economy", "secs": {
+        "Y2a": "Economic objectives", "Y2b": "Fiscal policy", "Y2c": "Monetary policy", "Y2d": "Microeconomic policy",
+        "Y2e": "Labour market policy", "Y2f": "Environmental policy", "Y2g": "Policy mix"}},
+    {"id": "Y3", "short": "Focus area 3", "brief": "Australia and the global economy", "name": "Australia and the global economy", "secs": {
+        "Y3a": "Global trade", "Y3b": "Global investment", "Y3c": "Exchange rates",
+        "Y3d": "International economic development", "Y3e": "The global economy and Australia"}},
+]
+SEC25 = {"1A": "Y3a", "1B": "Y3b", "1C": "Y3a", "1D": "Y3d", "1E": "Y3d", "2A": "Y3a", "2B": "Y3e", "2C": "Y3c", "2D": "Y3a",
+         "3A": "Y1a", "3B": "Y1b", "3C": "Y1c", "3D": "Y3e", "3E": "Y1d", "3F": "Y1e",
+         "4A": "Y2a", "4B": "Y2g", "4C": "Y2b", "4D": "Y2c", "4E": "Y2d", "4F": "Y2e", "4G": "Y2f", "4H": "Y2g", "4I": "Y2g"}
+TOP25 = {"T1": "Y3", "T2": "Y3", "T3": "Y1", "T4": "Y2"}   # for items that have a topic but no section
+
+
+def fw25(data, lists):
+    """Add what the page needs to switch to the 2025 syllabus: each item's 2009 and 2025 topic and
+    section, the 2025 topics that have content, the 2025 default topic, and the 2025 section names."""
+    objs = [o for lst in lists for o in lst]
+    for o in objs:
+        o["top09"] = o["top"]
+        if o.get("sec"):
+            o["sec09"], o["sec25"] = o["sec"], SEC25[o["sec"]]
+            o["top25"] = o["sec25"][:2]
+        else:
+            o["top25"] = TOP25[o["top"]]
+    out = []
+    for t in TOPICS25:
+        mine = [o for o in objs if o["top25"] == t["id"]]
+        if mine:
+            used = {o["sec25"] for o in mine if o.get("sec25")}
+            out.append({"id": t["id"], "short": t["short"], "brief": t["brief"], "name": t["name"], "secs": [c for c in t["secs"] if c in used]})
+    data["topics25"] = out
+    first = next((o for o in objs if o["top09"] == data["defaultTopic"]), objs[0])
+    data["defaultTopic25"] = first["top25"]
+    data["secs"] = dict(all_secs(), **{c: n for t in TOPICS25 for c, n in t["secs"].items()})
 
 
 def load_items(here):

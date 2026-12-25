@@ -7,7 +7,7 @@
 
 ## Data
 
-`data/bop.json`: `tx` (transactions), `shocks`, `base`, `history`. The transactions and shock sizes are a teaching model. The history is from the **RBA Statistical Table I1** (ABS data; published 3 September 2026, retrieved 13 November 2026): each financial year is the average of its four quarterly ratios, and net income is the current account balance minus the trade balance. To update it, add a row `[year ending June, trade balance % GDP, current account % GDP]` and change `source`.
+`data/bop.json`: `tx` (transactions), `shocks`, `base`, `history`. The transactions and shock sizes are a teaching model. The history is from the **RBA Statistical Table I1** (ABS data; published 2 December 2026, retrieved 25 December 2026): each financial year is the average of its four quarterly ratios, and net income is the current account balance minus the trade balance. To update it, add a row `[year ending June, trade balance % GDP, current account % GDP]` and change `source`.
 
 ```
 python3 bop-explorer/build.py           # also writes review.html

@@ -133,6 +133,7 @@ rounds.sort(key=lambda r: order[r["top"]])
 fixes.sort(key=lambda f: order[f["top"]])
 topics = WT.topics_for(rounds)
 data = {"asAt": items["asAt"], "secs": secs, "topics": topics, "defaultTopic": WT.default_for(topics), "sets": sets, "rounds": rounds, "fixes": fixes}
+WT.fw25(data, [rounds, fixes])
 html = (HERE / "template.html").read_text(encoding="utf8")
 html = html.replace("/*__FONTS__*/", FONTS.read_text(encoding="utf8") if FONTS.exists() else "")
 html = html.replace("__ASAT__", items["asAt"])

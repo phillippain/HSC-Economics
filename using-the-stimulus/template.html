@@ -206,6 +206,15 @@ ul.plain{margin:4px 0 0;padding-left:1.15em;display:grid;gap:3px}
 .stim .ssrc{font-size:.76rem;color:var(--mut);margin-top:3px}
 @media print{#sheet .q{border-left:4px solid #10253f;padding:5px 9px;margin:6px 0;font-size:10.5pt}#sheet .q .ref{font-size:8.5pt;font-weight:700}.stim{background:#fff;border-color:#777;break-inside:avoid}.stim.tight{font-size:9pt}.stim .sb{fill:#10253f}.stim table,.stim svg,.stim blockquote{background:#fff}}
 
+/* syllabus switch */
+.mast{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:flex-end;justify-content:space-between}
+.seg{display:inline-flex;border:1px solid var(--rule2);border-radius:9px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:none;padding:.4rem .75rem;font-size:.86rem;font-weight:600;color:var(--mut);border-right:1px solid var(--rule);text-align:left}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--acc);color:var(--acc-ink)}
+.seg small{display:block;font-weight:400;font-size:.7rem;opacity:.85}
+body.embed .seg{margin-left:auto}
+
 /* topic picker */
 .tops{margin-bottom:8px}
 .chip.tp{border-radius:10px;display:grid;gap:0;padding:.35rem .85rem;font-weight:800;text-align:left}
@@ -315,10 +324,11 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eaf0fe;outline:none}
 <script>(function(){var d=document.getElementById('sitemenu');if(!d)return;var s=d.querySelector('summary'),l=d.querySelector('.sm-list');var framed=false;try{framed=window.self!==window.top}catch(e){framed=true}if(framed)d.parentNode.querySelectorAll('a').forEach(function(a){a.target='_blank';a.rel='noopener'});function place(){var b=s.getBoundingClientRect(),w=l.offsetWidth,x=Math.min(Math.max(8,b.right-w),window.innerWidth-w-8),y=b.bottom+8;l.style.left=x+'px';l.style.top=y+'px';l.style.maxHeight=Math.max(160,window.innerHeight-y-12)+'px'}function shut(){if(d.open)d.open=false}d.addEventListener('toggle',function(){if(d.open)place()});var gs=l.querySelectorAll('details');gs.forEach(function(g){g.addEventListener('toggle',function(){if(g.open)gs.forEach(function(o){if(o!==g)o.open=false})})});document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))shut()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){shut();s.focus()}});window.addEventListener('scroll',shut,{passive:true});window.addEventListener('resize',shut)})();</script>
 <!-- SITEMENU:END -->
 <div class="wrap">
-<header class="mast">
+<header class="mast"><div>
   <p class="school">Sydney Secondary College, Blackwattle Bay Campus</p>
   <h1>Using the Stimulus</h1>
   <p class="tag">Use the information provided in a Section III answer</p>
+</div><div class="seg noprint" id="fw" role="group" aria-label="Choose your syllabus"></div>
 </header>
 <nav class="tabs" role="tablist" aria-label="Views">
   <button class="tab" role="tab" data-view="write">Weave it</button>
@@ -384,7 +394,8 @@ if (['light','dark'].includes(params.get('theme'))) document.documentElement.dat
 const framed = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
 if (framed) $$('a[href]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
 
-const ALL = D.rounds, ALLF = D.fixes, SECS = D.secs, TOPICS = D.topics;
+const ALL = D.rounds, ALLF = D.fixes, SECS = D.secs;
+let TOPICS = D.topics;
 let R = ALL, F = ALLF;
 const MOVE = { C: ['mp', 'Claim'], R: ['mr', 'Refer'], F: ['me', 'Figure or phrase'], S: ['mv', 'What it shows'], B: ['ml', 'Beyond the stimulus'] };
 const SETS = D.sets;
@@ -401,7 +412,17 @@ const PROB = { A: 'Copies the stimulus: it does not say what it shows', B: 'Does
 const KEY = 'econ-using-the-stimulus-v1';
 let S = { r: {}, f: {}, name: '', cur: 0, fcur: 0, sec: '', top: '' };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}') || {}); } catch (e) {}
-function setTop(id) { S.top = TOPICS.some(t => t.id === id) ? id : D.defaultTopic; R = ALL.filter(r => r.top === S.top); F = ALLF.filter(f => f.top === S.top); if (S.sec && !TOPIC().secs.includes(S.sec)) S.sec = ''; }
+/* ---------- syllabus switch: 2009 (HSC to 2027) or 2025 (HSC from 2028) ---------- */
+const FWKEY = 'econ-writing-fw';
+let FW = 'h09';
+try { if (localStorage.getItem(FWKEY) === 'y12') FW = 'y12'; } catch (e) {}
+if (['h09', 'y12'].includes(params.get('fw'))) FW = params.get('fw');
+function applyFw() { [ALL, ALLF].forEach(a => a.forEach(x => { x.top = FW === 'y12' ? x.top25 : x.top09; if (x.sec09) x.sec = FW === 'y12' ? x.sec25 : x.sec09; })); TOPICS = FW === 'y12' ? D.topics25 : D.topics; }
+function renderFw() { const el = $('#fw'); if (el) el.innerHTML = [['h09', '2009 syllabus', 'HSC to 2027'], ['y12', '2025 syllabus', 'HSC from 2028']].map(f => `<button data-fw="${f[0]}" aria-pressed="${FW === f[0]}">${f[1]}<small>${f[2]}</small></button>`).join(''); }
+function setFw(f) { if (!['h09', 'y12'].includes(f) || f === FW) return false; FW = f; try { localStorage.setItem(FWKEY, FW); } catch (e) {} applyFw(); renderFw(); return true; }
+const secTop = c => c[0] === 'Y' ? c.slice(0, 2) : 'T' + c[0];
+applyFw(); renderFw();
+function setTop(id) { S.top = TOPICS.some(t => t.id === id) ? id : (FW === 'y12' ? D.defaultTopic25 : D.defaultTopic); R = ALL.filter(r => r.top === S.top); F = ALLF.filter(f => f.top === S.top); if (S.sec && !TOPIC().secs.includes(S.sec)) S.sec = ''; }
 const TOPIC = () => TOPICS.find(t => t.id === S.top);
 const topicChips = () => TOPICS.length < 2 ? '' : `<div class="secs tops noprint" role="group" aria-label="Topic">${TOPICS.map(t => `<button class="chip tp" data-top="${t.id}" aria-pressed="${t.id === S.top}">${esc(t.short)}<span>${esc(t.brief)}</span></button>`).join('')}</div>`;
 setTop(S.top);
@@ -627,14 +648,15 @@ function sheet(kind) {
 /* ---------- links in ---------- */
 function fromHash() {
   const h = new URLSearchParams(location.hash.slice(1));
+  { const c = h.get('top') || h.get('sec') || ''; if (h.get('fw')) setFw(h.get('fw')); else if (c) setFw(c[0] === 'Y' ? 'y12' : 'h09'); }
   if (h.get('top')) { setTop(h.get('top')); S.sec = ''; S.cur = 0; S.fcur = 0; }
-  if (h.get('sec') && SECS[h.get('sec')]) { setTop('T' + h.get('sec')[0]); S.sec = TOPIC().secs.includes(h.get('sec')) ? h.get('sec') : ''; S.cur = 0; }
+  if (h.get('sec') && SECS[h.get('sec')]) { setTop(secTop(h.get('sec'))); S.sec = TOPIC().secs.includes(h.get('sec')) ? h.get('sec') : ''; S.cur = 0; }
   if (h.get('r')) { const a = ALL.find(r => r.id === h.get('r')); if (a) setTop(a.top); const i = R.findIndex(r => r.id === h.get('r')); if (i >= 0) { S.sec = ''; S.cur = i; return 'write'; } }
   if (h.get('f')) { const a = ALLF.find(f => f.id === h.get('f')); if (a) setTop(a.top); const i = F.findIndex(f => f.id === h.get('f')); if (i >= 0) { S.fcur = i; return 'fix'; } }
   if (h.get('sec')) return 'write';
   return h.get('view') || 'write';
 }
-document.addEventListener('click', e => { const b = e.target.closest('button[data-top]'); if (!b) return; setTop(b.dataset.top); S.sec = ''; S.cur = 0; S.fcur = 0; save(); show(view); window.scrollTo(0, 0); });
+document.addEventListener('click', e => { const f = e.target.closest('button[data-fw]'); if (f && !setFw(f.dataset.fw)) return; const b = f || e.target.closest('button[data-top]'); if (!b) return; setTop(f ? '' : b.dataset.top); S.sec = ''; S.cur = 0; S.fcur = 0; save(); show(view); window.scrollTo(0, 0); });
 window.addEventListener('hashchange', () => show(fromHash(), true));
 show(fromHash(), true);
 })();

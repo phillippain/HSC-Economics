@@ -64,6 +64,10 @@ Topic and section names are shared with the other writing tools in `build/writin
 A chart is a set of horizontal bars drawn by the page from the numbers in the data (`v` is the
 length, `t` the label shown). Values must be positive.
 
+## Syllabus
+
+- **2025 syllabus switch.** The buttons at the top right of the page switch between the 2009 syllabus (HSC to 2027) and the 2025 syllabus (HSC from 2028). In 2025 mode the same content is grouped under the three Year 12 focus areas and their sections. The mapping from 2009 sections is `SEC25` in `build/writing_topics.py`: it follows the class crosswalk, except that the China case study (1E) sits under International economic development. The questions are still past HSC questions set on the 2009 syllabus. The choice is remembered on the device for all the writing tools (`econ-writing-fw`); `?fw=y12`, `#top=Y2` and `#sec=Y3c` open the 2025 view.
+
 ## Build
 
 ```

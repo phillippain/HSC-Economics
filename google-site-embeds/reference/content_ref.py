@@ -64,7 +64,7 @@ def PAGES(hbar, line, exam, T1, T2, T4):
 
     # ---------- Topic 2 ----------
     P.append(("trade-financial-flows", T2, "Reference notes: value, composition and direction of trade and financial flows",
-      [("30.4%", "of Australia's exports went to China in 2024"), ("$638.9 billion", "net foreign liabilities, June quarter 2026"), ("$27.2 billion", "current account deficit, June quarter 2026")],
+      [("30.4%", "of Australia's exports went to China in 2024"), ("$640.0 billion", "net foreign liabilities, September quarter 2026"), ("$37.7 billion", "current account deficit, September quarter 2026")],
       "<h3>Value</h3><p>Trade is worth close to half of Australia's GDP when exports and imports are added. Export values swing with commodity prices. When iron ore and coal prices fall, export income falls even if volumes hold.</p>"
       "<h3>Composition: what Australia trades</h3><ul><li><b>Exports</b> are led by minerals and energy. Iron ore, coal and natural gas are the three largest. Services such as education and tourism come next, then farm goods.</li>"
       "<li><b>Imports</b> are mostly manufactured goods and fuel: refined petroleum, cars, phones and computers. Refined petroleum imports rose 25.5 per cent to $55.1 billion in 2025-26 as fuel prices climbed.</li>"

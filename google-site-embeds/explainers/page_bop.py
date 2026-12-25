@@ -28,7 +28,7 @@ def make(B):
     "<h3>Trends in the size and composition</h3>"
     "<p>Australia has run a current account deficit in most years. It has averaged about 3.6 per cent of GDP since 1989 and was more than 7 per cent of GDP in 2007. The largest part has nearly always been the net primary income deficit.</p>"
     "<p>From 2020 to 2022 Australia recorded current account surpluses, which was highly unusual (Figure 3). Commodity prices were very high, so the balance on goods and services moved into a large surplus.</p>"
-    "<p>The deficit has returned since 2023 and is widening (Figure 4). In the June quarter of 2026 it was $27.2 billion. Net primary income was a deficit of $21.9 billion: Australia received about $30.7 billion in income from overseas but paid about $52.6 billion. Higher interest payments on foreign debt were the main reason debits rose. The balance on goods and services also moved into deficit as imports grew faster than exports.</p>"
+    "<p>The deficit has returned since 2023 and is widening (Figure 4). In the September quarter of 2026 it was $37.7 billion, or 5.0 per cent of GDP. Net primary income was a deficit of $24.7 billion: Australia received about $31.9 billion in income from overseas but paid about $56.6 billion. Higher interest payments on foreign debt and higher profits of foreign-owned gas producers were the main reasons debits rose. The balance on goods and services was a deficit of $12.9 billion, as imports of data centre equipment and overseas travel grew. For the whole of 2025&ndash;26 the deficit was $109.3 billion, or 3.7 per cent of GDP.</p>"
     "<h3>What drives the trends</h3>"
     "<p>The syllabus names four influences (Figure 7).</p>"
     "<ul><li><b>International competitiveness:</b> if Australian firms have lower costs, higher productivity or better quality than rivals, exports rise and imports fall. Higher inflation than trading partners, or an appreciation of the dollar, reduces competitiveness.</li>"
@@ -47,20 +47,20 @@ def make(B):
     "<li><b>Exchange rates:</b> each credit is a demand for Australian dollars and each debit is a supply.</li>"
     "<li><b>External stability:</b> the CAD as a share of GDP and net foreign liabilities are the main measures.</li></ul>"
     "<p><b>Use it in an exam:</b> name the component, say whether the item is a credit or a debit, quote the latest current account balance in dollars and as a share of GDP, and explain the link from the financial account to net primary income.</p>"
-    "<p>Sources: <a href=\"https://www.abs.gov.au/statistics/economy/international-trade/balance-payments-and-international-investment-position-australia/latest-release\">ABS, Balance of Payments and International Investment Position, June 2026</a>; <a href=\"https://www.rba.gov.au/\">Reserve Bank of Australia</a>, The Balance of Payments explainer; World Bank, current account balance (% of GDP).</p>")
-    tiles, js = B.live([("ca", "Current account balance", "−$27.2b", "Jun qtr 2026"), ("capct", "Current account, % of GDP", "−3.7%", "Jun qtr 2026"),
-                        ("tot", "Terms of trade, change in the quarter", "−1.6%", "Jun qtr 2026"), ("nfl", "Net foreign liabilities", "$638.9b", "Jun qtr 2026")])
+    "<p>Sources: <a href=\"https://www.abs.gov.au/statistics/economy/international-trade/balance-payments-and-international-investment-position-australia/latest-release\">ABS, Balance of Payments and International Investment Position, September 2026</a>; <a href=\"https://www.rba.gov.au/\">Reserve Bank of Australia</a>, The Balance of Payments explainer; World Bank, current account balance (% of GDP).</p>")
+    tiles, js = B.live([("ca", "Current account balance", "−$37.7b", "Sep qtr 2026"), ("capct", "Current account, % of GDP", "−5.0%", "Sep qtr 2026"),
+                        ("tot", "Terms of trade, change in the quarter", "+2.2%", "Sep qtr 2026"), ("nfl", "Net foreign liabilities", "$640.0b", "Sep qtr 2026")])
     m = "−"
     figs = [
       B.fig(1, "Latest figures", tiles, "These update by themselves from Economy at a Glance."),
-      B.fig(2, "Australia's balance of payments, June quarter 2026 ($ billion)", B.table(["Component", "Balance"], [
-            ["Net goods (138.1 credits, 135.9 debits)", "+2.2"], ["Net services (36.4 credits, 43.7 debits)", m + "7.3"], ["<b>Balance on goods and services</b>", "<b>" + m + "5.1</b>"],
-            ["Net primary income", m + "21.9"], ["Net secondary income", m + "0.3"], ["<b>Current account balance</b>", "<b>" + m + "27.2</b>"],
-            ["Capital account", m + "2.3"], ["Financial account", "+7.6"], ["<b>Capital and financial account balance</b>", "<b>+5.3</b>"]]),
-            "Current account figures are seasonally adjusted and may not add exactly because of rounding. Net errors and omissions were unusually large this quarter, so the two balances do not offset. Source: ABS."),
+      B.fig(2, "Australia's balance of payments, September quarter 2026 ($ billion)", B.table(["Component", "Balance"], [
+            ["Net goods (140.6 credits, 137.5 debits)", "+3.1"], ["Net services (35.5 credits, 51.5 debits)", m + "16.0"], ["<b>Balance on goods and services</b>", "<b>" + m + "12.9</b>"],
+            ["Net primary income", m + "24.7"], ["Net secondary income", m + "0.2"], ["<b>Current account balance</b>", "<b>" + m + "37.7</b>"],
+            ["Capital account", m + "0.2"], ["Financial account", "+38.5"], ["<b>Capital and financial account balance</b>", "<b>+38.3</b>"]]),
+            "Current account figures are seasonally adjusted and may not add exactly because of rounding. The capital and financial account is not seasonally adjusted, so the two balances do not offset exactly. Source: ABS."),
       B.fig(3, "Current account balance, 2018 to 2025 (% of GDP)", B.colchart([("2018", -2.59), ("2019", -0.08), ("2020", 1.64), ("2021", 2.45), ("2022", 0.25), ("2023", -0.43), ("2024", -2.31), ("2025", -2.68)], c, -3.6, 3.2),
             "Calendar years. Surpluses in teal, deficits in red. Source: World Bank."),
-      B.fig(4, "The deficit is widening ($ billion a quarter)", B.bars([("Sep qtr 2025", 19.0), ("Dec qtr 2025", 22.8), ("Mar qtr 2026", 25.4), ("Jun qtr 2026", 27.2)], vmax=30, fmt=m + "%.1f"), "Current account deficit, seasonally adjusted. Source: ABS."),
+      B.fig(4, "The deficit is widening ($ billion a quarter)", B.bars([("Dec qtr 2025", 24.3), ("Mar qtr 2026", 29.9), ("Jun qtr 2026", 32.8), ("Sep qtr 2026", 37.7)], vmax=40, fmt=m + "%.1f"), "Current account deficit, seasonally adjusted. Source: ABS."),
       B.fig(5, "How today's capital inflow becomes tomorrow's deficit", B.chain(["Australia invests more than it saves", "Foreign lenders and investors fill the gap", "Surplus on the capital and financial account", "Net foreign liabilities grow", "More interest and dividends are paid overseas", "Net primary income deficit widens the current account deficit"])),
       B.fig(6, "The market for Australian dollars", B.ed.fx_market(B.ed.TOPIC[2], show_counterfactual=False).svg(), "Credits create demand for Australian dollars and debits create supply. A rise in demand, such as higher export income, appreciates the dollar. Not to scale."),
       B.fig(7, "Four influences on the balance of payments", B.table(["If this rises", "Main effect"], [["International competitiveness", "Exports rise and imports fall, so BOGS improves"], ["Terms of trade", "Export income rises, so BOGS improves"], ["International borrowing", "Interest debits rise, so net primary income worsens"], ["Foreign investment", "Dividend and profit debits rise, so net primary income worsens"]])),

@@ -103,6 +103,7 @@ years = sorted({q["y"] for q in sec2})
 topics = WT.topics_for(sets)
 data = {"asAt": items["asAt"], "secs": topic["secs"], "topics": topics, "defaultTopic": WT.default_for(topics), "wpm": items["wordsPerMark"], "order": ORDER, "verbs": {k: items["verbs"][k] for k in ORDER},
         "sets": sets, "stats": stats, "total": len(sec2), "years": f"{years[0]} to {years[-1]}"}
+WT.fw25(data, [sets])
 html = (HERE / "template.html").read_text(encoding="utf8")
 html = html.replace("/*__FONTS__*/", FONTS.read_text(encoding="utf8") if FONTS.exists() else "")
 html = html.replace("__ASAT__", items["asAt"])

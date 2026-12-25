@@ -66,6 +66,7 @@ if problems:
 
 topics = WT.topics_for(sets)
 data = {"asAt": items["asAt"], "topics": topics, "defaultTopic": WT.default_for(topics), "sets": sets}
+WT.fw25(data, [sets])
 html = (HERE / "template.html").read_text(encoding="utf8")
 html = html.replace("/*__FONTS__*/", FONTS.read_text(encoding="utf8") if FONTS.exists() else "")
 html = html.replace("__ASAT__", items["asAt"])

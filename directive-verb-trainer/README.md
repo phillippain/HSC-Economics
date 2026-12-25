@@ -70,4 +70,5 @@ choice. "My work" keeps work from every topic together.
 - A link can open a topic: add `#top=T3` to the address. A link to a round, such as `#r=...`,
   opens the right topic by itself.
 - Topic 1 uses China as its case study.
+- **2025 syllabus switch.** The buttons at the top right of the page switch between the 2009 syllabus (HSC to 2027) and the 2025 syllabus (HSC from 2028). In 2025 mode the same content is grouped under the three Year 12 focus areas and their sections. The mapping from 2009 sections is `SEC25` in `build/writing_topics.py`: it follows the class crosswalk, except that the China case study (1E) sits under International economic development. The questions are still past HSC questions set on the 2009 syllabus. The choice is remembered on the device for all the writing tools (`econ-writing-fw`); `?fw=y12`, `#top=Y2` and `#sec=Y3c` open the 2025 view.
 - Each topic has three content sets, each asked four ways.
