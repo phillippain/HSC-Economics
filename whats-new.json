@@ -1,6 +1,7 @@
 {
  "_how_to": "Newest first. Add a line at the top: date as YYYY-MM-DD, text under about 110 characters, plain words for students. The Home page shows the five newest. Push to GitHub and the site updates by itself within a few minutes.",
  "items": [
+  {"date": "2026-12-25", "text": "2026 Budget and Fiscal policy pages updated with the December mid-year update (MYEFO)."},
   {"date": "2026-12-25", "text": "Topic 3 and 4 pages updated: October inflation (4.9%), November unemployment (4.8%) and September quarter GDP."},
   {
    "date": "2026-12-25",
