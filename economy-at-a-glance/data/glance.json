@@ -13,9 +13,9 @@
   "panel": "C",
   "label": "Underutilisation",
   "display": "11.1%",
-  "period": "Oct 2026",
+  "period": "Nov 2026",
   "source": "ABS 6202",
-  "note": "Steady on Sep (**11.1%**, revised from 11.0%)."
+  "note": "Steady on Oct (**11.1%**)."
  },
  {
   "id": "partic",
@@ -75,19 +75,19 @@
   "id": "cpi",
   "panel": "I",
   "label": "Headline CPI",
-  "display": "4.3%",
-  "period": "Sep 2026",
+  "display": "4.9%",
+  "period": "Oct 2026",
   "source": "ABS 6401",
-  "note": "Annual; up from **4.0%** in Aug. Above the 2–3% target band."
+  "note": "Annual; up from **4.3%** in Sep, the highest since 2023. Above the 2–3% target band."
  },
  {
   "id": "tmean",
   "panel": "I",
   "label": "Trimmed mean",
-  "display": "3.6%",
-  "period": "Sep 2026",
+  "display": "3.8%",
+  "period": "Oct 2026",
   "source": "ABS 6401",
-  "note": "Underlying annual inflation; up from **3.5%** in Aug (revised down from 3.6%)."
+  "note": "Underlying annual inflation; up from **3.6%** in Sep."
  },
  {
   "id": "cash",
@@ -120,10 +120,10 @@
   "id": "prod",
   "panel": "I",
   "label": "Productivity",
-  "display": "−0.2%",
-  "period": "Year to Jun qtr 2026",
+  "display": "+0.6%",
+  "period": "Year to Sep qtr 2026",
   "source": "ABS 5206",
-  "note": "GDP per hour worked; flat in the quarter."
+  "note": "GDP per hour worked; up **0.9%** in the quarter as hours worked fell."
  },
  {
   "id": "bconf",

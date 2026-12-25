@@ -27,8 +27,8 @@ def make(B):
     "<li><b>Higher productivity:</b> more output from each hour worked. It comes from better technology, skills and education, infrastructure and more efficient use of resources. Microeconomic reform aims to lift it.</li></ul>"
     "<h3>Recent trends and the business cycle</h3>"
     "<p>Growth moves in a cycle of upswings and downswings around its long-term trend. Australia went almost 30 years without a recession before the pandemic in 2020.</p>"
-    "<p>Growth slowed to about 1 per cent in 2024 as high interest rates held back household spending. It recovered to 2.6 per cent by the end of 2025 as rates were cut and real incomes rose. It has slowed again in 2026, to 2.1 per cent over the year to June, as inflation and interest rates rose (Figure 2). In the June quarter GDP grew 0.4 per cent. Private investment was the fastest growing part of demand over the year, up 8.4 per cent.</p>"
-    "<p>Two weaknesses stand out. GDP per person grew only 0.7 per cent over the year, because much of the growth came from a larger population. Productivity fell 0.2 per cent, which limits growth in real wages.</p>"
+    "<p>Growth slowed to about 1 per cent in 2024 as high interest rates held back household spending. It recovered to 2.5 per cent by the end of 2025 as rates were cut and real incomes rose. It has slowed again in 2026, to 1.9 per cent over the year to September, as inflation and interest rates rose (Figure 2). In the September quarter GDP grew 0.3 per cent. Business investment was the fastest growing part of demand over the year, up 13.6 per cent.</p>"
+    "<p>Two weaknesses stand out. GDP per person grew only 0.5 per cent over the year, because much of the growth came from a larger population. Productivity rose only 0.6 per cent, which limits growth in real wages.</p>"
     "<h3>Effects of economic growth</h3>"
     "<ul><li><b>Living standards:</b> higher real incomes and more goods and services per person.</li>"
     "<li><b>Employment:</b> more output needs more workers, so unemployment falls.</li>"
@@ -42,16 +42,16 @@ def make(B):
     "<li><b>Inflation:</b> growth above the economy's capacity causes demand inflation.</li>"
     "<li><b>Economic policy:</b> fiscal and monetary policy manage aggregate demand. Microeconomic policy lifts aggregate supply.</li></ul>"
     "<p><b>Use it in an exam:</b> quote the latest growth rate, name the component of aggregate demand that changed, use the multiplier to show the full effect, and draw an aggregate demand and supply diagram. Then weigh the benefits of growth against its costs.</p>"
-    "<p>Sources: <a href=\"https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release\">ABS, Australian National Accounts, June 2026</a>; <a href=\"https://www.rba.gov.au/\">Reserve Bank of Australia</a>.</p>")
-    tiles, js = B.live([("gdp", "GDP growth over the year", "2.1%", "Jun qtr 2026"), ("prod", "Productivity (GDP per hour worked)", "−0.2%", "Year to Jun qtr 2026"),
-                        ("saving", "Household saving ratio", "6.5%", "Jun qtr 2026"), ("popn", "Population growth", "1.4%", "Year to Mar 2026")])
-    pts = [("Jun 2024", 0, 0.9), ("", 1, 0.8), ("", 2, 1.2), ("", 3, 1.3), ("Jun 2025", 4, 1.9), ("", 5, 2.1), ("Dec 2025", 6, 2.6), ("", 7, 2.5), ("Jun 2026", 8, 2.1)]
+    "<p>Sources: <a href=\"https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release\">ABS, Australian National Accounts, September 2026</a>; <a href=\"https://www.rba.gov.au/\">Reserve Bank of Australia</a>.</p>")
+    tiles, js = B.live([("gdp", "GDP growth over the year", "1.9%", "Sep qtr 2026"), ("prod", "Productivity (GDP per hour worked)", "+0.6%", "Year to Sep qtr 2026"),
+                        ("saving", "Household saving ratio", "5.1%", "Sep qtr 2026"), ("popn", "Population growth", "1.4%", "Year to Mar 2026")])
+    pts = [("Dec 2024", 0, 1.5), ("", 1, 1.6), ("", 2, 2.3), ("", 3, 2.4), ("Dec 2025", 4, 2.5), ("", 5, 2.3), ("", 6, 2.0), ("Sep 2026", 7, 1.9)]
     figs = [
       B.fig(1, "Latest figures", tiles, "These update by themselves from Economy at a Glance."),
       B.fig(2, "Real GDP growth over the year, 2024 to 2026 (%)", B.linechart(pts, c, 4), "Each point is growth over the year to that quarter. Source: ABS."),
       B.fig(3, "Higher aggregate demand: more output, higher prices", ed.ad_as("AD right", ed.TOPIC[3]).svg(), "AD<sub>1</sub> to AD<sub>2</sub> raises output from Y<sub>1</sub> to Y<sub>2</sub> and the price level from P<sub>1</sub> to P<sub>2</sub>. Not to scale."),
       B.fig(4, "Higher aggregate supply: growth without inflation", ed.lras_growth(ed.TOPIC[3]).svg(), "When capacity grows from LRAS<sub>1</sub> to LRAS<sub>2</sub>, output can rise from Y<sub>1</sub> to Y<sub>2</sub> without the same pressure on prices. Not to scale."),
-      B.fig(5, "Growth in spending, year to June quarter 2026 (%)", B.bars([("Private investment", 8.4), ("Public investment", 2.4), ("Government spending", 2.0), ("Household consumption", 1.8)], fmt="%.1f"), "Real GDP grew 2.1% over the same period. Source: ABS."),
+      B.fig(5, "Growth in spending, year to September quarter 2026 (%)", B.bars([("Business investment", 13.6), ("Housing investment", 7.1), ("Household consumption", 2.0), ("Public demand", 1.5)], fmt="%.1f"), "Real GDP grew 1.9% over the same period. Source: ABS, RBA."),
       B.fig(6, "How the multiplier works", B.chain(["Firms invest an extra $10 billion", "Workers and suppliers earn $10 billion more", "With an MPC of 0.8 they spend $8 billion of it", "That spending is income for others, who spend $6.4 billion", "The rounds continue, each smaller than the last", "National income rises by $50 billion in total"])),
       B.fig(7, "Multiplier values", B.table(["MPC", "MPS", "Multiplier"], [["0.5", "0.5", "2"], ["0.6", "0.4", "2.5"], ["0.75", "0.25", "4"], ["0.8", "0.2", "5"], ["0.9", "0.1", "10"]])),
       B.fig(8, "Benefits and costs of growth", B.table(["Benefits", "Costs"], [["Higher real incomes", "Inflation if demand outruns capacity"], ["More jobs, lower unemployment", "Imports rise, widening the current account deficit"], ["Higher tax revenue", "Gains are shared unevenly"], ["More to spend on services", "Pollution and resource depletion"]])),
