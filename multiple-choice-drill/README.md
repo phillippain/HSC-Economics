@@ -1,6 +1,6 @@
 # Multiple Choice Drill
 
-Every HSC Economics Section I question from 2009 to 2025 (340 questions, 17 papers) as interactive practice.
+Every HSC Economics Section I question from 2009 to 2026 (360 questions, 18 papers) as interactive practice.
 
 - **Page:** `index.html` is one self-contained file (built, do not edit by hand). Figure images are loaded from `../hsc-question-finder-site/figs/`, so the two folders must stay side by side.
 - **Published at:** `/multiple-choice-drill/` on the GitHub Pages site.
@@ -32,7 +32,7 @@ python3 multiple-choice-drill/build.py           # write index.html
 python3 multiple-choice-drill/build.py --check   # change nothing; fail if index.html is out of date
 ```
 
-Rebuild after the Question Finder changes (for example when the 2026 paper and its key are added).
+Rebuild after the Question Finder changes (for example when a new paper and its key are added).
 
 ## Explanations
 
@@ -40,10 +40,10 @@ Rebuild after the Question Finder changes (for example when the 2026 paper and i
 correct option and a `not` note for each wrong option. NESA publishes keys only, so these
 were written for the site and should be reviewed by a teacher; the page labels them as not
 from NESA. The build checks that every entry matches a real question and covers exactly the
-wrong options. Questions without an entry simply show no explanation. All 340 questions
-(2009 to 2025) have one. An optional `check` field holds a note for the teacher: it appears
+wrong options. Questions without an entry simply show no explanation. All 360 questions
+(2009 to 2026) have one. An optional `check` field holds a note for the teacher: it appears
 on `review.html` only, never in the drill. `review.html` is rebuilt with the drill and lists
 every explanation on one printable page, with the flagged ones first.
 
-Papers added before NESA publishes the marking guidelines (2026 at the time of writing) have
+Papers added before NESA publishes the marking guidelines have
 no key in the Question Finder, so the build leaves them out and the page says so.

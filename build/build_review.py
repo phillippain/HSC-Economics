@@ -117,7 +117,7 @@ def main():
             ("glossary.html", "Glossary", f"{glossary()} added or revised definitions"),
             ("macro-diagram-lab.html", "Macro Diagram Lab", f"{macro()} scenarios and their answers"),
             ("calculation-trainer.html", "Calculation Trainer", f"{trainer()} question wordings, formulas and tips"),
-            ("../multiple-choice-drill/review.html", "Multiple Choice Drill", "340 answer explanations, flagged ones first"),
+            ("../multiple-choice-drill/review.html", "Multiple Choice Drill", "360 answer explanations, flagged ones first"),
             ("../exchange-rate-explorer/review.html", "Exchange Rate Explorer", "the four systems, the shocks and Australia's history"),
             ("../bop-explorer/review.html", "Balance of Payments Explorer", "24 transactions, 8 shocks and the real data table")]
     (OUT / "index.html").write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HSC Economics tools: review sheets</title><style>{CSS}</style></head><body>'

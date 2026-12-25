@@ -27,7 +27,7 @@ HOME_NAME = "HSC Economics website"
 # group, key, label, one-line description, folder, icon (24 x 24 stroke paths).
 # A group is a run of rows with the same first value; each group is a section of the menu that opens and closes.
 SITES = [
-    ("Finders", "qf", "Question Finder", "Every HSC question, 2002 to 2025", "hsc-question-finder-site/",
+    ("Finders", "qf", "Question Finder", "Every HSC question, 2002 to 2026", "hsc-question-finder-site/",
      '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 16h6"/>'),
     ("Finders", "ef", "Evidence Finder", "News, statistics and reports by dot point", "evidence-finder/",
      '<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/>'),
@@ -55,7 +55,7 @@ SITES = [
      '<path d="M4 4v16h16"/><path d="M7 8l10 9M7 17l10-9"/>'),
     ("Practice", "calc", "Calculation Trainer", "Every HSC calculation, with the working", "calculation-trainer/",
      '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h0M16 12h0M8 16h2M12 16h0M16 16h0"/>'),
-    ("Practice", "mcq", "Multiple Choice Drill", "All 340 Section I questions, 2009 to 2025", "multiple-choice-drill/",
+    ("Practice", "mcq", "Multiple Choice Drill", "All 360 Section I questions, 2009 to 2026", "multiple-choice-drill/",
      '<circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M11 7h9M11 17h9M5 17l1 1 2-2"/>'),
     ("Games", "ratecall", "Rate call", "Run the Reserve Bank for eight meetings", "games/rate-call/",
      '<path d="M5 19L19 5"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/>'),

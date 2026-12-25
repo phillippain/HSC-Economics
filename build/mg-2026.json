@@ -1,0 +1,725 @@
+{
+ "key": {
+  "1": "C",
+  "2": "D",
+  "3": "D",
+  "4": "A",
+  "5": "D",
+  "6": "B",
+  "7": "A",
+  "8": "C",
+  "9": "D",
+  "10": "B",
+  "11": "C",
+  "12": "B",
+  "13": "D",
+  "14": "D",
+  "15": "B",
+  "16": "A",
+  "17": "C",
+  "18": "A",
+  "19": "A",
+  "20": "C"
+ },
+ "crit": {
+  "2026|Q21(a)": {
+   "c": [
+    {
+     "m": "2",
+     "b": [
+      "Calculates the total cost of the subsidy to the government and shows working"
+     ]
+    },
+    {
+     "m": "1",
+     "b": [
+      "Provides some relevant information"
+     ]
+    }
+   ],
+   "s": [
+    "The total cost of the subsidy to the government is $5 million",
+    "250 000 × 20 = $5 million."
+   ],
+   "a": []
+  },
+  "2026|Q21(b)": {
+   "c": [
+    {
+     "m": "4",
+     "b": [
+      "Demonstrates a thorough understanding of the disadvantages of providing protection for domestic industries"
+     ]
+    },
+    {
+     "m": "3",
+     "b": [
+      "Demonstrates a sound understanding of the disadvantages of providing protection for domestic industries"
+     ]
+    },
+    {
+     "m": "2",
+     "b": [
+      "Demonstrates some understanding of the disadvantages of providing protection for domestic industries OR",
+      "Demonstrates a thorough understanding of ONE disadvantage of providing protection for domestic industries"
+     ]
+    },
+    {
+     "m": "1",
+     "b": [
+      "Provides some relevant information"
+     ]
+    }
+   ],
+   "s": [
+    "Protection provides businesses with an artificial advantage over foreign competitors.",
+    "However, the domestic industry may become reliant on the forms of protection and become",
+    "less efficient, reducing the incentives to innovate, reduce costs of production or achieve",
+    "technical efficiency. Protection could also lead to a misallocation of resources in the",
+    "economy. Resources may not shift to industries that have the capacity to operate efficiently,",
+    "reducing the resource allocation efficiency in the economy. This increases opportunity cost in",
+    "the economy."
+   ],
+   "a": [
+    "Over reliance on forms of protection",
+    "Greater inefficiencies",
+    "Misallocation of resources",
+    "Reduced economies of scale",
+    "Decline in international competitiveness",
+    "Higher opportunity cost."
+   ]
+  },
+  "2026|Q21(c)": {
+   "c": [
+    {
+     "m": "4",
+     "b": [
+      "Provides a thorough comparison of the impacts of tariffs and subsidies on consumers in this economy"
+     ]
+    },
+    {
+     "m": "3",
+     "b": [
+      "Provides a sound comparison of the impacts of tariffs and subsidies on consumers in this economy"
+     ]
+    },
+    {
+     "m": "2",
+     "b": [
+      "Demonstrates some understanding of the impacts of tariffs and subsidies in this economy"
+     ]
+    },
+    {
+     "m": "1",
+     "b": [
+      "Provides some relevant information"
+     ]
+    }
+   ],
+   "s": [
+    "A tariff is a tax on imported goods, raising the price consumers will pay to purchase the good.",
+    "As a result of this, consumers will use a greater proportion of their income to purchase",
+    "imported goods. This may encourage consumers to purchase domestically produced goods,",
+    "leading to increased employment opportunities. Subsidies artificially lower the cost of",
+    "production and allow consumers to purchase a good at a lower price. However, as the",
+    "subsidy is provided by the government, there may be a reduction in expenditure on public",
+    "goods and services."
+   ],
+   "a": [
+    "Tariffs: Increased prices",
+    "Tariffs: Reduced consumer choice",
+    "Tariffs: Improved employment opportunities",
+    "Subsidies: Reallocation of government spending",
+    "Subsidies: Lower prices",
+    "Subsidies: Improved employment opportunities."
+   ]
+  },
+  "2026|Q22(a)": {
+   "c": [
+    {
+     "m": "3",
+     "b": [
+      "Explains ONE government policy that could have contributed to the change in the HDI"
+     ]
+    },
+    {
+     "m": "2",
+     "b": [
+      "Outlines ONE government policy that could have contributed to the change in the HDI"
+     ]
+    },
+    {
+     "m": "1",
+     "b": [
+      "Provides some relevant information"
+     ]
+    }
+   ],
+   "s": [
+    "One government policy that could have contributed to the increase in the HDI is increased",
+    "expenditure on health care. The provision of medical services to a greater proportion of the",
+    "population allows for improved health outcomes, leading to higher life expectancy. As a",
+    "result of this, quality of life will improve leading to an increase in the HDI."
+   ],
+   "a": [
+    "Increased funding to education and training",
+    "Greater provision of health care services",
+    "Improved environment sustainability measures."
+   ]
+  },
+  "2026|Q22(b)": {
+   "c": [
+    {
+     "m": "3",
+     "b": [
+      "Explains an effect of globalisation on quality of life in an economy other than Australia"
+     ]
+    },
+    {
+     "m": "2",
+     "b": [
+      "Outlines an effect of globalisation on quality of life in an economy other than Australia"
+     ]
+    },
+    {
+     "m": "1",
+     "b": [
+      "Provides some relevant information"
+     ]
+    }
+   ],
+   "s": [
+    "China",
+    "Globalisation, through increased trade, has led to rapid industrialisation in China. This has",
+    "led to environmental issues such as air pollution and water contamination. Residents of",
+    "manufacturing dominated cities across China tend to experience higher than average air and",
+    "water pollution levels, adversely impacting on their quality of life. These negative health",
+    "impacts are likely to lead to lower life expectancy."
+   ],
+   "a": [
+    "Positive implications: Greater employment opportunities",
+    "Positive implications: Higher GDP per capita",
+    "Positive implications: Increased provision of government services",
+    "Negative implications: Reduced environmental sustainability",
+    "Negative implications: More unequal distribution of income between rural and urban regions",
+    "Negative implications: Exploitation of labour."
+   ]
+  },
+  "2026|Q22(c)": {
+   "c": [
+    {
+     "m": "4",
+     "b": [
+      "Provides a thorough explanation why increases in gross world product may not always lead to improvements in global economic development"
+     ]
+    },
+    {
+     "m": "3",
+     "b": [
+      "Provides a sound explanation why increases in gross world product may not always lead to improvements in global economic development"
+     ]
+    },
+    {
+     "m": "2",
+     "b": [
+      "Demonstrates some understanding of why increases in gross world product may not always lead to improvement in global economic development"
+     ]
+    },
+    {
+     "m": "1",
+     "b": [
+      "Provides some relevant information"
+     ]
+    }
+   ],
+   "s": [
+    "As gross world product increases, this output may not be centred around trade between",
+    "advanced and emerging economies and the benefits this brings, such as improvement in",
+    "employment and government revenue. This will restrict development opportunities related to",
+    "education and health care across developing countries. Gross world product could also",
+    "increase through greater trade and investment opportunities with emerging and developing",
+    "countries. This could result in issues related to environmental sustainability such as pollution",
+    "and overuse of resources, adversely impacting on global economic development."
+   ],
+   "a": [
+    "Differences between economic growth and economic development",
+    "Trade diversion at the global trade system",
+    "Lack of global aid",
+    "Regional trading blocs",
+    "Role of multinational corporations",
+    "Inequitable distribution of financial and technological resources",
+    "Political institutions and instability."
+   ]
+  },
+  "2026|Q23(a)": {
+   "c": [
+    {
+     "m": "2",
+     "b": [
+      "Outlines how the decreased cash rate will affect the level of consumption in the Australian economy"
+     ]
+    },
+    {
+     "m": "1",
+     "b": [
+      "Provides some relevant information"
+     ]
+    }
+   ],
+   "s": [
+    "A lower cash rate increases the level of consumption in the economy. This is because",
+    "consumers with debt obligations will have lower repayments as interest rates have fallen. As",
+    "a result, a greater proportion of consumer income can now be allocated to consumption."
+   ],
+   "a": [
+    "Reduced repayments of existing debt",
+    "Higher disposable income to use in consumption",
+    "Greater borrowing for consumption."
+   ]
+  },
+  "2026|Q23(b)": {
+   "c": [
+    {
+     "m": "3",
+     "b": [
+      "Explains ONE possible reason why Australia’s Trade Weighted Index may increase after a decrease in the cash rate"
+     ]
+    },
+    {
+     "m": "2",
+     "b": [
+      "Outlines ONE possible reason why a Trade Weighted Index may increase after a decrease in the cash rate"
+     ]
+    },
+    {
+     "m": "1",
+     "b": [
+      "Provides some relevant information"
+     ]
+    }
+   ],
+   "s": [
+    "The Trade Weighted Index may increase after a decrease in the cash rate because of",
+    "changes in the cash rate of Australia’s major trading partners. If the major trading partners",
+    "decrease their cash rates more than Australia, then the interest rate differential with Australia",
+    "will widen. As a result, Australia’s Trade Weighted Index will increase due to greater foreign",
+    "speculative investment and financial inflows."
+   ],
+   "a": [
+    "Interest rate differential with major trading partners",
+    "Higher demand for Australian exports",
+    "Greater foreign direct and speculative investment into Australia."
+   ]
+  },
+  "2026|Q23(c)": {
+   "c": [
+    {
+     "m": "5",
+     "b": [
+      "Demonstrates a clear and comprehensive understanding of the limitations of using monetary policy in reducing unemployment in Australia"
+     ]
+    },
+    {
+     "m": "4",
+     "b": [
+      "Demonstrates a thorough understanding of the limitations of using monetary policy in reducing unemployment in Australia"
+     ]
+    },
+    {
+     "m": "3",
+     "b": [
+      "Demonstrates some understanding of the limitations of monetary policy in reducing unemployment in Australia OR",
+      "Demonstrates a thorough understanding of a limitation of using monetary policy in reducing unemployment in Australia"
+     ]
+    },
+    {
+     "m": "2",
+     "b": [
+      "Outlines a role of monetary policy in reducing unemployment in Australia"
+     ]
+    },
+    {
+     "m": "1",
+     "b": [
+      "Provides some relevant information"
+     ]
+    }
+   ],
+   "s": [
+    "Monetary policy in Australia is limited to implementing changes to the official cash rate, which",
+    "affects the level of interest rates. This affects the level of aggregate demand in the Australian",
+    "economy, which influences the derived demand for labour and cyclical unemployment.",
+    "However, monetary policy does not address NAIRU or structural unemployment in the",
+    "economy. In order for NAIRU or structural unemployment to fall, the government must",
+    "implement non-monetary, policy-related initiatives such as minimum wages, promote skills",
+    "development and greater efficiency in the country."
+   ],
+   "a": [
+    "Demand based investment (aggregate demand)",
+    "Limited effectiveness in addressing structural unemployment",
+    "No impact of NAIRU",
+    "Does not address non-cyclical causes of unemployment",
+    "Conflicting economic objectives between price stability and full employment."
+   ]
+  },
+  "2026|Q24(a)": {
+   "c": [
+    {
+     "m": "2",
+     "b": [
+      "Distinguishes between awards and minimum employment standards"
+     ]
+    },
+    {
+     "m": "1",
+     "b": [
+      "Provides some relevant information"
+     ]
+    }
+   ],
+   "s": [
+    "Awards set the minimum level of income and working conditions in a specific industry or",
+    "occupation whereas minimum employment standards are the basic conditions that apply",
+    "across all employees irrespective of their occupation or industry."
+   ],
+   "a": [
+    "Award: Minimum wages and working conditions for occupations",
+    "Award: Set by Fair Work Commission.",
+    "Minimum employment standards: Minimum employee entitlements across all occupations in Australia",
+    "Minimum employment standards: Set by Fair Work Commission."
+   ]
+  },
+  "2026|Q24(b)": {
+   "c": [
+    {
+     "m": "3",
+     "b": [
+      "Explains ONE advantage of a centralised labour market policy"
+     ]
+    },
+    {
+     "m": "2",
+     "b": [
+      "Outlines ONE advantage of a centralised labour market policy"
+     ]
+    },
+    {
+     "m": "1",
+     "b": [
+      "Provides some relevant information"
+     ]
+    }
+   ],
+   "s": [
+    "One advantage of a centralised labour market policy is that minimum wage levels can be",
+    "uniformly increased annually by Fair Work Commission to promote greater equality in the",
+    "distribution of income."
+   ],
+   "a": [
+    "Reduces income inequality",
+    "Improves protection of unskilled employees with little or no bargaining power",
+    "Protection of employee entitlements",
+    "Effective tool in managing other government economic objectives."
+   ]
+  },
+  "2026|Q24(c)": {
+   "c": [
+    {
+     "m": "5",
+     "b": [
+      "Provides a clear and comprehensive discussion of how increasing the minimum wage in Australia may cause potential conflicts in achieving the economic objectives of the government"
+     ]
+    },
+    {
+     "m": "4",
+     "b": [
+      "Provides a sound discussion of how increasing the minimum wage in Australia may cause potential conflicts in achieving the economic objectives of the government"
+     ]
+    },
+    {
+     "m": "3",
+     "b": [
+      "Provides some discussion on how increasing the minimum wage in Australia may cause potential conflict(s) in achieving the economic objectives of the government"
+     ]
+    },
+    {
+     "m": "2",
+     "b": [
+      "Provides some understanding of the minimum wage and/or potential conflicts in achieving the economic objectives of the government"
+     ]
+    },
+    {
+     "m": "1",
+     "b": [
+      "Provides some relevant information"
+     ]
+    }
+   ],
+   "s": [
+    "Increasing the minimum wage may cause conflict between achieving the government",
+    "objective of economic growth and price stability. Due to the higher levels of consumption by",
+    "lower income earners, increased aggregate demand will promote economic growth.",
+    "However, the objective of price stability will worsen due to the greater cost push inflation from",
+    "higher labour costs.",
+    "An increase in the minimum wage will also produce a conflict in achieving the government",
+    "objective of full employment. On one hand higher minimum wages lead to greater",
+    "consumption and higher derived labour demand and employment, whereas higher minimum",
+    "wages increase labour costs – thus increasing capital substitution for labour, causing",
+    "increasing unemployment."
+   ],
+   "a": [
+    "More equitable distribution of income and price stability",
+    "More equitable distribution of income and full employment",
+    "Economic growth and price stability (high labour costs)",
+    "Economic growth and full employment (less demand for labour)",
+    "Conflict in achieving specific objectives such as full employment, economic growth and price stability."
+   ]
+  },
+  "2026|Q25": {
+   "c": [
+    {
+     "m": "17–20",
+     "b": [
+      "Provides a clear and comprehensive discussion of the impact of fiscal policy on inflation and the distribution of income in the Australian economy",
+      "Synthesises own knowledge and understanding with the information provided, to develop a sustained, logical and cohesive response",
+      "Integrates relevant economic terms, concepts, relationships and theories"
+     ]
+    },
+    {
+     "m": "13–16",
+     "b": [
+      "Provides a sound discussion of the impact of fiscal policy on inflation and the distribution of income in the Australian economy",
+      "Synthesises own knowledge and understanding with the information provided, to develop a logical and cohesive response",
+      "Applies relevant economic terms, concepts, relationships and theories"
+     ]
+    },
+    {
+     "m": "9–12",
+     "b": [
+      "Provides some discussion of the impact of fiscal policy on inflation and/or the distribution of income in the Australian economy",
+      "Uses own knowledge and understanding with the information provided, to develop a logical and cohesive response",
+      "Uses relevant economic terms, concepts, relationships and theories"
+     ]
+    },
+    {
+     "m": "5–8",
+     "b": [
+      "Demonstrates some understanding of the impact of fiscal policy on the Australian economy",
+      "Provides a generalised response",
+      "Uses some economic terms and/or concepts"
+     ]
+    },
+    {
+     "m": "1–4",
+     "b": [
+      "Identifies some relevant information",
+      "Presents a limited response that uses some economic terms"
+     ]
+    }
+   ],
+   "s": [],
+   "a": [
+    "Fiscal policy",
+    "Budget outcomes",
+    "Budget stances",
+    "Distribution of income",
+    "Gini coefficient and Lorenz curve",
+    "Cost of living measures",
+    "Child care subsidies",
+    "Energy rebates",
+    "Transfer payments",
+    "Pharmaceutical Benefits Scheme",
+    "Rental assistance",
+    "Stage 3 tax cuts",
+    "Compulsory superannuation contribution increase",
+    "High income earners superannuation tax changes",
+    "Inflation – causes and types",
+    "The role of government spending",
+    "Public versus private contributions to GDP",
+    "Geopolitical factors",
+    "Conflicting stances with monetary policy",
+    "Intergenerational equity – changes to capital gains tax and negative gearing."
+   ]
+  },
+  "2026|Q26": {
+   "c": [
+    {
+     "m": "17–20",
+     "b": [
+      "Provides a clear and comprehensive discussion of the impact of microeconomic policies on inflation and economic growth in the Australian economy",
+      "Synthesises own knowledge and understanding with the information provided, to develop a sustained, logical and cohesive response",
+      "Integrates relevant economic terms, concepts, relationships and theories"
+     ]
+    },
+    {
+     "m": "13–16",
+     "b": [
+      "Provides a sound discussion of the impact of microeconomic policies on inflation and economic growth in the Australian economy",
+      "Synthesises own knowledge and understanding with the information provided, to develop a logical and cohesive response",
+      "Applies relevant economic terms, concepts, relationships and theories"
+     ]
+    },
+    {
+     "m": "9–12",
+     "b": [
+      "Provides some discussion of the impact of microeconomic policies on inflation and/or economic growth in the Australian economy",
+      "Uses own knowledge and understanding with the information provided, to develop a logical and cohesive response",
+      "Uses relevant economic terms, concepts, relationships and theories"
+     ]
+    },
+    {
+     "m": "5–8",
+     "b": [
+      "Demonstrates some understanding of the impact of microeconomic policies on the Australian economy",
+      "Provides a generalised response",
+      "Uses some economic terms and/or concepts"
+     ]
+    },
+    {
+     "m": "1–4",
+     "b": [
+      "Identifies some relevant information",
+      "Presents a limited response that uses some economic terms"
+     ]
+    }
+   ],
+   "s": [],
+   "a": [
+    "Microeconomic policies",
+    "Technical efficiency",
+    "Dynamic efficiency",
+    "Allocative efficiency",
+    "Deregulation",
+    "Privatisation",
+    "Trade liberalisation",
+    "Competition policy",
+    "Product market reform",
+    "Factor market reform",
+    "Changes in productivity and price stability (cost–push inflation)",
+    "International competitiveness."
+   ]
+  },
+  "2026|Q27": {
+   "c": [
+    {
+     "m": "17–20",
+     "b": [
+      "Demonstrates a clear and comprehensive understanding of the influence of domestic and global factors on Australia’s external stability",
+      "Presents a sustained, logical and cohesive response that integrates relevant economic terms, concepts, relationships and theories",
+      "Provides a well-informed assessment of the domestic and global factors on Australia’s external stability"
+     ]
+    },
+    {
+     "m": "13–16",
+     "b": [
+      "Demonstrates a sound understanding of the influence of domestic and global factors on Australia’s external stability",
+      "Presents a logical and cohesive response that applies relevant economic terms, concepts, relationships and theories",
+      "Provides some assessment of the domestic and global factors on Australia’s external stability"
+     ]
+    },
+    {
+     "m": "9–12",
+     "b": [
+      "Demonstrates some understanding of the influence of domestic and/or global factors on Australia’s external stability",
+      "Presents a coherent response that uses relevant economic terms, concepts and relationships",
+      "Provides a description of the domestic and/or global factors on Australia’s external stability"
+     ]
+    },
+    {
+     "m": "5–8",
+     "b": [
+      "Demonstrates some understanding of Australia’s external stability",
+      "Provides a generalised response that uses some economic terms and concepts"
+     ]
+    },
+    {
+     "m": "1–4",
+     "b": [
+      "Identifies some relevant information",
+      "Presents a limited response that uses some economic terms"
+     ]
+    }
+   ],
+   "s": [],
+   "a": [
+    "External stability",
+    "Balance of payments",
+    "Cyclical factors (demand for exports and imports, terms of trade, exchange rate, domestic, global interest rates, trade policies)",
+    "Resource prices",
+    "Structural factors (international competitiveness, foreign investment flow, savings and investment gap, financial flows)",
+    "Government debt",
+    "Exchange rate (demand and supply of AUD)",
+    "Interest rate differential",
+    "Foreign debt",
+    "Debt servicing costs",
+    "Global interest rates."
+   ]
+  },
+  "2026|Q28": {
+   "c": [
+    {
+     "m": "17–20",
+     "b": [
+      "Demonstrates a clear and comprehensive understanding of the influence of domestic and global policies in promoting environmental sustainability in Australia",
+      "Presents a sustained, logical and cohesive response that integrates relevant economic terms, concepts, relationships and theories",
+      "Provides a well-informed assessment of the domestic and global factors on Australia’s external stability"
+     ]
+    },
+    {
+     "m": "13–16",
+     "b": [
+      "Demonstrates a sound understanding of the influence of domestic and global policies in promoting environmental sustainability in Australia",
+      "Presents a logical and cohesive response that applies relevant economic terms, concepts, relationships and theories",
+      "Provides some assessment of the domestic and global policies in promoting environmental sustainability in Australia"
+     ]
+    },
+    {
+     "m": "9–12",
+     "b": [
+      "Demonstrates some understanding of the influence of domestic and/or global policies in promoting environmental sustainability in Australia",
+      "Presents a coherent response that uses relevant economic terms, concepts and relationships",
+      "Provides a description of the domestic and/or global policies in promoting environmental sustainability in Australia"
+     ]
+    },
+    {
+     "m": "5–8",
+     "b": [
+      "Demonstrates some understanding of policies promoting environmental sustainability in Australia",
+      "Provides a generalised response that uses some economic terms and concepts"
+     ]
+    },
+    {
+     "m": "1–4",
+     "b": [
+      "Identifies some relevant information",
+      "Presents a limited response that uses some economic terms"
+     ]
+    }
+   ],
+   "s": [],
+   "a": [
+    "Regulations",
+    "Market based policies",
+    "Targets",
+    "International agreements (participation and non-participation)",
+    "Net zero 2050",
+    "Federal budget",
+    "Carbon tax, carbon credits",
+    "New vehicle efficiency standard",
+    "Environment Protection and Biodiversity Conservation Act 1999 (EPBC Act)",
+    "Nature Repair Act",
+    "Paris Climate Change",
+    "Kyoto Protocol",
+    "COP30",
+    "Renewable energy grid",
+    "Impact of foreign environmental policies",
+    "Geopolitical factors",
+    "Depletion of natural resources",
+    "Overuse of resources",
+    "Fuel emission standards",
+    "Home battery scheme",
+    "Solar rebates."
+   ]
+  }
+ }
+}

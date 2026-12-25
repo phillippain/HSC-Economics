@@ -102,13 +102,13 @@ WHY: Terms of trade = export price index ÷ import price index × 100 = 110 ÷ 1
 === mc mc-2B4-02
 c: 2B.4 3D.2
 lv: 2
-Q: Australia recorded current account surpluses from 2019–20 to 2022–23. Which factor contributed most?
+Q: Australia recorded current account surpluses from 2019–20 to 2021–22. Which factor contributed most?
 A: Very high commodity prices that lifted export income
 B: A large rise in imports
 C: A rise in Australia's net primary income deficit
 D: A sharp appreciation of the Australian dollar
 ANS: A
-WHY: High prices for iron ore, coal and gas lifted the terms of trade and produced large trade surpluses, enough to outweigh the primary income deficit. The current account returned to deficit from 2023–24.
+WHY: High prices for iron ore, coal and gas lifted the terms of trade and produced large trade surpluses, enough to outweigh the primary income deficit. The current account returned to deficit in 2022–23.
 
 === mc mc-2C1-01
 c: 2C.1

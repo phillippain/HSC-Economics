@@ -72,7 +72,7 @@ To add a shift or diagram, edit `SC` (shifts, causes and captions), `MKT` (two-c
 
 Nothing is held twice. `build.py` reads:
 
-- `../hsc-question-finder-site/index.html`: every Section II, III and IV question (2002 to 2025), its dot points, stimulus description and band criteria (2009 to 2025), and the paper links.
+- `../hsc-question-finder-site/index.html`: every Section II, III and IV question (2002 to 2026), its dot points, stimulus description and band criteria (2009 to 2026), and the paper links.
 - `../evidence-finder/data/evidence.json` and `syllabus.json`: the evidence items, their statistics, the two HSC syllabus trees and the 2009 to 2025 crosswalk.
 - `../evidence-finder/build/fonts.css`: the fonts, inlined.
 

@@ -60,7 +60,7 @@ lv: 3
 k: analyse
 Q: Analyse the causes and effects of changes in Australia's current account balance over the last decade.
 PTS:
-- Describes the trend: deficits, the surpluses of 2019–20 to 2022–23 and the return to deficit from 2023–24
+- Describes the trend: deficits, the surpluses of 2019–20 to 2021–22 and the return to deficit from 2022–23
 - Cyclical causes: commodity prices and the terms of trade, domestic demand, the exchange rate
 - Structural causes: the savings-investment gap and the net primary income deficit from past foreign borrowing and investment
 - Effects on foreign liabilities, the exchange rate and external stability

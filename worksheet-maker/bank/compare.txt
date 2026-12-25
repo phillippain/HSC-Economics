@@ -53,7 +53,7 @@ Q: Compare the current account and the capital and financial account.
 COLS: Current account | Capital and financial account
 - What it records => Trade in goods and services, primary income and secondary income | !Flows of capital: investment, borrowing and lending, plus capital transfers
 - Main parts => Balance on goods and services, net primary income, net secondary income | Capital account; financial account (direct, portfolio, other investment, derivatives, reserves)
-- Australia's usual balance => A deficit (the recent exception: surpluses from 2019–20 to 2022–23) | A surplus
+- Australia's usual balance => A deficit (the recent exception: surpluses from 2019–20 to 2021–22) | A surplus
 - How the two are linked => A deficit must be financed by a surplus in the other account | They sum to zero, apart from net errors and omissions
 - Example => Interest paid to overseas lenders | A foreign company buys an Australian business
 
