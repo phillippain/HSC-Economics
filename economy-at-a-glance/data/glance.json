@@ -111,10 +111,10 @@
   "id": "capex",
   "panel": "I",
   "label": "Capital spending % Δ",
-  "display": "−3.6%",
-  "period": "Jun qtr 2026",
+  "display": "+12.2%",
+  "period": "Sep qtr 2026",
   "source": "ABS 5625",
-  "note": "Volume, quarter; still +10.7% over the year (data centres, renewables)."
+  "note": "Volume, quarter; up from **−3.6%** in the Jun qtr. +18.6% over the year (data centre equipment)."
  },
  {
   "id": "prod",
@@ -150,7 +150,7 @@
   "display": "−$22.3b",
   "period": "2025-26 (Final Budget Outcome)",
   "source": "budget.gov.au",
-  "note": "Underlying cash deficit; **−$28.3b** at Budget time, so $6b smaller."
+  "note": "Underlying cash deficit. 2026-27 forecast: −$25.1b at MYEFO, from **−$31.5b** in the May Budget."
  },
  {
   "id": "ucbpct",
@@ -159,52 +159,52 @@
   "display": "−0.8%",
   "period": "2025-26 (Final Budget Outcome)",
   "source": "budget.gov.au",
-  "note": "**−1.0%** at Budget time. 2026-27 Budget forecast: −$31.5b (−1.0% of GDP)."
+  "note": "2026-27 forecast: −0.8% at MYEFO, from **−1.0%** in the May Budget."
  },
  {
   "id": "tax",
   "panel": "G",
   "label": "Tax receipts % GDP",
-  "display": "23.8%",
-  "period": "2026-27 Budget estimate",
+  "display": "24.1%",
+  "period": "2026-27 MYEFO estimate",
   "source": "budget.gov.au",
-  "note": "Total receipts 25.8% of GDP."
+  "note": "Up from **23.8%** in the May Budget. Total receipts 26.1% of GDP."
  },
  {
   "id": "spend",
   "panel": "G",
   "label": "Spending % GDP",
-  "display": "26.8%",
-  "period": "2026-27 Budget estimate",
+  "display": "26.9%",
+  "period": "2026-27 MYEFO estimate",
   "source": "budget.gov.au",
-  "note": "Payments as a share of GDP."
+  "note": "Payments; up from **26.8%** in the May Budget."
  },
  {
   "id": "netdebt",
   "panel": "G",
   "label": "Net debt $b",
-  "display": "$616.6b",
-  "period": "2026-27 Budget estimate",
+  "display": "$584.5b",
+  "period": "2026-27 MYEFO estimate",
   "source": "budget.gov.au",
-  "note": "Gross debt $1,051b (34.0% of GDP)."
+  "note": "Down from **$616.6b** in the May Budget. Gross debt $1,026b (33.2% of GDP)."
  },
  {
   "id": "netdebtpct",
   "panel": "G",
   "label": "Net debt % GDP",
-  "display": "19.9%",
-  "period": "2026-27 Budget estimate",
+  "display": "18.9%",
+  "period": "2026-27 MYEFO estimate",
   "source": "budget.gov.au",
-  "note": "Up from **18.8%** estimated for 2025-26."
+  "note": "Down from **19.9%** in the May Budget; 18.8% at 30 June 2026."
  },
  {
   "id": "stance",
   "panel": "G",
   "label": "Budget stance",
   "display": "Mildly expansionary",
-  "period": "2026-27 Budget",
+  "period": "2026-27 MYEFO",
   "source": "budget.gov.au",
-  "note": "Our reading: deficit forecast to widen from $22.3b (2025-26 actual) to $31.5b and payments rise to 26.8% of GDP."
+  "note": "Our reading: deficit forecast to widen from $22.3b (2025-26 actual) to $25.1b, though steady at 0.8% of GDP."
  },
  {
   "id": "measure",
@@ -213,7 +213,7 @@
   "display": "NDIS reforms",
   "period": "2026-27 Budget",
   "source": "budget.gov.au",
-  "note": "‘Securing the NDIS’ saves about $36.2b; extra hospital funding costs $18.1b."
+  "note": "Slows NDIS growth, saving $37.8b over four years; extra hospital funding costs $18.1b."
  },
  {
   "id": "tot",

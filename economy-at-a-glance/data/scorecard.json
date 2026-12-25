@@ -108,12 +108,12 @@
   "section": "Policy settings",
   "measure": "Budget balance",
   "unit": "Underlying cash balance",
-  "latest": "−$22.3b (−0.8% GDP)",
-  "latestPeriod": "2025-26 outcome",
-  "previous": "−$31.5b (−1.0% GDP)",
-  "previousPeriod": "2026-27 Budget forecast",
-  "earlier": "−$28.3b (−1.0% GDP)",
-  "earlierPeriod": "2025-26 Budget estimate",
+  "latest": "−$25.1b (−0.8% GDP)",
+  "latestPeriod": "2026-27 MYEFO forecast",
+  "previous": "−$22.3b (−0.8% GDP)",
+  "previousPeriod": "2025-26 outcome",
+  "earlier": "−$31.5b (−1.0% GDP)",
+  "earlierPeriod": "2026-27 Budget forecast",
   "source": "budget.gov.au"
  },
  {
