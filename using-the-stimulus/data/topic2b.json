@@ -1,0 +1,534 @@
+{
+ "_how_to": "More stimulus sets for this topic, made on 25 December 2026 from The Economy This Week and Evidence Finder records. Same shape as items.json; see its _how_to.",
+ "sets": [
+  {
+   "id": "trade",
+   "sec": "2A",
+   "items": [
+    {
+     "kind": "table",
+     "title": "Australia's goods trade, October 2026",
+     "cols": [
+      "",
+      "October 2026",
+      "Change on September"
+     ],
+     "src": "ABS, International Trade in Goods, October 2026",
+     "rows": [
+      {
+       "c": [
+        "Goods exports",
+        "$48,037m",
+        "down 0.9%"
+       ],
+       "ev": "2026-12-03-goods-surplus-narrows-october",
+       "has": [
+        "$48,037m (down 0.9%)"
+       ]
+      },
+      {
+       "c": [
+        "Goods imports",
+        "$46,499m",
+        "up 1.8%"
+       ],
+       "ev": "2026-12-03-goods-surplus-narrows-october",
+       "has": [
+        "$46,499m (up 1.8%)"
+       ]
+      },
+      {
+       "c": [
+        "Fuels and lubricants imports",
+        "$7,994m",
+        "up 30.8%"
+       ],
+       "ev": "2026-12-03-goods-surplus-narrows-october",
+       "has": [
+        "$7,994m (up 30.8%)"
+       ]
+      },
+      {
+       "c": [
+        "Balance on goods",
+        "$1,538m surplus",
+        "down from $2,775m"
+       ],
+       "ev": "2026-12-03-goods-surplus-narrows-october",
+       "has": [
+        "$1,538m surplus (Sept $2,775m)"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "chart",
+     "title": "Australia's monthly goods surplus, 2026 ($ million)",
+     "src": "ABS, International Trade in Goods",
+     "bars": [
+      {
+       "l": "July",
+       "v": 1515,
+       "t": "$1,515m",
+       "ev": "2026-11-05-goods-trade-surplus-september",
+       "has": [
+        "July $1,515m"
+       ]
+      },
+      {
+       "l": "August",
+       "v": 184,
+       "t": "$184m",
+       "ev": "2026-11-05-goods-trade-surplus-september",
+       "has": [
+        "August revised $184m"
+       ]
+      },
+      {
+       "l": "September",
+       "v": 2775,
+       "t": "$2,775m",
+       "ev": "2026-12-03-goods-surplus-narrows-october",
+       "has": [
+        "Sept $2,775m"
+       ]
+      },
+      {
+       "l": "October",
+       "v": 1538,
+       "t": "$1,538m",
+       "ev": "2026-12-03-goods-surplus-narrows-october",
+       "has": [
+        "$1,538m surplus"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "extract",
+     "title": "from a class news summary",
+     "src": "The Economy This Week, 6 November 2026",
+     "from": {
+      "etw": "Friday 6 November 2026",
+      "n": "08"
+     },
+     "text": "Australia's surplus on goods trade widened sharply in September: exports of fuels, metals and meat rose while imports fell, led by a big drop in gold."
+    }
+   ]
+  },
+  {
+   "id": "fta",
+   "sec": "2D",
+   "items": [
+    {
+     "kind": "table",
+     "title": "The Australia–EU free trade agreement",
+     "cols": [
+      "",
+      "What the deal offers"
+     ],
+     "src": "Class news summary, 29 October 2026",
+     "rows": [
+      {
+       "c": [
+        "Australian exports to the EU that would be tariff-free",
+        "98%"
+       ],
+       "ev": "2026-10-29-australia-eu-fta-stalls-in-parliament",
+       "has": [
+        "98% (Prime Minister)"
+       ]
+      },
+      {
+       "c": [
+        "Size of the EU market",
+        "450 million people"
+       ],
+       "ev": "2026-10-29-australia-eu-fta-stalls-in-parliament",
+       "has": [
+        "EU market 450 million people"
+       ]
+      },
+      {
+       "c": [
+        "Beef and sheepmeat access",
+        "about 8 times and 4 times current levels"
+       ],
+       "ev": "2026-10-29-australia-eu-fta-stalls-in-parliament",
+       "has": [
+        "about 8 times / 4 times current levels"
+       ]
+      },
+      {
+       "c": [
+        "Claimed boost to the economy",
+        "about $10 billion"
+       ],
+       "ev": "2026-10-29-australia-eu-fta-stalls-in-parliament",
+       "has": [
+        "about $10 billion"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "chart",
+     "title": "Survey of 164 Australian firms on the EU deal (% of firms)",
+     "src": "ACCI survey, reported 1 December 2026",
+     "bars": [
+      {
+       "l": "Want the deal in force",
+       "v": 83,
+       "t": "83%",
+       "ev": "2026-12-01-greens-back-australia-eu-fta",
+       "has": [
+        "Of 164 surveyed firms want the deal in force 83%"
+       ]
+      },
+      {
+       "l": "Exploring new markets",
+       "v": 71,
+       "t": "71%",
+       "ev": "2026-12-01-greens-back-australia-eu-fta",
+       "has": [
+        "Are exploring new trade markets 71%"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "extract",
+     "title": "from a class news summary",
+     "src": "The Economy This Week, 4 December 2026",
+     "from": {
+      "etw": "Friday 4 December 2026",
+      "n": "06"
+     },
+     "text": "The deal is expected to add about $10 billion a year to the economy by removing tariffs on some exports."
+    }
+   ]
+  }
+ ],
+ "rounds": [
+  {
+   "id": "tr-fuel",
+   "set": "trade",
+   "q": {
+    "s": "III",
+    "y": 2023,
+    "l": "Q25"
+   },
+   "point": "The composition of Australia's imports exposes the economy to world energy prices.",
+   "pick": [
+    {
+     "ok": true,
+     "why": "Yes. The table separates fuel from total imports, so it shows what is driving the import bill."
+    },
+    {
+     "ok": false,
+     "why": "Close, but no. The chart shows the surplus changing, but not which imports changed it."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The extract is about September, when imports fell."
+    }
+   ],
+   "weak": "Table 1 shows that fuels and lubricants imports were $7,994m in October 2026, up 30.8%.",
+   "model": [
+    [
+     "C",
+     "The composition of Australia's imports exposes the economy to world energy prices."
+    ],
+    [
+     "R",
+     "As Table 1 shows,"
+    ],
+    [
+     "F",
+     "imports of fuels and lubricants rose 30.8% to $7,994m in October, while total goods imports rose only 1.8%,"
+    ],
+    [
+     "S",
+     "which means fuel alone accounts for the rise in the import bill."
+    ],
+    [
+     "B",
+     "Australia refines little of its own fuel, so a higher world oil price raises import debits and narrows the trade surplus, and it also raises transport costs across the economy, adding to inflation and reducing households' real incomes."
+    ]
+   ]
+  },
+  {
+   "id": "tr-volatile",
+   "set": "trade",
+   "q": {
+    "s": "III",
+    "y": 2023,
+    "l": "Q25"
+   },
+   "point": "The value of Australia's trade balance is volatile, which makes net exports an unreliable source of growth.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Close, but no. The table compares two months only. The chart shows four."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The chart shows the surplus moving sharply from month to month."
+    },
+    {
+     "ok": false,
+     "why": "Close, but no. The extract explains one month's change. The chart shows how much the balance moves."
+    }
+   ],
+   "weak": "Figure 1 shows the goods surplus was $1,515m in July, $184m in August, $2,775m in September and $1,538m in October.",
+   "model": [
+    [
+     "C",
+     "The value of Australia's trade balance is volatile, which makes net exports an unreliable source of growth."
+    ],
+    [
+     "R",
+     "As Figure 1 shows,"
+    ],
+    [
+     "F",
+     "the monthly goods surplus swung from $184m in August to $2,775m in September and back to $1,538m in October,"
+    ],
+    [
+     "S",
+     "which means the balance changed by more than a billion dollars a month in each direction."
+    ],
+    [
+     "B",
+     "The swings come from commodity prices and import costs set in world markets, which Australia cannot control. Net exports can therefore add to growth in one quarter and subtract from it in the next, as in the September quarter when net trade took 0.9 percentage points off GDP growth."
+    ]
+   ]
+  },
+  {
+   "id": "tr-comp",
+   "set": "trade",
+   "q": {
+    "s": "III",
+    "y": 2023,
+    "l": "Q25"
+   },
+   "point": "Australia's exports are concentrated in commodities.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Not this one. The table gives total exports, not what they are made up of."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The chart shows the balance, not what Australia sells."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The extract names the exports that rose: fuels, metals and meat."
+    }
+   ],
+   "weak": "The extract says exports of fuels, metals and meat rose.",
+   "model": [
+    [
+     "C",
+     "Australia's exports are concentrated in commodities."
+    ],
+    [
+     "R",
+     "According to the extract,"
+    ],
+    [
+     "F",
+     "“exports of fuels, metals and meat rose”,"
+    ],
+    [
+     "S",
+     "which shows that the goods lifting Australia's export income are minerals, energy and farm products."
+    ],
+    [
+     "B",
+     "This reflects Australia's comparative advantage in resources and agriculture and the demand of Asian economies for them. It has raised national income and the terms of trade over time, but it leaves the economy exposed when commodity prices fall and has drawn resources away from manufacturing."
+    ]
+   ]
+  },
+  {
+   "id": "fta-access",
+   "set": "fta",
+   "q": {
+    "s": "III",
+    "y": 2018,
+    "l": "Q25"
+   },
+   "point": "Free trade agreements widen market access for exporters, which supports growth and employment.",
+   "pick": [
+    {
+     "ok": true,
+     "why": "Yes. The table sets out what access the deal gives: the share of exports that become tariff-free and the size of the market."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The chart shows what firms think of the deal, not what access it gives."
+    },
+    {
+     "ok": false,
+     "why": "Close, but no. The extract gives the expected gain but not the access behind it."
+    }
+   ],
+   "weak": "Table 1 shows that 98% of Australian exports to the EU would be tariff-free and the EU market is 450 million people.",
+   "model": [
+    [
+     "C",
+     "Free trade agreements widen market access for exporters, which supports growth and employment."
+    ],
+    [
+     "R",
+     "As Table 1 shows,"
+    ],
+    [
+     "F",
+     "the agreement would make 98% of Australian exports to the European Union tariff-free in a market of 450 million people,"
+    ],
+    [
+     "S",
+     "which means Australian goods become cheaper for European buyers and more of them can be sold."
+    ],
+    [
+     "B",
+     "Higher export sales raise aggregate demand and create jobs in export industries, so in this case freer trade helps the objectives of growth and full employment. The limit is that access for beef and sheepmeat is still capped by quotas, so the gains are smaller for some farmers."
+    ]
+   ]
+  },
+  {
+   "id": "fta-diversify",
+   "set": "fta",
+   "q": {
+    "s": "III",
+    "y": 2018,
+    "l": "Q25"
+   },
+   "point": "Freer trade lets firms spread their sales across more markets, which reduces risk.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Close, but no. The table describes the EU market, but not what firms are doing."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The chart shows the share of firms exploring new markets."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The extract is about the size of the gain, not where firms sell."
+    }
+   ],
+   "weak": "Figure 1 shows that 83% of firms want the deal in force and 71% are exploring new trade markets.",
+   "model": [
+    [
+     "C",
+     "Freer trade lets firms spread their sales across more markets, which reduces risk."
+    ],
+    [
+     "R",
+     "As Figure 1 shows,"
+    ],
+    [
+     "F",
+     "71% of the 164 firms surveyed are exploring new trade markets and 83% want the agreement in force,"
+    ],
+    [
+     "S",
+     "which shows that most firms see trade agreements as a way to depend less on any one buyer."
+    ],
+    [
+     "B",
+     "Australia sends a large share of its exports to China and faces new tariffs in the United States, so access to other markets makes export income, and the jobs that rely on it, more stable. This supports the view that free trade helps government objectives more than it restricts them."
+    ]
+   ]
+  },
+  {
+   "id": "fta-gain",
+   "set": "fta",
+   "q": {
+    "s": "III",
+    "y": 2018,
+    "l": "Q25"
+   },
+   "point": "The overall gain from free trade is positive, but it is an estimate and it is not shared evenly.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Close, but no. The table repeats the claimed boost, but the extract says how the gain is expected to arise."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The chart shows firms' views, not the size of the gain."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The extract gives the expected gain and where it comes from."
+    }
+   ],
+   "weak": "The extract says the deal is expected to add about $10 billion a year to the economy.",
+   "model": [
+    [
+     "C",
+     "The overall gain from free trade is positive, but it is an estimate and it is not shared evenly."
+    ],
+    [
+     "R",
+     "According to the extract,"
+    ],
+    [
+     "F",
+     "the deal “is expected to add about $10 billion a year to the economy by removing tariffs on some exports”,"
+    ],
+    [
+     "S",
+     "which is a forecast of higher national income, not a measured result, and it applies to “some exports” only."
+    ],
+    [
+     "B",
+     "The gain goes mainly to export industries and to consumers who pay less for imports, while import-competing firms face more competition and may shed workers. Free trade can therefore raise growth while making full employment and a fair distribution of income harder to achieve in the short run, unless the government helps displaced workers retrain."
+    ]
+   ]
+  }
+ ],
+ "fixes": [
+  {
+   "id": "sp-tr-copy",
+   "set": "trade",
+   "point": "Australia's trade balance worsened in October.",
+   "sentence": "Table 1 shows goods exports were $48,037m, goods imports were $46,499m and the balance on goods was a $1,538m surplus.",
+   "answer": "A",
+   "why": "The table is copied accurately, but the sentence does not say what changed or why it matters.",
+   "fix": "As Table 1 shows, the goods surplus fell from $2,775m to $1,538m in October because exports fell 0.9% while imports rose 1.8%, which shows the trade balance weakening as the fuel bill grew."
+  },
+  {
+   "id": "sp-tr-misread",
+   "set": "trade",
+   "point": "Imports rose in October.",
+   "sentence": "As Table 1 shows, total goods imports jumped 30.8% in October.",
+   "answer": "C",
+   "why": "The 30.8% is the rise in fuel imports. Total goods imports rose 1.8%.",
+   "fix": "As Table 1 shows, total goods imports rose 1.8% in October, driven by a 30.8% jump in imports of fuels and lubricants, which shows the rise came from energy and not from stronger spending across the economy."
+  },
+  {
+   "id": "sp-fta-stop",
+   "set": "fta",
+   "point": "The EU agreement would improve access for Australian exporters.",
+   "sentence": "As Table 1 shows, 98% of Australian exports to the EU would be tariff-free under the agreement.",
+   "answer": "D",
+   "why": "It refers to the table and uses a figure, but it does not say what tariff-free access does for exporters or the economy.",
+   "fix": "As Table 1 shows, 98% of Australian exports to the EU would be tariff-free under the agreement, which lowers their price to European buyers, raises export sales and so adds to growth and jobs in export industries."
+  },
+  {
+   "id": "sp-fta-ignore",
+   "set": "fta",
+   "point": "Australian firms support freer trade.",
+   "sentence": "Most Australian businesses are in favour of free trade agreements because they open up new markets overseas.",
+   "answer": "B",
+   "why": "It makes a claim the stimulus supports, but it does not refer to the stimulus or use a figure from it.",
+   "fix": "As Figure 1 shows, 83% of the 164 firms surveyed want the EU agreement in force, which shows strong business support for freer trade as a way into new markets."
+  }
+ ]
+}

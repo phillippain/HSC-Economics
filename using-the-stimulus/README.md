@@ -38,8 +38,9 @@ matches its source. Rebuild after evidence is edited.
 
 ## Content
 
-Eight sets, two for each topic, each with three rounds and two sentences to check
-(24 rounds, 16 sentences):
+Sixteen sets, four for each topic, each with three rounds and two sentences to check
+(48 rounds, 32 sentences). The second eight were added on 25 December 2026 from earlier
+editions of The Economy This Week:
 
 | Topic | Set | Question |
 |---|---|---|
@@ -51,6 +52,14 @@ Eight sets, two for each topic, each with three rounds and two sentences to chec
 | 3 | Distribution of income and wealth (`inequality`) | 2025 Q26 |
 | 4 | Fiscal policy (`fiscal`) | 2026 Q25 |
 | 4 | Monetary policy (`monetary`) | 2011 Q26 |
+| 1 | Protection (`protect`) | 2006 Q25 |
+| 1 | The international business cycle (`cycle`) | 2017 Q25 |
+| 2 | Trade in goods (`trade`) | 2023 Q25 |
+| 2 | The Australia–EU free trade agreement (`fta`) | 2018 Q25 |
+| 3 | Unemployment (`unemp`) | 2003 Q25 |
+| 3 | Economic growth (`growth`) | 2015 Q26 |
+| 4 | Labour market policy (`labour`) | 2016 Q25 |
+| 4 | Conflicting objectives (`objectives`) | 2016 Q26 |
 
 All models, reasons and repaired sentences were written by Claude in December 2026 and should be
 read by the teacher before students rely on them.
@@ -58,7 +67,9 @@ read by the teacher before students rely on them.
 ## Data
 
 Topic 2 is in `data/items.json`; Topics 1, 3 and 4 are in `data/topic1.json`, `topic3.json` and
-`topic4.json`, joined at build. The `_how_to` note at the top of `items.json` describes the shapes.
+`topic4.json`, joined at build. The second eight sets are in
+`topic1b.json`, `topic2b.json`, `topic3b.json` and `topic4b.json` (any `data/topic*.json` file is
+joined). The `_how_to` note at the top of `items.json` describes the shapes.
 Topic and section names are shared with the other writing tools in `build/writing_topics.py`.
 
 A chart is a set of horizontal bars drawn by the page from the numbers in the data (`v` is the

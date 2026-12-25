@@ -1,0 +1,524 @@
+{
+ "_how_to": "More stimulus sets for this topic, made on 25 December 2026 from The Economy This Week and Evidence Finder records. Same shape as items.json; see its _how_to.",
+ "sets": [
+  {
+   "id": "labour",
+   "sec": "4F",
+   "items": [
+    {
+     "kind": "table",
+     "title": "Junior pay as a share of the adult award rate (retail, fast food and pharmacy)",
+     "cols": [
+      "",
+      "Before",
+      "From 1 December 2026"
+     ],
+     "src": "Class news summary, 1 December 2026",
+     "rows": [
+      {
+       "c": [
+        "18-year-olds",
+        "70%",
+        "75%"
+       ],
+       "ev": "2026-12-01-junior-pay-rates-phase-out",
+       "has": [
+        "75% (was 70%)"
+       ]
+      },
+      {
+       "c": [
+        "19-year-olds",
+        "80%",
+        "85%"
+       ],
+       "ev": "2026-12-01-junior-pay-rates-phase-out",
+       "has": [
+        "85% (was 80%)"
+       ]
+      },
+      {
+       "c": [
+        "Workers affected",
+        "",
+        "about 500,000"
+       ],
+       "ev": "2026-12-01-junior-pay-rates-phase-out",
+       "has": [
+        "About 500,000"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "chart",
+     "title": "Wage rises in Australia, 2026 (% increase)",
+     "src": "Fair Work Commission and ABS, 2026",
+     "bars": [
+      {
+       "l": "National minimum wage",
+       "v": 5.97,
+       "t": "5.97%",
+       "ev": "2026-10-26-labour-market-policy-2026",
+       "has": [
+        "+5.97% (to $26.44 an hour)"
+       ]
+      },
+      {
+       "l": "Modern awards",
+       "v": 4.75,
+       "t": "4.75%",
+       "ev": "2026-10-26-labour-market-policy-2026",
+       "has": [
+        "Modern award wage increase +4.75%"
+       ]
+      },
+      {
+       "l": "All employees",
+       "v": 3.2,
+       "t": "3.2%",
+       "ev": "2026-10-26-labour-market-policy-2026",
+       "has": [
+        "Wage Price Index, annual 3.2%"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "extract",
+     "title": "from a class news summary",
+     "src": "The Economy This Week, 4 December 2026",
+     "from": {
+      "etw": "Friday 4 December 2026",
+      "n": "10"
+     },
+     "text": "From 1 December 2026, award pay for 18 to 20-year-olds in retail, fast food and pharmacy starts rising to the adult rate."
+    }
+   ]
+  },
+  {
+   "id": "objectives",
+   "sec": "4A",
+   "items": [
+    {
+     "kind": "table",
+     "title": "The Australian economy at the RBA's December 2026 meeting",
+     "cols": [
+      "",
+      "Latest figure"
+     ],
+     "src": "RBA and ABS, December 2026",
+     "rows": [
+      {
+       "c": [
+        "Inflation, year to October",
+        "4.9%"
+       ],
+       "ev": "2026-12-08-rba-holds-4-85-december",
+       "has": [
+        "Inflation, year to October 4.9%"
+       ]
+      },
+      {
+       "c": [
+        "Trimmed mean (underlying) inflation",
+        "3.8%"
+       ],
+       "ev": "2026-12-08-rba-holds-4-85-december",
+       "has": [
+        "Trimmed mean inflation 3.8%"
+       ]
+      },
+      {
+       "c": [
+        "Unemployment rate, October",
+        "4.9%"
+       ],
+       "ev": "2026-12-08-rba-holds-4-85-december",
+       "has": [
+        "Unemployment rate, October 4.9%"
+       ]
+      },
+      {
+       "c": [
+        "Change in employment",
+        "down 43,500"
+       ],
+       "ev": "2026-12-08-rba-holds-4-85-december",
+       "has": [
+        "Employment change –43,500"
+       ]
+      },
+      {
+       "c": [
+        "Cash rate",
+        "4.85% (held)"
+       ],
+       "ev": "2026-12-08-rba-holds-4-85-december",
+       "has": [
+        "Cash rate, held 8 December 4.85%"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "chart",
+     "title": "The mid-year budget update, December 2026 ($ billion)",
+     "src": "Class news summary, 11 December 2026",
+     "bars": [
+      {
+       "l": "Four payments revised up",
+       "v": 11.5,
+       "t": "$11.5b",
+       "ev": "2026-12-11-myefo-automatic-stabilisers",
+       "has": [
+        "$11.5b"
+       ]
+      },
+      {
+       "l": "Net savings in 2026–27",
+       "v": 0.3,
+       "t": "$0.3b",
+       "ev": "2026-12-11-myefo-automatic-stabilisers",
+       "has": [
+        "Net savings in 2026–27 $300m"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "extract",
+     "title": "from a class news summary",
+     "src": "The Economy This Week, 11 December 2026",
+     "from": {
+      "etw": "Friday 11 December 2026",
+      "n": "06"
+     },
+     "text": "The board voted unanimously to hold the cash rate, an 18-year high after five rises this year, and expects inflation above 3% for most of 2027 and unemployment to keep rising."
+    }
+   ]
+  }
+ ],
+ "rounds": [
+  {
+   "id": "lab-employed",
+   "set": "labour",
+   "q": {
+    "s": "III",
+    "y": 2016,
+    "l": "Q25"
+   },
+   "point": "Labour market policies raise the pay of low-paid workers who keep their jobs.",
+   "pick": [
+    {
+     "ok": true,
+     "why": "Yes. The table shows the pay of 18 and 19-year-olds rising as a share of the adult rate."
+    },
+    {
+     "ok": false,
+     "why": "Close, but no. The chart compares wage rises across the workforce. The table shows this policy's effect on one group."
+    },
+    {
+     "ok": false,
+     "why": "Close, but no. The extract says pay starts rising but does not say by how much."
+    }
+   ],
+   "weak": "Table 1 shows 18-year-olds moved from 70% to 75% of the adult rate and 19-year-olds from 80% to 85%.",
+   "model": [
+    [
+     "C",
+     "Labour market policies raise the pay of low-paid workers who keep their jobs."
+    ],
+    [
+     "R",
+     "As Table 1 shows,"
+    ],
+    [
+     "F",
+     "18-year-olds moved from 70% to 75% of the adult award rate on 1 December 2026, and about 500,000 workers are affected,"
+    ],
+    [
+     "S",
+     "which means a pay rise of about 7% for an 18-year-old doing the same work."
+    ],
+    [
+     "B",
+     "For the employed this raises income and reduces the gap between young and adult workers, which improves equity. Because the change is set through awards by the Fair Work Commission, it reaches workers who have little power to bargain for themselves."
+    ]
+   ]
+  },
+  {
+   "id": "lab-safety",
+   "set": "labour",
+   "q": {
+    "s": "III",
+    "y": 2016,
+    "l": "Q25"
+   },
+   "point": "Minimum wage decisions protect the low paid more than market outcomes do.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Not this one. The table is about junior rates only. It does not compare them with wages in general."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The chart compares the minimum wage and award rises with wage growth for all employees."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The extract describes one change and gives no comparison."
+    }
+   ],
+   "weak": "Figure 1 shows the national minimum wage rose 5.97%, modern awards 4.75% and the Wage Price Index 3.2%.",
+   "model": [
+    [
+     "C",
+     "Minimum wage decisions protect the low paid more than market outcomes do."
+    ],
+    [
+     "R",
+     "As Figure 1 shows,"
+    ],
+    [
+     "F",
+     "the national minimum wage rose 5.97% and award wages 4.75% in 2026, compared with 3.2% for all employees,"
+    ],
+    [
+     "S",
+     "which means workers whose pay is set by the Fair Work Commission received larger rises than the workforce as a whole."
+    ],
+    [
+     "B",
+     "The safety net therefore protects the real incomes of the lowest paid when inflation is high and narrows wage inequality. The cost is that higher award wages raise labour costs for firms, which can add to inflation and reduce the hours they offer."
+    ]
+   ]
+  },
+  {
+   "id": "lab-unemployed",
+   "set": "labour",
+   "q": {
+    "s": "III",
+    "y": 2016,
+    "l": "Q25"
+   },
+   "point": "Higher minimum pay can reduce the jobs open to the unemployed.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Close, but no. The table shows the pay rise, but not which industries have to pay it."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The chart shows wage rises, not their effect on jobs."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The extract names who is affected and the industries that employ them."
+    }
+   ],
+   "weak": "The extract says award pay for 18 to 20-year-olds in retail, fast food and pharmacy starts rising to the adult rate.",
+   "model": [
+    [
+     "C",
+     "Higher minimum pay can reduce the jobs open to the unemployed."
+    ],
+    [
+     "R",
+     "According to the extract,"
+    ],
+    [
+     "F",
+     "pay for “18 to 20-year-olds in retail, fast food and pharmacy starts rising to the adult rate”,"
+    ],
+    [
+     "S",
+     "which means labour costs rise in the industries that give many young people their first job."
+    ],
+    [
+     "B",
+     "If a young worker costs as much as an experienced adult, some firms will hire the adult or offer fewer shifts, so unemployed young people may find it harder to get work, especially while retail spending is weak. The policy can therefore help the employed at the expense of the unemployed, which is the trade-off between equity and efficiency."
+    ]
+   ]
+  },
+  {
+   "id": "obj-conflict",
+   "set": "objectives",
+   "q": {
+    "s": "III",
+    "y": 2016,
+    "l": "Q26"
+   },
+   "point": "The objectives of price stability and full employment can conflict.",
+   "pick": [
+    {
+     "ok": true,
+     "why": "Yes. The table shows inflation and unemployment together."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The chart is about the budget, not inflation and unemployment."
+    },
+    {
+     "ok": false,
+     "why": "Close, but no. The extract says both are expected to stay high, but the table gives the figures."
+    }
+   ],
+   "weak": "Table 1 shows inflation was 4.9% in the year to October and the unemployment rate was 4.9% in October.",
+   "model": [
+    [
+     "C",
+     "The objectives of price stability and full employment can conflict."
+    ],
+    [
+     "R",
+     "As Table 1 shows,"
+    ],
+    [
+     "F",
+     "inflation was 4.9%, well above the 2 to 3 per cent target, while unemployment had risen to 4.9% and employment had fallen by 43,500,"
+    ],
+    [
+     "S",
+     "which means the economy is missing both objectives at once."
+    ],
+    [
+     "B",
+     "Raising the cash rate to reduce inflation would cut demand and push unemployment higher, while cutting it to protect jobs would add to inflation. With one instrument the RBA cannot move both in the right direction, so the government has to accept a worse result on one objective to improve the other."
+    ]
+   ]
+  },
+  {
+   "id": "obj-stabilisers",
+   "set": "objectives",
+   "q": {
+    "s": "III",
+    "y": 2016,
+    "l": "Q26"
+   },
+   "point": "In a slowdown the budget moves towards deficit automatically, which limits how far fiscal policy can help reduce inflation.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Not this one. The table shows the state of the economy, not the budget."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The chart compares the automatic rise in payments with the savings the government found."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The extract is about monetary policy."
+    }
+   ],
+   "weak": "Figure 1 shows extra spending on four payments of $11.5 billion and net savings of $0.3 billion in 2026–27.",
+   "model": [
+    [
+     "C",
+     "In a slowdown the budget moves towards deficit automatically, which limits how far fiscal policy can help reduce inflation."
+    ],
+    [
+     "R",
+     "As Figure 1 shows,"
+    ],
+    [
+     "F",
+     "spending on four payments, including the age pension and JobSeeker, was revised up by $11.5 billion, against net savings of only $0.3 billion in 2026–27,"
+    ],
+    [
+     "S",
+     "which means automatic increases in spending were far larger than the cuts the government chose to make."
+    ],
+    [
+     "B",
+     "These payments rise without any decision as unemployment and prices rise. They support incomes and demand, which helps the employment objective, but they also make fiscal policy less contractionary, so it does less to bring inflation down. Larger cuts would have risked a deeper downturn."
+    ]
+   ]
+  },
+  {
+   "id": "obj-lags",
+   "set": "objectives",
+   "q": {
+    "s": "III",
+    "y": 2016,
+    "l": "Q26"
+   },
+   "point": "Time lags mean policy cannot achieve its objectives quickly.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Close, but no. The table shows where the economy is now, not how long policy takes to work."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The chart is about the budget."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The extract says that after five rate rises inflation is still expected to stay above 3% for most of 2027."
+    }
+   ],
+   "weak": "The extract says the RBA expects inflation above 3% for most of 2027 and unemployment to keep rising.",
+   "model": [
+    [
+     "C",
+     "Time lags mean policy cannot achieve its objectives quickly."
+    ],
+    [
+     "R",
+     "According to the extract,"
+    ],
+    [
+     "F",
+     "the RBA held the cash rate “after five rises this year” and still “expects inflation above 3% for most of 2027”,"
+    ],
+    [
+     "S",
+     "which shows that a year of higher interest rates has not yet returned inflation to the target."
+    ],
+    [
+     "B",
+     "Changes in the cash rate take a year or more to pass through to spending, wages and prices, and part of this inflation comes from world fuel prices that Australian policy cannot control. A government can therefore use the right policy and still miss its objectives for an extended period."
+    ]
+   ]
+  }
+ ],
+ "fixes": [
+  {
+   "id": "sp-lab-stop",
+   "set": "labour",
+   "point": "Labour market policy has raised junior pay.",
+   "sentence": "As Table 1 shows, 18-year-olds now receive 75% of the adult award rate, up from 70%.",
+   "answer": "D",
+   "why": "It refers to the table and uses the figures, but it does not say what the rise means for young workers or employers.",
+   "fix": "As Table 1 shows, 18-year-olds now receive 75% of the adult award rate, up from 70%, which raises the income of young workers who keep their jobs but also raises labour costs for the retail and fast food firms that employ them."
+  },
+  {
+   "id": "sp-lab-misread",
+   "set": "labour",
+   "point": "Wages set by the Fair Work Commission have risen faster than other wages.",
+   "sentence": "Figure 1 shows that wages for all employees rose faster than the minimum wage in 2026.",
+   "answer": "C",
+   "why": "The chart shows the opposite. The minimum wage rose 5.97% and wages for all employees rose 3.2%.",
+   "fix": "As Figure 1 shows, the national minimum wage rose 5.97% in 2026 compared with 3.2% for all employees, which shows the Fair Work Commission's decisions lifted the pay of the lowest paid faster than the market did."
+  },
+  {
+   "id": "sp-obj-copy",
+   "set": "objectives",
+   "point": "Australia is not meeting its inflation objective.",
+   "sentence": "Table 1 shows that inflation was 4.9%, trimmed mean inflation was 3.8% and the cash rate was 4.85%.",
+   "answer": "A",
+   "why": "The figures are copied accurately, but the sentence does not compare them with the target or say what they show.",
+   "fix": "As Table 1 shows, inflation was 4.9% and underlying inflation 3.8%, both above the RBA's 2 to 3 per cent target, which shows the price stability objective is not being met even with the cash rate at 4.85%."
+  },
+  {
+   "id": "sp-obj-ignore",
+   "set": "objectives",
+   "point": "Fiscal policy is limited in a slowdown.",
+   "sentence": "The government cannot cut spending very much when the economy is slowing, because welfare payments go up by themselves.",
+   "answer": "B",
+   "why": "The point is right, but it does not refer to the stimulus or use a figure from it.",
+   "fix": "As Figure 1 shows, spending on four payments was revised up by $11.5 billion while net savings in 2026–27 were only $0.3 billion, which shows automatic increases in spending leave little room to tighten fiscal policy in a slowdown."
+  }
+ ]
+}

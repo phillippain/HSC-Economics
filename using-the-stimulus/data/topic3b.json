@@ -1,0 +1,567 @@
+{
+ "_how_to": "More stimulus sets for this topic, made on 25 December 2026 from The Economy This Week and Evidence Finder records. Same shape as items.json; see its _how_to.",
+ "sets": [
+  {
+   "id": "unemp",
+   "sec": "3B",
+   "items": [
+    {
+     "kind": "table",
+     "title": "Australia's labour market, October 2026",
+     "cols": [
+      "",
+      "October 2026"
+     ],
+     "src": "ABS, Labour Force, October 2026",
+     "rows": [
+      {
+       "c": [
+        "Unemployment rate",
+        "4.9% (September 4.7%)"
+       ],
+       "ev": "2026-11-19-unemployment-jumps-4-9-43500-jobs-lost",
+       "has": [
+        "4.9% (September 4.7%"
+       ]
+      },
+      {
+       "c": [
+        "Youth unemployment rate",
+        "11.3%"
+       ],
+       "ev": "2026-11-19-unemployment-jumps-4-9-43500-jobs-lost",
+       "has": [
+        "Youth unemployment / underemployment 11.3%"
+       ]
+      },
+      {
+       "c": [
+        "Number unemployed",
+        "753,700 (up 17,800)"
+       ],
+       "ev": "2026-11-19-unemployment-jumps-4-9-43500-jobs-lost",
+       "has": [
+        "753,700 (+17,800)"
+       ]
+      },
+      {
+       "c": [
+        "Change in employment",
+        "down 43,500 (part-time down 40,600; full-time down 2,900)"
+       ],
+       "ev": "2026-11-19-unemployment-jumps-4-9-43500-jobs-lost",
+       "has": [
+        "-43,500 (part-time -40,600; full-time -2,900)"
+       ]
+      },
+      {
+       "c": [
+        "Participation rate",
+        "66.6%"
+       ],
+       "ev": "2026-11-19-unemployment-jumps-4-9-43500-jobs-lost",
+       "has": [
+        "Participation rate 66.6%"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "chart",
+     "title": "Unemployment rate: 2026 and Treasury's forecasts (%)",
+     "src": "ABS; Treasury forecasts, December 2026",
+     "bars": [
+      {
+       "l": "Start of 2026",
+       "v": 4.1,
+       "t": "4.1%",
+       "ev": "2026-10-28-no-recession-but-unemployment-rising",
+       "has": [
+        "4.1% at the start of 2026"
+       ]
+      },
+      {
+       "l": "October 2026",
+       "v": 4.9,
+       "t": "4.9%",
+       "ev": "2026-11-19-unemployment-jumps-4-9-43500-jobs-lost",
+       "has": [
+        "Unemployment rate, seasonally adjusted 4.9%"
+       ]
+      },
+      {
+       "l": "2026–27 (forecast)",
+       "v": 5.0,
+       "t": "5%",
+       "ev": "2026-12-07-treasury-forecasts-unemployment-5-25",
+       "has": [
+        "Unemployment rate forecast 5% (May Budget: 4.5%)"
+       ]
+      },
+      {
+       "l": "2027–28 (forecast)",
+       "v": 5.25,
+       "t": "5.25%",
+       "ev": "2026-12-07-treasury-forecasts-unemployment-5-25",
+       "has": [
+        "Unemployment rate forecast 5.25% (May Budget: 4.5%)"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "extract",
+     "title": "from a class news summary",
+     "src": "The Economy This Week, 20 November 2026",
+     "from": {
+      "etw": "Friday 20 November 2026",
+      "n": "06"
+     },
+     "text": "Higher rates are cooling the labour market, and pay is still not keeping up with prices."
+    }
+   ]
+  },
+  {
+   "id": "growth",
+   "sec": "3A",
+   "items": [
+    {
+     "kind": "table",
+     "title": "Australia's national accounts, September quarter 2026",
+     "cols": [
+      "",
+      "September quarter 2026"
+     ],
+     "src": "ABS, National Accounts, September quarter 2026",
+     "rows": [
+      {
+       "c": [
+        "Real GDP growth, quarter",
+        "0.3%"
+       ],
+       "ev": "2026-12-02-gdp-grows-0-3-september-quarter",
+       "has": [
+        "Real GDP growth, quarter 0.3%"
+       ]
+      },
+      {
+       "c": [
+        "Real GDP growth, through the year",
+        "1.9%"
+       ],
+       "ev": "2026-12-02-gdp-grows-0-3-september-quarter",
+       "has": [
+        "Real GDP growth, through the year 1.9%"
+       ]
+      },
+      {
+       "c": [
+        "Private business investment",
+        "up 6.6% (14.2% over the year)"
+       ],
+       "ev": "2026-12-02-gdp-grows-0-3-september-quarter",
+       "has": [
+        "+6.6% (14.2% over the year)"
+       ]
+      },
+      {
+       "c": [
+        "Household consumption",
+        "up 0.5% (discretionary spending down 0.1%)"
+       ],
+       "ev": "2026-12-02-gdp-grows-0-3-september-quarter",
+       "has": [
+        "+0.5% (discretionary –0.1%)"
+       ]
+      },
+      {
+       "c": [
+        "Household saving ratio",
+        "5.1%"
+       ],
+       "ev": "2026-12-02-gdp-grows-0-3-september-quarter",
+       "has": [
+        "Household saving ratio 5.1%"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "chart",
+     "title": "Treasury's forecasts for real GDP growth (%)",
+     "src": "Treasury forecasts, December 2026",
+     "bars": [
+      {
+       "l": "2026–27, May Budget",
+       "v": 1.75,
+       "t": "1.75%",
+       "ev": "2026-12-07-treasury-forecasts-unemployment-5-25",
+       "has": [
+        "1.5% (May Budget: 1.75%)"
+       ]
+      },
+      {
+       "l": "2026–27, December",
+       "v": 1.5,
+       "t": "1.5%",
+       "ev": "2026-12-07-treasury-forecasts-unemployment-5-25",
+       "has": [
+        "Real GDP growth forecast 1.5%"
+       ]
+      },
+      {
+       "l": "2027–28, May Budget",
+       "v": 2.25,
+       "t": "2.25%",
+       "ev": "2026-12-07-treasury-forecasts-unemployment-5-25",
+       "has": [
+        "1.75% (May Budget: 2.25%)"
+       ]
+      },
+      {
+       "l": "2027–28, December",
+       "v": 1.75,
+       "t": "1.75%",
+       "ev": "2026-12-07-treasury-forecasts-unemployment-5-25",
+       "has": [
+        "Real GDP growth forecast 1.75%"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "extract",
+     "title": "from a class news summary",
+     "src": "The Economy This Week, 4 December 2026",
+     "from": {
+      "etw": "Friday 4 December 2026",
+      "n": "07"
+     },
+     "text": "A data centre investment boom was largely offset by the imports it required."
+    }
+   ]
+  }
+ ],
+ "rounds": [
+  {
+   "id": "un-groups",
+   "set": "unemp",
+   "q": {
+    "s": "III",
+    "y": 2003,
+    "l": "Q25"
+   },
+   "point": "Unemployment does not fall evenly: some groups carry more of it.",
+   "pick": [
+    {
+     "ok": true,
+     "why": "Yes. The table gives the youth rate beside the overall rate, and splits the jobs lost into part-time and full-time."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The chart shows the overall rate over time, not who is unemployed."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The extract gives a cause of unemployment, not who it affects."
+    }
+   ],
+   "weak": "Table 1 shows the unemployment rate was 4.9% and the youth unemployment rate was 11.3%.",
+   "model": [
+    [
+     "C",
+     "Unemployment does not fall evenly: some groups carry more of it."
+    ],
+    [
+     "R",
+     "As Table 1 shows,"
+    ],
+    [
+     "F",
+     "youth unemployment was 11.3% in October, more than twice the overall rate of 4.9%, and 40,600 of the 43,500 jobs lost were part-time,"
+    ],
+    [
+     "S",
+     "which means young and part-time workers are losing work first."
+    ],
+    [
+     "B",
+     "These workers have the least experience and the lowest savings, so the social costs of unemployment, such as lost skills, lower lifetime earnings and greater inequality, are concentrated on people least able to bear them."
+    ]
+   ]
+  },
+  {
+   "id": "un-costs",
+   "set": "unemp",
+   "q": {
+    "s": "III",
+    "y": 2003,
+    "l": "Q25"
+   },
+   "point": "Unemployment is expected to keep rising, so its economic costs will grow.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Close, but no. The table gives one month. The chart shows the path and the forecasts."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The chart shows the rate rising through 2026 and Treasury's forecasts beyond it."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The extract says the labour market is cooling but gives no figures."
+    }
+   ],
+   "weak": "Figure 1 shows unemployment was 4.1% at the start of 2026 and 4.9% in October, and is forecast to be 5% and 5.25%.",
+   "model": [
+    [
+     "C",
+     "Unemployment is expected to keep rising, so its economic costs will grow."
+    ],
+    [
+     "R",
+     "As Figure 1 shows,"
+    ],
+    [
+     "F",
+     "unemployment rose from 4.1% at the start of 2026 to 4.9% in October, and Treasury expects it to reach 5.25% in 2027–28,"
+    ],
+    [
+     "S",
+     "which means more labour will be left unused for at least two more years."
+    ],
+    [
+     "B",
+     "The economy then produces below its potential, so output and incomes are lost for good. The budget also weakens, because income tax revenue falls while spending on unemployment benefits rises automatically."
+    ]
+   ]
+  },
+  {
+   "id": "un-cause",
+   "set": "unemp",
+   "q": {
+    "s": "III",
+    "y": 2003,
+    "l": "Q25"
+   },
+   "point": "The main cause of the current rise in unemployment is cyclical.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Close, but no. The table shows that jobs were lost, but not why."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The chart shows the rate rising, not the reason."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The extract gives the reason: higher interest rates."
+    }
+   ],
+   "weak": "The extract says higher rates are cooling the labour market.",
+   "model": [
+    [
+     "C",
+     "The main cause of the current rise in unemployment is cyclical."
+    ],
+    [
+     "R",
+     "According to the extract,"
+    ],
+    [
+     "F",
+     "“higher rates are cooling the labour market”,"
+    ],
+    [
+     "S",
+     "which identifies weaker demand as the cause, because higher interest rates reduce household spending and business investment."
+    ],
+    [
+     "B",
+     "Firms that sell less need fewer workers, since the demand for labour is derived from the demand for goods and services. This is cyclical unemployment, which differs from structural unemployment caused by a mismatch of skills, and it should ease when rates are cut and demand recovers."
+    ]
+   ]
+  },
+  {
+   "id": "gr-source",
+   "set": "growth",
+   "q": {
+    "s": "III",
+    "y": 2015,
+    "l": "Q26"
+   },
+   "point": "Business investment has replaced household spending as the main source of growth.",
+   "pick": [
+    {
+     "ok": true,
+     "why": "Yes. The table lets you compare the growth of investment with the growth of household consumption."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The chart gives forecasts for total growth, not its sources."
+    },
+    {
+     "ok": false,
+     "why": "Close, but no. The extract mentions the investment boom but gives no figure to compare with household spending."
+    }
+   ],
+   "weak": "Table 1 shows private business investment was up 6.6% and household consumption was up 0.5%.",
+   "model": [
+    [
+     "C",
+     "Business investment has replaced household spending as the main source of growth."
+    ],
+    [
+     "R",
+     "As Table 1 shows,"
+    ],
+    [
+     "F",
+     "private business investment rose 6.6% in the September quarter while household consumption rose only 0.5% and discretionary spending fell 0.1%,"
+    ],
+    [
+     "S",
+     "which means firms, not households, are driving the growth in spending."
+    ],
+    [
+     "B",
+     "Households are holding back because five interest rate rises and falling real wages have cut their spending power, while firms are building data centres for artificial intelligence. Investment-led growth adds to the economy's productive capacity, so it can support higher growth later without adding as much to inflation."
+    ]
+   ]
+  },
+  {
+   "id": "gr-slow",
+   "set": "growth",
+   "q": {
+    "s": "III",
+    "y": 2015,
+    "l": "Q26"
+   },
+   "point": "Growth is expected to stay below trend, which will raise unemployment.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Close, but no. The table shows growth was weak in one quarter. The chart shows what is expected over the next two years."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The chart shows Treasury lowering its growth forecasts."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The extract explains one quarter's result, not the outlook."
+    }
+   ],
+   "weak": "Figure 1 shows the forecast for 2026–27 was cut from 1.75% to 1.5% and for 2027–28 from 2.25% to 1.75%.",
+   "model": [
+    [
+     "C",
+     "Growth is expected to stay below trend, which will raise unemployment."
+    ],
+    [
+     "R",
+     "As Figure 1 shows,"
+    ],
+    [
+     "F",
+     "Treasury cut its growth forecast for 2026–27 from 1.75% to 1.5%, and for 2027–28 from 2.25% to 1.75%,"
+    ],
+    [
+     "S",
+     "which means the economy is expected to grow more slowly than its labour force and productivity allow."
+    ],
+    [
+     "B",
+     "When output grows more slowly than the economy's capacity, firms need fewer extra workers than the number entering the labour force, so unemployment rises. The benefit is that weaker demand takes pressure off prices, which helps return inflation to the target."
+    ]
+   ]
+  },
+  {
+   "id": "gr-imports",
+   "set": "growth",
+   "q": {
+    "s": "III",
+    "y": 2015,
+    "l": "Q26"
+   },
+   "point": "Investment that relies on imported equipment adds less to growth in the short run.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Close, but no. The table shows investment rose strongly, but not why total growth was still weak."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The chart gives forecasts, not the reason for the weak quarter."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The extract says the investment boom was offset by the imports it needed."
+    }
+   ],
+   "weak": "The extract says a data centre investment boom was largely offset by the imports it required.",
+   "model": [
+    [
+     "C",
+     "Investment that relies on imported equipment adds less to growth in the short run."
+    ],
+    [
+     "R",
+     "According to the extract,"
+    ],
+    [
+     "F",
+     "the “data centre investment boom was largely offset by the imports it required”,"
+    ],
+    [
+     "S",
+     "which means much of the spending went to equipment made overseas, and imports are subtracted when GDP is measured."
+    ],
+    [
+     "B",
+     "This explains how investment could rise 6.6% while GDP grew only 0.3%. The boom widens the current account deficit now, but once the data centres operate they should lift productivity and aggregate supply, so the effect on growth comes later."
+    ]
+   ]
+  }
+ ],
+ "fixes": [
+  {
+   "id": "sp-un-copy",
+   "set": "unemp",
+   "point": "The labour market weakened in October.",
+   "sentence": "Table 1 shows the unemployment rate was 4.9%, the number unemployed was 753,700 and the participation rate was 66.6%.",
+   "answer": "A",
+   "why": "Three figures are copied accurately, but the sentence does not say what they show.",
+   "fix": "As Table 1 shows, the unemployment rate rose from 4.7% to 4.9% in October as employment fell by 43,500, which shows firms are now cutting jobs and the labour market is weakening."
+  },
+  {
+   "id": "sp-un-misread",
+   "set": "unemp",
+   "point": "Full-time workers have lost the most jobs.",
+   "sentence": "As Table 1 shows, most of the 43,500 jobs lost in October were full-time jobs.",
+   "answer": "C",
+   "why": "The table shows the opposite. 40,600 of the jobs lost were part-time and only 2,900 were full-time.",
+   "fix": "As Table 1 shows, 40,600 of the 43,500 jobs lost in October were part-time, which shows that part-time workers, many of them young, are the first to lose work when demand slows."
+  },
+  {
+   "id": "sp-gr-stop",
+   "set": "growth",
+   "point": "Households are spending cautiously.",
+   "sentence": "As Table 1 shows, household consumption rose 0.5% and discretionary spending fell 0.1% in the September quarter.",
+   "answer": "D",
+   "why": "It refers to the table and uses the figures, but it does not say what cautious households mean for growth.",
+   "fix": "As Table 1 shows, household consumption rose only 0.5% and discretionary spending fell 0.1% in the September quarter, which matters because consumption is the largest part of aggregate demand, so weak household spending holds back growth across the whole economy."
+  },
+  {
+   "id": "sp-gr-ignore",
+   "set": "growth",
+   "point": "Economic growth is expected to slow.",
+   "sentence": "The Australian economy is slowing down and many economists think growth will be weak for the next couple of years.",
+   "answer": "B",
+   "why": "It is a reasonable claim, but it does not refer to the stimulus or use a figure from it.",
+   "fix": "As Figure 1 shows, Treasury cut its growth forecast for 2026–27 from 1.75% to 1.5%, which shows growth is expected to stay well below its long-run rate."
+  }
+ ]
+}

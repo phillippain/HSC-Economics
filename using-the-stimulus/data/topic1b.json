@@ -1,0 +1,512 @@
+{
+ "_how_to": "More stimulus sets for this topic, made on 25 December 2026 from The Economy This Week and Evidence Finder records. Same shape as items.json; see its _how_to.",
+ "sets": [
+  {
+   "id": "protect",
+   "sec": "1C",
+   "items": [
+    {
+     "kind": "table",
+     "title": "New trade measures counted by the WTO",
+     "cols": [
+      "",
+      "All of 2025",
+      "January to June 2026"
+     ],
+     "src": "WTO trade monitoring report, 17 November 2026",
+     "rows": [
+      {
+       "c": [
+        "Trade-restrictive measures",
+        "300",
+        "333"
+       ],
+       "ev": "2026-11-18-wto-trade-restrictions-surge",
+       "has": [
+        "333 in January-June 2026 (300 in all of 2025)"
+       ]
+      },
+      {
+       "c": [
+        "Trade-facilitating measures",
+        "391",
+        "466"
+       ],
+       "ev": "2026-11-18-wto-trade-restrictions-surge",
+       "has": [
+        "466 in H1 2026 (391 in all of 2025)"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "chart",
+     "title": "United States tariff rates on selected trading partners, late 2026 (%)",
+     "src": "Class news summaries, November 2026",
+     "bars": [
+      {
+       "l": "Philippines",
+       "v": 12.5,
+       "t": "12.5%",
+       "ev": "2026-11-23-philippines-seeks-us-tariff-cut-new-trade-deals",
+       "has": [
+        "12.5% (imposed July 2026"
+       ]
+      },
+      {
+       "l": "EU, Japan, Korea (cap)",
+       "v": 15,
+       "t": "15%",
+       "ev": "2026-11-27-us-excess-capacity-tariffs-14-economies",
+       "has": [
+        "15% for the EU, Japan and Korea"
+       ]
+      },
+      {
+       "l": "Malaysia (cap)",
+       "v": 19,
+       "t": "19%",
+       "ev": "2026-11-27-us-excess-capacity-tariffs-14-economies",
+       "has": [
+        "19% for Malaysia"
+       ]
+      },
+      {
+       "l": "China (existing)",
+       "v": 25,
+       "t": "about 25%",
+       "ev": "2026-11-27-us-excess-capacity-tariffs-14-economies",
+       "has": [
+        "on top of about 25% from Trump's first term"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "extract",
+     "title": "from a class news summary",
+     "src": "The Economy This Week, 11 December 2026",
+     "from": {
+      "etw": "Friday 11 December 2026",
+      "n": "02"
+     },
+     "text": "The US proposed tariffs on 14 economies, with 20% on China (40% if talks fail), but its trade deficit rose 15% to US$120.3 billion in October."
+    }
+   ]
+  },
+  {
+   "id": "cycle",
+   "sec": "1A",
+   "items": [
+    {
+     "kind": "table",
+     "title": "OECD forecasts, December 2026",
+     "cols": [
+      "",
+      "Forecast"
+     ],
+     "src": "OECD Economic Outlook, December 2026",
+     "rows": [
+      {
+       "c": [
+        "World GDP growth, 2026",
+        "3.2% (was 2.9% in September)"
+       ],
+       "ev": "2026-12-04-oecd-lifts-2026-growth-forecast",
+       "has": [
+        "3.2% (was 2.9% in September)"
+       ]
+      },
+      {
+       "c": [
+        "China GDP growth",
+        "4.6% (4.3% in 2027)"
+       ],
+       "ev": "2026-12-04-oecd-lifts-2026-growth-forecast",
+       "has": [
+        "China GDP growth forecast 4.6% (4.3% in 2027)"
+       ]
+      },
+      {
+       "c": [
+        "United States GDP growth",
+        "2.5%"
+       ],
+       "ev": "2026-12-04-oecd-lifts-2026-growth-forecast",
+       "has": [
+        "US GDP growth forecast 2.5%"
+       ]
+      },
+      {
+       "c": [
+        "G20 inflation",
+        "3.9% (3.7% in 2027)"
+       ],
+       "ev": "2026-12-04-oecd-lifts-2026-growth-forecast",
+       "has": [
+        "G20 inflation forecast 3.9% (3.7% in 2027)"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "chart",
+     "title": "Brent crude oil (US$ a barrel)",
+     "src": "Class news summaries, October and December 2026",
+     "bars": [
+      {
+       "l": "Late October 2026",
+       "v": 113.5,
+       "t": "US$113–114",
+       "ev": "2026-10-26-international-business-cycle-oct-2026",
+       "has": [
+        "Brent crude oil US$113-114"
+       ]
+      },
+      {
+       "l": "7 December 2026",
+       "v": 92.21,
+       "t": "US$92.21",
+       "ev": "2026-12-07-aud-iron-ore-before-rba",
+       "has": [
+        "US$92.21 a barrel"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "extract",
+     "title": "from a class news summary",
+     "src": "The Economy This Week, 11 December 2026",
+     "from": {
+      "etw": "Friday 11 December 2026",
+      "n": "01"
+     },
+     "text": "The Federal Reserve raised its policy rate by 0.25 points on 9 December, its second rise of 2026, and projects more in 2027, even though US employers cut 6,000 jobs in November."
+    }
+   ]
+  }
+ ],
+ "rounds": [
+  {
+   "id": "pr-reverse",
+   "set": "protect",
+   "q": {
+    "s": "III",
+    "y": 2006,
+    "l": "Q25"
+   },
+   "point": "The long fall in protection is being reversed, which puts the gains from freer trade at risk.",
+   "pick": [
+    {
+     "ok": true,
+     "why": "Yes. The table compares new restrictions in half of 2026 with all of 2025, so it shows the direction protection is moving."
+    },
+    {
+     "ok": false,
+     "why": "Close, but no. The chart shows how high some tariffs are now. It does not show whether protection is rising or falling."
+    },
+    {
+     "ok": false,
+     "why": "Close, but no. The extract is about one country's proposal. The table shows the trend across all WTO members."
+    }
+   ],
+   "weak": "Table 1 shows there were 333 trade-restrictive measures in January to June 2026 and 300 in all of 2025.",
+   "model": [
+    [
+     "C",
+     "The long fall in protection is being reversed, which puts the gains from freer trade at risk."
+    ],
+    [
+     "R",
+     "As Table 1 shows,"
+    ],
+    [
+     "F",
+     "governments introduced 333 trade-restrictive measures in the first half of 2026, more than the 300 introduced in all of 2025,"
+    ],
+    [
+     "S",
+     "which means new barriers are being added at more than twice last year's rate."
+    ],
+    [
+     "B",
+     "Reduced protection allowed countries to specialise according to comparative advantage and lifted world trade and incomes, so a return to barriers threatens those gains: resources move back into less efficient protected industries and consumers pay higher prices."
+    ]
+   ]
+  },
+  {
+   "id": "pr-distort",
+   "set": "protect",
+   "q": {
+    "s": "III",
+    "y": 2006,
+    "l": "Q25"
+   },
+   "point": "Tariffs that differ between countries distort where goods are made and sold.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Not this one. The table counts measures. It does not show the tariff rates that different countries face."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The chart shows different tariff rates for different trading partners."
+    },
+    {
+     "ok": false,
+     "why": "Close, but no. The extract gives China's proposed rate only. The chart lets you compare partners."
+    }
+   ],
+   "weak": "Figure 1 shows the tariff on the Philippines is 12.5%, on the EU 15%, on Malaysia 19% and on China about 25%.",
+   "model": [
+    [
+     "C",
+     "Tariffs that differ between countries distort where goods are made and sold."
+    ],
+    [
+     "R",
+     "As Figure 1 shows,"
+    ],
+    [
+     "F",
+     "United States tariffs range from 12.5% on goods from the Philippines to about 25% on goods from China,"
+    ],
+    [
+     "S",
+     "which means the same product faces a different price in the American market depending on where it was made."
+    ],
+    [
+     "B",
+     "Firms respond by moving production to the lowest-tariff country, not the lowest-cost one. This is trade diversion, and it lowers world efficiency, which is why multilateral reductions in protection through the WTO did more for the global economy than country-by-country deals."
+    ]
+   ]
+  },
+  {
+   "id": "pr-fail",
+   "set": "protect",
+   "q": {
+    "s": "III",
+    "y": 2006,
+    "l": "Q25"
+   },
+   "point": "Protection often fails to achieve its aims, which strengthens the case for reducing it.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Not this one. The table shows that restrictions are increasing, not whether they work."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The chart shows tariff rates, not their results."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The extract puts the tariffs beside the result: the trade deficit still rose."
+    }
+   ],
+   "weak": "The extract says the US trade deficit rose 15% to US$120.3 billion in October.",
+   "model": [
+    [
+     "C",
+     "Protection often fails to achieve its aims, which strengthens the case for reducing it."
+    ],
+    [
+     "R",
+     "According to the extract,"
+    ],
+    [
+     "F",
+     "the United States “trade deficit rose 15% to US$120.3 billion in October”, even as it proposed tariffs on 14 economies,"
+    ],
+    [
+     "S",
+     "which shows that tariffs have not closed the deficit they were meant to fix."
+    ],
+    [
+     "B",
+     "A trade deficit reflects a country spending more than it produces, so taxing imports mainly raises prices for consumers and invites retaliation. The limited benefit and high cost of protection is the main reason economies gained when protection was reduced."
+    ]
+   ]
+  },
+  {
+   "id": "cy-china",
+   "set": "cycle",
+   "q": {
+    "s": "III",
+    "y": 2017,
+    "l": "Q25"
+   },
+   "point": "A slowdown in a major trading partner would reduce demand for Australia's exports.",
+   "pick": [
+    {
+     "ok": true,
+     "why": "Yes. The table gives growth forecasts for China and the United States, so it shows where demand may weaken."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The chart is about the price of oil, which Australia mostly imports."
+    },
+    {
+     "ok": false,
+     "why": "Close, but no. The extract is about United States interest rates and jobs. The table gives the growth forecasts."
+    }
+   ],
+   "weak": "Table 1 shows that China's GDP growth is forecast to be 4.6%, and 4.3% in 2027.",
+   "model": [
+    [
+     "C",
+     "A slowdown in a major trading partner would reduce demand for Australia's exports."
+    ],
+    [
+     "R",
+     "As Table 1 shows,"
+    ],
+    [
+     "F",
+     "the OECD expects China's growth to slow from 4.6% to 4.3% in 2027,"
+    ],
+    [
+     "S",
+     "which means slower growth in the economy that buys most of Australia's iron ore."
+    ],
+    [
+     "B",
+     "Lower export volumes and prices would cut Australia's national income and tax revenue, so the budget's automatic stabilisers would push it further into deficit and the RBA would have more reason to lower the cash rate once inflation allows."
+    ]
+   ]
+  },
+  {
+   "id": "cy-oil",
+   "set": "cycle",
+   "q": {
+    "s": "III",
+    "y": 2017,
+    "l": "Q25"
+   },
+   "point": "Changes in world energy prices are passed on to Australian inflation, and so to monetary policy.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Close, but no. The table gives a forecast for G20 inflation, but not the energy price behind it."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The chart shows the oil price at two dates."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The extract is about the US Federal Reserve, not energy prices."
+    }
+   ],
+   "weak": "Figure 1 shows that Brent crude was US$113–114 in late October 2026 and US$92.21 on 7 December 2026.",
+   "model": [
+    [
+     "C",
+     "Changes in world energy prices are passed on to Australian inflation, and so to monetary policy."
+    ],
+    [
+     "R",
+     "As Figure 1 shows,"
+    ],
+    [
+     "F",
+     "Brent crude fell from about US$113–114 a barrel in late October to US$92.21 on 7 December,"
+    ],
+    [
+     "S",
+     "which is a fall of close to a fifth in the price of a major import."
+    ],
+    [
+     "B",
+     "Because Australia imports most of its fuel, a lower oil price reduces imported and cost-push inflation, which gives the RBA more room to hold or cut the cash rate if global activity weakens. The earlier high price did the opposite, and helps explain why rates rose five times in 2026."
+    ]
+   ]
+  },
+  {
+   "id": "cy-fed",
+   "set": "cycle",
+   "q": {
+    "s": "III",
+    "y": 2017,
+    "l": "Q25"
+   },
+   "point": "Tighter monetary policy overseas limits the choices of Australian policy makers.",
+   "pick": [
+    {
+     "ok": false,
+     "why": "Not this one. The table gives growth and inflation forecasts, not other countries' policy decisions."
+    },
+    {
+     "ok": false,
+     "why": "Not this one. The chart shows the price of oil."
+    },
+    {
+     "ok": true,
+     "why": "Yes. The extract reports the US Federal Reserve raising its rate even as jobs fall."
+    }
+   ],
+   "weak": "The extract says the Federal Reserve raised its policy rate by 0.25 points on 9 December.",
+   "model": [
+    [
+     "C",
+     "Tighter monetary policy overseas limits the choices of Australian policy makers."
+    ],
+    [
+     "R",
+     "According to the extract,"
+    ],
+    [
+     "F",
+     "the Federal Reserve “raised its policy rate by 0.25 points on 9 December” and “projects more in 2027”,"
+    ],
+    [
+     "S",
+     "which means borrowing costs in the world's largest economy are rising even though its employers are cutting jobs."
+    ],
+    [
+     "B",
+     "Higher US rates slow world demand and draw capital towards the United States, which lowers the Australian dollar and raises import prices. The RBA then finds it harder to cut the cash rate to support growth, so more of the task of supporting activity falls to fiscal policy."
+    ]
+   ]
+  }
+ ],
+ "fixes": [
+  {
+   "id": "sp-pr-copy",
+   "set": "protect",
+   "point": "Protection is rising across the global economy.",
+   "sentence": "Table 1 shows 333 trade-restrictive measures and 466 trade-facilitating measures in January to June 2026.",
+   "answer": "A",
+   "why": "The table is copied accurately, but the sentence does not say what the numbers show about protection.",
+   "fix": "As Table 1 shows, governments introduced 333 trade-restrictive measures in the first half of 2026, more than in all of 2025, which shows protection is rising quickly even though some barriers are still being removed."
+  },
+  {
+   "id": "sp-pr-misread",
+   "set": "protect",
+   "point": "Tariffs have reduced the United States trade deficit.",
+   "sentence": "The extract shows that US tariffs have worked, because the trade deficit fell 15% in October.",
+   "answer": "C",
+   "why": "The extract says the opposite. The deficit rose 15% to US$120.3 billion.",
+   "fix": "According to the extract, the US trade deficit “rose 15% to US$120.3 billion in October”, which shows that tariffs have not reduced the deficit and suggests its cause lies in national saving and spending, not in trade policy."
+  },
+  {
+   "id": "sp-cy-ignore",
+   "set": "cycle",
+   "point": "Global energy prices affect inflation in Australia.",
+   "sentence": "Oil prices have been very high this year because of conflict in the Middle East, and this has pushed up petrol prices for Australian families.",
+   "answer": "B",
+   "why": "It makes a fair point with no reference to the stimulus and no figure.",
+   "fix": "As Figure 1 shows, Brent crude fell from about US$113–114 a barrel in late October to US$92.21 on 7 December, which should ease petrol prices and imported inflation in Australia if the fall lasts."
+  },
+  {
+   "id": "sp-cy-stop",
+   "set": "cycle",
+   "point": "Slower growth in China would affect Australia.",
+   "sentence": "As Table 1 shows, the OECD expects China's growth to slow from 4.6% to 4.3% in 2027.",
+   "answer": "D",
+   "why": "It refers to the table and uses a figure, but stops there. It does not say what slower growth in China means for Australia.",
+   "fix": "As Table 1 shows, the OECD expects China's growth to slow from 4.6% to 4.3% in 2027, which means weaker demand for steel and so for Australian iron ore, lowering export income, company tax revenue and the Australian dollar."
+  }
+ ]
+}

@@ -440,7 +440,7 @@ const modelH = m => `<div class="legend">${Object.keys(MOVE).map(k => `<span sty
 
 /* ---------- the stimulus ---------- */
 function chartH(it) {
-  const max = Math.max(...it.bars.map(b => b.v)), rowH = 30, w = 420, lab = 150, h = it.bars.length * rowH + 6;
+  const max = Math.max(...it.bars.map(b => b.v)), rowH = 30, lab = Math.max(150, Math.min(250, 14 + 6.8 * Math.max(...it.bars.map(b => b.l.length)))), w = 270 + lab, h = it.bars.length * rowH + 6;
   return `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(it.title)}: ${esc(it.bars.map(b => b.l + ' ' + b.t).join(', '))}">` +
     it.bars.map((b, i) => { const bw = Math.max(2, (w - lab - 78) * b.v / max), y = i * rowH + 5;
       return `<text x="${lab - 8}" y="${y + 14}" text-anchor="end" class="sl">${esc(b.l)}</text><rect x="${lab}" y="${y}" width="${bw.toFixed(1)}" height="20" rx="3" class="sb"/><text x="${lab + bw + 6}" y="${y + 14}" class="sv">${esc(b.t)}</text>`; }).join('') + `</svg>`;
