@@ -1,0 +1,863 @@
+{
+ "note": "Goods only, so services such as education and tourism are not counted. Values are in the dollars of the day and are not adjusted for inflation: compare the shares, not the dollars.",
+ "source": "DFAT, Australia's Trade Through Time (1901 to 2014–15) and Australia's trade in goods 2025–26 (ABS data)",
+ "snaps": [
+  {
+   "y": "1901",
+   "xt": 99.4,
+   "mt": 84.8,
+   "x": [
+    [
+     "United Kingdom",
+     50.4
+    ],
+    [
+     "South Africa",
+     12.6
+    ],
+    [
+     "United States",
+     6.9
+    ],
+    [
+     "Sri Lanka",
+     5.5
+    ],
+    [
+     "Germany",
+     5.1
+    ]
+   ],
+   "m": [
+    [
+     "United Kingdom",
+     50.5
+    ],
+    [
+     "United States",
+     11.7
+    ],
+    [
+     "Germany",
+     5.6
+    ],
+    [
+     "New Zealand",
+     3.6
+    ],
+    [
+     "India",
+     2.4
+    ]
+   ],
+   "p": [
+    [
+     "Wool",
+     30.5
+    ],
+    [
+     "Gold coin",
+     17.8
+    ],
+    [
+     "Gold bullion",
+     9.2
+    ],
+    [
+     "Wheat",
+     5.5
+    ],
+    [
+     "Butter",
+     2.9
+    ]
+   ],
+   "u": "m"
+  },
+  {
+   "y": "1934–35",
+   "xt": 230.5,
+   "mt": 148.2,
+   "x": [
+    [
+     "United Kingdom",
+     127.9
+    ],
+    [
+     "Japan",
+     24.2
+    ],
+    [
+     "Belgium",
+     12.2
+    ],
+    [
+     "France",
+     9.5
+    ],
+    [
+     "China",
+     8.2
+    ]
+   ],
+   "m": [
+    [
+     "United Kingdom",
+     61.6
+    ],
+    [
+     "United States",
+     22.1
+    ],
+    [
+     "Japan",
+     9.2
+    ],
+    [
+     "Indonesia",
+     8.8
+    ],
+    [
+     "Canada",
+     8.2
+    ]
+   ],
+   "p": [
+    [
+     "Wool",
+     78.5
+    ],
+    [
+     "Wheat",
+     23.2
+    ],
+    [
+     "Gold",
+     19.6
+    ],
+    [
+     "Butter",
+     19.2
+    ],
+    [
+     "Flour",
+     9.2
+    ]
+   ],
+   "u": "m"
+  },
+  {
+   "y": "1954–55",
+   "xt": 1575,
+   "mt": 1687,
+   "x": [
+    [
+     "United Kingdom",
+     571.0
+    ],
+    [
+     "France",
+     128.1
+    ],
+    [
+     "Japan",
+     117.1
+    ],
+    [
+     "United States",
+     105.2
+    ],
+    [
+     "New Zealand",
+     75.6
+    ]
+   ],
+   "m": [
+    [
+     "United Kingdom",
+     757.3
+    ],
+    [
+     "United States",
+     204.3
+    ],
+    [
+     "Germany",
+     63.1
+    ],
+    [
+     "India",
+     52.1
+    ],
+    [
+     "Canada",
+     47.7
+    ]
+   ],
+   "p": [
+    [
+     "Wool",
+     706.2
+    ],
+    [
+     "Wheat",
+     90.4
+    ],
+    [
+     "Sugar",
+     62.5
+    ],
+    [
+     "Butter",
+     49.2
+    ],
+    [
+     "Beef and veal",
+     43.8
+    ]
+   ],
+   "u": "m"
+  },
+  {
+   "y": "1964–65",
+   "xt": 2682,
+   "mt": 2905,
+   "x": [
+    [
+     "United Kingdom",
+     516.2
+    ],
+    [
+     "Japan",
+     440.7
+    ],
+    [
+     "United States",
+     264.2
+    ],
+    [
+     "New Zealand",
+     158.3
+    ],
+    [
+     "China",
+     135.6
+    ]
+   ],
+   "m": [
+    [
+     "United Kingdom",
+     761.4
+    ],
+    [
+     "United States",
+     692.2
+    ],
+    [
+     "Japan",
+     258.6
+    ],
+    [
+     "Germany",
+     171.3
+    ],
+    [
+     "Canada",
+     117.0
+    ]
+   ],
+   "p": [
+    [
+     "Wool",
+     805.9
+    ],
+    [
+     "Wheat",
+     297.2
+    ],
+    [
+     "Beef and veal",
+     200.4
+    ],
+    [
+     "Sugar",
+     114.0
+    ],
+    [
+     "Butter",
+     62.2
+    ]
+   ],
+   "u": "m"
+  },
+  {
+   "y": "1974–75",
+   "xt": 8885,
+   "mt": 8080,
+   "x": [
+    [
+     "Japan",
+     2456
+    ],
+    [
+     "United States",
+     831.5
+    ],
+    [
+     "New Zealand",
+     529.3
+    ],
+    [
+     "United Kingdom",
+     475.1
+    ],
+    [
+     "Germany",
+     311.3
+    ]
+   ],
+   "m": [
+    [
+     "United States",
+     1668
+    ],
+    [
+     "Japan",
+     1418
+    ],
+    [
+     "United Kingdom",
+     1214
+    ],
+    [
+     "Germany",
+     585.8
+    ],
+    [
+     "Canada",
+     217.1
+    ]
+   ],
+   "p": [
+    [
+     "Wheat and flour",
+     1079
+    ],
+    [
+     "Wool and sheep skins",
+     816
+    ],
+    [
+     "Coal",
+     733
+    ],
+    [
+     "Iron ore",
+     706
+    ],
+    [
+     "Sugar and honey",
+     661
+    ]
+   ],
+   "u": "m"
+  },
+  {
+   "y": "1984–85",
+   "xt": 29.7,
+   "mt": 29.0,
+   "x": [
+    [
+     "Japan",
+     8.0
+    ],
+    [
+     "United States",
+     3.5
+    ],
+    [
+     "New Zealand",
+     1.5
+    ],
+    [
+     "South Korea",
+     1.2
+    ],
+    [
+     "China",
+     1.1
+    ]
+   ],
+   "m": [
+    [
+     "Japan",
+     6.4
+    ],
+    [
+     "United States",
+     6.4
+    ],
+    [
+     "United Kingdom",
+     2.0
+    ],
+    [
+     "Germany",
+     1.8
+    ],
+    [
+     "New Zealand",
+     1.1
+    ]
+   ],
+   "p": [
+    [
+     "Coal",
+     4.7
+    ],
+    [
+     "Wheat",
+     2.9
+    ],
+    [
+     "Wool",
+     2.3
+    ],
+    [
+     "Iron ore",
+     1.8
+    ],
+    [
+     "Aluminium ores",
+     1.4
+    ]
+   ],
+   "u": "b"
+  },
+  {
+   "y": "1994–95",
+   "xt": 67.1,
+   "mt": 74.6,
+   "x": [
+    [
+     "Japan",
+     16.3
+    ],
+    [
+     "South Korea",
+     5.3
+    ],
+    [
+     "New Zealand",
+     4.8
+    ],
+    [
+     "United States",
+     4.6
+    ],
+    [
+     "Singapore",
+     3.6
+    ]
+   ],
+   "m": [
+    [
+     "United States",
+     16.0
+    ],
+    [
+     "Japan",
+     12.8
+    ],
+    [
+     "Germany",
+     4.9
+    ],
+    [
+     "United Kingdom",
+     4.4
+    ],
+    [
+     "China",
+     3.6
+    ]
+   ],
+   "p": [
+    [
+     "Coal",
+     6.9
+    ],
+    [
+     "Gold",
+     4.7
+    ],
+    [
+     "Wool",
+     3.9
+    ],
+    [
+     "Beef",
+     2.9
+    ],
+    [
+     "Iron ore",
+     2.8
+    ]
+   ],
+   "u": "b"
+  },
+  {
+   "y": "2004–05",
+   "xt": 126.8,
+   "mt": 149.5,
+   "x": [
+    [
+     "Japan",
+     25.0
+    ],
+    [
+     "China",
+     13.0
+    ],
+    [
+     "South Korea",
+     9.7
+    ],
+    [
+     "United States",
+     9.5
+    ],
+    [
+     "New Zealand",
+     9.2
+    ]
+   ],
+   "m": [
+    [
+     "United States",
+     21.3
+    ],
+    [
+     "China",
+     19.8
+    ],
+    [
+     "Japan",
+     17.1
+    ],
+    [
+     "Germany",
+     8.6
+    ],
+    [
+     "Singapore",
+     7.2
+    ]
+   ],
+   "p": [
+    [
+     "Coal",
+     17.1
+    ],
+    [
+     "Iron ore",
+     8.1
+    ],
+    [
+     "Crude oil",
+     5.7
+    ],
+    [
+     "Gold",
+     5.6
+    ],
+    [
+     "Beef",
+     4.9
+    ]
+   ],
+   "u": "b"
+  },
+  {
+   "y": "2014–15",
+   "xt": 255.5,
+   "mt": 257.0,
+   "x": [
+    [
+     "China",
+     75.4
+    ],
+    [
+     "Japan",
+     44.4
+    ],
+    [
+     "South Korea",
+     18.8
+    ],
+    [
+     "United States",
+     13.4
+    ],
+    [
+     "India",
+     9.7
+    ]
+   ],
+   "m": [
+    [
+     "China",
+     57.1
+    ],
+    [
+     "United States",
+     30.4
+    ],
+    [
+     "Japan",
+     18.3
+    ],
+    [
+     "South Korea",
+     14.2
+    ],
+    [
+     "Thailand",
+     12.1
+    ]
+   ],
+   "p": [
+    [
+     "Iron ore",
+     54.5
+    ],
+    [
+     "Coal",
+     37.9
+    ],
+    [
+     "Natural gas",
+     16.9
+    ],
+    [
+     "Gold",
+     13.5
+    ],
+    [
+     "Beef",
+     9.0
+    ]
+   ],
+   "u": "b"
+  },
+  {
+   "y": "2025–26",
+   "xt": 533.332,
+   "mt": 493.174,
+   "x": [
+    [
+     "China",
+     187.679
+    ],
+    [
+     "Japan",
+     60.472
+    ],
+    [
+     "South Korea",
+     43.656
+    ],
+    [
+     "United States",
+     30.062
+    ],
+    [
+     "Hong Kong",
+     26.272
+    ]
+   ],
+   "m": [
+    [
+     "China",
+     133.326
+    ],
+    [
+     "United States",
+     52.424
+    ],
+    [
+     "South Korea",
+     28.554
+    ],
+    [
+     "Japan",
+     24.797
+    ],
+    [
+     "Thailand",
+     22.19
+    ]
+   ],
+   "p": [
+    [
+     "Iron ore",
+     118.755
+    ],
+    [
+     "Gold",
+     69.685
+    ],
+    [
+     "Coal",
+     67.375
+    ],
+    [
+     "Natural gas",
+     55.418
+    ],
+    [
+     "Beef",
+     20.764
+    ]
+   ],
+   "u": "b"
+  }
+ ],
+ "why": {
+  "1901x": "Australia had only just become a federation. Britain was its main market, its main lender and the centre of its shipping links.",
+  "1901m": "Australia bought most of its manufactured goods from Britain.",
+  "1901p": "Wool travelled well on long sea voyages, and Britain's textile mills needed it.",
+  "1954–55x": "Britain was still the largest buyer, helped by preferential trade arrangements with Commonwealth countries.",
+  "1954–55m": "British cars, machinery and textiles still came in on lower tariffs than goods from other countries.",
+  "1954–55p": "Wool was 45% of all goods exports. Australia really did ride on the sheep's back.",
+  "1974–75x": "Japan had industrialised quickly and needed coal and iron ore for its steel mills. Britain joined the European Economic Community in 1973.",
+  "1974–75m": "The United States supplied machinery, aircraft and technology.",
+  "1974–75p": "Farm products still led, but coal and iron ore had joined the top five.",
+  "1994–95x": "Japan was still the largest market, and South Korea had become the second largest as its own industries grew.",
+  "1994–95m": "The United States was the main supplier of capital goods such as computers and aircraft.",
+  "1994–95p": "Coal had become the largest export, sold to steel mills and power stations across Asia.",
+  "2004–05x": "Japan was still first, but China had jumped to second place as it industrialised.",
+  "2004–05m": "China was already close behind the United States and overtook it in 2005–06.",
+  "2004–05p": "Demand from Asia was rising just as the mining boom began.",
+  "2014–15x": "China had been building cities, railways and factories, which need steel. It became Australia's largest export market in 2009–10.",
+  "2014–15m": "China had become the world's low-cost manufacturer of computers, phones and clothing.",
+  "2014–15p": "China's steel mills relied on iron ore from Western Australia.",
+  "2025–26x": "China bought more than a third of Australia's goods exports, over three times the share of second-placed Japan.",
+  "2025–26m": "China supplied 27% of Australia's goods imports, including electronics, vehicles and machinery.",
+  "2025–26p": "Iron ore was still first, but a surge in the gold price lifted gold to second place."
+ },
+ "causes": [
+  {
+   "q": "The United Kingdom took 36% of Australia's goods exports in 1954–55 but only 5% in 1974–75.",
+   "a": "Britain turned towards Europe and joined the European Economic Community in 1973",
+   "w": [
+    "Australia placed a tariff on exports to Britain",
+    "Britain stopped importing food and wool from any country",
+    "The Australian dollar was floated"
+   ],
+   "e": "Joining the EEC meant European farmers were favoured in the British market. The change had begun earlier, as Japan's demand grew. The dollar was not floated until 1983."
+  },
+  {
+   "q": "Japan's share of Australia's goods exports rose from 7% in 1954–55 to 28% in 1974–75.",
+   "a": "Japan industrialised after the war and needed coal and iron ore",
+   "w": [
+    "Japan ran out of farmland and bought only wheat",
+    "Australia joined a customs union with Japan",
+    "Australian manufacturing became the cheapest in Asia"
+   ],
+   "e": "Japan has few natural resources, so its steel industry imported raw materials. The 1957 trade agreement between the two countries helped, but it was not a customs union."
+  },
+  {
+   "q": "China's share of Australia's goods exports rose from under 4% in 1984–85 to 30% in 2014–15.",
+   "a": "China opened its economy and built cities and factories that needed iron ore, coal and gas",
+   "w": [
+    "Australia stopped selling to every other country in Asia",
+    "China's population doubled in that time",
+    "The World Trade Organization told China to buy Australian goods"
+   ],
+   "e": "Economic reform from 1978 and membership of the WTO in 2001 brought rapid industrialisation. Steel for buildings and railways needs iron ore and coal."
+  },
+  {
+   "q": "Wool fell from 45% of goods exports in 1954–55 to outside the top five by 2004–05.",
+   "a": "Synthetic fibres reduced demand for wool while mineral exports grew quickly",
+   "w": [
+    "Australia banned the export of wool",
+    "Wool became too expensive to send by sea",
+    "Farmers changed from sheep to coal mining"
+   ],
+   "e": "Two things happened together: demand for wool weakened, and exports of minerals and energy grew so much that wool's share shrank."
+  },
+  {
+   "q": "Iron ore was not in the top five exports in 1964–65. By 2014–15 it was the largest.",
+   "a": "Australia lifted its ban on iron ore exports in 1960, and Asian steelmakers wanted the ore from the Pilbara",
+   "w": [
+    "Iron ore was first discovered in Australia in 2004",
+    "The government subsidised every tonne exported",
+    "European car makers moved to Western Australia"
+   ],
+   "e": "Exports had been banned since 1938 because reserves were thought to be small. Large deposits, new railways and ports, and demand from Japan and then China did the rest."
+  },
+  {
+   "q": "Natural gas entered the top five exports by 2014–15.",
+   "a": "Large investments in LNG plants let Australia ship gas to Asia",
+   "w": [
+    "Australians stopped using gas at home",
+    "World gas prices fell to zero",
+    "Gas was reclassified as a farm product"
+   ],
+   "e": "Gas has to be cooled into a liquid before it can go by ship. The mining boom paid for the plants, much of it with foreign direct investment."
+  },
+  {
+   "q": "Passenger cars were among Australia's largest goods imports by 1994–95 and still are.",
+   "a": "Tariffs on cars were cut, and local car making declined and then ended in 2017",
+   "w": [
+    "Australians began buying cars for the first time in the 1990s",
+    "Cars were banned from being made in Australia",
+    "The government paid people to import cars"
+   ],
+   "e": "Lower protection made imported cars cheaper. Local factories could not match the scale and costs of overseas producers."
+  },
+  {
+   "q": "China became Australia's largest source of goods imports, with 27% in 2025–26.",
+   "a": "China has a comparative advantage in manufacturing at large scale and low cost",
+   "w": [
+    "Australia can only import from countries it exports to",
+    "China is the closest country to Australia",
+    "China charges Australia no freight costs"
+   ],
+   "e": "Australia sells raw materials to China and buys back manufactured goods. The China–Australia Free Trade Agreement (2015) lowered barriers on both sides."
+  }
+ ],
+ "use": [
+  [
+   "Direction",
+   "The United Kingdom took 36.3% of goods exports in 1954–55. China took 35.2% in 2025–26.",
+   "Shows that the main market changed from Europe to Asia, but that Australia still relies on one large buyer."
+  ],
+  [
+   "Direction",
+   "Japan was the largest goods export market from 1966–67 until China passed it in 2009–10.",
+   "Dates that support a paragraph on the industrialisation of Asia."
+  ],
+  [
+   "Composition",
+   "Wool was 45% of goods exports in 1954–55. Iron ore was 22% in 2025–26.",
+   "Shows the move from farm goods to minerals. The export base is still narrow."
+  ],
+  [
+   "Composition",
+   "Iron ore, gold, coal and natural gas were 58% of goods exports in 2025–26.",
+   "Explains why the terms of trade and the dollar move with commodity prices."
+  ],
+  [
+   "Value",
+   "Exports of goods and services were worth $665.2 billion in 2025, close to a quarter of GDP.",
+   "Shows how open the economy is to changes overseas."
+  ],
+  [
+   "Services",
+   "Services earned $142.1 billion in 2025, or 21% of all exports. Education was the fifth-largest export.",
+   "A reminder that the goods figures in this tool are not the whole story."
+  ]
+ ]
+}

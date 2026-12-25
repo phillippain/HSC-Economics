@@ -69,7 +69,7 @@ def make(B):
       B.fig(6, "From the savings gap to the deficit", B.chain(["National saving is below investment", "Australia borrows from overseas", "Net foreign liabilities rise", "Interest and dividends are paid abroad", "Net primary income deficit widens", "The CAD grows and more borrowing is needed"]), ""),
       B.fig(7, "The exchange rate as a shock absorber", fxdep(ed, c), "A fall in demand for dollars (D<sub>1</sub> to D<sub>2</sub>), for example after a fall in export prices, depreciates the dollar from e<sub>1</sub> to e<sub>2</sub>. Exports become cheaper and imports dearer, which helps to narrow the CAD. Not to scale."),
       B.fig(8, "Terms of trade index (2024–25 = 100)", B.table(["Quarter", "Index"], [["September 2025", "99.3"], ["March 2026", "100.8"], ["June 2026", "99.2"], ["<b>September 2026</b>", "<b>101.4</b>"]]) + "<small>A fall in the index means each unit of exports buys fewer imports, so national income falls and the CAD widens.</small>", "Source: ABS."),
-      B.tools([("bop", "Sort items into the right account"), ("calc", "Practise CAD and net foreign liability ratios"), ("glance", "Latest current account and terms of trade"), ("fx", "How the dollar adjusts"),
+      B.tools([("cadjudge", "Weigh the evidence, write a judgement"), ("calc", "Practise CAD and net foreign liability ratios"), ("glance", "Latest current account and terms of trade"), ("debteq", "See what changes foreign liabilities"),
                ("chain", "Build the chain from saving gap to the CAD"), ("qf", "Past HSC questions on external stability"), ("mcq", "Section I questions with explanations"), ("gloss", "Net foreign liabilities, Pitchford thesis and more")]),
     ]
     B.build("external-stability", c, cd, text, figs, js)

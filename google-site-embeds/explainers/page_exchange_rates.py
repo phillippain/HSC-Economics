@@ -58,7 +58,7 @@ def make(B):
       B.fig(5, "Three exchange rate systems", B.table(["System", "Who sets the rate", "In Australia"], [["Fixed", "Government or central bank", "Until the 1970s"], ["Managed", "Market, within official limits", "1976 to 1983"], ["Floating", "Demand and supply", "Since December 1983"]])),
       B.fig(6, "How a depreciation works through the economy", B.chain(["The Australian dollar depreciates", "Exports are cheaper overseas and imports are dearer here", "Export volumes rise and import volumes fall", "Net exports and aggregate demand rise", "Growth and employment rise", "Import prices add to inflation"])),
       B.fig(7, "Who gains and who loses from a depreciation", B.table(["Gains", "Loses"], [["Exporters, such as miners and farmers", "Consumers buying imports or travelling overseas"], ["Firms that compete with imports", "Firms that import inputs or equipment"], ["Tourism and education providers", "Borrowers with foreign-currency debt"], ["Australians with assets overseas", "Households, through higher inflation"]])),
-      B.tools([("fx", "Shift demand and supply for the dollar"), ("glance", "Latest dollar, TWI and cash rate"), ("bop", "Link credits and debits to the dollar"), ("chain", "Build the chain from a depreciation"),
+      B.tools([("fx", "Shift demand and supply for the dollar"), ("glance", "Latest dollar, TWI and cash rate"), ("float", "Trade the dollar as news breaks"), ("chain", "Build the chain from a depreciation"),
                ("calc", "Practise currency conversions"), ("qf", "Past HSC questions on exchange rates"), ("mcq", "Section I questions with explanations"), ("gloss", "TWI, appreciation, dirty float and more")]),
     ]
     B.build("exchange-rates", c, cd, text, figs, js)

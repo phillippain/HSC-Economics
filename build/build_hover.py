@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CHECK = "--check" in sys.argv
 NO_HOVER = {"gloss", "chain"}          # the Glossary itself; the Chain Builder has its own
 STOP = {"global economy", "credit", "debt", "development", "income", "wealth", "award", "protection"}   # too ordinary to underline everywhere
-SKIP_EXTRA = {"mcq": ".stem,.opts"}     # Multiple Choice Drill: not in the question or its options, only in the feedback
+SKIP_EXTRA = {"mcq": ".stem,.opts", "debteq": ".tx", "tradenow": ".tx"}     # Multiple Choice Drill: not in the question or its options, only in the feedback
 MARK = re.compile(r"<!-- HOVER:START.*?HOVER:END -->\n?", re.S)
 
 def terms():

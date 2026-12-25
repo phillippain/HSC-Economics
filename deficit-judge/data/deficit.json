@@ -1,0 +1,131 @@
+{
+ "note": "Figures are real and dated. The arguments on each card were written for this site; economists disagree about how to weigh them.",
+ "asAt": "December 2026",
+ "cards": [
+  {
+   "id": "cad",
+   "t": "The deficit is large again",
+   "m": "Current account deficit (% of GDP)",
+   "f": "The current account deficit was $37.7 billion in the September quarter 2026, or 5.0% of GDP. That is the highest share since 2015.",
+   "lean": 1,
+   "less": "One quarter is not a trend. Over the whole of 2025–26 the deficit was 3.7% of GDP, and Australia has run bigger deficits before.",
+   "more": "It has widened in every quarter for a year. A large deficit has to be paid for by borrowing or selling assets, so foreign liabilities grow.",
+   "src": "ABS, Balance of Payments and International Investment Position, September quarter 2026"
+  },
+  {
+   "id": "nfl",
+   "t": "Total foreign liabilities have fallen",
+   "m": "Net foreign liabilities (% of GDP)",
+   "f": "Net foreign liabilities were $640.0 billion in September 2026, or 21.5% of GDP. In June 2016 they were about 62% of GDP.",
+   "lean": -2,
+   "less": "This is what Australia owes the world overall. It is about a third of its 2016 share of the economy, so the total burden is much lighter.",
+   "more": "Part of the fall came from rising overseas share prices. If those prices drop, net foreign liabilities would rise again.",
+   "src": "ABS, Balance of Payments and International Investment Position, September quarter 2026; Reserve Bank of Australia tables H1, I1 and I3 (ABS data)"
+  },
+  {
+   "id": "nfd",
+   "t": "Foreign debt is at a record in dollars",
+   "m": "Net foreign debt (% of GDP)",
+   "f": "Net foreign debt reached $1,537.1 billion in September 2026, or 51.6% of GDP.",
+   "lean": 1,
+   "less": "GDP has grown too. As a share of the economy, the debt is well below its 2016 level of about 64%.",
+   "more": "Debt must be repaid with interest whether or not the borrower makes a profit. Higher interest rates make it dearer to service.",
+   "src": "ABS, Balance of Payments and International Investment Position, September quarter 2026; Reserve Bank of Australia tables H1, I1 and I3 (ABS data)"
+  },
+  {
+   "id": "super",
+   "t": "Australians own more shares overseas than foreigners own here",
+   "m": "Net foreign equity",
+   "f": "Net foreign equity was −$897.1 billion in September 2026. The minus sign means Australians own more equity overseas than foreigners own in Australia.",
+   "lean": -1,
+   "less": "Superannuation funds hold a large pool of overseas assets that earns income for Australia.",
+   "more": "The value of these assets moves with world share markets and the dollar. They belong to super fund members, not to the borrowers who owe the debt.",
+   "src": "ABS, Balance of Payments and International Investment Position, September quarter 2026"
+  },
+  {
+   "id": "npy",
+   "t": "Income keeps flowing overseas",
+   "m": "Net primary income",
+   "f": "The net primary income deficit was $82.9 billion in 2025–26, about three-quarters of the whole current account deficit.",
+   "lean": 1,
+   "less": "The payments are the return on foreign savings that helped build mines, offices and infrastructure. That investment also raised Australian output and incomes.",
+   "more": "It is structural: it does not go away when commodity prices recover. It is the cost of past borrowing and foreign ownership.",
+   "src": "Reserve Bank table I3 and ABS data, revised December 2026"
+  },
+  {
+   "id": "capex",
+   "t": "Imports of data centre equipment",
+   "m": "What the borrowing pays for",
+   "f": "The ABS said imports of data centre equipment helped to widen the deficit in the September quarter 2026.",
+   "lean": -1,
+   "less": "This is spending on productive capacity. If it raises output and exports, it can earn the income needed to repay lenders.",
+   "more": "The benefit is uncertain and takes years. The import bill, and the debt behind it, arrive now.",
+   "src": "ABS, Balance of Payments and International Investment Position, September quarter 2026"
+  },
+  {
+   "id": "travel",
+   "t": "Overseas travel",
+   "m": "What the borrowing pays for",
+   "f": "Overseas travel was Australia's largest import in 2025: $68.5 billion, or 10.4% of all imports of goods and services.",
+   "lean": 1,
+   "less": "These are private choices by households spending their own money, and travel responds quickly when the dollar falls.",
+   "more": "This is consumption. It gives enjoyment now but adds nothing to Australia's ability to earn export income later.",
+   "src": "DFAT, Australia's top 25 goods and services imports, 2025"
+  },
+  {
+   "id": "aud",
+   "t": "Most of what Australia owes is in Australian dollars",
+   "m": "Exchange rate risk",
+   "f": "About three-quarters of Australia's foreign liabilities were in Australian dollars in 2022. In March 2026, $1.03 trillion of the $1.76 trillion of debt in foreign currency was hedged.",
+   "lean": -2,
+   "less": "A fall in the dollar does not blow out the debt, as it does in countries that borrow in US dollars. Australia's assets are mostly in foreign currency, so a lower dollar raises their value.",
+   "more": "The debt still has to be refinanced. If lenders lose confidence they can ask for higher interest rates, whatever the currency.",
+   "src": "Reserve Bank Bulletin, March 2023; ABS, Foreign Currency Exposure, March 2026"
+  },
+  {
+   "id": "aaa",
+   "t": "Lenders still trust Australia",
+   "m": "Investor confidence",
+   "f": "Fitch confirmed Australia's top AAA credit rating, with a stable outlook, in October 2026.",
+   "lean": -2,
+   "less": "Confidence is the real test of external stability. A top rating keeps borrowing costs low.",
+   "more": "The rating is for government debt. Much of Australia's foreign debt was borrowed by banks and businesses, and ratings can be cut.",
+   "src": "Fitch Ratings, 9 October 2026 (reported by Investing.com and the Australian Treasury)"
+  },
+  {
+   "id": "tot",
+   "t": "Australia relies on a few commodities",
+   "m": "Terms of trade",
+   "f": "Iron ore, gold, coal and natural gas made up 58% of Australia's goods exports in 2025–26.",
+   "lean": 1,
+   "less": "These are goods Australia produces at low cost, and high prices have delivered very large trade surpluses.",
+   "more": "Their prices are set on world markets. When they fall, the terms of trade and export income fall together, and the deficit widens.",
+   "src": "DFAT, Australia's top 25 goods exports, 2025–26"
+  },
+  {
+   "id": "fore",
+   "t": "Bigger deficits are forecast",
+   "m": "Trends",
+   "f": "Treasury forecast in December 2026 that the current account deficit will be 4¾% of GDP in 2026–27 and 6% in 2027–28.",
+   "lean": 2,
+   "less": "Forecasts are often wrong, because commodity prices and the dollar are hard to predict.",
+   "more": "This would be a run of large deficits, not one bad year. Sustained deficits are what build up foreign liabilities.",
+   "src": "Mid-Year Economic and Fiscal Outlook 2026–27"
+  },
+  {
+   "id": "hist",
+   "t": "Deficits are normal for Australia",
+   "m": "Trends",
+   "f": "Australia ran a current account deficit in 40 of the 43 years from 1983–84 to 2025–26.",
+   "lean": -1,
+   "less": "Living standards rose over those years. Foreign savings let Australia invest more than it saves. A floating dollar helps to absorb shocks.",
+   "more": "Being normal does not make it free of cost. Decades of deficits are the reason income flows overseas every year.",
+   "src": "Reserve Bank table I1 (ABS data)"
+  }
+ ],
+ "models": {
+  "not": "Australia's current account deficit is not a threat to external stability at present, although it needs watching. The deficit reached 5.0% of GDP in the September quarter 2026, the highest share since 2015. However, lenders judge the total that a country owes, and net foreign liabilities were only 21.5% of GDP, compared with about 62% in 2016. Most of Australia's foreign liabilities are in Australian dollars, so a depreciation does not raise the debt sharply, and Fitch confirmed the AAA credit rating in October 2026. The deficit would become a concern if it stayed high while paying for consumption and not for investment.",
+  "mid": "Whether the current account deficit is a problem depends on how long it lasts and what it pays for. Imports of data centre equipment build productive capacity and can earn income in the future, but overseas travel, Australia's largest import in 2025, does not. Net foreign liabilities are low by recent standards at 21.5% of GDP, which gives Australia time to adjust. On the other hand, Treasury forecasts a deficit of 6% of GDP in 2027–28. A temporary rise that funds investment is manageable; a sustained rise that funds consumption would weaken external stability.",
+  "yes": "Australia's current account deficit is a growing concern for external stability. It rose to 5.0% of GDP in the September quarter 2026, and Treasury expects it to reach 6% in 2027–28. About three-quarters of the 2025–26 deficit was net primary income: interest and dividends on past borrowing that continue whatever happens to trade. Relying on four commodities for 58% of goods exports also leaves Australia exposed to a fall in the terms of trade. Net foreign liabilities are still low at 21.5% of GDP, so there is no crisis, but a run of large deficits would reverse that progress and could test the confidence of lenders."
+ }
+}

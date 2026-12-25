@@ -92,6 +92,11 @@ ICONS = {
  "glance": ("Economy at a Glance", "economy-at-a-glance/", '<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>'),
  "gloss": ("Glossary", "glossary/", '<path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/>'),
  "map": ("Topic Map", "mind-map/", '<circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 000-6H9a3 3 0 010-6h6.5"/>'),
+ "tradenow": ("Trade Then and Now", "trade-then-now/", '<path d="M3 17h18l-2 4H5z"/><path d="M6 17v-6h5v6M13 17V8h4v9M4 5h9M10 2l3 3-3 3"/>'),
+ "debteq": ("Debt or Equity?", "debt-or-equity/", '<path d="M3 6h8v12H3zM13 6h8v12h-8z"/><path d="M5.5 10h3M5.5 14h3M15.5 14l1.5-4 1.5 4"/>'),
+ "cadjudge": ("Is the Deficit a Problem?", "deficit-judge/", '<path d="M12 4v16M7 20h10M4 9l16-3M4 9l-2 5h4zM20 6l-2 5h4z"/>'),
+ "balancing": ("Balancing act (game)", "games/balancing-act/", '<path d="M12 4v16M6 20h12M4 10l16-4"/><circle cx="5" cy="14" r="2.5"/><circle cx="19" cy="10" r="2.5"/>'),
+ "float": ("Float (game)", "games/float/", '<path d="M3 17l5-6 4 3 8-9"/><path d="M15 5h5v5"/>'),
 }
 def tools(items):
     """items: [(key, what to do there[, link suffix such as #skill=tariff])] -> 'Practise with the tools' block of buttons, two per row."""

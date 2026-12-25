@@ -53,7 +53,7 @@ def make(B):
       B.fig(6, "Debt and equity compared", B.table(["", "Debt", "Equity"], [["What it is", "Borrowing from overseas", "Foreign ownership of assets"], ["Examples", "Bank bonds, government bonds, loans", "Shares, property, a foreign-owned mine"], ["Return paid overseas", "Interest", "Dividends and profits"], ["Repayment", "Must be repaid", "None required"], ["Main risk", "Must be serviced even in a downturn", "Profits and control go overseas"]])),
       B.fig(7, "Investment by type, end of 2025 ($ billion)", B.bars2([("Direct", 1302, 1218), ("Portfolio equity", 980, 1760), ("Portfolio debt", 1748, 541), ("Other", 1086, 960)], ("Foreign investment in Australia", "Australian investment abroad"), fmt="%d"),
             "Other includes loans, deposits, financial derivatives and the Reserve Bank's reserve assets. Totals: $5,116 billion and $4,478 billion. Source: ABS."),
-      B.tools([("glance", "Latest trade and external figures"), ("bop", "See where each flow is recorded"), ("fx", "How flows move the dollar"), ("chain", "Build the chain from China to Australia"),
+      B.tools([("glance", "Latest trade and external figures"), ("tradenow", "Compare our trade in any two years"), ("debteq", "Sort deals into debt or equity"), ("chain", "Build the chain from China to Australia"),
                ("qf", "Past HSC questions on trade flows"), ("mcq", "Section I questions with explanations"), ("ef", "News and statistics for essays"), ("gloss", "Terms of trade, portfolio investment and more")]),
     ]
     B.build("trade-financial-flows", c, cd, text, figs, js)

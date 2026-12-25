@@ -1,0 +1,176 @@
+{
+ "note": "The 16 deals are made up for teaching, with sizes chosen to be easy to add. The chart uses real data.",
+ "base": {
+  "d": 60,
+  "e": -30
+ },
+ "tx": [
+  {
+   "t": "An Australian bank borrows from lenders in New York.",
+   "v": 12,
+   "k": "d",
+   "s": 1,
+   "inc": "Interest flows out of Australia",
+   "why": "A loan must be repaid, so it is debt. It adds to what Australians owe the world."
+  },
+  {
+   "t": "A Japanese insurance company buys 2% of the shares in an Australian supermarket company.",
+   "v": 5,
+   "k": "e",
+   "s": 1,
+   "inc": "Dividends flow out of Australia",
+   "why": "Shares are ownership, so this is equity. Under 10% is portfolio investment."
+  },
+  {
+   "t": "A US company builds and owns a new data centre in Sydney.",
+   "v": 9,
+   "k": "e",
+   "s": 1,
+   "inc": "Profits flow out of Australia",
+   "why": "The US company owns and controls the business, so this is equity and foreign direct investment."
+  },
+  {
+   "t": "An overseas fund buys Australian Government bonds.",
+   "v": 10,
+   "k": "d",
+   "s": 1,
+   "inc": "Interest flows out of Australia",
+   "why": "A bond is a loan to the government. It is debt even though it can be sold to someone else."
+  },
+  {
+   "t": "An Australian super fund buys shares in US technology companies.",
+   "v": 14,
+   "k": "e",
+   "s": -1,
+   "inc": "Dividends flow into Australia",
+   "why": "Australians now own more overseas. That is equity, and it lowers Australia's net foreign liabilities."
+  },
+  {
+   "t": "An Australian super fund buys 15% of an airport in the United Kingdom.",
+   "v": 6,
+   "k": "e",
+   "s": -1,
+   "inc": "Profits flow into Australia",
+   "why": "It is equity. At 10% or more it is direct investment, because the fund has a say in how the airport is run."
+  },
+  {
+   "t": "An Australian bank lends to a business in New Zealand.",
+   "v": 4,
+   "k": "d",
+   "s": -1,
+   "inc": "Interest flows into Australia",
+   "why": "It is debt owed to Australia, so it lowers Australia's net foreign debt."
+  },
+  {
+   "t": "An Australian investment fund buys US Treasury bonds.",
+   "v": 7,
+   "k": "d",
+   "s": -1,
+   "inc": "Interest flows into Australia",
+   "why": "The US Government now owes money to Australians. It is debt, and it lowers net foreign debt."
+  },
+  {
+   "t": "A state government sells bonds to overseas investors to pay for a new rail line.",
+   "v": 8,
+   "k": "d",
+   "s": 1,
+   "inc": "Interest flows out of Australia",
+   "why": "It is public debt owed overseas. Government borrowing counts in net foreign debt too."
+  },
+  {
+   "t": "A Canadian pension fund buys a toll road in Brisbane.",
+   "v": 11,
+   "k": "e",
+   "s": 1,
+   "inc": "Profits flow out of Australia",
+   "why": "Buying the asset itself is ownership, so it is equity."
+  },
+  {
+   "t": "An Australian company repays a loan to a bank in Singapore.",
+   "v": 3,
+   "k": "d",
+   "s": -1,
+   "inc": "Less interest flows out of Australia",
+   "why": "It is still about debt. Repaying a loan lowers what Australia owes."
+  },
+  {
+   "t": "An Australian mining company buys a copper mine in Chile.",
+   "v": 6,
+   "k": "e",
+   "s": -1,
+   "inc": "Profits flow into Australia",
+   "why": "The Australian company owns the mine, so this is equity and direct investment overseas."
+  },
+  {
+   "t": "A car company in Germany lends money to its Australian branch.",
+   "v": 2,
+   "k": "d",
+   "s": 1,
+   "inc": "Interest flows out of Australia",
+   "why": "A loan is debt, even between two parts of the same company. The statistics call it direct investment because the lender controls the borrower."
+  },
+  {
+   "t": "A foreign-owned mining company keeps its profits in Australia and spends them on a bigger mine.",
+   "v": 5,
+   "k": "e",
+   "s": 1,
+   "inc": "More profits flow out of Australia later",
+   "why": "The overseas owners' stake is now worth more, so foreign equity in Australia rises. These are called reinvested earnings."
+  },
+  {
+   "t": "Overseas investors put money into term deposits at an Australian bank.",
+   "v": 3,
+   "k": "d",
+   "s": 1,
+   "inc": "Interest flows out of Australia",
+   "why": "A deposit is a loan to the bank, so it is debt owed overseas."
+  },
+  {
+   "t": "An Australian couple buys a holiday house in New Zealand.",
+   "v": 1,
+   "k": "e",
+   "s": -1,
+   "inc": "Any rent flows into Australia",
+   "why": "Owning property overseas is equity. It adds to Australian assets abroad."
+  }
+ ],
+ "moves": [
+  {
+   "q": "Overseas share prices rise by 10%.",
+   "d": 0,
+   "e": -1,
+   "why": "Australians' overseas shares are worth more. Net foreign equity becomes more negative, so net foreign liabilities fall, even though nobody borrowed or repaid anything."
+  },
+  {
+   "q": "Australia runs a current account deficit paid for entirely by borrowing overseas.",
+   "d": 1,
+   "e": 0,
+   "why": "The deficit has to be financed. Here it is all debt, so net foreign debt and net foreign liabilities both rise. Interest payments rise in later years."
+  },
+  {
+   "q": "Foreign investors buy Australian companies, and the money pays for a current account deficit.",
+   "d": 0,
+   "e": 1,
+   "why": "This is equity, so net foreign debt does not change. Net foreign equity rises, and net foreign liabilities rise with it."
+  },
+  {
+   "q": "Share prices on the Australian stock market rise strongly, and overseas prices do not change.",
+   "d": 0,
+   "e": 1,
+   "why": "The Australian shares that foreigners own are worth more. Australia's foreign liabilities rise."
+  },
+  {
+   "q": "Net foreign equity falls but net foreign liabilities rise (like 2026 HSC Question 17).",
+   "d": 1,
+   "e": -1,
+   "tot": 1,
+   "why": "Net foreign liabilities = net foreign debt + net foreign equity. If equity falls and the total still rises, net foreign debt must have risen by more than equity fell. More debt means more interest, so net primary income worsens."
+  },
+  {
+   "q": "World interest rates rise. No new borrowing takes place.",
+   "d": 0,
+   "e": 0,
+   "why": "The amounts owed stay the same. What changes is the cost: interest payments rise, so the net primary income deficit widens. This question looks at borrowing only and leaves out changes in asset prices."
+  }
+ ]
+}

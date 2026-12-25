@@ -1,6 +1,14 @@
 {
  "_how_to": "Newest first. Add a line at the top: date as YYYY-MM-DD, text under about 110 characters, plain words for students. The Home page shows the five newest. Push to GitHub and the site updates by itself within a few minutes.",
  "items": [
+  {
+   "date": "2026-12-25",
+   "text": "Three new Topic 2 tools: Trade Then and Now, Debt or Equity?, and Is the Deficit a Problem?"
+  },
+  {
+   "date": "2026-12-25",
+   "text": "Every tool on the topic pages now has a line telling you what to do first. Three games are listed too."
+  },
   {"date": "2026-12-25", "text": "2026 HSC paper: answers, marking criteria and explanations are in the Question Finder and the Multiple Choice Drill."},
   {
    "date": "2026-12-25",

@@ -66,7 +66,7 @@ def make(B):
       B.fig(7, "Four influences on the balance of payments", B.table(["If this rises", "Main effect"], [["International competitiveness", "Exports rise and imports fall, so BOGS improves"], ["Terms of trade", "Export income rises, so BOGS improves"], ["International borrowing", "Interest debits rise, so net primary income worsens"], ["Foreign investment", "Dividend and profit debits rise, so net primary income worsens"]])),
       B.fig(8, "Worked example ($ billion)", B.table(["Item", "Amount"], [["Exports of goods", "120"], ["Imports of goods", "110"], ["Net services", m + "8"], ["Net primary income", m + "20"], ["Net secondary income", m + "1"]])
             + "<small><b>BOGS</b> = (120 " + m + " 110) " + m + " 8 = +2<br><b>Current account</b> = 2 " + m + " 20 " + m + " 1 = " + m + "19<br><b>Capital and financial account</b> = +19</small>", "Made-up figures for practice."),
-      B.tools([("bop", "Sort items into the right account"), ("calc", "Practise BOP calculations"), ("glance", "Latest current account figures"), ("fx", "How the BOP moves the dollar"),
+      B.tools([("bop", "Sort items into the right account"), ("calc", "Practise BOP calculations"), ("glance", "Latest current account figures"), ("balancing", "Steer the accounts through shocks"),
                ("chain", "Build the chain from borrowing to the CAD"), ("qf", "Past HSC questions on the BOP"), ("mcq", "Section I questions with explanations"), ("gloss", "Credits, debits, primary income and more")]),
     ]
     B.build("balance-of-payments", c, cd, text, figs, js)
