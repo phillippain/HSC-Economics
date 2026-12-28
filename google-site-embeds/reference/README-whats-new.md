@@ -11,7 +11,7 @@ To add an entry: put a new line at the top of `items` in `whats-new.json`, commi
 - Keep each text under about 110 characters, in plain words for students.
 - If the file cannot be loaded, the box shows the five entries written into `home-whats-new.html`.
 
-`home-start-here.html` is the six-tool "Start here" column that sits beside it.
+`home-start-here.html` is the "Start here" column that sits beside it.
 Both are drawn 420 px wide and scaled to fit, and sit side by side (six columns each) on the Home page.
 
 Site theme: custom theme "Cobalt and Gold" (#1C3FB0, #FFD24A, #122A7A, Manrope). The earlier

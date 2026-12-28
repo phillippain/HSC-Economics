@@ -58,9 +58,9 @@
   "panel": "C",
   "label": "Population growth",
   "display": "1.4%",
-  "period": "Year to Mar 2026",
+  "period": "Year to Jun 2026",
   "source": "ABS 3101",
-  "note": "27.9 million people; net overseas migration was 292,100."
+  "note": "27.99 million people, up 389,200; net overseas migration was 286,400."
  },
  {
   "id": "debtinc",

@@ -4,8 +4,8 @@ The page reads four files in `data/`. Nothing else needs changing when figures c
 
 | File | What it holds |
 |---|---|
-| `data/glance.json` | The 32 boxes on booklet page 67 (`panel`: C, I, G or XM) |
-| `data/scorecard.json` | The scorecard rows on pages 68–69 (latest, previous and earlier releases) |
+| `data/glance.json` | The 32 boxes on booklet page 69 (`panel`: C, I, G or XM) |
+| `data/scorecard.json` | The scorecard rows on pages 70–71 (latest, previous and earlier releases) |
 | `data/policy_rates.json` | The bars in the policy-rates chart |
 | `data/meta.json` | "Last updated" date, and which figures the daily job manages |
 
