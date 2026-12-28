@@ -129,19 +129,19 @@
   "id": "bconf",
   "panel": "I",
   "label": "Business confidence",
-  "display": "−15",
-  "period": "Oct 2026",
+  "display": "−19",
+  "period": "Nov 2026",
   "source": "NAB Monthly Business Survey",
-  "note": "Index, down 1 pt from **−14** (Sep, revised from −13); conditions −2; capacity use 82.1%."
+  "note": "Index, down 4 pts from **−15** in Oct; conditions −11, the weakest since the GFC outside the pandemic; capacity use 81.8%."
  },
  {
   "id": "profits",
   "panel": "I",
   "label": "Profits % Δ",
-  "display": "+1.8%",
-  "period": "Jun qtr 2026",
+  "display": "+1.5%",
+  "period": "Sep qtr 2026",
   "source": "ABS 5676",
-  "note": "Company gross operating profits, quarter; mining +6.8%, non-mining −1.1%."
+  "note": "Company gross operating profits, quarter; **+1.8%** in the Jun qtr. Mining +5.8%, non-mining −1.2%."
  },
  {
   "id": "ucb",
