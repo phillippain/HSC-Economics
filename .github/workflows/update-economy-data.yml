@@ -36,12 +36,16 @@ jobs:
         continue-on-error: true # a problem here must never stop the Economy at a Glance update
         run: python3 google-site-embeds/topic2/scripts/update_series.py
 
+      - name: Refresh the Key Charts series
+        continue-on-error: true # as above
+        run: python3 google-site-embeds/key-charts/scripts/update_key_charts.py
+
       - name: Commit if anything changed
         id: commit
         run: |
           git config user.name "economy-data-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add economy-at-a-glance/data google-site-embeds/topic2/data/series.json
+          git add economy-at-a-glance/data google-site-embeds/topic2/data/series.json google-site-embeds/key-charts/data/series.json
           if git diff --cached --quiet; then
             echo "No new figures today."
             echo "changed=false" >> "$GITHUB_OUTPUT"
